@@ -1,0 +1,46 @@
+version: "3.9"
+
+services:
+  app:
+    image: python:${PYTHON_VERSION}
+    container_name: llm_app
+    working_dir: /workspace
+    volumes:
+      - ./app:/workspace
+      - ./data:/workspace/data
+      - python_libs:/usr/local/lib/python3.11/site-packages
+    ports:
+      - "8000:8000"
+    command: >
+      sh -c "pip install -r requirements.txt && python app.py"
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:${POSTGRES_VERSION}
+    container_name: postgresdb
+    restart: always
+    volumes:
+      - db_volume:/var/lib/postgresql/data
+      - ./data/schema.sql:/docker-entrypoint-initdb.d/init.sql
+    environment:
+      POSTGRES_DB: "${DB_NAME}"
+      POSTGRES_USER: "${DB_USERNAME}"
+      POSTGRES_PASSWORD: "${DB_PASSWORD}"
+    ports:
+      - "5432:5432"
+    networks:
+      klotski-web:
+        ipv4_address: "${DATABASE_IP_ADDRESS}"
+
+volumes:
+  db_volume:
+  python_libs:
+
+networks:
+  klotski-web:
+    name: klotski-web
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.200.0.0/24
