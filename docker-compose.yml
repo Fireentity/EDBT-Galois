@@ -33,9 +33,17 @@ services:
       klotski-web:
         ipv4_address: "${DATABASE_IP_ADDRESS}"
 
+  duckdb:
+    image: duckdb/duckdb:latest
+    container_name: duckdb
+    volumes:
+      - duckdb_data:/data
+    command: tail -f /dev/null
+
 volumes:
   db_volume:
   python_libs:
+  duckdb_data:
 
 networks:
   klotski-web:
