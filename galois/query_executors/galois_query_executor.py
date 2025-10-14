@@ -2,7 +2,7 @@ from galois.llm.large_language_model import LargeLanguageModel
 from galois.query_executors.query_executor import QueryExecutor
 
 
-class SQLQueryExecutor(QueryExecutor):
+class GaloisQueryExecutor(QueryExecutor):
     def __init__(self, llm: LargeLanguageModel):
         self.llm = llm
 
