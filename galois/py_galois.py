@@ -1,12 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-from fastapi import FastAPI
-from pydantic import BaseModel
-from typing import Optional, Type
-import glob
 import os
-import uvicorn
 import argparse
 from galois.config.system_config import SystemConfig
 from galois.py_galois_server import GaloisServer
@@ -62,7 +57,7 @@ def load_config(config_path: str, config_class: Type[Any]) -> Any:
     if not isinstance(data, dict):
         raise ValueError("The configuration file must contain a JSON object (key-value pairs).")
 
-    return config_class(**data)
+    return config_class.model_validate_json(**data)
 
 
 if __name__ == "__main__":
