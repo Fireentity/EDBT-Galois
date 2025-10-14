@@ -2,7 +2,7 @@ from galois.llm.large_language_model import LargeLanguageModel
 
 import os
 from openai import OpenAI
-from typing import List, Optional
+from typing import Optional
 
 class ChatGPTLargeLanguageModel(LargeLanguageModel):
     """
