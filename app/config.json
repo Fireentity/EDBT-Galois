@@ -1,0 +1,14 @@
+{
+  "llm": {
+    "openai": {
+      "kind": "chatgpt"
+    }
+  },
+  "database_seeder": {
+    "kind": "duckdb",
+    "file_regex": ".*\\.sql$"
+  },
+  "query_executor": {
+    "kind": "simple"
+  }
+}
