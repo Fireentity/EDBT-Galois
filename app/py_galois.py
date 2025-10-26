@@ -4,7 +4,7 @@
 import os
 import argparse
 from galois.config.system_config import SystemConfig
-from galois.py_galois_server import GaloisServer
+from py_galois_server import GaloisServer
 import json
 from typing import Type, Any
 
@@ -51,13 +51,11 @@ def load_config(config_path: str, config_class: Type[Any]) -> Any:
     if not os.path.exists(config_path):
         raise FileNotFoundError(f"Configuration file '{config_path}' does not exist.")
 
-    with open(config_path, "r", encoding="utf-8") as f:
-        data = json.load(f)
 
-    if not isinstance(data, dict):
-        raise ValueError("The configuration file must contain a JSON object (key-value pairs).")
+    with open(config_path, 'r', encoding='utf-8') as f:
+        json_str = f.read()  # Read as string, not dict
 
-    return config_class.model_validate_json(**data)
+    return config_class.model_validate_json(json_str)
 
 
 if __name__ == "__main__":

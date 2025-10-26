@@ -1,5 +1,5 @@
-from galois.llm.large_language_model import LargeLanguageModel
-from galois.query_executors.query_executor import QueryExecutor
+from ..llm.large_language_model import LargeLanguageModel
+from ..query_executors.query_executor import QueryExecutor
 
 
 class SimpleQueryExecutor(QueryExecutor):

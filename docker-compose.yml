@@ -2,14 +2,16 @@ services:
   app:
     image: python:${PYTHON_VERSION}
     container_name: llm_app
-    working_dir: /workspace
+    working_dir: /app
+    environment:
+      - PYTHONPATH=/app
     volumes:
-      - ./galois:/workspace
+      - ./app:/app:ro
       - python_libs:/usr/local/lib/python${PYTHON_VERSION}/site-packages
     ports:
       - "8000:8000"
     command: >
-      sh -c "pip install -r requirements.txt && python py-galois.py"
+      sh -c "pip install -r requirements.txt && python -m py_galois --config config.json"
 
 volumes:
   db_volume:

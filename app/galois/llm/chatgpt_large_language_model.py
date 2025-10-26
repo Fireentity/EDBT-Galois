@@ -1,4 +1,4 @@
-from galois.llm.large_language_model import LargeLanguageModel
+from .large_language_model import LargeLanguageModel
 
 import os
 from openai import OpenAI

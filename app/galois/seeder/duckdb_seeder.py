@@ -1,6 +1,6 @@
 import duckdb
 
-from galois.seeder.db_seeder import DatabaseSeeder
+from .db_seeder import DatabaseSeeder
 
 
 class DuckdbSeeder(DatabaseSeeder):
