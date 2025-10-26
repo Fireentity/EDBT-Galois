@@ -1,4 +1,3 @@
-import dataclasses
 from typing import Union, Dict, Annotated
 
 from pydantic import BaseModel
@@ -14,7 +13,6 @@ LLMConfig = Annotated[
     Field(discriminator='kind')
 ]
 
-@dataclasses.dataclass
 class SystemConfig(BaseModel):
     llm: Dict[str, LLMConfig]
     database_seeder: Union[DuckdbSeederConfig] = Field(discriminator='kind')

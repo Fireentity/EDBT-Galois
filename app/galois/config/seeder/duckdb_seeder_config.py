@@ -3,8 +3,8 @@ import os
 import re
 from typing import Literal
 
-from galois.config.seeder.db_seeder_config import DatabaseSeederConfig
-from galois.seeder.duckdb_seeder import DuckdbSeeder
+from .db_seeder_config import DatabaseSeederConfig
+from ...seeder.duckdb_seeder import DuckdbSeeder
 
 
 @dataclasses.dataclass
