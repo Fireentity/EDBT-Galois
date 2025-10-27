@@ -31,7 +31,7 @@ services:
       - ./evaluation-and-data:/evaluation-and-data
       - eval_python_libs:/usr/local/lib/python${PYTHON_VERSION}/site-packages
     command: >
-      sh -c "pip install -r requirements.txt && python run_batch_export.py --api-url http://172.200.0.10:8000/query --data-root ./data --schemas-root ./data --submissions-root ./submissions --student galois-system "
+      sh -c "pip install -r requirements.txt && python run_batch_export.py --api-url http://172.200.0.10:8000/query --data-root ./data --schemas-root ./data --submissions-root ./submissions --student galois-system --tau 0 "
     depends_on:
       app:
         condition: service_healthy

@@ -12,11 +12,11 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
 
     def __init__(
         self,
+        key: str,
+        temperature: float,
         model: str = "gpt-3.5-turbo",
         system_prompt: Optional[str] = None,
         max_tokens: Optional[int] = None,
-        temperature: float = 0.0,
-        openai_api_key: Optional[str] = None,
     ):
         """
         Initialize the ChatGPT LLM wrapper.
@@ -31,11 +31,11 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
             Maximum tokens to generate in the response (None means default).
         temperature : float
             Sampling temperature (higher = more random). Default 0.0 for deterministic behavior.
-        openai_api_key : Optional[str]
+        key : Optional[str]
             If provided, use this API key; otherwise OpenAI will use environment variable.
         """
         # Instantiate OpenAI client
-        self._client = OpenAI(api_key=openai_api_key or os.getenv("OPENAI_API_KEY"))
+        self._client = OpenAI(api_key=key)
         self.model = model
         self.system_prompt = system_prompt
         self.max_tokens = max_tokens

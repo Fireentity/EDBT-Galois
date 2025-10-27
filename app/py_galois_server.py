@@ -1,21 +1,23 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-from typing import Optional
+from typing import Optional, List
 import uvicorn
+import logging
 
 from galois.config.system_config import SystemConfig
 
+logger = logging.getLogger(__name__)
 
 class QueryRequest(BaseModel):
     provider: Optional[str] = "openai"
-    tau: Optional[float] = 0.6
+    tau: float
     max_iter: Optional[int] = 10
-    schema_path: Optional[str]
-    sql: Optional[str]
+    schema_path: str
+    sql: str
 
 
 class QueryResponse(BaseModel):
-    rows: list[str]
+    rows: List[str]
     tokens: int
     error: str
 
@@ -62,4 +64,5 @@ class GaloisServer:
         self.config.database_seeder.to_runtime(request.schema_path)
         llm = self.config.llm[request.provider].to_runtime()
         response = self.config.query_executor.to_runtime(llm).execute(request.sql)
-        return QueryResponse(tokens=0, rows=[response], error="")
+        logger.info(f"Query executed successfully. Response length: {len(response)}")
+        return QueryResponse(tokens=len(response), rows=response, error="")
