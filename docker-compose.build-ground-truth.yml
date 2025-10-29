@@ -1,0 +1,17 @@
+# docker-compose.build-ground-truth.yml
+services:
+  build-ground-truth:
+    image: python:${PYTHON_VERSION}
+    container_name: build-ground-truth
+    working_dir: /evaluation-and-data
+    user: "${HOST_UID}:${HOST_GID}"
+    environment:
+      - PIP_DISABLE_PIP_VERSION_CHECK=1
+    volumes:
+      - ./evaluation-and-data:/evaluation-and-data
+      - eval_python_libs:/usr/local/lib/python${PIP_LIBRARIES_FOLDER}/site-packages
+    command: >
+      sh -c "pip install -r requirements.txt &&
+             python build_ground_truth.py --data-root ./data --ground-root ./ground"
+volumes:
+  eval_python_libs: {}

@@ -1,9 +1,8 @@
 services:
   app:
-    # Sostituisci 'image:' con 'build:'
     build:
-      context: .  # Cerca i Dockerfile nella cartella corrente
-      dockerfile: Dockerfile.app # Specifica quale Dockerfile usare
+      context: .
+      dockerfile: Dockerfile.app
       args:
         PYTHON_VERSION: ${PYTHON_VERSION}
     container_name: galois
@@ -16,15 +15,14 @@ services:
       - python_libs:/usr/local/lib/python${PYTHON_VERSION}/site-packages
     ports:
       - "8000:8000"
-    # Rimuovi 'pip install' dal command
     command: >
       sh -c "python -m py_galois --config config.json"
     healthcheck:
-      test: ["CMD-SHELL", "python -c 'import urllib.request; urllib.request.urlopen(\"http://localhost:8000/health\")' || exit 1"]
+      test: [ "CMD-SHELL", "python -c 'import urllib.request; urllib.request.urlopen(\"http://localhost:8000/health\")' || exit 1" ]
       interval: 10s
       timeout: 5s
       retries: 5
-      start_period: 30s # Ora 30s dovrebbero bastare
+      start_period: 30s
     networks:
       galois:
         ipv4_address: 172.200.0.10
@@ -33,17 +31,29 @@ services:
     image: python:${PYTHON_VERSION}
     container_name: eval
     working_dir: /evaluation-and-data
+    user: "${HOST_UID}:${HOST_GID}"
     volumes:
       - ./evaluation-and-data:/evaluation-and-data
       - eval_python_libs:/usr/local/lib/python${PIP_LIBRARIES_FOLDER}/site-packages
     command: >
-      sh -c "pip install -r requirements.txt && python run_batch_export.py --api-url http://172.200.0.10:8000/query --data-root ./data --schemas-root ./data --submissions-root ./submissions --student galois-system --tau 0 "
+      sh -c "pip install -r requirements.txt &&
+             python run_batch_export.py
+               --api-url http://172.200.0.10:8000/query
+               --data-root ./data
+               --schemas-root ./data
+               --submissions-root ./submissions
+               --student galois-system
+               --tau 0 &&
+             python galois_eval.py
+               --ground-root ./ground
+               --submissions-root ./submissions/galois-system"
     depends_on:
       app:
         condition: service_healthy
     networks:
       galois:
         ipv4_address: 172.200.0.11
+
 
 volumes:
   db_volume:
