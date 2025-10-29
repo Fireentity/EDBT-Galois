@@ -6,5 +6,5 @@ class SimpleQueryExecutor(QueryExecutor):
     def __init__(self, llm: LargeLanguageModel):
         self.llm = llm
 
-    def execute(self, query: str) -> str:
-        return self.llm.send_query(query)
+    def execute(self, query: str, db_description: str) -> str:
+        return self.llm.send_query(query,db_description)

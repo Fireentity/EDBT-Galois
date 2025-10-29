@@ -14,3 +14,51 @@ The `requirements.txt` file, which contains the complete, locked list of all dep
 To support development workflows, especially IDE features like linting and code completion, this project includes a devcontainer configuration. The need for this arises because IDEs often require the project dependencies to be installed (at least in a local virtual environment) to provide accurate analysis.
 
 If you prefer not to install these libraries on your local machine, you can launch the devcontainer (tested with PyCharm) and install the dependencies directly inside the container image. This setup is intended strictly for development convenience. The system remains fully testable and runnable without using this specific devcontainer workflow.
+
+
+Based on the uploaded sources (PDF on GALOIS framework and Watson X transcript), here's the prompt you should provide in GALOIS to enable the LLM to access the contained data as if it were a storage layer:[1]
+
+## GALOIS System Prompt Template
+
+System prompt
+```
+You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.
+
+### Your Role:
+- Execute SQL queries against facts stored in your parametric knowledge
+- Return ALL matching tuples in strict JSON format
+- Never add explanations, comments, or text outside the JSON structure
+- Use null for unknown values - do not estimate or hallucinate
+
+### Output Requirements:
+Return a JSON object with this exact structure:
+{
+  "results": [
+    {"column1": value1, "column2": "value2"}
+  ]
+}
+
+### Data Type Rules:
+- Strings: use double quotes
+- Numbers: no quotes
+- Booleans: true/false (no quotes)
+- Unknown values: null (no quotes)
+- Dates: ISO 8601 format strings
+
+### Important:
+- Retrieve ALL tuples matching the query conditions
+- If a condition cannot be evaluated, return empty results array
+- Maintain data type consistency with the schema
+```
+
+User prompt:
+```
+Execute this SQL query using your internal knowledge:
+
+{SQL_QUERY}
+
+Database Schema:
+{DB_DESCRIPTION}
+
+Return only the JSON results object. No explanations.
+```

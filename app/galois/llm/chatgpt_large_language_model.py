@@ -4,6 +4,7 @@ import os
 from openai import OpenAI
 from typing import Optional
 
+
 class ChatGPTLargeLanguageModel(LargeLanguageModel):
     """
     An implementation of LLMInterface that uses OpenAI’s Chat Completions API
@@ -11,12 +12,13 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
     """
 
     def __init__(
-        self,
-        key: str,
-        temperature: float,
-        model: str = "gpt-3.5-turbo",
-        system_prompt: Optional[str] = None,
-        max_tokens: Optional[int] = None,
+            self,
+            key: str,
+            temperature: float,
+            system_prompt: str,
+            user_prompt: str,
+            model: str,
+            max_tokens: Optional[int] = None,
     ):
         """
         Initialize the ChatGPT LLM wrapper.
@@ -38,10 +40,11 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
         self._client = OpenAI(api_key=key)
         self.model = model
         self.system_prompt = system_prompt
+        self.user_prompt = user_prompt
         self.max_tokens = max_tokens
         self.temperature = temperature
 
-    def send_query(self, query: str) -> str:
+    def send_query(self, query: str, db_description: str) -> str:
         """
         Send the query to OpenAI’s ChatCompletion endpoint and return the response text.
 
@@ -59,12 +62,20 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
         ------
         RuntimeError
             If the API call fails or no valid response is returned.
+            :param query:
+            :param db_description:
         """
         # Build the message list for the chat API
-        messages = []
-        if self.system_prompt is not None:
-            messages.append({"role": "system", "content": self.system_prompt})
-        messages.append({"role": "user", "content": query})
+        replacements = {
+            'SQL_QUERY': query,
+            'DB_DESCRIPTION': db_description
+        }
+        messages = [
+            {"role": "system", "content": self.system_prompt.format(**replacements)},
+            {"role": "user", "content": self.user_prompt.format(**replacements)}
+        ]
+
+        print(messages)
 
         try:
             response = self._client.chat.completions.create(

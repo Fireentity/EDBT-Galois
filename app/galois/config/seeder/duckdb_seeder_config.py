@@ -14,7 +14,7 @@ class DuckdbSeederConfig(DatabaseSeederConfig):
 
     def to_runtime(self, schema_file: str) -> DuckdbSeeder:
         pattern = re.compile(self.file_regex)
-        files = os.listdir(os.path.dirname(schema_file))
+        files = os.listdir(schema_file)
 
         match = next((f for f in files if pattern.fullmatch(f)), None)
 

@@ -10,7 +10,7 @@ class QueryExecutor(ABC):
     """
 
     @abstractmethod
-    def execute(self, query: str) -> str:
+    def execute(self, query: str, db_description: str) -> str:
         """
         Execute a natural language query and return the result.
 
@@ -23,5 +23,7 @@ class QueryExecutor(ABC):
         -------
         str
             The response or result generated from executing the query.
+            :param query:
+            :param db_description:
         """
         pass
