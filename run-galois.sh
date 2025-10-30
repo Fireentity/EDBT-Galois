@@ -6,6 +6,6 @@ fi
 
 git submodule update --init --recursive
 
-docker compose down --remove-orphans
-docker compose up
-docker compose down
+docker compose -f docker-compose.yml down --remove-orphans
+docker compose -f docker-compose.yml up
+docker compose -f docker-compose.yml down

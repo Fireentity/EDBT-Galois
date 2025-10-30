@@ -2,7 +2,7 @@ from .large_language_model import LargeLanguageModel
 
 import os
 from openai import OpenAI
-from typing import Optional
+from typing import Optional, List, Dict
 
 
 class ChatGPTLargeLanguageModel(LargeLanguageModel):
@@ -44,38 +44,36 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
         self.max_tokens = max_tokens
         self.temperature = temperature
 
-    def send_query(self, query: str, db_description: str) -> str:
+    def send_query(self, query: str, db_description: str) -> tuple[str, int]:
         """
-        Send the query to OpenAI’s ChatCompletion endpoint and return the response text.
+        Send the query to OpenAI's ChatCompletion endpoint and return the response text split by lines
+        along with token usage information.
 
         Parameters
         ----------
         query : str
-            The user’s natural language query (prompt).
+            The user's natural language query (prompt).
+        db_description : str
+            The database description.
 
         Returns
         -------
-        str
-            The generated response from the model.
+        tuple[List[str], Dict[str, int]]
+            A tuple containing:
+            - List of strings (response split by newlines)
+            - Dictionary with token usage information
 
         Raises
         ------
         RuntimeError
             If the API call fails or no valid response is returned.
-            :param query:
-            :param db_description:
         """
-        # Build the message list for the chat API
-        replacements = {
-            'SQL_QUERY': query,
-            'DB_DESCRIPTION': db_description
-        }
+        # Build messages
+        replacements = {'SQL_QUERY': query, 'DB_DESCRIPTION': db_description}
         messages = [
             {"role": "system", "content": self.system_prompt.format(**replacements)},
             {"role": "user", "content": self.user_prompt.format(**replacements)}
         ]
-
-        print(messages)
 
         try:
             response = self._client.chat.completions.create(
@@ -85,19 +83,6 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
                 temperature=self.temperature,
             )
         except Exception as e:
-            # wrap or propagate the error
             raise RuntimeError(f"OpenAI API error: {e}") from e
 
-        # The response structure: response.choices is a list; each choice has a .message
-        # Extract the first choice’s content
-        choices = getattr(response, "choices", None)
-        if not choices or len(choices) == 0:
-            raise RuntimeError("OpenAI API returned no choices")
-
-        # In new OpenAI Python client, each choice has .message.content
-        first = choices[0]
-        message = getattr(first, "message", None)
-        if message is None or not hasattr(message, "content"):
-            raise RuntimeError("Invalid response structure: no message content")
-
-        return message.content.strip()
+        return response.choices[0].message.content.strip(), response.usage.total_tokens

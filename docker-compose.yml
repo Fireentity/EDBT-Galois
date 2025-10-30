@@ -5,6 +5,11 @@ services:
       dockerfile: Dockerfile.app
       args:
         PYTHON_VERSION: ${PYTHON_VERSION}
+        APP_IMAGE_NAME: ${APP_IMAGE_NAME}
+      tags:
+        - "${APP_IMAGE_NAME}"
+    image: "${APP_IMAGE_NAME}"
+    pull_policy: build
     container_name: galois
     working_dir: /app
     environment:
@@ -12,7 +17,6 @@ services:
     volumes:
       - ./app:/app:ro
       - ./evaluation-and-data:/evaluation-and-data:ro
-      - python_libs:/usr/local/lib/python${PYTHON_VERSION}/site-packages
     ports:
       - "8000:8000"
     command: >
@@ -28,25 +32,38 @@ services:
         ipv4_address: 172.200.0.10
 
   eval:
-    image: python:${PYTHON_VERSION}
+    build:
+      context: .
+      dockerfile: Dockerfile.eval
+      args:
+        PYTHON_VERSION: ${PYTHON_VERSION}
+        EVALUATION_IMAGE_NAME: ${EVALUATION_IMAGE_NAME}
+        USER_UID: ${USER_UID}
+        USER_GID: ${USER_GID}
+        USERNAME: ${USERNAME}
+      tags:
+        - "${EVALUATION_IMAGE_NAME}"
+    image: "${EVALUATION_IMAGE_NAME}"
+    pull_policy: build
     container_name: eval
     working_dir: /evaluation-and-data
-    user: "${HOST_UID}:${HOST_GID}"
     volumes:
       - ./evaluation-and-data:/evaluation-and-data
-      - eval_python_libs:/usr/local/lib/python${PIP_LIBRARIES_FOLDER}/site-packages
-    command: >
-      sh -c "pip install -r requirements.txt &&
-             python run_batch_export.py
-               --api-url http://172.200.0.10:8000/query
-               --data-root ./data
-               --schemas-root ./data
-               --submissions-root ./submissions
-               --student galois-system
-               --tau 0 &&
-             python galois_eval.py
-               --ground-root ./ground
-               --submissions-root ./submissions/galois-system"
+    command:
+      - /bin/sh
+      - -lc
+      - |
+        python run_batch_export.py \
+          --api-url http://172.200.0.10:8000/query \
+          --data-root ./data \
+          --schemas-root ./data \
+          --submissions-root ./submissions \
+          --student galois-system \
+          --tau 0 &&
+        python galois_eval.py \
+          --ground ./ground \
+          --submissions ./submissions
+
     depends_on:
       app:
         condition: service_healthy
@@ -54,11 +71,6 @@ services:
       galois:
         ipv4_address: 172.200.0.11
 
-
-volumes:
-  db_volume:
-  python_libs:
-  eval_python_libs:
 
 networks:
   galois:

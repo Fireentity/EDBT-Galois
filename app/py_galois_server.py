@@ -108,16 +108,14 @@ class GaloisServer:
 
         # Execute query
         try:
-            response_str = self.config.query_executor.to_runtime(llm).execute(request.sql, database_schema)
-            logger.info(f"Query executed successfully (response length: {len(response_str)} chars)")
-
-            # Parse JSON response
-            response_dict = json.loads(response_str)
-            rows = response_dict.get("results", [])
-            tokens = len(response_str)
-
+            rows, tokens  = self.config.query_executor.to_runtime(llm).execute(request.sql, database_schema)
             logger.info(f"Query completed: {len(rows)} rows, {tokens} tokens")
-            return QueryResponse(tokens=tokens, rows=rows, error="")
+            try:
+                parsed_response = json.loads(rows).get('results', [])
+            except json.JSONDecodeError as e:
+                parsed_response = []
+                print(f"Errore nel parsing JSON: {e}")
+            return QueryResponse(tokens=tokens, rows=parsed_response, error="")
 
         except json.JSONDecodeError as e:
             logger.error(f"JSON parsing failed: {e}")

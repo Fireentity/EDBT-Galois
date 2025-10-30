@@ -1,0 +1,20 @@
+ARG PYTHON_VERSION=3.11-slim
+FROM python:${PYTHON_VERSION}
+
+ARG USERNAME=${USERNAME}
+ARG USER_UID=${USER_UID}
+ARG USER_GID=${USER_GID}
+
+RUN groupadd --gid "${USER_GID}" "${USERNAME}" \
+    && useradd --uid "${USER_UID}" --gid "${USER_GID}" -m -s /bin/bash "${USERNAME}"
+
+WORKDIR /evaluation-and-data
+
+COPY ./evaluation-and-data/requirements.txt .
+
+# Installa direttamente i pacchetti senza venv
+RUN pip install --no-cache-dir -r requirements.txt
+
+USER "${USERNAME}"
+
+ENV PYTHONDONTWRITEBYTECODE=1
