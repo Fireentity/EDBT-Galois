@@ -1,6 +1,37 @@
 ## How to run
 
-TODO
+
+### Prerequisites
+
+- Docker and Docker Compose installed
+- Git (for submodules)
+- OpenAI API key
+
+### Setup
+
+1. Configure your OpenAI API key in `app/config.json` under `llm.openai.key`
+2. (Optional) Adjust environment variables in `.env` if needed (auto-created from `.env.LOCAL`)
+
+### Execution
+
+Run from the project root:
+
+```bash
+bash run-galois.sh
+```
+
+This single command will:
+- Initialize the evaluation-and-data submodule
+- Build and start the Docker containers
+- Launch the FastAPI server on port 8000
+- Execute all queries across datasets
+- Run the evaluation and display results
+- Clean up containers when complete
+
+### Results
+
+Results are saved in `evaluation-and-data/submissions`, and evaluation metrics (Table 2 of the paper) are displayed in the terminal.
+
 
 ## Project Structure and Approach
 
@@ -20,9 +51,6 @@ The `requirements.txt` file, which contains the complete, locked list of all dep
 To support development workflows, especially IDE features like linting and code completion, this project includes a devcontainer configuration. The need for this arises because IDEs often require the project dependencies to be installed (at least in a local virtual environment) to provide accurate analysis.
 
 If you prefer not to install these libraries on your local machine, you can launch the devcontainer (tested with PyCharm) and install the dependencies directly inside the container image. This setup is intended strictly for development convenience. The system remains fully testable and runnable without using this specific devcontainer workflow.
-
-
-Based on the uploaded sources (PDF on GALOIS framework and Watson X transcript), here's the prompt you should provide in GALOIS to enable the LLM to access the contained data as if it were a storage layer:[1]
 
 ## GALOIS System Prompt Template
 

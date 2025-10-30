@@ -58,7 +58,7 @@ services:
           --data-root ./data \
           --schemas-root ./data \
           --submissions-root ./submissions \
-          --student galois-system \
+          --student ./ \
           --tau 0 &&
         python galois_eval.py \
           --ground ./ground \
