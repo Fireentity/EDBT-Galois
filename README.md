@@ -32,6 +32,10 @@ chmod +x ./build-ground-truth.sh && ./build-ground-truth.sh
 
 ## What we have done extra
 
+> **IMPORTANT NOTE**  
+> For this homework, we decided to divide our project into two parts. The first part includes all the mandatory requirements for the assignment and runs without any problems. The second part is the extra implementation we managed to complete within the given time. While the mandatory part works fine, we ran into an issue with the `run_batch_export.py` script from the project resources repository. The script contains an error that we couldn’t fix ourselves, so we plan to submit a pull request to resolve it. To make the extra part run properly, we removed the submodule and hardcoded the project resources repository into our project, including our fixes for the problematic script.
+
+
 We have implemented the SQL baseline for GALOIS, allowing the system to execute queries using LLMs via a FastAPI server
 and generate results according to the provied format. Using the tutor-provided evaluation scripts and ground truth
 datasets, we can automatically assess our system’s outputs. The project is fully containerized with Docker and modularly
