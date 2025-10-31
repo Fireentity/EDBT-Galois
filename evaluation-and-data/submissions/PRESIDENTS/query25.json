@@ -1,0 +1,14 @@
+[
+  {
+    "party": "Democratic",
+    "num": 5
+  },
+  {
+    "party": "Republican",
+    "num": 3
+  },
+  {
+    "party": "Whig",
+    "num": 2
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "originaltitle": "Saving Private Ryan",
+    "startyear": 1998,
+    "genres": "Drama, War",
+    "birthyear": 1946,
+    "deathyear": null,
+    "runtimeminutes": 169
+  },
+  {
+    "originaltitle": "The Lost World: Jurassic Park",
+    "startyear": 1997,
+    "genres": "Action, Adventure, Sci-Fi",
+    "birthyear": 1946,
+    "deathyear": null,
+    "runtimeminutes": 129
+  },
+  {
+    "originaltitle": "Amistad",
+    "startyear": 1997,
+    "genres": "Biography, Drama, History",
+    "birthyear": 1946,
+    "deathyear": null,
+    "runtimeminutes": 155
+  },
+  {
+    "originaltitle": "Minority Report",
+    "startyear": 2002,
+    "genres": "Action, Crime, Mystery",
+    "birthyear": 1946,
+    "deathyear": null,
+    "runtimeminutes": 145
+  }
+]

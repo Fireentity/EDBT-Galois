@@ -1,0 +1,44 @@
+[
+  {
+    "name": "José Antonio Páez",
+    "party": "Conservative",
+    "start_year": 1830,
+    "end_year": 1835,
+    "cardinal_number": "1"
+  },
+  {
+    "name": "José María Vargas",
+    "party": "Conservative",
+    "start_year": 1835,
+    "end_year": 1836,
+    "cardinal_number": "2"
+  },
+  {
+    "name": "José Antonio Páez",
+    "party": "Conservative",
+    "start_year": 1861,
+    "end_year": 1863,
+    "cardinal_number": "3"
+  },
+  {
+    "name": "Antonio Guzmán Blanco",
+    "party": "Conservative",
+    "start_year": 1870,
+    "end_year": 1877,
+    "cardinal_number": "4"
+  },
+  {
+    "name": "Antonio Guzmán Blanco",
+    "party": "Conservative",
+    "start_year": 1879,
+    "end_year": 1884,
+    "cardinal_number": "5"
+  },
+  {
+    "name": "Antonio Guzmán Blanco",
+    "party": "Conservative",
+    "start_year": 1886,
+    "end_year": 1887,
+    "cardinal_number": "6"
+  }
+]

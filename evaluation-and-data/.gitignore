@@ -1,0 +1,9 @@
+galois_eval_old.py
+galois_eval_old_old.py
+data/mma/
+data/paintings/
+ground/MMA/
+ground/PAINTINGS/
+submissions/PAINTINGS/
+.venv/
+groundOld/

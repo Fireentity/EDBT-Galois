@@ -1,0 +1,30 @@
+[
+  {
+    "state_name": "Florida",
+    "capital": "Tallahassee"
+  },
+  {
+    "state_name": "Illinois",
+    "capital": "Springfield"
+  },
+  {
+    "state_name": "Pennsylvania",
+    "capital": "Harrisburg"
+  },
+  {
+    "state_name": "Ohio",
+    "capital": "Columbus"
+  },
+  {
+    "state_name": "Texas",
+    "capital": "Austin"
+  },
+  {
+    "state_name": "Georgia",
+    "capital": "Atlanta"
+  },
+  {
+    "state_name": "New York",
+    "capital": "Albany"
+  }
+]

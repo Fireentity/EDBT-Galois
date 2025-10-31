@@ -1,0 +1,52 @@
+[
+  {
+    "state_name": "California",
+    "population": 39538223,
+    "capital": "Sacramento"
+  },
+  {
+    "state_name": "Texas",
+    "population": 29145505,
+    "capital": "Austin"
+  },
+  {
+    "state_name": "Florida",
+    "population": 21538187,
+    "capital": "Tallahassee"
+  },
+  {
+    "state_name": "New York",
+    "population": 20201249,
+    "capital": "Albany"
+  },
+  {
+    "state_name": "Pennsylvania",
+    "population": 13002700,
+    "capital": "Harrisburg"
+  },
+  {
+    "state_name": "Illinois",
+    "population": 12812508,
+    "capital": "Springfield"
+  },
+  {
+    "state_name": "Ohio",
+    "population": 11799448,
+    "capital": "Columbus"
+  },
+  {
+    "state_name": "Georgia",
+    "population": 10711908,
+    "capital": "Atlanta"
+  },
+  {
+    "state_name": "North Carolina",
+    "population": 10439388,
+    "capital": "Raleigh"
+  },
+  {
+    "state_name": "Michigan",
+    "population": 10077331,
+    "capital": "Lansing"
+  }
+]

@@ -59,12 +59,12 @@ def load_config(config_path: str, config_class: Type[Any]) -> Any:
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Avvia il server FastAPI per l'esecuzione di query.")
+    parser = argparse.ArgumentParser(description="Starts the FastAPI server for query execution.")
     parser.add_argument(
         "--config",
         type=str,
         required=True,
-        help="Percorso al file di configurazione JSON."
+        help="Path to the JSON configuration file."
     )
     args = parser.parse_args()
 

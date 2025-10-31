@@ -72,7 +72,7 @@ class GaloisServer:
 
     async def run_queries(self, request: QueryRequest) -> QueryResponse:
         """
-        POST endpoint che riceve un oggetto QueryRequest e processa i file delle query.
+        POST endpoint that receives a QueryRequest object and processes the query files.
         """
         logger.info(f"Received query request: provider={request.provider}, tau={request.tau}")
 
