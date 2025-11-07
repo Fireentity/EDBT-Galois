@@ -6,5 +6,5 @@ from pydantic import BaseModel
 
 class LargeLanguageModelConfig(BaseModel, ABC):
     @abstractmethod
-    def to_runtime(self, temperature: float) -> LargeLanguageModel:
+    def to_runtime(self) -> LargeLanguageModel:
         pass

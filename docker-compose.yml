@@ -54,12 +54,9 @@ services:
       - -lc
       - |
         python run_batch_export.py \
-          --api-url http://172.200.0.10:8000/query \
-          --data-root ./data \
-          --schemas-root ./data \
-          --submissions-root ./submissions \
-          --student ./ \
-          --tau 0 &&
+          --api_url http://172.200.0.10:8000/query \
+          --data_root ./data \
+          --config ./config.json &&
         python galois_eval.py \
           --ground ./ground \
           --submissions ./submissions

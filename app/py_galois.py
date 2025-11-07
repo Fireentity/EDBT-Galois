@@ -3,9 +3,9 @@
 
 import os
 import argparse
-from galois.config.system_config import SystemConfig
+
+from galois.config.profile_system_config import ProfileSystemConfig
 from py_galois_server import GaloisServer
-import json
 from typing import Type, Any
 
 
@@ -66,8 +66,23 @@ if __name__ == "__main__":
         required=True,
         help="Path to the JSON configuration file."
     )
+    parser.add_argument(
+        "--host",
+        type=str,
+        default="0.0.0.0",
+        help="Host address to bind to (default: 0.0.0.0)"
+    )
+    parser.add_argument(
+        "--port",
+        type=int,
+        default=8000,
+        help="Port to bind to (default: 8000)"
+    )
     args = parser.parse_args()
 
-    config = load_config(args.config, SystemConfig)
+    # Load configuration (auto-detects profile vs single config)
+    config = load_config(args.config, ProfileSystemConfig)
+
+    # Start server with all profiles loaded
     server = GaloisServer(config)
-    server.start()
+    server.start(host=args.host, port=args.port)

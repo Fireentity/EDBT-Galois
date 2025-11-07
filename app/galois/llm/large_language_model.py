@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from typing import List
+from typing import List, Tuple
 
 
 class LargeLanguageModel(ABC):
@@ -11,7 +11,7 @@ class LargeLanguageModel(ABC):
     """
 
     @abstractmethod
-    def send_query(self, query: str, db_description: str) -> tuple[str, int]:
+    def send_query(self, query: str, db_description: str) -> Tuple[str, int]:
         """
         Send a natural language query to the LLM and return its textual response.
 

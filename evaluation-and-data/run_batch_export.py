@@ -1,132 +1,115 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Batch exporter: runs py-galois over datasets and saves JSON results + meta
-- Discovers queries_*.sql per dataset
-- Calls the FastAPI endpoint /query of the running py-galois server
-- Produces submissions/<STUDENT>/<DATASET>/query{i}.json
-"""
-import argparse, os, time, json, re
-from pathlib import Path
+import os
+import json
 import requests
+import glob
+import argparse
+from pathlib import Path
+from typing import Dict
+from pydantic import BaseModel, Field
 
-def read_sql_statements(path: Path):
-    text = path.read_text(encoding="utf-8")
-    # Remove simple -- line comments
-    lines = []
-    for line in text.splitlines():
-        if line.strip().startswith("--"):
-            continue
-        lines.append(line)
-    text = "\n".join(lines)
-    # Split on semicolons that end a statement
-    parts = [p.strip() for p in re.split(r';\s*(?:--.*)?\n', text) if p.strip()]
-    # Some files may not end with semicolon/newline; also split by ';' fallback
-    stmts = []
-    for p in parts:
-        for q in [s.strip() for s in p.split(';') if s.strip()]:
-            if q:
-                stmts.append(q)
-    # Deduplicate preserving order
-    out = []
-    seen = set()
-    for s in stmts:
-        if s not in seen:
-            seen.add(s)
-            out.append(s)
-    return out
 
-def find_dataset_dirs(data_root: Path):
-    # structure is data_root/data/<dataset>[/subdataset]
-    root = data_root / "data" if (data_root / "data").exists() else data_root
-    out = {}
-    for ds in sorted(root.iterdir()):
-        if not ds.is_dir():
-            continue
-        if ds.name == "flight":
-            # split in flight-2 and flight-4
-            for sub in sorted(ds.iterdir()):
-                if sub.is_dir():
-                    out[f"flight-{sub.name.split('-')[-1]}"] = sub
-        else:
-            out[ds.name] = ds
-    return out
+class ExperimentConfig(BaseModel):
+    query_file: str = Field(..., description="Query file pattern")
 
-def schema_path_for(dataset_name: str, schemas_root: Path):
-    # flight-2/4 are named flight_flight-2.json etc
-    if dataset_name.startswith("flight-"):
-        fname = f"flight_{dataset_name}.json"
-    else:
-        fname = f"{dataset_name}.json"
-    p = schemas_root / dataset_name / fname
-    if not p.exists():
-        raise FileNotFoundError(f"Schema not found for {dataset_name}: {p}")
-    return str(p.resolve())
+
+class Config(BaseModel):
+    experiments: Dict[str, ExperimentConfig]
+
+
+def load_config(config_path):
+    with open(config_path, 'r') as f:
+        data = json.load(f)
+    return Config(experiments=data)
+
+
+def parse_queries(content):
+    queries = {}
+    parts = content.split('--query')
+    for part in parts[1:]:
+        lines = part.strip().split('\n', 1)
+        query_num = lines[0].strip()
+        query_text = lines[1].strip()
+        queries[query_num] = query_text
+    return queries
+
+
+def find_file(dataset_path, pattern):
+    matches = glob.glob(os.path.join(dataset_path, pattern))
+    return matches[0] if matches else None
+
+
+def send_query(endpoint, query, experiment, db_description):
+    payload = {"query": query, "experiment": experiment, "db_description": db_description}
+    response = requests.post(endpoint, json=payload)
+    return response.json()
+
+
+def save_response(output_dir, query_num, response):
+    os.makedirs(output_dir, exist_ok=True)
+    output_file = os.path.join(output_dir, f"query{query_num}.json")
+    with open(output_file, 'w') as f:
+        json.dump(response, f, indent=2)
+
+
+def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint):
+    query_file_path = find_file(dataset_path, exp_config.query_file)
+    db_description_path = find_file(dataset_path, fr"{dataset_name}.*json")
+    if not query_file_path:
+        print(f"  No query file found for {experiment} in {dataset_name}")
+        return
+
+    if not db_description_path:
+        print(f"  No database description file found for {experiment} in {dataset_name}")
+        return
+
+    with open(query_file_path, 'r') as f:
+        content = f.read()
+
+    with open(db_description_path, 'r') as f:
+        db_description = f.read()
+
+    queries = parse_queries(content)
+    output_dir = os.path.join("submissions", dataset_name, experiment)
+
+    for query_num, query_text in queries.items():
+        print(f"  Processing {experiment} query{query_num}...")
+        response = send_query(endpoint, query_text, experiment, db_description)
+        save_response(output_dir, query_num, response)
+
+
+def process_dataset(dataset_path, dataset_name, config, endpoint):
+    print(f"Processing dataset: {dataset_name}")
+    for experiment, exp_config in config.experiments.items():
+        process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint)
+
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--data-root", type=Path, required=True)
-    ap.add_argument("--schemas-root", type=Path, required=True)
-    ap.add_argument("--submissions-root", type=Path, required=True)
-    ap.add_argument("--student", required=True, help="Student/system name for output folder")
-    ap.add_argument("--datasets", nargs="*", default=None, help="If set, only these datasets (e.g., geo world flight-2 flight-4)")
-    ap.add_argument("--api-url", default="http://127.0.0.1:8000/query", help="py-galois /query endpoint")
-    ap.add_argument("--provider", default=os.getenv("GALOIS_PROVIDER","openai"))
-    ap.add_argument("--tau", type=float, default=float(os.getenv("GALOIS_TAU", "0.6")))
-    ap.add_argument("--max-iter", type=int, default=int(os.getenv("GALOIS_MAX_ITER","10")))
-    args = ap.parse_args()
+    parser = argparse.ArgumentParser(description="Process queries across multiple datasets")
+    parser.add_argument("--data_root", help="Path to the data folder containing datasets")
+    parser.add_argument("--api_url", help="API endpoint URL for query submission")
+    parser.add_argument("--config", default="config.json", help="Path to config JSON file (default: config.json)")
 
-    ds_dirs = find_dataset_dirs(args.data_root)
-    if args.datasets:
-        ds_dirs = {k:v for k,v in ds_dirs.items() if k in args.datasets}
+    args = parser.parse_args()
 
-    base_out = args.submissions_root / args.student
-    for ds_name, ds_dir in ds_dirs.items():
-        # find queries file
-        qfiles = list(ds_dir.glob("queries_*.sql"))
-        if not qfiles:
-            print(f"[WARN] No queries_*.sql in {ds_dir}; skipping")
-            continue
-        qpath = sorted(qfiles)[0]
-        sqls = read_sql_statements(qpath)
-        if not sqls:
-            print(f"[WARN] No SQL statements in {qpath}")
-            continue
+    if not os.path.exists(args.data_root):
+        print(f"Error: Data folder '{args.data_root}' does not exist")
+        return 1
 
-        schema_path = schema_path_for(ds_name, args.schemas_root)
-        ds_out = base_out / ds_name.upper()
-        ds_out.mkdir(parents=True, exist_ok=True)
+    if not os.path.exists(args.config):
+        print(f"Error: Config file '{args.config}' does not exist")
+        return 1
 
-        for i, sql in enumerate(sqls, start=1):
-            payload = {
-                "schema_path": schema_path,
-                "provider": args.provider,
-                "tau": args.tau,
-                "max_iter": args.max_iter,
-                "sql": sql,
-            }
-            t0 = time.time()
-            try:
-                r = requests.post(args.api_url, json=payload, timeout=300)
-                r.raise_for_status()
-                obj = r.json()
-            except Exception as e:
-                print(f"[ERROR] {ds_name} q{i}: {e}")
-                obj = {"rows": [], "tokens": 0, "error": str(e)}
-            dt = time.time() - t0
-            rows = obj.get("rows", [])
-            tokens = obj.get("tokens", 0)
+    config = load_config(args.config)
+    datasets = [d for d in os.listdir(args.data_root) if os.path.isdir(os.path.join(args.data_root, d))]
 
-            # save results and metadata in one file
-            output_obj = {
-                "result_set": rows,
-                "tokens": tokens,
-                "time": round(dt, 3)  # Use "time" key for galois_eval.py
-            }
-            (ds_out / f"query{i}.json").write_text(json.dumps(output_obj, ensure_ascii=False, indent=2),
-                                                   encoding="utf-8")
-            print(f"[OK] {ds_name} query{i}: rows={len(rows)} tokens={tokens} time={dt:.2f}s")
+    for dataset_name in datasets:
+        dataset_path = os.path.join(args.data_root, dataset_name)
+        process_dataset(dataset_path, dataset_name, config, args.api_url)
+
+    print("All datasets processed successfully!")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    exit(main())
