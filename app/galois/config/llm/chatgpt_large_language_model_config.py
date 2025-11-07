@@ -10,7 +10,8 @@ class ChatGPTLargeLanguageModelConfig(LargeLanguageModelConfig):
     key: str
     system_prompt: str
     user_prompt: str
+    temperature: float
     model: str
 
-    def to_runtime(self, temperature: float) -> LargeLanguageModel:
-        return ChatGPTLargeLanguageModel(self.key, temperature,self.system_prompt,self.user_prompt, self.model)
+    def to_runtime(self) -> LargeLanguageModel:
+        return ChatGPTLargeLanguageModel(self.key, self.temperature,self.system_prompt,self.user_prompt, self.model)

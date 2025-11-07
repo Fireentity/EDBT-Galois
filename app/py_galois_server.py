@@ -1,13 +1,11 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-from typing import Optional, List, Dict, Any
+from typing import List, Dict, Any
 import uvicorn
 import logging
-import os
-import glob
 import json
 
-from galois.config.system_config import SystemConfig
+from galois.config.profile_system_config import ProfileSystemConfig
 
 # Configure logging
 logging.basicConfig(
@@ -19,11 +17,10 @@ logger = logging.getLogger(__name__)
 
 
 class QueryRequest(BaseModel):
-    provider: Optional[str] = "openai"
-    tau: float
-    max_iter: Optional[int] = 10
-    schema_path: str
-    sql: str
+    query: str
+    experiment: str
+    db_description: str
+
 
 
 class QueryResponse(BaseModel):
@@ -38,10 +35,10 @@ class HealthCheck(BaseModel):
 
 class GaloisServer:
 
-    def __init__(self, config: SystemConfig):
+    def __init__(self, config: ProfileSystemConfig):
         self.app = FastAPI()
         self.config = config
-        logger.info("Initializing GALOIS server")
+        self.pipelines = {}
 
         self.app.add_api_route(
             "/query",
@@ -60,61 +57,33 @@ class GaloisServer:
             tags=["healthcheck"],
         )
 
-    def start(self):
+        self.pipelines = {name: p.query_executor.to_runtime(p.llm.to_runtime()) for name, p in config.profiles.items()}
+
+    def start(self, host: str = "0.0.0.0", port: int = 8000):
         logger.info("Starting GALOIS server on http://0.0.0.0:8000")
-        uvicorn.run(self.app, host="0.0.0.0", port=8000)
+        uvicorn.run(self.app, host=host, port=port)
 
     async def health_check(self) -> HealthCheck:
         """
-        GET endpoint for Docker health checks.
+        GET /health endpoint for Docker health checks.
         """
         return HealthCheck(status="ok")
 
     async def run_queries(self, request: QueryRequest) -> QueryResponse:
         """
-        POST endpoint that receives a QueryRequest object and processes the query files.
+        POST /query endpoint that receives a QueryRequest object and processes the query files.
         """
-        logger.info(f"Received query request: provider={request.provider}, tau={request.tau}")
 
-        # Extract dataset info
-        current_dataset_folder = os.path.dirname(request.schema_path)
-        current_dataset_folder_name = os.path.basename(current_dataset_folder)
-        logger.debug(f"Dataset folder: {current_dataset_folder_name}")
-
-        # Seed database
         try:
-            self.config.database_seeder.to_runtime(current_dataset_folder)
-        except Exception as e:
-            logger.error(f"Database seeding failed: {e}")
-            return QueryResponse(tokens=0, rows=[], error=f"Database seeding error: {str(e)}")
-
-        # Initialize LLM
-        try:
-            llm = self.config.llm[request.provider].to_runtime(request.tau)
-            logger.debug(f"LLM initialized: {request.provider}")
-        except Exception as e:
-            logger.error(f"LLM initialization failed: {e}")
-            return QueryResponse(tokens=0, rows=[], error=f"LLM initialization error: {str(e)}")
-
-        # Find schema file
-        schema_pattern = os.path.join(current_dataset_folder, f"*{current_dataset_folder_name}.json")
-        database_schema = next(iter(glob.glob(schema_pattern)), None)
-
-        if database_schema is None:
-            logger.error(f"Schema file not found: {schema_pattern}")
-            return QueryResponse(tokens=0, rows=[], error="Schema file not found")
-
-        logger.debug(f"Using schema: {os.path.basename(database_schema)}")
-
-        # Execute query
-        try:
-            rows, tokens  = self.config.query_executor.to_runtime(llm).execute(request.sql, database_schema)
+            rows, tokens  = (self.pipelines[request.experiment].execute(request.query, request.db_description))
             logger.info(f"Query completed: {len(rows)} rows, {tokens} tokens")
+
             try:
-                parsed_response = json.loads(rows).get('results', [])
+                parsed_response = json.loads(rows)["results"]
             except json.JSONDecodeError as e:
                 parsed_response = []
-                print(f"Errore nel parsing JSON: {e}")
+                print(f"Error while JSON parsing: {e}")
+                return QueryResponse(tokens=tokens, rows=parsed_response, error="")
             return QueryResponse(tokens=tokens, rows=parsed_response, error="")
 
         except json.JSONDecodeError as e:
