@@ -129,45 +129,17 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
         ----------
         query : str
             A valid SQL query to execute against the LLM's internal knowledge.
-            The query determines the structure of returned results.
         db_description : str
-            Description of the database schema and context. This should include
-            table definitions, column descriptions, and any relevant constraints
-            or business logic to help the LLM understand the data model.
+            Description of the database schema and context.
+        result_model : Type[BaseModel]
+            Pydantic model describing the expected output.
 
         Returns
         -------
         results : List[BaseModel]
-            List of Pydantic model instances, one per result row. Each instance
-            has attributes corresponding to the SQL query's SELECT columns.
+            List of Pydantic model instances for each result row.
         token_count : int
-            Total number of tokens used in the API call (prompt + completion).
-
-        Raises
-        ------
-        RuntimeError
-            If schema extraction fails, API call fails, or the model refuses
-            to respond. The error message includes details about the failure.
-
-        Notes
-        -----
-        The method replaces placeholders in prompt templates with actual values:
-        - `{SQL_QUERY}`: The provided SQL query
-        - `{DB_DESCRIPTION}`: The provided database description
-        - `{SCHEMA_INFO}`: Auto-generated schema information from query analysis
-
-        Token usage includes both input (prompt) and output (completion) tokens.
-
-        Examples
-        --------
-        >>> llm = ChatGPTLargeLanguageModel(...)
-        >>> results, tokens = llm.send_query(
-        ...     "SELECT city, population FROM cities WHERE population > 1000000",
-        ...     "Table cities: city (VARCHAR), population (INTEGER)"
-        ... )
-        >>> print(f"Found {len(results)} cities using {tokens} tokens")
-        >>> for city in results:
-        ...     print(f"{city.city}: {city.population:,}")
+            Number of tokens used by the API.
         """
 
         replacements = {
@@ -175,6 +147,9 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
             'DB_DESCRIPTION': db_description,
             'SCHEMA_INFO': json.dumps(result_model.model_json_schema())
         }
+
+        print("STRUCTURED OUTPUT")
+        print(json.dumps(result_model.model_json_schema()))
 
         messages = [
             {
@@ -187,22 +162,26 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
             }
         ]
 
+        # Build kwargs for API call depending on model support
+        api_kwargs = {
+            'model': self.model,
+            'messages': messages,
+            'max_tokens': self.max_tokens,
+            'temperature': self.temperature
+        }
+        print("PROMPT")
+        print(messages)
+        if self.model in SUPPORTED_MODELS:
+            api_kwargs['response_format'] = result_model
+
         try:
-            response = self._client.beta.chat.completions.parse(
-                model=self.model,
-                messages=messages,
-                response_format=result_model,
-                max_tokens=self.max_tokens,
-                temperature=self.temperature,
-            )
-
-            if response.choices[0].message.refusal:
-                raise RuntimeError(
-                    f"Model refused to respond: {response.choices[0].message.refusal}"
-                )
-
-            parsed_result = response.choices[0].message.parsed
+            response = self._client.beta.chat.completions.parse(**api_kwargs)
+            message = response.choices[0].message
+            if hasattr(message, 'refusal') and message.refusal:
+                raise RuntimeError(f"Model refused to respond: {message.refusal}")
+            print("REPLY")
+            print(message)
+            parsed_result = message.parsed
             return parsed_result.results, response.usage.total_tokens
-
         except Exception as e:
             raise RuntimeError(f"OpenAI API error: {e}") from e

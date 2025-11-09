@@ -1,6 +1,7 @@
 from abc import ABC, abstractmethod
-from typing import List, Tuple
+from typing import Tuple
 
+from ..requests.query_request import QueryRequest
 
 class QueryExecutor(ABC):
     """
@@ -12,7 +13,7 @@ class QueryExecutor(ABC):
     """
 
     @abstractmethod
-    def execute(self, query: str, db_description: str) -> Tuple[str, int]:
+    def execute(self, query_request: QueryRequest) -> Tuple[str, int]:
         """
         Execute a natural language query and return the result.
 
