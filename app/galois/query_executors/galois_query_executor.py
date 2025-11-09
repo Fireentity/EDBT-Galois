@@ -1,7 +1,11 @@
-from typing import Tuple
+from typing import Tuple, Dict, Any, List
 
 from ..llm.large_language_model import LargeLanguageModel
 from .query_executor import QueryExecutor
+from pydantic import BaseModel, create_model
+
+class ResultSetWrapper(BaseModel):
+    results = (List[Dict[str, Any]], ...)
 
 
 class GaloisQueryExecutor(QueryExecutor):
@@ -9,4 +13,4 @@ class GaloisQueryExecutor(QueryExecutor):
         self.llm = llm
 
     def execute(self, query: str, db_description: str) -> Tuple[str, int]:
-        return self.llm.send_query(query, db_description)
+        return self.llm.send_query(query, db_description, ResultSetWrapper)

@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
-from typing import List, Tuple
-
+from typing import Tuple, Type
+from pydantic import BaseModel, create_model
 
 class LargeLanguageModel(ABC):
     """
@@ -11,7 +11,7 @@ class LargeLanguageModel(ABC):
     """
 
     @abstractmethod
-    def send_query(self, query: str, db_description: str) -> Tuple[str, int]:
+    def send_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[str, int]:
         """
         Send a natural language query to the LLM and return its textual response.
 

@@ -1,7 +1,11 @@
-from typing import List, Tuple
+from typing import List, Tuple, Any, Dict
 
 from ..llm.large_language_model import LargeLanguageModel
 from ..query_executors.query_executor import QueryExecutor
+from pydantic import BaseModel, create_model
+
+class ResultSetWrapper(BaseModel):
+    results = (List[Dict[str, Any]], ...)
 
 
 class SimpleQueryExecutor(QueryExecutor):
@@ -9,4 +13,4 @@ class SimpleQueryExecutor(QueryExecutor):
         self.llm = llm
 
     def execute(self, query: str, db_description: str) -> Tuple[str, int]:
-        return self.llm.send_query(query,db_description)
+        return self.llm.send_query(query,db_description, ResultSetWrapper)
