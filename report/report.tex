@@ -1,0 +1,120 @@
+%% The first command in your LaTeX source must be the \documentclass command.
+%%
+%% Options you may enable if needed:
+%%  twocolumn : Two-column layout.
+%%  hf        : Header & footer with page numbers.
+\documentclass[
+% twocolumn,
+% hf,
+]{ceurart}
+
+%% -------------------------------------------------
+%% Extra packages you used in your draft
+%% -------------------------------------------------
+\usepackage{acronym}
+\usepackage{subcaption}
+\renewcommand{\acffont}[1]{\textsl{#1}}
+%% Minted listings support (already in template – keep it)
+\usepackage{listings}
+\lstset{breaklines=true}
+
+\sloppy               % recommended by CEUR-WS
+%% -------------------------------------------------
+%%                FRONT  MATTER
+%% -------------------------------------------------
+\begin{document}
+
+%% Rights management information.
+  \copyrightyear{2025}
+  \copyrightclause{Copyright for this paper by its authors.
+  Use permitted under Creative Commons License Attribution~4.0
+  International (CC BY 4.0).}
+
+%% Conference information
+  \conference{Graph Databases Course, University of Padua, Padua, Italy}
+
+%% -------------------------------------------------
+%% Title & subtitle
+%% -------------------------------------------------
+  \title{Team BASETTE: Reproduction of Galois}
+  \title[mode=sub]{Detailed report of the Graph Databases course Main Path project}
+
+%% (Optional) title note, can be removed if not wanted
+  \tnotemark[1]
+  \tnotetext[1]{This manuscript follows the official CEUR-WS template.}
+
+%% -------------------------------------------------
+%% Authors and affiliations
+%% -------------------------------------------------
+  \author[1]{Alberto Bottari}[%
+    email=alberto.bottari@studenti.unipd.it
+  ]
+
+  \author[1]{Lorenzo Croce}[%
+    email=lorenzo.croce.1@studenti.unipd.it
+  ]
+
+  \author[1]{Fatemeh {Mahvari Habib Abadi}}[%
+    email=fatemeh.mahvarihabibabadi@studenti.unipd.it
+  ]\cormark[1]
+
+%% Affiliations
+  \address[1]{Department of Information Engineering, University of Padua, Via Gradenigo 6/B, 35131 Padova, Italy}
+
+%% Footnotes
+  \cortext[1]{Corresponding author.}
+
+%% -------------------------------------------------
+%% Abstract & keywords
+%% -------------------------------------------------
+  \begin{abstract}
+    This report describes the system developed by Team BASETTE for the Main Path project of the Graph Databases course: Reproducibility of Galois.
+  \end{abstract}
+
+  \begin{keywords}
+    Information Retrieval \sep Large Language Models \sep SQL \sep Query Optimization
+  \end{keywords}
+
+  \maketitle            % build the formatted title block
+
+%% -------------------------------------------------
+%%                MAIN  CONTENT
+%% -------------------------------------------------
+  \input{section/introduction}
+  \input{section/methodology}
+  \input{section/setup}
+  \input{section/results}
+  \input{section/conclusion}
+%   \input{section/planned-improvements}
+  \input{section/contributions}
+
+%% -------------------------------------------------
+%%                BACK  MATTER
+%% -------------------------------------------------
+%   \begin{acknowledgments}
+%     % Replace or extend as needed.
+%     The authors thank the organisers of CLEF 2025 LongEval for providing the data and evaluation infrastructure\ \citep{longevalCLEF2025overview}.
+%   \end{acknowledgments}
+
+%% -------------------------------------------------
+%% Declaration on Generative AI (compulsory from 2025)
+%% -------------------------------------------------
+  \section*{Declaration on Generative AI}
+  The authors employed ChatGPT (OpenAI) exclusively to (1) refine English grammar and style and (2) rephrase or clarify selected sentences for improved conceptual clarity. All AI-suggested text was thoroughly reviewed, edited, or discarded at the authors' discretion, and no AI tool was used to generate original scientific content, devise research ideas, or draw conclusions. The authors take full responsibility for the accuracy and integrity of the manuscript. This usage is fully compliant with the CEUR-WS Policy on AI-Assisting Tools.
+
+
+%% -------------------------------------------------
+%% Bibliography
+%% -------------------------------------------------
+  \bibliography{bibliography,proceedings}
+
+%% -------------------------------------------------
+%% Acronyms (optional)
+%% -------------------------------------------------
+  \newpage
+  \input{acronyms}
+
+%% -------------------------------------------------
+%% End of document
+%% -------------------------------------------------
+\end{document}
