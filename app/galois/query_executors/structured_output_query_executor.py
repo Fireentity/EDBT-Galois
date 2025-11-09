@@ -3,6 +3,7 @@ from typing import List, Tuple, Dict, Type
 
 from ..llm.large_language_model import LargeLanguageModel
 from ..query_executors.query_executor import QueryExecutor
+from ..requests.query_request import QueryRequest
 from pydantic import BaseModel, create_model
 import duckdb
 
@@ -73,17 +74,13 @@ def _process_describe_result(result: list) -> Dict[str, type]:
     return schema_dict
 
 
-def _extract_schema_from_sql(query: str) -> Dict[str, type]:
-    conn = None
-    try:
-        conn = duckdb.connect(':memory:')
+def _extract_schema_from_sql(query: str, creational_queries: str) -> Dict[str, type]:
+    with duckdb.connect(':memory:') as conn:
+        for stmt in (s.strip() for s in creational_queries.split(';') if s.strip()):
+            if stmt.upper().startswith('CREATE'):
+                conn.execute(stmt)
         result = conn.execute(f"DESCRIBE {query}").fetchall()
         return _process_describe_result(result)
-    except Exception as e:
-        raise RuntimeError(f"DuckDB schema extraction error: {e}") from e
-    finally:
-        if conn:
-            conn.close()
 
 
 def _create_result_models(schema_dict: Dict[str, type]) -> Type[BaseModel]:
@@ -103,9 +100,9 @@ def _create_result_models(schema_dict: Dict[str, type]) -> Type[BaseModel]:
     )
 
 
-class SQLStructuredOutputQueryExecutor(QueryExecutor):
+class StructuredOutputQueryExecutor(QueryExecutor):
     def __init__(self, llm: LargeLanguageModel):
         self.llm = llm
 
-    def execute(self, query: str, db_description: str) -> Tuple[str, int]:
-        return self.llm.send_query(query,db_description, _create_result_models(_extract_schema_from_sql(query)))
+    def execute(self, query_request: QueryRequest) -> Tuple[str, int]:
+        return self.llm.send_query(query_request.query,query_request.db_description, _create_result_models(_extract_schema_from_sql(query_request.query, query_request.creational_queries)))

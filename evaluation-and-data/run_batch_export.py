@@ -39,8 +39,14 @@ def find_file(dataset_path, pattern):
     return matches[0] if matches else None
 
 
-def send_query(endpoint, query, experiment, db_description):
-    payload = {"query": query, "experiment": experiment, "db_description": db_description}
+# Modified: add creational_queries argument
+def send_query(endpoint, query, experiment, db_description, creational_queries):
+    payload = {
+        "query": query,
+        "experiment": experiment,
+        "db_description": db_description,
+        "creational_queries": creational_queries
+    }
     response = requests.post(endpoint, json=payload)
     return response.json()
 
@@ -52,6 +58,7 @@ def save_response(output_dir, query_num, response):
         json.dump(response, f, indent=2)
 
 
+# Modified: Read ingest_*.sql and pass as creational_queries
 def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint):
     query_file_path = find_file(dataset_path, exp_config.query_file)
     db_description_path = find_file(dataset_path, fr"{dataset_name}.*json")
@@ -69,12 +76,20 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
     with open(db_description_path, 'r') as f:
         db_description = f.read()
 
+    # NEW: Collect all ingest_*.sql files and join their contents
+    ingest_files = glob.glob(os.path.join(dataset_path, 'ingest_*.sql'))
+    if ingest_files:
+        creational_queries = "\n\n".join(open(f).read() for f in ingest_files)
+    else:
+        creational_queries = ""
+
     queries = parse_queries(content)
     output_dir = os.path.join("submissions", dataset_name, experiment)
 
     for query_num, query_text in queries.items():
         print(f"  Processing {experiment} query{query_num}...")
-        response = send_query(endpoint, query_text, experiment, db_description)
+        # Modified: Pass creational_queries
+        response = send_query(endpoint, query_text, experiment, db_description, creational_queries)
         save_response(output_dir, query_num, response)
 
 

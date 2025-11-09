@@ -1,11 +1,6 @@
 {
-  "nl": {
-    "query_file": "queries_*.txt"
-  },
-  "sql": {
-    "query_file": "queries_*.sql"
-  },
-  "galois_wo": {
+
+  "sql-structured-output": {
     "query_file": "queries_*.sql"
   }
 }

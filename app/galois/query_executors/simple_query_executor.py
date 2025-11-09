@@ -1,11 +1,12 @@
 from typing import List, Tuple, Any, Dict
 
 from ..llm.large_language_model import LargeLanguageModel
+from ..requests.query_request import QueryRequest
 from ..query_executors.query_executor import QueryExecutor
-from pydantic import BaseModel, create_model
+from pydantic import BaseModel, create_model, Field
 
 class ResultSetWrapper(BaseModel):
-    results = (List[Dict[str, Any]], ...)
+    results: List[Dict[str, Any]] = Field(...)
 
 
 class SimpleQueryExecutor(QueryExecutor):

@@ -5,7 +5,9 @@ import uvicorn
 import logging
 import json
 
+from galois.requests.query_request import QueryRequest
 from galois.config.profile_system_config import ProfileSystemConfig
+
 
 # Configure logging
 logging.basicConfig(
@@ -14,14 +16,6 @@ logging.basicConfig(
     datefmt='%Y-%m-%d %H:%M:%S'
 )
 logger = logging.getLogger(__name__)
-
-
-class QueryRequest(BaseModel):
-    query: str
-    experiment: str
-    db_description: str
-
-
 
 class QueryResponse(BaseModel):
     rows: List[Dict[str, Any]]
@@ -75,16 +69,10 @@ class GaloisServer:
         """
 
         try:
-            rows, tokens  = (self.pipelines[request.experiment].execute(request.query, request.db_description))
+            rows, tokens = (self.pipelines[request.experiment].execute(request))
             logger.info(f"Query completed: {len(rows)} rows, {tokens} tokens")
-
-            try:
-                parsed_response = json.loads(rows)["results"]
-            except json.JSONDecodeError as e:
-                parsed_response = []
-                print(f"Error while JSON parsing: {e}")
-                return QueryResponse(tokens=tokens, rows=parsed_response, error="")
-            return QueryResponse(tokens=tokens, rows=parsed_response, error="")
+            dict_rows = [r.dict() if hasattr(r, "dict") else dict(r) if hasattr(r, "__dict__") else r for r in rows]
+            return QueryResponse(tokens=tokens, rows=dict_rows, error="")
 
         except json.JSONDecodeError as e:
             logger.error(f"JSON parsing failed: {e}")
