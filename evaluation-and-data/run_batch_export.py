@@ -5,6 +5,7 @@ import requests
 import glob
 import argparse
 import subprocess
+import logging
 from pathlib import Path
 from typing import Dict
 from pydantic import BaseModel, Field
@@ -63,13 +64,13 @@ def save_response(output_dir, query_num, response, response_time):
 # Modified: Read ingest_*.sql and pass as creational_queries
 def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint):
     query_file_path = find_file(dataset_path, exp_config.query_file)
-    db_description_path = find_file(dataset_path, fr"{dataset_name}.*json")
+    db_description_path = find_file(dataset_path, fr"*{dataset_name}.json")
     if not query_file_path:
-        print(f"  No query file found for {experiment} in {dataset_name}")
+        logging.warning(f"No query file found for {experiment} in {dataset_name}")
         return
 
     if not db_description_path:
-        print(f"  No database description file found for {experiment} in {dataset_name}")
+        logging.warning(f"No database description file found for {experiment} in {dataset_name}")
         return
 
     with open(query_file_path, 'r') as f:
@@ -86,10 +87,10 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
         creational_queries = ""
 
     queries = parse_queries(content)
-    output_dir = os.path.join("submissions", experiment, dataset_name)
+    output_dir = os.path.join("submissions", experiment, dataset_name.upper())
 
     for query_num, query_text in queries.items():
-        print(f"  Processing {experiment} query{query_num}...")
+        logging.info(f"Processing {experiment} query{query_num}...")
         # Modified: Pass creational_queries
         start_time = time.time()
         response = send_query(endpoint, query_text, experiment, db_description, creational_queries)
@@ -98,19 +99,19 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
 
 
 def process_dataset(dataset_path, dataset_name, config, endpoint):
-    print(f"Processing dataset: {dataset_name}")
+    logging.info(f"Processing dataset: {dataset_name}")
     for experiment, exp_config in config.experiments.items():
         process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint)
 
 
 def evaluate_experiment(experiment_name, data_root):
     """Run galois_eval.py for a specific experiment"""
-    print(f"\nEvaluating experiment: {experiment_name}")
+    logging.info(f"Evaluating experiment: {experiment_name}")
 
     submissions_path = os.path.join("submissions", experiment_name)
 
     if not os.path.exists(submissions_path):
-        print(f"  Warning: Submissions folder not found: {submissions_path}")
+        logging.warning(f"Submissions folder not found: {submissions_path}")
         return
 
     cmd = [
@@ -120,7 +121,7 @@ def evaluate_experiment(experiment_name, data_root):
     ]
 
     result = subprocess.run(cmd, check=True, capture_output=True, text=True)
-    print(result.stdout)
+    logging.info(result.stdout)
 
 
 def main():
@@ -131,33 +132,41 @@ def main():
 
     args = parser.parse_args()
 
+    # Configure logging
+    logging.basicConfig(
+        level=logging.INFO,
+        format='%(asctime)s - %(levelname)s - %(message)s',
+        datefmt='%Y-%m-%d %H:%M:%S'
+    )
+
     if not os.path.exists(args.data_root):
-        print(f"Error: Data folder '{args.data_root}' does not exist")
+        logging.error(f"Data folder '{args.data_root}' does not exist")
         return 1
 
     if not os.path.exists(args.config):
-        print(f"Error: Config file '{args.config}' does not exist")
+        logging.error(f"Config file '{args.config}' does not exist")
         return 1
 
     config = load_config(args.config)
     datasets = [d for d in os.listdir(args.data_root) if os.path.isdir(os.path.join(args.data_root, d))]
+    logging.info(f"Found datasets: {datasets}")
 
     # Process all datasets
     for dataset_name in datasets:
         dataset_path = os.path.join(args.data_root, dataset_name)
         process_dataset(dataset_path, dataset_name, config, args.api_url)
 
-    print("\nAll datasets processed successfully!")
+    logging.info("All datasets processed successfully!")
 
     # Evaluate each experiment
-    print("Starting evaluation for all experiments...")
+    logging.info("Starting evaluation for all experiments...")
 
     for experiment_name in config.experiments.keys():
         evaluate_experiment(experiment_name, args.data_root)
 
-    print("\n" + "=" * 60)
-    print("All evaluations completed!")
-    print("=" * 60)
+    logging.info("=" * 60)
+    logging.info("All evaluations completed!")
+    logging.info("=" * 60)
 
     return 0
 

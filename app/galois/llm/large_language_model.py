@@ -30,7 +30,7 @@ class LargeLanguageModel(ABC):
         pass
 
     @abstractmethod
-    def send_json_mode_query(self, query: str, db_description: str) -> Tuple[str, int]:
+    def send_json_mode_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[str, int]:
         """
         Send a natural language query to the LLM and return its textual response.
 
