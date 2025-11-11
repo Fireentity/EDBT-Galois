@@ -9,7 +9,7 @@ services:
       tags:
         - "${APP_IMAGE_NAME}"
     image: "${APP_IMAGE_NAME}"
-    pull_policy: build
+    #pull_policy: build
     container_name: galois
     working_dir: /app
     environment:
