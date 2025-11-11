@@ -13,7 +13,7 @@ services:
       tags:
         - "${EVALUATION_IMAGE_NAME}"
     image: "${EVALUATION_IMAGE_NAME}"
-    pull_policy: build
+    #pull_policy: build
     container_name: build-ground-truth
     working_dir: /evaluation-and-data
     volumes:
