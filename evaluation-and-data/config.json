@@ -1,6 +1,6 @@
 {
 
-  "sql-structured-output": {
-    "query_file": "queries_*.sql"
+  "nl": {
+    "query_file": "queries_*.txt"
   }
 }

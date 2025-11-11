@@ -4,9 +4,11 @@ import json
 import requests
 import glob
 import argparse
+import subprocess
 from pathlib import Path
 from typing import Dict
 from pydantic import BaseModel, Field
+import time
 
 
 class ExperimentConfig(BaseModel):
@@ -51,11 +53,11 @@ def send_query(endpoint, query, experiment, db_description, creational_queries):
     return response.json()
 
 
-def save_response(output_dir, query_num, response):
+def save_response(output_dir, query_num, response, response_time):
     os.makedirs(output_dir, exist_ok=True)
     output_file = os.path.join(output_dir, f"query{query_num}.json")
     with open(output_file, 'w') as f:
-        json.dump(response, f, indent=2)
+        json.dump({ "result_set": response["rows"], "tokens": response["tokens"], "time": response_time}, f, indent=2)
 
 
 # Modified: Read ingest_*.sql and pass as creational_queries
@@ -84,19 +86,41 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
         creational_queries = ""
 
     queries = parse_queries(content)
-    output_dir = os.path.join("submissions", dataset_name, experiment)
+    output_dir = os.path.join("submissions", experiment, dataset_name)
 
     for query_num, query_text in queries.items():
         print(f"  Processing {experiment} query{query_num}...")
         # Modified: Pass creational_queries
+        start_time = time.time()
         response = send_query(endpoint, query_text, experiment, db_description, creational_queries)
-        save_response(output_dir, query_num, response)
+        end_time = time.time()
+        save_response(output_dir, query_num, response, end_time - start_time)
 
 
 def process_dataset(dataset_path, dataset_name, config, endpoint):
     print(f"Processing dataset: {dataset_name}")
     for experiment, exp_config in config.experiments.items():
         process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint)
+
+
+def evaluate_experiment(experiment_name, data_root):
+    """Run galois_eval.py for a specific experiment"""
+    print(f"\nEvaluating experiment: {experiment_name}")
+
+    submissions_path = os.path.join("submissions", experiment_name)
+
+    if not os.path.exists(submissions_path):
+        print(f"  Warning: Submissions folder not found: {submissions_path}")
+        return
+
+    cmd = [
+        "python3", "./galois_eval.py",
+        "--ground", data_root,
+        "--submissions", submissions_path,
+    ]
+
+    result = subprocess.run(cmd, check=True, capture_output=True, text=True)
+    print(result.stdout)
 
 
 def main():
@@ -118,11 +142,23 @@ def main():
     config = load_config(args.config)
     datasets = [d for d in os.listdir(args.data_root) if os.path.isdir(os.path.join(args.data_root, d))]
 
+    # Process all datasets
     for dataset_name in datasets:
         dataset_path = os.path.join(args.data_root, dataset_name)
         process_dataset(dataset_path, dataset_name, config, args.api_url)
 
-    print("All datasets processed successfully!")
+    print("\nAll datasets processed successfully!")
+
+    # Evaluate each experiment
+    print("Starting evaluation for all experiments...")
+
+    for experiment_name in config.experiments.keys():
+        evaluate_experiment(experiment_name, args.data_root)
+
+    print("\n" + "=" * 60)
+    print("All evaluations completed!")
+    print("=" * 60)
+
     return 0
 
 

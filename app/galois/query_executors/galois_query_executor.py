@@ -14,4 +14,4 @@ class GaloisQueryExecutor(QueryExecutor):
         self.llm = llm
 
     def execute(self, query_request: QueryRequest) -> Tuple[str, int]:
-        return self.llm.send_query(query, db_description, ResultSetWrapper)
+        return self.llm.send_structured_output_query(query, db_description, ResultSetWrapper)
