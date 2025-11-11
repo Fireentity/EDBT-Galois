@@ -1,2 +1,39 @@
 \section{Methodology and Design}
 \label{sec:methodology}
+
+%% TODO: mention the query and response paramters.
+%% TODO: talk about the two implemented baselines
+\subsection{System Architecture}
+system is an api that revices queries that are being send by the \texttt{run\_batch\_export.py} script is executed. This script sends POST requests containing SQL queries to the \texttt{/query} endpoint of the \texttt{GaloisServer}
+
+
+%% TODO: mention different configuration profiles
+\subsection{Configurations}
+At startup, the application (py\_galois.py) reads this JSON file and uses Pydantic configuration classes (defined in galois\/config) to dynamically instantiate the correct objects.
+This allows changing components, like the LLM model or database type, by only modifying the config.json file without altering the main code.
+(so far we have implemented two different profiles. )
+
+\subsection{Dependency Management}
+For Python dependency management, we adopted an approach that ensures environment reproducibility.
+Instead of manually editing the \texttt{requirements.txt} file, we only declare our direct, high-level dependencies in the \texttt{requirements.in} file.
+
+The \texttt{requirements.txt} file, which contains the complete, locked list of all dependencies and sub-dependencies with their exact versions, is generated automatically.
+To update this file after modifying \texttt{requirements.in}, one must run the update-requirements.sh script.
+This script uses \texttt{pip-compile} to resolve and "freeze" the entire dependency tree, ensuring that all environments (development, testing, and production) use the exact same package versions.
+
+\subsection{Structured Output}
+creating the class of the output by feeding the database schema and the query into a rdms and getting the final format of the final table for using it with pedantic
+
+\subsubsection*{Output Schema Generation}
+(how we created the output schema or format with the help of the sql query and the database schema provided as the input)
+
+\subsubsection*{Integration with LLMs}
+(why we used openai)(why we decided to pick OpenAI's structured output over Outlines.)
+
+\subsection{Prompting}
+(system prompt and user prompts)(how we used jinja as a templating engine for the prompts)
+
+\subsection{Testing}
+
+\subsection{Logging}
+(describe how logging is done)
