@@ -6,6 +6,10 @@
 \subsection{System Architecture}
 system is an api that revices queries that are being send by the \texttt{run\_batch\_export.py} script is executed. This script sends POST requests containing SQL queries to the \texttt{/query} endpoint of the \texttt{GaloisServer}
 
+%% TODO: API-based architecture (FastAPI, REST endpoints)
+%% TODO: Modular design philosophy (abstract interfaces + concrete implementations)
+%% TODO: Containerization (Docker, Docker Compose)
+
 
 %% TODO: mention different configuration profiles
 \subsection{Configurations}
@@ -21,8 +25,23 @@ The \texttt{requirements.txt} file, which contains the complete, locked list of 
 To update this file after modifying \texttt{requirements.in}, one must run the update-requirements.sh script.
 This script uses \texttt{pip-compile} to resolve and "freeze" the entire dependency tree, ensuring that all environments (development, testing, and production) use the exact same package versions.
 
+\subsection{SQL Parsing Layer}
+
+
+\subsection{Logical Planning and Operator Implementation}
+
+\subsection{Physical Operator Implementation}
+
+\subsection{Optimization Layer: Logical and Physical}
+
+\subsection{LLM Orchestration Layer}
+
+\subsubsection*{Prompting}
+(system prompt and user prompts)(how we used jinja as a templating engine for the prompts)
+
+
 % TODO: strcutured output for any other llm provider that we add
-\subsection{Structured Output}
+\subsubsection*{Structured Output}
 To ensure that Large Language Model responses conform to a precisely defined structure and enable type-safe data processing, our system implements a mechanism for automatically deriving the expected output format from the provided SQL queries and database schemas using OpenAI's Structured Outputs API. DuckDB introspects SQL queries and extracts result set schemas through its \texttt{DESCRIBE} functionality, providing column names and data types without executing the query against actual data. Pydantic dynamically generates type-safe model classes from the extracted schema using its \texttt{create\_model} API, which are then serialized to JSON Schema format. This JSON Schema is passed to OpenAI's API via the \texttt{response\_format} parameter, enabling constrained decoding where the model's output is guaranteed to conform to the specified structure. The response is validated and deserialized back into Pydantic model instances using the \texttt{beta.chat.completions.parse} method, ensuring runtime type checking and eliminating the need for post-processing validation or retry logic.
 
 
@@ -57,8 +76,8 @@ to add in the future.
 For the current implementation scope, the advantages of reduced cost, simplified integration, and server-side constraint enforcement outweighed the flexibility trade-offs inherent in provider-specific tooling.
 
 
-\subsection{Prompting}
-(system prompt and user prompts)(how we used jinja as a templating engine for the prompts)
+
+
 
 \subsection{Testing}
 
