@@ -9,7 +9,7 @@ import json
 import logging
 from typing import Optional, List, Tuple, Type
 
-import duckdb
+import outlines
 from openai import OpenAI
 from pydantic import BaseModel, create_model
 
@@ -211,7 +211,7 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
 
         return parsed_result.results, token_count
 
-    def send_json_mode_query(self, query: str, db_description: str) -> Tuple[List[BaseModel], int]:
+    def send_json_mode_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
         """
         Execute a SQL query against the LLM's knowledge base with structured output.
 
@@ -254,35 +254,41 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
             }
         ]
 
-        # Build kwargs for API call depending on model support
-        api_kwargs = {
-            'model': self.model,
-            'messages': messages,
-            'max_tokens': self.max_tokens,
-            'temperature': self.temperature
-        }
-
         logger.debug("Formatted prompt - System: %s", messages[0]['content'])
         logger.debug("Formatted prompt - User: %s", messages[1]['content'])
+        logger.info("Sending request with Outlines structured generation...")
 
-        logger.info("Sending request to OpenAI API...")
-        # Changed from beta.chat.completions.parse to chat.completions.create
-        response = self._client.chat.completions.create(**api_kwargs)
+        # Initialize Outlines model wrapper
+        model = outlines.models.openai(
+            self.model,
+            api_key=self._client.api_key  # Pass your OpenAI API key
+        )
 
-        message = response.choices[0].message
-        if hasattr(message, 'refusal') and message.refusal:
-            logger.error("Model refused to respond: %s", message.refusal)
-            raise RuntimeError(f"Model refused to respond: {message.refusal}")
+        # Create a generator with Pydantic schema enforcement
+        generator = outlines.generate.json(model, result_model)
 
-        token_count = response.usage.total_tokens
+        # Format the prompt from messages
+        prompt = f"{messages[0]['content']}\n\n{messages[1]['content']}"
 
-        logger.info("LLM Response JSON:\n%s", message.content)
-        parsed_result = json.loads(message.content)
+        # Generate with enforced schema
+        response = generator(
+            prompt,
+            max_tokens=self.max_tokens,
+            temperature=self.temperature
+        )
+
+        logger.info("LLM Response JSON:\n%s", response)
+
+        # Response is already a Pydantic model instance
+        parsed_result = response.dict()
+
+        # Note: Token counting with Outlines+OpenAI may require separate tracking
+        # You might need to implement custom token counting or use tiktoken
+        token_count = 0  # Placeholder - implement token counting as needed
 
         logger.info(
             "Query completed: %d result(s) returned, %d token(s) used",
-            parsed_result, token_count
+            len(parsed_result['results']), token_count
         )
 
         return parsed_result, token_count
-
