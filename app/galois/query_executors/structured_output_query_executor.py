@@ -1,10 +1,10 @@
 import re
-from typing import List, Tuple, Dict, Type
+from typing import List, Tuple, Dict, Type, Optional
 
 from ..llm.large_language_model import LargeLanguageModel
 from ..query_executors.query_executor import QueryExecutor
 from ..requests.query_request import QueryRequest
-from pydantic import BaseModel, create_model
+from pydantic import BaseModel, create_model, Field
 import duckdb
 
 # Compiled regex patterns for performance optimization
@@ -52,12 +52,16 @@ DUCKDB_TO_PYTHON_TYPE_MAP = {
     'JSON': str,
 }
 
+
 def _process_describe_result(result: list) -> Dict[str, type]:
     schema_dict = {}
 
     for row in result:
         column_name = row[0]
         column_type = row[1]
+
+        # Clean the column name by removing table prefixes, keeping original case
+        cleaned_column_name = column_name.split('.')[-1] if '.' in column_name else column_name
 
         normalized_type = column_type.strip().upper()
         base_type = PRECISION_SEPARATOR_PATTERN.split(normalized_type)[0].strip()
@@ -69,7 +73,7 @@ def _process_describe_result(result: list) -> Dict[str, type]:
         else:
             python_type = str
 
-        schema_dict[column_name] = python_type
+        schema_dict[cleaned_column_name] = python_type
 
     return schema_dict
 
@@ -87,8 +91,12 @@ def _create_result_models(schema_dict: Dict[str, type]) -> Type[BaseModel]:
     if not schema_dict:
         raise ValueError("Schema dictionary cannot be empty")
 
+    # Create field definitions with explicit titles matching field names exactly
     field_definitions = {
-        field_name: (field_type, ...)
+        field_name: (
+            field_type,
+            Field(default=None, title=field_name)  # Set title to exact field name
+        )
         for field_name, field_type in schema_dict.items()
     }
 
@@ -105,4 +113,8 @@ class StructuredOutputQueryExecutor(QueryExecutor):
         self.llm = llm
 
     def execute(self, query_request: QueryRequest) -> Tuple[str, int]:
-        return self.llm.send_query(query_request.query,query_request.db_description, _create_result_models(_extract_schema_from_sql(query_request.query, query_request.creational_queries)))
+        return self.llm.send_structured_output_query(
+            query_request.query,
+            query_request.db_description,
+            _create_result_models(_extract_schema_from_sql(query_request.query, query_request.creational_queries))
+        )

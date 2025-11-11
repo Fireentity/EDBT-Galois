@@ -6,6 +6,7 @@ that uses OpenAI's Structured Outputs API to query the LLM as a database layer,
 returning structured results based on SQL query schemas extracted via DuckDB.
 """
 import json
+import logging
 from typing import Optional, List, Tuple, Type
 
 import duckdb
@@ -13,6 +14,9 @@ from openai import OpenAI
 from pydantic import BaseModel, create_model
 
 from .large_language_model import LargeLanguageModel
+
+# Configure module-level logger
+logger = logging.getLogger(__name__)
 
 SUPPORTED_MODELS = [
     "gpt-4o-2024-08-06",
@@ -91,7 +95,7 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
     ...     user_prompt="Execute: {SQL_QUERY}",
     ...     model="gpt-4o-2024-08-06"
     ... )
-    >>> results, tokens = llm.send_query(
+    >>> results, tokens = llm.send_structured_output_query(
     ...     "SELECT name, age FROM users WHERE age > 18",
     ...     "Table users: name (VARCHAR), age (INTEGER)"
     ... )
@@ -117,7 +121,12 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
         self.max_tokens = max_tokens
         self.temperature = temperature
 
-    def send_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
+        logger.info(
+            "Initialized ChatGPT LLM: model=%s, temperature=%.2f, max_tokens=%s",
+            model, temperature, max_tokens if max_tokens else "default"
+        )
+
+    def send_structured_output_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
         """
         Execute a SQL query against the LLM's knowledge base with structured output.
 
@@ -142,14 +151,18 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
             Number of tokens used by the API.
         """
 
+        logger.info("Executing query: %s", query.strip())
+
         replacements = {
             'SQL_QUERY': query,
             'DB_DESCRIPTION': db_description,
             'SCHEMA_INFO': json.dumps(result_model.model_json_schema())
         }
 
-        print("STRUCTURED OUTPUT")
-        print(json.dumps(result_model.model_json_schema()))
+        schema_info = result_model.model_json_schema()
+        field_count = len(schema_info.get('properties', {}))
+        logger.info("Expected output schema: %d field(s)", field_count)
+        logger.info("Schema JSON:\n%s", json.dumps(schema_info, indent=2))
 
         messages = [
             {
@@ -169,19 +182,107 @@ class ChatGPTLargeLanguageModel(LargeLanguageModel):
             'max_tokens': self.max_tokens,
             'temperature': self.temperature
         }
-        print("PROMPT")
-        print(messages)
+
         if self.model in SUPPORTED_MODELS:
             api_kwargs['response_format'] = result_model
+            logger.info("Using structured output mode for model %s", self.model)
+        else:
+            logger.warning("Model %s may not support structured outputs", self.model)
 
-        try:
-            response = self._client.beta.chat.completions.parse(**api_kwargs)
-            message = response.choices[0].message
-            if hasattr(message, 'refusal') and message.refusal:
-                raise RuntimeError(f"Model refused to respond: {message.refusal}")
-            print("REPLY")
-            print(message)
-            parsed_result = message.parsed
-            return parsed_result.results, response.usage.total_tokens
-        except Exception as e:
-            raise RuntimeError(f"OpenAI API error: {e}") from e
+        logger.debug("Formatted prompt - System: %s", messages[0]['content'])
+        logger.debug("Formatted prompt - User: %s", messages[1]['content'])
+        logger.info("Sending request to OpenAI API...")
+        response = self._client.beta.chat.completions.parse(**api_kwargs)
+
+        message = response.choices[0].message
+        if hasattr(message, 'refusal') and message.refusal:
+            logger.error("Model refused to respond: %s", message.refusal)
+            raise RuntimeError(f"Model refused to respond: {message.refusal}")
+
+        token_count = response.usage.total_tokens
+        parsed_result = message.parsed
+        result_count = len(parsed_result.results) if hasattr(parsed_result, 'results') else 0
+        response_dict = parsed_result.model_dump() if hasattr(parsed_result, 'model_dump') else parsed_result.dict()
+        logger.info("LLM Response JSON:\n%s", json.dumps(response_dict, indent=2))
+        logger.info(
+            "Query completed: %d result(s) returned, %d token(s) used",
+            result_count, token_count
+        )
+
+        return parsed_result.results, token_count
+
+    def send_json_mode_query(self, query: str, db_description: str) -> Tuple[List[BaseModel], int]:
+        """
+        Execute a SQL query against the LLM's knowledge base with structured output.
+
+        This method orchestrates the entire workflow: schema extraction, dynamic
+        model creation, LLM query execution, and result parsing. It ensures that
+        the LLM's response conforms to the SQL query's expected schema.
+
+        Parameters
+        ----------
+        query : str
+            A valid SQL query to execute against the LLM's internal knowledge.
+        db_description : str
+            Description of the database schema and context.
+        result_model : Type[BaseModel]
+            Pydantic model describing the expected output.
+
+        Returns
+        -------
+        results : List[BaseModel]
+            List of Pydantic model instances for each result row.
+        token_count : int
+            Number of tokens used by the API.
+        """
+
+        logger.info("Executing query: %s", query.strip())
+
+        replacements = {
+            'SQL_QUERY': query,
+            'DB_DESCRIPTION': db_description,
+        }
+
+        messages = [
+            {
+                "role": "system",
+                "content": self.system_prompt.format(**replacements)
+            },
+            {
+                "role": "user",
+                "content": self.user_prompt.format(**replacements)
+            }
+        ]
+
+        # Build kwargs for API call depending on model support
+        api_kwargs = {
+            'model': self.model,
+            'messages': messages,
+            'max_tokens': self.max_tokens,
+            'temperature': self.temperature
+        }
+
+        logger.debug("Formatted prompt - System: %s", messages[0]['content'])
+        logger.debug("Formatted prompt - User: %s", messages[1]['content'])
+
+        logger.info("Sending request to OpenAI API...")
+        # Changed from beta.chat.completions.parse to chat.completions.create
+        response = self._client.chat.completions.create(**api_kwargs)
+
+        message = response.choices[0].message
+        if hasattr(message, 'refusal') and message.refusal:
+            logger.error("Model refused to respond: %s", message.refusal)
+            raise RuntimeError(f"Model refused to respond: {message.refusal}")
+
+        token_count = response.usage.total_tokens
+
+        logger.info("LLM Response JSON:\n%s", message.content)
+        parsed_result = json.loads(message.content)
+
+        logger.info(
+            "Query completed: %d result(s) returned, %d token(s) used",
+            parsed_result, token_count
+        )
+
+        return parsed_result, token_count
+
