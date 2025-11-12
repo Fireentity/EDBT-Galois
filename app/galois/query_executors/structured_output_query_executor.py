@@ -1,7 +1,7 @@
 import re
 from typing import List, Tuple, Dict, Type, Optional
 
-from ..llm.large_language_model import LargeLanguageModel
+from ..llm.structured_output_llm import StructuredOutputLLM
 from ..query_executors.query_executor import QueryExecutor
 from ..requests.query_request import QueryRequest
 from pydantic import BaseModel, create_model, Field
@@ -109,11 +109,11 @@ def _create_result_models(schema_dict: Dict[str, type]) -> Type[BaseModel]:
 
 
 class StructuredOutputQueryExecutor(QueryExecutor):
-    def __init__(self, llm: LargeLanguageModel):
+    def __init__(self, llm: StructuredOutputLLM):
         self.llm = llm
 
-    def execute(self, query_request: QueryRequest) -> Tuple[str, int]:
-        return self.llm.send_structured_output_query(
+    def execute(self, query_request: QueryRequest) -> Tuple[List[BaseModel], int]:
+        return self.llm.send_query(
             query_request.query,
             query_request.db_description,
             _create_result_models(_extract_schema_from_sql(query_request.query, query_request.creational_queries))

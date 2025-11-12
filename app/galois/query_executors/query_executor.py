@@ -1,5 +1,7 @@
 from abc import ABC, abstractmethod
-from typing import Tuple
+from typing import Tuple, List
+
+from pydantic import BaseModel
 
 from ..requests.query_request import QueryRequest
 
@@ -13,7 +15,7 @@ class QueryExecutor(ABC):
     """
 
     @abstractmethod
-    def execute(self, query_request: QueryRequest) -> Tuple[str, int]:
+    def execute(self, query_request: QueryRequest) -> Tuple[List[BaseModel], int]:
         """
         Execute a natural language query and return the result.
 
