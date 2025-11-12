@@ -1,6 +1,6 @@
 {
 
-  "nl": {
-    "query_file": "queries_*.txt"
+  "sql-gpt-4o-json-mode": {
+    "query_file": "queries_*.sql"
   }
 }
