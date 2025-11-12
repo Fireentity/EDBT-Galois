@@ -51,7 +51,7 @@ class GaloisServer:
             tags=["healthcheck"],
         )
 
-        self.pipelines = {name: p.query_executor.to_runtime(p.llm.to_runtime()) for name, p in config.profiles.items()}
+        self.pipelines = {name: p.query_executor.to_runtime() for name, p in config.profiles.items()}
 
     def start(self, host: str = "0.0.0.0", port: int = 8000):
         logger.info("Starting GALOIS server on http://0.0.0.0:8000")

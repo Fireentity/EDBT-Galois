@@ -9,7 +9,7 @@ services:
       tags:
         - "${APP_IMAGE_NAME}"
     image: "${APP_IMAGE_NAME}"
-    #pull_policy: build
+    pull_policy: build
     container_name: galois
     working_dir: /app
     environment:
@@ -55,6 +55,7 @@ services:
       - |
         python run_batch_export.py \
           --api_url http://172.200.0.10:8000/query \
+          --ground ./ground \
           --data_root ./data \
           --config ./config.json
 

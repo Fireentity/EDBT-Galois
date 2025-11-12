@@ -6,7 +6,7 @@ from ..query_executors.query_executor import QueryExecutor
 from pydantic import BaseModel, create_model, Field, ConfigDict
 
 class ResponseModel(BaseModel):
-    results: List[Any]
+    results: List[Any] = Field(title="results")
 
 class JsonModeQueryExecutor(QueryExecutor):
     def __init__(self, llm: JsonModeLLM):

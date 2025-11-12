@@ -120,12 +120,15 @@ def evaluate_experiment(experiment_name, data_root):
         "--submissions", submissions_path,
     ]
 
+    logging.info(" ".join(cmd))
+
     result = subprocess.run(cmd, check=True, capture_output=True, text=True)
     logging.info(result.stdout)
 
 
 def main():
     parser = argparse.ArgumentParser(description="Process queries across multiple datasets")
+    parser.add_argument("--ground_root", help="Path to the ground truth folder")
     parser.add_argument("--data_root", help="Path to the data folder containing datasets")
     parser.add_argument("--api_url", help="API endpoint URL for query submission")
     parser.add_argument("--config", default="config.json", help="Path to config JSON file (default: config.json)")
@@ -152,9 +155,9 @@ def main():
     logging.info(f"Found datasets: {datasets}")
 
     # Process all datasets
-    for dataset_name in datasets:
-        dataset_path = os.path.join(args.data_root, dataset_name)
-        process_dataset(dataset_path, dataset_name, config, args.api_url)
+    #for dataset_name in datasets:
+    #    dataset_path = os.path.join(args.data_root, dataset_name)
+    #    process_dataset(dataset_path, dataset_name, config, args.api_url)
 
     logging.info("All datasets processed successfully!")
 
@@ -162,7 +165,7 @@ def main():
     logging.info("Starting evaluation for all experiments...")
 
     for experiment_name in config.experiments.keys():
-        evaluate_experiment(experiment_name, args.data_root)
+        evaluate_experiment(experiment_name, args.ground_root)
 
     logging.info("=" * 60)
     logging.info("All evaluations completed!")
