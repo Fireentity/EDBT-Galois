@@ -67,6 +67,32 @@
       "query_executor": {
         "kind": "simple"
       }
+    },
+    "sql-gpt-4o-json-mode": {
+      "query_executor": {
+        "kind": "json-mode",
+        "llm": {
+          "kind": "generic",
+          "api_key": "",
+          "temperature": 0,
+          "system_prompt": "",
+          "user_prompt": "",
+          "model": "GPT_4O"
+        }
+      }
+    },
+    "sql-gpt-4o-json-mode": {
+      "query_executor": {
+        "kind": "json-mode",
+        "llm": {
+          "kind": "ibm",
+          "api_key": "",
+          "temperature": 0,
+          "system_prompt": "",
+          "user_prompt": "",
+          "model": "GPT_4O"
+        }
+      }
     }
   }
 }

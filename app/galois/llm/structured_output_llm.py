@@ -12,19 +12,53 @@ from langchain_core.callbacks import BaseCallbackHandler
 logger = logging.getLogger(__name__)
 
 class StructuredOutputModel(Enum):
+    # GPT-4o family (2024-08-06 and later)
     GPT_4O = lambda key, temperature, max_tokens: ChatOpenAI(
         api_key=key,
         model="gpt-4o",
         temperature=temperature,
         max_tokens=max_tokens,
     )
+    GPT_4O_2024_11_20 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o-2024-11-20",
+        temperature=temperature,
+        max_tokens=max_tokens,
+    )
+    GPT_4O_2024_08_06 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o-2024-08-06",
+        temperature=temperature,
+        max_tokens=max_tokens,
+    )
+
+    # GPT-4o Mini family
     GPT_4O_MINI = lambda key, temperature, max_tokens: ChatOpenAI(
         api_key=key,
         model="gpt-4o-mini",
         temperature=temperature,
         max_tokens=max_tokens,
     )
+    GPT_4O_MINI_2024_07_18 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o-mini-2024-07-18",
+        temperature=temperature,
+        max_tokens=max_tokens,
+    )
 
+    # O3-series reasoning models
+    O3_MINI = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="o3-mini",
+        temperature=temperature,
+        max_tokens=max_tokens,
+    )
+    O3_MINI_2025_01_31 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="o3-mini-2025-01-31",
+        temperature=temperature,
+        max_tokens=max_tokens,
+    )
 
 class _UsageCallback(BaseCallbackHandler):
     """Capture total token usage from the underlying LLM run."""
@@ -43,7 +77,7 @@ class StructuredOutputLLM:
 
     def __init__(
             self,
-            key: str,
+            api_key: str,
             temperature: float,
             system_prompt: str,
             user_prompt: str,
@@ -57,7 +91,7 @@ class StructuredOutputLLM:
         self.max_tokens = max_tokens
         self.temperature = temperature
 
-        self._client = model.value(key=key,temperature=temperature,max_tokens=max_tokens)
+        self._client = model.value(key=api_key, temperature=temperature, max_tokens=max_tokens)
 
         logger.info(
             "Initialized ChatGPT LLM: model=%s, temperature=%.2f, max_tokens=%s",

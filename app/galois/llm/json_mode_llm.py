@@ -1,53 +1,181 @@
 import json
 from enum import Enum
 from typing import Optional, Type, Tuple, List
+import logging
+
+from pydantic import BaseModel, ValidationError
+
+from langchain_openai import ChatOpenAI
+from langchain_core.messages import SystemMessage, HumanMessage
+from langchain_core.callbacks import BaseCallbackHandler
 
 logger = logging.getLogger(__name__)
 
-class JsonModeModel(str, Enum):
+class JsonModeModel(Enum):
+    # GPT-4o family
+    GPT_4O = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4O_2024_11_20 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o-2024-11-20",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4O_2024_08_06 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o-2024-08-06",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4O_2024_05_13 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o-2024-05-13",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4O_MINI = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o-mini",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4O_MINI_2024_07_18 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4o-mini-2024-07-18",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
 
-    GPT_5_PRO = "gpt-5-pro"
-    GPT_5 = "gpt-5"
-    GPT_5_MINI = "gpt-5-mini"
-    GPT_5_NANO = "gpt-5-nano"
+    # GPT-4 Turbo family
+    GPT_4_TURBO = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4-turbo",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4_TURBO_2024_04_09 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4-turbo-2024-04-09",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4_TURBO_PREVIEW = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4-turbo-preview",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4_0125_PREVIEW = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4-0125-preview",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_4_1106_PREVIEW = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-4-1106-preview",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
 
-    GPT_4_1 = "gpt-4.1"
-    GPT_4_1_MINI = "gpt-4.1-mini"
-    GPT_4_1_NANO = "gpt-4.1-nano"
+    # GPT-3.5 Turbo family (models after 1106)
+    GPT_35_TURBO = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-3.5-turbo",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_35_TURBO_0125 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-3.5-turbo-0125",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    GPT_35_TURBO_1106 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="gpt-3.5-turbo-1106",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
 
-    GPT_4O = "gpt-4o"
-    GPT_4O_MINI = "gpt-4o-mini"
+    # Reasoning models (o-series)
+    O3_MINI = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="o3-mini",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    O3_MINI_2025_01_31 = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="o3-mini-2025-01-31",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
+    O4_MINI = lambda key, temperature, max_tokens: ChatOpenAI(
+        api_key=key,
+        model="o4-mini",
+        temperature=temperature,
+        max_tokens=max_tokens,
+        model_kwargs={"response_format": {"type": "json_object"}},
+    )
 
-    O3 = "o3"
-    O4_MINI = "o4-mini"
-    O4_MINI_HIGH = "o4-mini-high"
 
-    GPT_4 = "gpt-4"
-    GPT_3_5_TURBO = "gpt-3.5-turbo"
+class _UsageCallback(BaseCallbackHandler):
+    """Capture total token usage from the underlying LLM run."""
+
+    def __init__(self) -> None:
+        self.total_tokens = 0
+
+    def on_llm_end(self, response, *, run_id, parent_run_id=None, **kwargs) -> None:
+        usage = {}
+        if hasattr(response, "llm_output") and response.llm_output:
+            usage = response.llm_output.get("token_usage") or response.llm_output.get("usage") or {}
+        self.total_tokens += int(usage.get("total_tokens", 0))
 
 
 class JsonModeLLM:
 
     def __init__(
             self,
-            key: str,
+            api_key: str,
             temperature: float,
             system_prompt: str,
             user_prompt: str,
-            model: str,
+            model: JsonModeModel,
             max_tokens: Optional[int] = None,
     ):
-        """Initialize the ChatGPT LLM wrapper with structured outputs support."""
-
-        self._client = #TODO
+        """Initialize the ChatGPT LLM wrapper to use JSON mode."""
         self.model = model
         self.system_prompt = system_prompt
         self.user_prompt = user_prompt
         self.max_tokens = max_tokens
         self.temperature = temperature
 
+        # Instantiate model with JSON mode enabled via model_kwargs above
+        self._client = model.value(key=api_key, temperature=temperature, max_tokens=max_tokens)
+
         logger.info(
-            "Initialized ChatGPT LLM: model=%s, temperature=%.2f, max_tokens=%s",
+            "Initialized ChatGPT LLM (JSON mode): model=%s, temperature=%.2f, max_tokens=%s",
             model, temperature, max_tokens if max_tokens else "default"
         )
 
@@ -61,48 +189,27 @@ class JsonModeLLM:
         }
 
         schema_info = result_model.model_json_schema()
-        field_count = len(schema_info.get('properties', {}))
-        logger.info("Expected output schema: %d field(s)", field_count)
         logger.info("Schema JSON:\n%s", json.dumps(schema_info, indent=2))
 
-        messages = [
-            {
-                "role": "system",
-                "content": self.system_prompt.format(**replacements)
-            },
-            {
-                "role": "user",
-                "content": self.user_prompt.format(**replacements)
-            }
+        lc_messages = [
+            SystemMessage(content=self.system_prompt.format(**replacements)),
+            HumanMessage(content=self.user_prompt.format(**replacements)),
         ]
 
-        # Build kwargs for API call depending on model support
-        api_kwargs = {
-            'model': self.model,
-            'messages': messages,
-            'max_tokens': self.max_tokens,
-            'temperature': self.temperature,
-            'response_format': result_model
-        }
+        usage_cb = _UsageCallback()
+        llm_response = self._client.invoke(lc_messages, config={"callbacks": [usage_cb]})
 
-        logger.debug("Formatted prompt - System: %s", messages[0]['content'])
-        logger.debug("Formatted prompt - User: %s", messages[1]['content'])
-        logger.info("Sending request to OpenAI API...")
-        response = self._client.beta.chat.completions.parse(**api_kwargs)
+        response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
+        response_data = json.loads(response_text)
 
-        message = response.choices[0].message
-        if hasattr(message, 'refusal') and message.refusal:
-            logger.error("Model refused to respond: %s", message.refusal)
-            raise RuntimeError(f"Model refused to respond: {message.refusal}")
+        logger.info("LLM Response:\n%s", json.dumps(response_data, indent=2))
 
-        token_count = response.usage.total_tokens
-        parsed_result = message.parsed
-        result_count = len(parsed_result.results) if hasattr(parsed_result, 'results') else 0
-        response_dict = parsed_result.model_dump() if hasattr(parsed_result, 'model_dump') else parsed_result.dict()
-        logger.info("LLM Response JSON:\n%s", json.dumps(response_dict, indent=2))
-        logger.info(
-            "Query completed: %d result(s) returned, %d token(s) used",
-            result_count, token_count
-        )
+        results_list = response_data.get('results', [])
 
-        return parsed_result.results, token_count
+        validated_results = [result_model.model_validate(item) for item in results_list]
+
+        token_count = usage_cb.total_tokens
+        logger.info("Query completed: %d result(s) returned, %d token(s) used",
+                    len(validated_results), token_count)
+
+        return validated_results, token_count

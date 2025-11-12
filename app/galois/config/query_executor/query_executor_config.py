@@ -7,5 +7,5 @@ from pydantic import BaseModel
 
 class QueryExecutorConfig(ABC, BaseModel):
     @abstractmethod
-    def to_runtime(self, llm: LargeLanguageModel) -> QueryExecutor:
+    def to_runtime(self) -> QueryExecutor:
         pass
