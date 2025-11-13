@@ -37,7 +37,7 @@
       "capital": "Boise"
     },
     {
-      "capital": "Springfield"
+      "capital": "Chicago"
     },
     {
       "capital": "Indianapolis"
@@ -85,12 +85,6 @@
       "capital": "Carson City"
     },
     {
-      "capital": "Concord"
-    },
-    {
-      "capital": "Trenton"
-    },
-    {
       "capital": "Santa Fe"
     },
     {
@@ -121,9 +115,6 @@
       "capital": "Columbia"
     },
     {
-      "capital": "Pierre"
-    },
-    {
       "capital": "Nashville"
     },
     {
@@ -151,6 +142,6 @@
       "capital": "Cheyenne"
     }
   ],
-  "tokens": 1458,
-  "time": 3.480464458465576
+  "tokens": 1434,
+  "time": 9.413212537765503
 }

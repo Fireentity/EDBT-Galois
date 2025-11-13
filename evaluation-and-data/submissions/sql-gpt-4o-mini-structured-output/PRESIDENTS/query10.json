@@ -1,41 +1,5 @@
 {
-  "result_set": [
-    {
-      "name": "R\u00f3mulo Betancourt",
-      "party": "Democratic Action",
-      "start_year": 1945,
-      "end_year": 1948,
-      "cardinal_number": "47th"
-    },
-    {
-      "name": "R\u00f3mulo Betancourt",
-      "party": "Democratic Action",
-      "start_year": 1959,
-      "end_year": 1964,
-      "cardinal_number": "49th"
-    },
-    {
-      "name": "Ra\u00fal Leoni",
-      "party": "Democratic Action",
-      "start_year": 1964,
-      "end_year": 1969,
-      "cardinal_number": "50th"
-    },
-    {
-      "name": "Carlos Andr\u00e9s P\u00e9rez",
-      "party": "Democratic Action",
-      "start_year": 1974,
-      "end_year": 1979,
-      "cardinal_number": "52nd"
-    },
-    {
-      "name": "Jaime Lusinchi",
-      "party": "Democratic Action",
-      "start_year": 1984,
-      "end_year": 1989,
-      "cardinal_number": "54th"
-    }
-  ],
-  "tokens": 645,
-  "time": 4.198692083358765
+  "result_set": [],
+  "tokens": 480,
+  "time": 1.1278724670410156
 }

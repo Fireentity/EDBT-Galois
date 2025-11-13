@@ -1,86 +1,16 @@
 {
   "result_set": [
     {
-      "state_name": "Arizona",
-      "capital": "Phoenix",
-      "population": 7151502
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "population": 5000000
     },
     {
-      "state_name": "Tennessee",
-      "capital": "Nashville",
-      "population": 6910840
-    },
-    {
-      "state_name": "Indiana",
-      "capital": "Indianapolis",
-      "population": 6805985
-    },
-    {
-      "state_name": "Missouri",
-      "capital": "Jefferson City",
-      "population": 6160281
-    },
-    {
-      "state_name": "Maryland",
-      "capital": "Annapolis",
-      "population": 6055802
-    },
-    {
-      "state_name": "Wisconsin",
-      "capital": "Madison",
-      "population": 5893718
-    },
-    {
-      "state_name": "Colorado",
-      "capital": "Denver",
-      "population": 5773714
-    },
-    {
-      "state_name": "Minnesota",
-      "capital": "Saint Paul",
-      "population": 5706494
-    },
-    {
-      "state_name": "South Carolina",
-      "capital": "Columbia",
-      "population": 5218040
-    },
-    {
-      "state_name": "Alabama",
-      "capital": "Montgomery",
-      "population": 5024279
-    },
-    {
-      "state_name": "Louisiana",
-      "capital": "Baton Rouge",
-      "population": 4657757
-    },
-    {
-      "state_name": "Kentucky",
-      "capital": "Frankfort",
-      "population": 4505836
-    },
-    {
-      "state_name": "Oregon",
-      "capital": "Salem",
-      "population": 4237256
-    },
-    {
-      "state_name": "Oklahoma",
-      "capital": "Oklahoma City",
-      "population": 3980783
-    },
-    {
-      "state_name": "Connecticut",
-      "capital": "Hartford",
-      "population": 3605944
-    },
-    {
-      "state_name": "Utah",
-      "capital": "Salt Lake City",
-      "population": 3271616
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "population": 10000000
     }
   ],
-  "tokens": 1573,
-  "time": 4.403475046157837
+  "tokens": 1150,
+  "time": 2.4598793983459473
 }

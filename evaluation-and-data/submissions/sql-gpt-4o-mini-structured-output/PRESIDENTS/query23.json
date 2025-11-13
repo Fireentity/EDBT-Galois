@@ -1,20 +1,20 @@
 {
   "result_set": [
     {
-      "name": "Franklin Pierce",
+      "name": "Grover Cleveland",
       "party": "Democratic",
-      "start_year": 1853,
-      "end_year": 1857,
-      "cardinal_number": "14th"
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": "22"
     },
     {
-      "name": "James Buchanan",
+      "name": "Grover Cleveland",
       "party": "Democratic",
-      "start_year": 1857,
-      "end_year": 1861,
-      "cardinal_number": "15th"
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": "24"
     }
   ],
-  "tokens": 538,
-  "time": 1.6387348175048828
+  "tokens": 537,
+  "time": 2.2684524059295654
 }

@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39538223,
+      "area_squared_miles": 163696.0
+    },
+    {
+      "state_name": "Texas",
+      "population": 29145505,
+      "area_squared_miles": 268596.0
+    },
+    {
+      "state_name": "Florida",
+      "population": 21538187,
+      "area_squared_miles": 65758.0
+    },
+    {
+      "state_name": "New York",
+      "population": 20201249,
+      "area_squared_miles": 54555.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 13002700,
+      "area_squared_miles": 46054.0
+    }
+  ],
+  "tokens": 1170,
+  "time": 2.2557411193847656
+}

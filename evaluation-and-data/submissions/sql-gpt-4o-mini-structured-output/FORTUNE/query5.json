@@ -1,5 +1,15 @@
 {
-  "result_set": [],
-  "tokens": 938,
-  "time": 1.0236835479736328
+  "result_set": [
+    {
+      "Company": "Apple"
+    },
+    {
+      "Company": "Microsoft"
+    },
+    {
+      "Company": "Alphabet"
+    }
+  ],
+  "tokens": 951,
+  "time": 16.571089267730713
 }

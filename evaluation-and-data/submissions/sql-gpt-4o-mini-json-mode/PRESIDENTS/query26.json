@@ -1,14 +1,14 @@
 {
   "result_set": [
     {
-      "party": "Republican",
-      "num": 9
+      "party": "Democratic",
+      "num": 5
     },
     {
-      "party": "Democratic",
-      "num": 8
+      "party": "Republican",
+      "num": 4
     }
   ],
   "tokens": 464,
-  "time": 1.8163886070251465
+  "time": 1.5335772037506104
 }

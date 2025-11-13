@@ -1,5 +1,9 @@
 {
-  "result_set": [],
-  "tokens": 410,
-  "time": 0.921562671661377
+  "result_set": [
+    {
+      "name": "Hugo Ch\u00e1vez"
+    }
+  ],
+  "tokens": 417,
+  "time": 1.023498296737671
 }

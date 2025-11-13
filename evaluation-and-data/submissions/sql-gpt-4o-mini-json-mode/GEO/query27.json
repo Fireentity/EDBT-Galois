@@ -49,73 +49,8 @@
       "state_name": "Michigan",
       "population": 10077331,
       "capital": "Lansing"
-    },
-    {
-      "state_name": "New Jersey",
-      "population": 9288994,
-      "capital": "Trenton"
-    },
-    {
-      "state_name": "Virginia",
-      "population": 8631393,
-      "capital": "Richmond"
-    },
-    {
-      "state_name": "Washington",
-      "population": 7705281,
-      "capital": "Olympia"
-    },
-    {
-      "state_name": "Arizona",
-      "population": 7151502,
-      "capital": "Phoenix"
-    },
-    {
-      "state_name": "Massachusetts",
-      "population": 7029917,
-      "capital": "Boston"
-    },
-    {
-      "state_name": "Tennessee",
-      "population": 6910840,
-      "capital": "Nashville"
-    },
-    {
-      "state_name": "Indiana",
-      "population": 6785528,
-      "capital": "Indianapolis"
-    },
-    {
-      "state_name": "Missouri",
-      "population": 6154913,
-      "capital": "Jefferson City"
-    },
-    {
-      "state_name": "Maryland",
-      "population": 6177224,
-      "capital": "Annapolis"
-    },
-    {
-      "state_name": "Wisconsin",
-      "population": 5893718,
-      "capital": "Madison"
-    },
-    {
-      "state_name": "Colorado",
-      "population": 5773714,
-      "capital": "Denver"
-    },
-    {
-      "state_name": "Minnesota",
-      "population": 5706494,
-      "capital": "Saint Paul"
-    },
-    {
-      "state_name": "South Carolina",
-      "population": 5118425,
-      "capital": "Columbia"
     }
   ],
-  "tokens": 1610,
-  "time": 3.576484441757202
+  "tokens": 1303,
+  "time": 6.357440710067749
 }

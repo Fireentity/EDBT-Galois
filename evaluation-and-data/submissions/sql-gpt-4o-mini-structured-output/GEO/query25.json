@@ -8,7 +8,7 @@
     {
       "state_name": "Alaska",
       "capital": "Juneau",
-      "area_squared_miles": 665384.0
+      "area_squared_miles": 663300.0
     },
     {
       "state_name": "Arizona",
@@ -18,12 +18,12 @@
     {
       "state_name": "Arkansas",
       "capital": "Little Rock",
-      "area_squared_miles": 53179.0
+      "area_squared_miles": 52430.0
     },
     {
       "state_name": "California",
       "capital": "Sacramento",
-      "area_squared_miles": 163695.0
+      "area_squared_miles": 163696.0
     },
     {
       "state_name": "Colorado",
@@ -38,7 +38,7 @@
     {
       "state_name": "Delaware",
       "capital": "Dover",
-      "area_squared_miles": 2489.0
+      "area_squared_miles": 1984.0
     },
     {
       "state_name": "Florida",
@@ -88,12 +88,12 @@
     {
       "state_name": "Louisiana",
       "capital": "Baton Rouge",
-      "area_squared_miles": 52378.0
+      "area_squared_miles": 51943.0
     },
     {
       "state_name": "Maine",
       "capital": "Augusta",
-      "area_squared_miles": 35380.0
+      "area_squared_miles": 35385.0
     },
     {
       "state_name": "Maryland",
@@ -168,7 +168,7 @@
     {
       "state_name": "North Dakota",
       "capital": "Bismarck",
-      "area_squared_miles": 70698.0
+      "area_squared_miles": 70762.0
     },
     {
       "state_name": "Ohio",
@@ -183,7 +183,7 @@
     {
       "state_name": "Oregon",
       "capital": "Salem",
-      "area_squared_miles": 98379.0
+      "area_squared_miles": 98378.0
     },
     {
       "state_name": "Pennsylvania",
@@ -193,7 +193,7 @@
     {
       "state_name": "Rhode Island",
       "capital": "Providence",
-      "area_squared_miles": 1545.0
+      "area_squared_miles": 1214.0
     },
     {
       "state_name": "South Carolina",
@@ -218,7 +218,7 @@
     {
       "state_name": "Utah",
       "capital": "Salt Lake City",
-      "area_squared_miles": 84897.0
+      "area_squared_miles": 84899.0
     },
     {
       "state_name": "Vermont",
@@ -238,12 +238,12 @@
     {
       "state_name": "West Virginia",
       "capital": "Charleston",
-      "area_squared_miles": 24230.0
+      "area_squared_miles": 62430.0
     },
     {
       "state_name": "Wisconsin",
       "capital": "Madison",
-      "area_squared_miles": 65496.0
+      "area_squared_miles": 65498.0
     },
     {
       "state_name": "Wyoming",
@@ -252,5 +252,5 @@
     }
   ],
   "tokens": 2020,
-  "time": 26.428357362747192
+  "time": 22.73280644416809
 }

@@ -37,7 +37,7 @@
       "capital": "Boise"
     },
     {
-      "capital": "Springfield"
+      "capital": "Chicago"
     },
     {
       "capital": "Indianapolis"
@@ -67,7 +67,7 @@
       "capital": "Lansing"
     },
     {
-      "capital": "Saint Paul"
+      "capital": "St. Paul"
     },
     {
       "capital": "Jackson"
@@ -121,9 +121,6 @@
       "capital": "Columbia"
     },
     {
-      "capital": "Pierre"
-    },
-    {
       "capital": "Nashville"
     },
     {
@@ -151,6 +148,6 @@
       "capital": "Cheyenne"
     }
   ],
-  "tokens": 1290,
-  "time": 7.27103328704834
+  "tokens": 1286,
+  "time": 6.009727954864502
 }

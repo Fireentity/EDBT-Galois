@@ -135,7 +135,8 @@ eval    |
 eval    | 2025-11-13 15:33:50 - INFO - ============================================================
 eval    | 2025-11-13 15:33:50 - INFO - All evaluations completed!
 eval    | 2025-11-13 15:33:50 - INFO - ============================================================
-[Keval exited with code 0
+
+[Keval exited with code 0
 galois  | INFO:     127.0.0.1:37800 - "GET /health HTTP/1.1" 200 OK
 galois  | INFO:     127.0.0.1:35324 - "GET /health HTTP/1.1" 200 OK
 galois  | INFO:     127.0.0.1:57638 - "GET /health HTTP/1.1" 200 OK
