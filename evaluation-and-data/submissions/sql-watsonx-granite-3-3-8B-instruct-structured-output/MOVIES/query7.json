@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "startyear": 1974
+    },
+    {
+      "startyear": 1977
+    },
+    {
+      "startyear": 1982
+    },
+    {
+      "startyear": 1985
+    },
+    {
+      "startyear": 1987
+    },
+    {
+      "startyear": 1989
+    },
+    {
+      "startyear": 1991
+    },
+    {
+      "startyear": 1993
+    },
+    {
+      "startyear": 1997
+    },
+    {
+      "startyear": 2001
+    },
+    {
+      "startyear": 2002
+    },
+    {
+      "startyear": 2005
+    },
+    {
+      "startyear": 2012
+    },
+    {
+      "startyear": 2018
+    }
+  ],
+  "tokens": 721,
+  "time": 1.910370111465454
+}

@@ -1,0 +1,11 @@
+{
+  "result_set": [
+    {
+      "Company": "Nvidia",
+      "HeadquartersState": "CA",
+      "Ticker": "NVDA.OQ\",\n    \"CEO\": \"Jensen Huang\",\n    \"Founder_is_CEO\": true,\n    \"FemaleCEO\": false,\n    \"Number_of_employees\": 27792\n  }\n]\n}\n"
+    }
+  ],
+  "tokens": 1068,
+  "time": 2.6937835216522217
+}

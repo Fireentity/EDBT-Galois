@@ -1,0 +1,81 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Great Slave Lake"
+    },
+    {
+      "lake_name": "Great Bear Lake"
+    },
+    {
+      "lake_name": "Lake Athabasca"
+    },
+    {
+      "lake_name": "Lake Claire"
+    },
+    {
+      "lake_name": "Lake Winnipeg"
+    },
+    {
+      "lake_name": "Victoria Lake"
+    },
+    {
+      "lake_name": "Winnipegosis"
+    },
+    {
+      "lake_name": "Cedar Lake"
+    },
+    {
+      "lake_name": "Kuskokwim Lake"
+    },
+    {
+      "lake_name": "Navajo Lake"
+    },
+    {
+      "lake_name": "Abert Lake"
+    },
+    {
+      "lake_name": "Clearwater Lake"
+    },
+    {
+      "lake_name": "Forty Mile Lake"
+    },
+    {
+      "lake_name": "Sibbald Lake"
+    },
+    {
+      "lake_name": "Bow Lake"
+    },
+    {
+      "lake_name": "Morrice Lake"
+    },
+    {
+      "lake_name": "Henry Lake"
+    },
+    {
+      "lake_name": "Little Smoky Lake"
+    },
+    {
+      "lake_name": "Mistatinac Lake"
+    },
+    {
+      "lake_name": "Michipicoten Lake"
+    },
+    {
+      "lake_name": "Hudson Bay"
+    }
+  ],
+  "tokens": 1546,
+  "time": 3.6787374019622803
+}

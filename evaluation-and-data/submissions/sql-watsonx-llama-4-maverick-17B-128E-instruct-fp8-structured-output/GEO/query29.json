@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "state_name": "Florida",
+      "capital': ": "Tallahassee",
+      "density': ": 394.55,
+      "population': ": 21244317
+    },
+    {
+      "state_name": "New Jersey",
+      "capital': ": "Trenton",
+      "density': ": 1214.88,
+      "population': ": 8882190
+    }
+  ],
+  "tokens": 1186,
+  "time": 1.5665338039398193
+}

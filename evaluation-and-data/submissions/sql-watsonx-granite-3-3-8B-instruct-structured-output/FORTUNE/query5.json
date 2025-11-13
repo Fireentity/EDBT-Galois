@@ -1,0 +1,213 @@
+{
+  "result_set": [
+    {
+      "Company": "Apple Inc."
+    },
+    {
+      "Company": "Microsoft Corporation"
+    },
+    {
+      "Company": "Alphabet Inc."
+    },
+    {
+      "Company": "Facebook, Inc."
+    },
+    {
+      "Company": "Amazon.com, Inc."
+    },
+    {
+      "Company": "Berkshire Hathaway Inc."
+    },
+    {
+      "Company": "Johnson & Johnson"
+    },
+    {
+      "Company": "JPMorgan Chase & Co."
+    },
+    {
+      "Company": "Visa Inc."
+    },
+    {
+      "Company": "Procter & Gamble"
+    },
+    {
+      "Company": "Intel Corporation"
+    },
+    {
+      "Company": "Walmart Inc."
+    },
+    {
+      "Company": "Disney"
+    },
+    {
+      "Company": "3M Company"
+    },
+    {
+      "Company": "Intel Corporation"
+    },
+    {
+      "Company": "Cisco Systems, Inc."
+    },
+    {
+      "Company": "NVIDIA Corporation"
+    },
+    {
+      "Company": "Adobe Inc."
+    },
+    {
+      "Company": "Salesforce.com, Inc."
+    },
+    {
+      "Company": "PayPal Holdings, Inc."
+    },
+    {
+      "Company": "Netflix, Inc."
+    },
+    {
+      "Company": "AT&T Inc."
+    },
+    {
+      "Company": "Verizon Communications Inc."
+    },
+    {
+      "Company": "General Motors Company"
+    },
+    {
+      "Company": "Ford Motor Company"
+    },
+    {
+      "Company": "Caterpillar Inc."
+    },
+    {
+      "Company": "Honeywell International Inc."
+    },
+    {
+      "Company": "3M Company"
+    },
+    {
+      "Company": "UnitedHealth Group"
+    },
+    {
+      "Company": "Cardinal Health"
+    },
+    {
+      "Company": "McKesson Corporation"
+    },
+    {
+      "Company": "AmerisourceBergen Corporation"
+    },
+    {
+      "Company": "CVS Health Corporation"
+    },
+    {
+      "Company": "Walgreens Boots Alliance, Inc."
+    },
+    {
+      "Company": "Dow Inc."
+    },
+    {
+      "Company": "DuPont de Nemours, Inc."
+    },
+    {
+      "Company": "Exxon Mobil Corporation"
+    },
+    {
+      "Company": "Chevron Corporation"
+    },
+    {
+      "Company": "ConocoPhillips"
+    },
+    {
+      "Company": "Occidental Petroleum Corporation"
+    },
+    {
+      "Company": "Valero Energy Corporation"
+    },
+    {
+      "Company": "Marathon Petroleum Corporation"
+    },
+    {
+      "Company": "Phillips 66"
+    },
+    {
+      "Company": "Enterprise Products Partners L.P."
+    },
+    {
+      "Company": "Kinder Morgan, Inc."
+    },
+    {
+      "Company": "NextEra Energy, Inc."
+    },
+    {
+      "Company": "Duke Energy Corporation"
+    },
+    {
+      "Company": "American Electric Power Company, Inc."
+    },
+    {
+      "Company": "Southern Company"
+    },
+    {
+      "Company": "Xcel Energy"
+    },
+    {
+      "Company": "Dominion Energy, Inc."
+    },
+    {
+      "Company": "NextEra Energy Partners, LP"
+    },
+    {
+      "Company": "Brookfield Renewable Partners LP"
+    },
+    {
+      "Company": "Enphase Energy, Inc."
+    },
+    {
+      "Company": "First Solar, Inc."
+    },
+    {
+      "Company": "SolarEdge Technologies Inc."
+    },
+    {
+      "Company": "Tesla, Inc."
+    },
+    {
+      "Company": "General Electric Company"
+    },
+    {
+      "Company": "Honeywell International Inc."
+    },
+    {
+      "Company": "3M Company"
+    },
+    {
+      "Company": "Illinois Tool Works Inc."
+    },
+    {
+      "Company": "Danaher Corporation"
+    },
+    {
+      "Company": "Illinois Tool Works Inc."
+    },
+    {
+      "Company": "Avery Dennison Corporation"
+    },
+    {
+      "Company": "Acuity Brands, Inc."
+    },
+    {
+      "Company": "H.B. Fuller Company"
+    },
+    {
+      "Company": "3M Company"
+    },
+    {
+      "Company": "Dover Corporation"
+    },
+    {
+      "Company": "Illinois Tool Works Inc."
+    }
+  ],
+  "tokens": 2052,
+  "time": 8.8650484085083
+}

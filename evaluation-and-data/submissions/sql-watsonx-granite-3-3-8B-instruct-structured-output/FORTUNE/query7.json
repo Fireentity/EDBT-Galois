@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "Company": "Delta Air Lines"
+    },
+    {
+      "Company": "American Airlines Group"
+    }
+  ],
+  "tokens": 1059,
+  "time": 0.5875895023345947
+}

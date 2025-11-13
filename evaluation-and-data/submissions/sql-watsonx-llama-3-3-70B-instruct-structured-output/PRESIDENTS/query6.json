@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013
+    },
+    {
+      "name": "Juan Guaid\u00f3",
+      "start_year": 2019
+    }
+  ],
+  "tokens": 511,
+  "time": 2.4184494018554688
+}
