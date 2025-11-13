@@ -11,6 +11,7 @@ from langchain_core.callbacks import BaseCallbackHandler
 
 logger = logging.getLogger(__name__)
 
+
 class StructuredOutputModel(str, Enum):
     """JSON-serializable enum for structured output model selection"""
     GPT_4O = "GPT_4O"
@@ -54,16 +55,15 @@ STRUCTURED_MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
     ),
+    # Reasoning models - no temperature parameter
     StructuredOutputModel.O3_MINI: lambda key, temperature, max_tokens: ChatOpenAI(
         api_key=key,
         model="o3-mini",
-        temperature=temperature,
         max_tokens=max_tokens,
     ),
     StructuredOutputModel.O3_MINI_2025_01_31: lambda key, temperature, max_tokens: ChatOpenAI(
         api_key=key,
         model="o3-mini-2025-01-31",
-        temperature=temperature,
         max_tokens=max_tokens,
     ),
 }
@@ -71,6 +71,7 @@ STRUCTURED_MODEL_FACTORY = {
 
 class _UsageCallback(BaseCallbackHandler):
     """Capture total token usage from the underlying LLM run."""
+
     def __init__(self) -> None:
         self.total_tokens = 0
 
@@ -128,17 +129,17 @@ class StructuredOutputLLM:
             result_model,
             method="json_schema",
             strict=True,
+            include_raw=True
         )
 
         # Capture token usage via callbacks
         usage_cb = _UsageCallback()
-        parsed_result = structured_llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
+        response = structured_llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
+        parsed_result = response["parsed"]
 
         token_count = usage_cb.total_tokens
         result_count = len(getattr(parsed_result, 'results', []))
-        response_dict = parsed_result.model_dump() if hasattr(parsed_result, 'model_dump') else parsed_result.dict()
-
-        logger.info("LLM Response:\n%s", json.dumps(response_dict, indent=2))
+        logger.info("LLM Response:\n%s", response["raw"])
         logger.info("Query completed: %d result(s) returned, %d token(s) used", result_count, token_count)
 
         return getattr(parsed_result, 'results', []), token_count

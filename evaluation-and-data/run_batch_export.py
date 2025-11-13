@@ -155,9 +155,9 @@ def main():
     logging.info(f"Found datasets: {datasets}")
 
     # Process all datasets
-    #for dataset_name in datasets:
-    #    dataset_path = os.path.join(args.data_root, dataset_name)
-    #    process_dataset(dataset_path, dataset_name, config, args.api_url)
+    for dataset_name in datasets:
+        dataset_path = os.path.join(args.data_root, dataset_name)
+        process_dataset(dataset_path, dataset_name, config, args.api_url)
 
     logging.info("All datasets processed successfully!")
 

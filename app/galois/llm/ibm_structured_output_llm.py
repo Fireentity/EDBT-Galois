@@ -8,7 +8,7 @@ from langchain_ibm import ChatWatsonx
 from langchain_core.messages import SystemMessage, HumanMessage
 from langchain_core.callbacks import BaseCallbackHandler
 
-from app.galois.llm.structured_output_llm import StructuredOutputLLM
+from ..llm.structured_output_llm import StructuredOutputLLM
 
 logger = logging.getLogger(__name__)
 
@@ -145,7 +145,7 @@ class _UsageCallback(BaseCallbackHandler):
         self.total_tokens += int(usage.get("total_tokens", 0))
 
 
-class WatsonxStructuredLLM(StructuredOutputLLM):
+class StructuredOutputIBMLLM(StructuredOutputLLM):
     """Watsonx LLM wrapper for structured output operations."""
 
     def __init__(
@@ -155,9 +155,9 @@ class WatsonxStructuredLLM(StructuredOutputLLM):
             system_prompt: str,
             user_prompt: str,
             model: WatsonxModel,
+            project_id: str,
+            max_tokens: int,
             url: str = "https://us-south.ml.cloud.ibm.com",
-            project_id: Optional[str] = None,
-            max_tokens: Optional[int] = None,
     ):
         """
         Initialize the Watsonx LLM wrapper with structured output support.

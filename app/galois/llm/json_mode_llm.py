@@ -132,24 +132,22 @@ MODEL_FACTORY = {
         max_tokens=max_tokens,
         model_kwargs={"response_format": {"type": "json_object"}},
     ),
+    # Reasoning models - no temperature parameter
     JsonModeModel.O3_MINI: lambda key, temperature, max_tokens: ChatOpenAI(
         api_key=key,
         model="o3-mini",
-        temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={"response_format": {"type": "json_object"}},
     ),
     JsonModeModel.O3_MINI_2025_01_31: lambda key, temperature, max_tokens: ChatOpenAI(
         api_key=key,
         model="o3-mini-2025-01-31",
-        temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={"response_format": {"type": "json_object"}},
     ),
     JsonModeModel.O4_MINI: lambda key, temperature, max_tokens: ChatOpenAI(
         api_key=key,
         model="o4-mini",
-        temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={"response_format": {"type": "json_object"}},
     ),
@@ -210,7 +208,7 @@ class JsonModeLLM:
         response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
         response_data = json.loads(response_text)
 
-        logger.info("LLM Response:\n%s", json.dumps(response_data, indent=2))
+        logger.info("LLM Response:\n%s", response_text)
 
         validated_results = result_model.model_validate(response_data)
 
