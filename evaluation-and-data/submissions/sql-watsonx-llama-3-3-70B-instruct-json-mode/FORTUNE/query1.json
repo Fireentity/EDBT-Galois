@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "rank": 1,
+      "company": "Walmart"
+    },
+    {
+      "rank": 2,
+      "company": "Amazon"
+    },
+    {
+      "rank": 3,
+      "company": "Exxon Mobil"
+    },
+    {
+      "rank": 4,
+      "company": "Apple"
+    },
+    {
+      "rank": 5,
+      "company": "UnitedHealth Group"
+    },
+    {
+      "rank": 6,
+      "company": "Berkshire Hathaway"
+    },
+    {
+      "rank": 7,
+      "company": "McKesson"
+    },
+    {
+      "rank": 8,
+      "company": "Cardinal Health"
+    },
+    {
+      "rank": 9,
+      "company": "AmerisourceBergen"
+    },
+    {
+      "rank": 10,
+      "company": "Costco Wholesale"
+    }
+  ],
+  "tokens": 1125,
+  "time": 4.094321966171265
+}

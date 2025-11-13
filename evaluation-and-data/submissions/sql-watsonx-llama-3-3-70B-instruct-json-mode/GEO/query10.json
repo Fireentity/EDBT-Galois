@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    }
+  ],
+  "tokens": 1121,
+  "time": 1.9479069709777832
+}

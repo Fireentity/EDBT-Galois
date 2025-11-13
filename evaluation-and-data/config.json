@@ -1,20 +1,5 @@
 {
-  "sql-gpt-5-nano-json-mode": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-gpt-4o-mini-json-mode": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-gpt-5-mini-json-mode": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-gpt-5-nano-structured-output": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-gpt-4o-mini-structured-output": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-gpt-5-mini-structured-output": {
+  "sql-watsonx-granite-3-3-8B-instruct-structured-output":{
     "query_file": "queries_*.sql"
   }
 }
