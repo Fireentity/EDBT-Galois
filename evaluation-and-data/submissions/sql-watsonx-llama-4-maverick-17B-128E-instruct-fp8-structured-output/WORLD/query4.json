@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Eastern Africa"
+    },
+    {
+      "region": "Micronesia"
+    },
+    {
+      "region": "Polynesia"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Western Europe"
+    }
+  ],
+  "tokens": 1493,
+  "time": 1.7141873836517334
+}

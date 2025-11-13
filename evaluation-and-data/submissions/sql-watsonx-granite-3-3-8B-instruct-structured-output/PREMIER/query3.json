@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "player_of_the_match": "Player A"
+    },
+    {
+      "player_of_the_match": "Player B"
+    },
+    {
+      "player_of_the_match": "Player C"
+    }
+  ],
+  "tokens": 854,
+  "time": 0.7848446369171143
+}

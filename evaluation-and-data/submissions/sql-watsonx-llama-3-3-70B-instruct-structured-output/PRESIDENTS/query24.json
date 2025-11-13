@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1945
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1963
+    },
+    {
+      "name": "Jimmy Carter",
+      "party": "Democratic",
+      "start_year": 1977
+    }
+  ],
+  "tokens": 596,
+  "time": 5.140949487686157
+}
