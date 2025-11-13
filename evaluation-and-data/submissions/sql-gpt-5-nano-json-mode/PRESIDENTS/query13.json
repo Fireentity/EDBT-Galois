@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "PSUV",
+      "num": 3
+    },
+    {
+      "party": "AD",
+      "num": 2
+    }
+  ],
+  "tokens": 466,
+  "time": 1.5993943214416504
+}

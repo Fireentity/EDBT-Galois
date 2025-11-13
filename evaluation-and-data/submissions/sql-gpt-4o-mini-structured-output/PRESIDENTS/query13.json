@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic Action",
+      "num": 3
+    },
+    {
+      "party": "Social Christian Party",
+      "num": 2
+    },
+    {
+      "party": "Independent",
+      "num": 1
+    }
+  ],
+  "tokens": 461,
+  "time": 1.9434051513671875
+}

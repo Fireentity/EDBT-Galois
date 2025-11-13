@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "density": 231.1,
+      "population": 12671821
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.3,
+      "population": 11799448
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "density": 184.6,
+      "population": 10711908
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 214.7,
+      "population": 10439388
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 174.8,
+      "population": 10050811
+    }
+  ],
+  "tokens": 1282,
+  "time": 2.100371837615967
+}

@@ -1,0 +1,76 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7171646
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "population": 7029917
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6910840
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 6691878
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "population": 6154913
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "population": 6177224
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 5822434
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5773714
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "population": 5210095
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 5024279
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "population": 4505836
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "population": 4237256
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3959353
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "population": 3190369
+    }
+  ],
+  "tokens": 1335,
+  "time": 4.4015703201293945
+}

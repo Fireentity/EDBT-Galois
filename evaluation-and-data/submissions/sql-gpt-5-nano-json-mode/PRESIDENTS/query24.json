@@ -1,0 +1,13 @@
+{
+  "result_set": [
+    {
+      "name": "Bill Clinton",
+      "party": "Democratic",
+      "start_year": 1993,
+      "end_year": 2001,
+      "cardinal_number": "42"
+    }
+  ],
+  "tokens": 483,
+  "time": 1.6341760158538818
+}
