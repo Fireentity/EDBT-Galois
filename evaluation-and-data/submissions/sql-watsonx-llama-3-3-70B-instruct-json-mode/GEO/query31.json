@@ -1,0 +1,141 @@
+{
+  "result_set": [
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7594621
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "population": 8631399
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "population": 6892503
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 6732219
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6829174
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "population": 6137428
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "population": 6040668
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul",
+      "population": 5691287
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5691287
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 4903186
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "population": 5148714
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "population": 4648794
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "population": 4461153
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3956971
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "population": 3571520
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "population": 3155070
+    },
+    {
+      "state_name": "Mississippi",
+      "capital": "Jackson",
+      "population": 2961279
+    },
+    {
+      "state_name": "West Virginia",
+      "capital": "Charleston",
+      "population": 1793487
+    },
+    {
+      "state_name": "New Hampshire",
+      "capital": "Concord",
+      "population": 1376521
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "population": 3139651
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "population": 3254144
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Santa Fe",
+      "population": 2137499
+    },
+    {
+      "state_name": "Nebraska",
+      "capital": "Lincoln",
+      "population": 1929228
+    },
+    {
+      "state_name": "Kansas",
+      "capital": "Topeka",
+      "population": 2910743
+    },
+    {
+      "state_name": "Idaho",
+      "capital": "Boise",
+      "population": 1839103
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "population": 4237251
+    },
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "population": 3009733
+    }
+  ],
+  "tokens": 1764,
+  "time": 14.03029751777649
+}
