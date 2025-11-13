@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "headquarterscity": "Atlanta"
+    },
+    {
+      "headquarterscity": "Chicago"
+    },
+    {
+      "headquarterscity": "Dallas"
+    },
+    {
+      "headquarterscity": "Fort Worth"
+    },
+    {
+      "headquarterscity": "Miami"
+    },
+    {
+      "headquarterscity": "New York"
+    },
+    {
+      "headquarterscity": "Seattle"
+    }
+  ],
+  "tokens": 1011,
+  "time": 2.9789795875549316
+}

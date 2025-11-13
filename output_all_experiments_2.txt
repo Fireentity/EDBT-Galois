@@ -1,0 +1,147 @@
+ Container eval  Stopping
+ Container eval  Stopped
+ Container eval  Removing
+ Container eval  Removed
+ Container galois  Stopping
+ Container galois  Stopped
+ Container galois  Removing
+ Container galois  Removed
+ Network klotski-web  Removing
+ Network klotski-web  Removed
+ Network klotski-web  Creating
+ Network klotski-web  Created
+ Container galois  Creating
+ Container galois  Created
+ Container eval  Creating
+ Container eval  Created
+Attaching to eval, galois
+galois  | 2025-11-13 15:32:59 - galois.llm.structured_output_llm - INFO - Initialized ChatGPT LLM: model=StructuredOutputModel.GPT_4O_MINI, temperature=0.00, max_tokens=default
+galois  | 2025-11-13 15:32:59 - galois.llm.structured_output_llm - INFO - Initialized ChatGPT LLM: model=StructuredOutputModel.GPT_4O_2024_08_06, temperature=0.00, max_tokens=default
+galois  | 2025-11-13 15:32:59 - galois.llm.structured_output_llm - INFO - Initialized ChatGPT LLM: model=StructuredOutputModel.O3_MINI_2025_01_31, temperature=0.00, max_tokens=default
+galois  | 2025-11-13 15:32:59 - py_galois_server - INFO - Starting GALOIS server on http://0.0.0.0:8000
+galois  | INFO:     Started server process [7]
+galois  | INFO:     Waiting for application startup.
+galois  | INFO:     Application startup complete.
+galois  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+galois  | INFO:     127.0.0.1:32942 - "GET /health HTTP/1.1" 200 OK
+eval    | 2025-11-13 15:33:03 - INFO - Found datasets: ['presidents']
+eval    | 2025-11-13 15:33:03 - INFO - Processing dataset: presidents
+eval    | 2025-11-13 15:33:03 - INFO - Processing sql-gpt-5-mini-structured-output query25...
+galois  | 2025-11-13 15:33:03 - galois.llm.structured_output_llm - INFO - Executing query: SELECT party, count(*) num FROM target.world_presidents p WHERE p.country ='United States' AND start_year > 1800 AND end_year < 1900 group by p.party order by num desc;
+galois  | 2025-11-13 15:33:03 - galois.llm.structured_output_llm - INFO - Schema JSON:
+galois  | {
+galois  |   "$defs": {
+galois  |     "DynamicResultSet": {
+galois  |       "properties": {
+galois  |         "party": {
+galois  |           "default": null,
+galois  |           "title": "party",
+galois  |           "type": "string"
+galois  |         },
+galois  |         "num": {
+galois  |           "default": null,
+galois  |           "title": "num",
+galois  |           "type": "integer"
+galois  |         }
+galois  |       },
+galois  |       "title": "DynamicResultSet",
+galois  |       "type": "object"
+galois  |     }
+galois  |   },
+galois  |   "properties": {
+galois  |     "results": {
+galois  |       "items": {
+galois  |         "$ref": "#/$defs/DynamicResultSet"
+galois  |       },
+galois  |       "title": "Results",
+galois  |       "type": "array"
+galois  |     }
+galois  |   },
+galois  |   "required": [
+galois  |     "results"
+galois  |   ],
+galois  |   "title": "ResultSetWrapper",
+galois  |   "type": "object"
+galois  | }
+galois  | 2025-11-13 15:33:36 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+galois  | 2025-11-13 15:33:36 - galois.llm.structured_output_llm - INFO - LLM Response:
+galois  | content='{"results": [{"party": "Democratic", "num": 7}, {"party": "Republican", "num": 6}, {"party": "Whig", "num": 4}, {"party": "Democratic-Republican", "num": 4}, {"party": "National Union", "num": 1}]}' additional_kwargs={'parsed': ResultSetWrapper(results=[DynamicResultSet(party='Democratic', num=7), DynamicResultSet(party='Republican', num=6), DynamicResultSet(party='Whig', num=4), DynamicResultSet(party='Democratic-Republican', num=4), DynamicResultSet(party='National Union', num=1)]), 'refusal': None} response_metadata={'token_usage': {'completion_tokens': 2966, 'prompt_tokens': 427, 'total_tokens': 3393, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 2880, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}, 'model_provider': 'openai', 'model_name': 'o3-mini-2025-01-31', 'system_fingerprint': 'fp_6c43dcef8c', 'id': 'chatcmpl-CbTbkbE80fQ8rWDQz8sQTbL6y5AAz', 'service_tier': 'default', 'finish_reason': 'stop', 'logprobs': None} id='lc_run--812d7499-c663-4649-bb66-e31a00331980-0' usage_metadata={'input_tokens': 427, 'output_tokens': 2966, 'total_tokens': 3393, 'input_token_details': {'audio': 0, 'cache_read': 0}, 'output_token_details': {'audio': 0, 'reasoning': 2880}}
+galois  | 2025-11-13 15:33:36 - galois.llm.structured_output_llm - INFO - Query completed: 5 result(s) returned, 3393 token(s) used
+galois  | 2025-11-13 15:33:36 - py_galois_server - INFO - Query completed: 5 rows, 3393 tokens
+galois  | INFO:     172.200.0.11:36640 - "POST /query HTTP/1.1" 201 Created
+galois  | INFO:     127.0.0.1:60786 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:43228 - "GET /health HTTP/1.1" 200 OK
+eval    | 2025-11-13 15:33:36 - INFO - Processing sql-gpt-5-mini-structured-output query26...
+galois  | 2025-11-13 15:33:36 - galois.llm.structured_output_llm - INFO - Executing query: SELECT party, count(*) num FROM target.world_presidents p WHERE p.country ='United States' AND start_year > 1900 AND end_year < 2000 group by p.party order by num desc;
+galois  | 2025-11-13 15:33:36 - galois.llm.structured_output_llm - INFO - Schema JSON:
+galois  | {
+galois  |   "$defs": {
+galois  |     "DynamicResultSet": {
+galois  |       "properties": {
+galois  |         "party": {
+galois  |           "default": null,
+galois  |           "title": "party",
+galois  |           "type": "string"
+galois  |         },
+galois  |         "num": {
+galois  |           "default": null,
+galois  |           "title": "num",
+galois  |           "type": "integer"
+galois  |         }
+galois  |       },
+galois  |       "title": "DynamicResultSet",
+galois  |       "type": "object"
+galois  |     }
+galois  |   },
+galois  |   "properties": {
+galois  |     "results": {
+galois  |       "items": {
+galois  |         "$ref": "#/$defs/DynamicResultSet"
+galois  |       },
+galois  |       "title": "Results",
+galois  |       "type": "array"
+galois  |     }
+galois  |   },
+galois  |   "required": [
+galois  |     "results"
+galois  |   ],
+galois  |   "title": "ResultSetWrapper",
+galois  |   "type": "object"
+galois  | }
+galois  | 2025-11-13 15:33:50 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+galois  | 2025-11-13 15:33:50 - galois.llm.structured_output_llm - INFO - LLM Response:
+galois  | content='{\n  "results": [\n    {\n      "party": "Republican",\n      "num": 10\n    },\n    {\n      "party": "Democrat",\n      "num": 6\n    }\n  ]\n}' additional_kwargs={'parsed': ResultSetWrapper(results=[DynamicResultSet(party='Republican', num=10), DynamicResultSet(party='Democrat', num=6)]), 'refusal': None} response_metadata={'token_usage': {'completion_tokens': 1342, 'prompt_tokens': 427, 'total_tokens': 1769, 'completion_tokens_details': {'accepted_prediction_tokens': 0, 'audio_tokens': 0, 'reasoning_tokens': 1280, 'rejected_prediction_tokens': 0}, 'prompt_tokens_details': {'audio_tokens': 0, 'cached_tokens': 0}}, 'model_provider': 'openai', 'model_name': 'o3-mini-2025-01-31', 'system_fingerprint': 'fp_6c43dcef8c', 'id': 'chatcmpl-CbTcHmKXWFPrYqR2khqpaNLBnudia', 'service_tier': 'default', 'finish_reason': 'stop', 'logprobs': None} id='lc_run--fa7b66c0-66e6-4264-a0a9-25dffb59454c-0' usage_metadata={'input_tokens': 427, 'output_tokens': 1342, 'total_tokens': 1769, 'input_token_details': {'audio': 0, 'cache_read': 0}, 'output_token_details': {'audio': 0, 'reasoning': 1280}}
+galois  | 2025-11-13 15:33:50 - galois.llm.structured_output_llm - INFO - Query completed: 2 result(s) returned, 1769 token(s) used
+galois  | 2025-11-13 15:33:50 - py_galois_server - INFO - Query completed: 2 rows, 1769 tokens
+galois  | INFO:     172.200.0.11:44702 - "POST /query HTTP/1.1" 201 Created
+galois  | INFO:     127.0.0.1:37792 - "GET /health HTTP/1.1" 200 OK
+eval    | 2025-11-13 15:33:50 - INFO - All datasets processed successfully!
+eval    | 2025-11-13 15:33:50 - INFO - Starting evaluation for all experiments...
+eval    | 2025-11-13 15:33:50 - INFO - Evaluating experiment: sql-gpt-5-mini-structured-output
+eval    | 2025-11-13 15:33:50 - INFO - python3 ./galois_eval.py --ground ./ground --submissions submissions/sql-gpt-5-mini-structured-output
+eval    | 2025-11-13 15:33:50 - INFO - +------------+---------+-------------+---------------+-----------+----------+---------+--------------+
+eval    | | Dataset    | F1-Cell | Cardinality | Tuple Constr. | AVG-Score | #Queries | #Tokens | Avg Time (s) |
+eval    | +------------+---------+-------------+---------------+-----------+----------+---------+--------------+
+eval    | | FLIGHT-2   | 0.333   | 0.667       | 0.333         | 0.444     | 3        | 4222    | 5.463        |
+eval    | | FLIGHT-4   | 0.000   | 0.333       | 0.000         | 0.111     | 3        | 5733    | 8.458        |
+eval    | | FORTUNE    | 0.126   | 0.140       | 0.000         | 0.088     | 10       | 19514   | 10.598       |
+eval    | | GEO        | 0.279   | 0.566       | 0.218         | 0.354     | 32       | 76175   | 16.508       |
+eval    | | MOVIES     | 0.000   | 0.000       | 0.000         | 0.000     | 0        |         |              |
+eval    | | PREMIER    | 0.000   | 0.000       | 0.000         | 0.000     | 0        |         |              |
+eval    | | PRESIDENTS | 0.486   | 0.606       | 0.365         | 0.486     | 26       | 50426   | 18.514       |
+eval    | | WORLD      | 0.000   | 0.500       | 0.000         | 0.167     | 4        | 10842   | 14.011       |
+eval    | +------------+---------+-------------+---------------+-----------+----------+---------+--------------+
+eval    | 
+eval    | 2025-11-13 15:33:50 - INFO - ============================================================
+eval    | 2025-11-13 15:33:50 - INFO - All evaluations completed!
+eval    | 2025-11-13 15:33:50 - INFO - ============================================================
+[Keval exited with code 0
+galois  | INFO:     127.0.0.1:37800 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:35324 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:57638 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:52664 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:45598 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:41604 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:34932 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:58286 - "GET /health HTTP/1.1" 200 OK
+galois  | INFO:     127.0.0.1:59456 - "GET /health HTTP/1.1" 200 OK

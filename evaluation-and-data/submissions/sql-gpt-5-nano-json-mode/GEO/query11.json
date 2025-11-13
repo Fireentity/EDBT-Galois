@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "Alaska"
+    },
+    {
+      "usa_state_traversed": "California"
+    },
+    {
+      "usa_state_traversed": "Colorado"
+    },
+    {
+      "usa_state_traversed": "Montana"
+    },
+    {
+      "usa_state_traversed": "Oregon"
+    },
+    {
+      "usa_state_traversed": "Washington"
+    },
+    {
+      "usa_state_traversed": "Wyoming"
+    }
+  ],
+  "tokens": 1147,
+  "time": 2.866570472717285
+}
