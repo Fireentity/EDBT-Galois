@@ -6,6 +6,8 @@ import logging
 from langchain_ibm import ChatWatsonx
 from langchain_core.callbacks import BaseCallbackHandler
 
+from ..llm.json_mode_llm import JsonModeLLM
+
 logger = logging.getLogger(__name__)
 
 
@@ -232,7 +234,7 @@ class _UsageCallback(BaseCallbackHandler):
         self.total_tokens += int(usage.get("total_tokens", 0))
 
 
-class WatsonxLLM:
+class JsonModeIBMLLM(JsonModeLLM):
     """Watsonx LLM wrapper for JSON mode operations."""
 
     def __init__(
