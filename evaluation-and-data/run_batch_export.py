@@ -131,7 +131,7 @@ def main():
     parser.add_argument("--ground_root", help="Path to the ground truth folder")
     parser.add_argument("--data_root", help="Path to the data folder containing datasets")
     parser.add_argument("--api_url", help="API endpoint URL for query submission")
-    parser.add_argument("--config", default="config.json", help="Path to config JSON file (default: config.json)")
+    parser.add_argument("--config", default="experiment-config.json", help="Path to config JSON file (default: experiment-config.json)")
 
     args = parser.parse_args()
 

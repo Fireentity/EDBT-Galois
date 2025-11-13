@@ -1,4 +1,5 @@
 import json
+import pprint
 from enum import Enum
 from typing import Optional, Type, Tuple, List
 import logging
@@ -25,7 +26,6 @@ class WatsonxModel(str, Enum):
     LLAMA_3_1_8B_INSTRUCT = "LLAMA_3_1_8B_INSTRUCT"
     LLAMA_3_1_70B_INSTRUCT = "LLAMA_3_1_70B_INSTRUCT"
     LLAMA_3_3_70B_INSTRUCT = "LLAMA_3_3_70B_INSTRUCT"
-    LLAMA_3_1_405B_INSTRUCT = "LLAMA_3_1_405B_INSTRUCT"
 
     LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8 = "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8"
 
@@ -61,76 +61,8 @@ WATSONX_MODEL_FACTORY = {
         },
     ),
 
-    # does not exist
-    # Meta Llama 3.1+ models
-    # WatsonxModel.LLAMA_3_2_1B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-    #     model_id="meta-llama/llama-3-2-1b-instruct",
-    #     url=url,
-    #     apikey=api_key,
-    #     project_id=project_id,
-    #     params={
-    #         "temperature": temperature,
-    #         "max_new_tokens": max_tokens,
-    #         "decoding_method": "greedy" if temperature == 0 else "sample",
-    #     },
-    # ),
-
-    # does not exist
-    # WatsonxModel.LLAMA_3_2_3B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-    #     model_id="meta-llama/llama-3-2-3b-instruct",
-    #     url=url,
-    #     apikey=api_key,
-    #     project_id=project_id,
-    #     params={
-    #         "temperature": temperature,
-    #         "max_new_tokens": max_tokens,
-    #         "decoding_method": "greedy" if temperature == 0 else "sample",
-    #     },
-    # ),
-
-    # does  not exist
-    # WatsonxModel.LLAMA_3_1_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-    #     model_id="meta-llama/llama-3-1-8b-instruct",
-    #     url=url,
-    #     apikey=api_key,
-    #     project_id=project_id,
-    #     params={
-    #         "temperature": temperature,
-    #         "max_new_tokens": max_tokens,
-    #         "decoding_method": "greedy" if temperature == 0 else "sample",
-    #     },
-    # ),
-
-    #model does not exist
-    # WatsonxModel.LLAMA_3_1_70B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-    #     model_id="meta-llama/llama-3-1-70b-instruct",
-    #     url=url,
-    #     apikey=api_key,
-    #     project_id=project_id,
-    #     params={
-    #         "temperature": temperature,
-    #         "max_new_tokens": max_tokens,
-    #         "decoding_method": "greedy" if temperature == 0 else "sample",
-    #     },
-    # ),
-
-    # model exists
     WatsonxModel.LLAMA_3_3_70B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
         model_id="meta-llama/llama-3-3-70b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ),
-
-
-    # model exists
-    WatsonxModel.LLAMA_3_1_405B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="meta-llama/llama-3-1-405b-instruct",
         url=url,
         apikey=api_key,
         project_id=project_id,
@@ -152,21 +84,6 @@ WATSONX_MODEL_FACTORY = {
             "decoding_method": "greedy" if temperature == 0 else "sample",
         },
     ),
-
-
-    #model does not exist
-    # Mistral
-    # WatsonxModel.MISTRAL_LARGE: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-    #     model_id="mistralai/mistral-large",
-    #     url=url,
-    #     apikey=api_key,
-    #     project_id=project_id,
-    #     params={
-    #         "temperature": temperature,
-    #         "max_new_tokens": max_tokens,
-    #         "decoding_method": "greedy" if temperature == 0 else "sample",
-    #     },
-    # ),
 }
 
 
@@ -262,4 +179,4 @@ class StructuredOutputIBMLLM(StructuredOutputLLM):
         logger.info("LLM Response:\n%s", response["raw"])
         logger.info("Query completed: %d result(s) returned, %d token(s) used", result_count, token_count)
 
-        return getattr(parsed_result, 'results', []), token_count
+        return parsed_result['results'], token_count
