@@ -27,7 +27,6 @@ class WatsonxModel(str, Enum):
     LLAMA_3_1_70B_INSTRUCT = "LLAMA_3_1_70B_INSTRUCT"
     LLAMA_3_70B_INSTRUCT = "LLAMA_3_70B_INSTRUCT"
     LLAMA_3_3_70B_INSTRUCT = "LLAMA_3_3_70B_INSTRUCT"
-    LLAMA_3_405B_INSTRUCT = "LLAMA_3_405B_INSTRUCT"
 
     # Other models
     FLAN_T5_XL_3B = "FLAN_T5_XL_3B"
@@ -160,18 +159,6 @@ WATSONX_MODEL_FACTORY = {
 
     WatsonxModel.LLAMA_3_3_70B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
         model_id="meta-llama/llama-3-3-70b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.LLAMA_3_405B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="meta-llama/llama-3-405b-instruct",
         url=url,
         apikey=api_key,
         project_id=project_id,

@@ -1,0 +1,8 @@
+{
+  "sql-watsonx-llama-3-3-70B-instruct-structured-output": {
+    "query_file": "queries_*.sql"
+  },
+  "sql-watsonx-llama-4-maverick-17B-128E-instruct-fp8-structured-output": {
+    "query_file": "queries_*.sql"
+  }
+}

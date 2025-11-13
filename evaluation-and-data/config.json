@@ -1,5 +1,0 @@
-{
-  "sql-watsonx-granite-3-3-8B-instruct-structured-output":{
-    "query_file": "queries_*.sql"
-  }
-}
