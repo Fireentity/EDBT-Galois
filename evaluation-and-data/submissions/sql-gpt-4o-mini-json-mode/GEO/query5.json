@@ -1,9 +1,9 @@
 {
   "result_set": [
     {
-      "count(state_name)": 50
+      "count": 50
     }
   ],
-  "tokens": 1068,
-  "time": 0.9247803688049316
+  "tokens": 1066,
+  "time": 1.9487335681915283
 }

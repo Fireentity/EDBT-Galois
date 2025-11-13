@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Ivanhoe",
+      "startyear": 1952
+    },
+    {
+      "originaltitle": "Knights of the Round Table",
+      "startyear": 1953
+    },
+    {
+      "originaltitle": "The Adventures of Quentin Durward",
+      "startyear": 1955
+    },
+    {
+      "originaltitle": "Fun in Acapulco",
+      "startyear": 1963
+    }
+  ],
+  "tokens": 3259,
+  "time": 44.23908448219299
+}

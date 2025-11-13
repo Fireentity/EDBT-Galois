@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "The Prisoner of Zenda",
+      "startyear": 1952
+    },
+    {
+      "originaltitle": "Ivanhoe",
+      "startyear": 1952
+    },
+    {
+      "originaltitle": "The Adventures of Robin Hood",
+      "startyear": 1955
+    },
+    {
+      "originaltitle": "The King and I",
+      "startyear": 1956
+    },
+    {
+      "originaltitle": "The Great Race",
+      "startyear": 1965
+    }
+  ],
+  "tokens": 547,
+  "time": 2.5941689014434814
+}

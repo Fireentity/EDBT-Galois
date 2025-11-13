@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jaws"
+    },
+    {
+      "originaltitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "originaltitle": "Jurassic Park"
+    },
+    {
+      "originaltitle": "Saving Private Ryan"
+    },
+    {
+      "originaltitle": "Schindler's List"
+    },
+    {
+      "originaltitle": "Indiana Jones and the Raiders of the Lost Ark"
+    },
+    {
+      "originaltitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "originaltitle": "The Terminal"
+    },
+    {
+      "originaltitle": "War Horse"
+    },
+    {
+      "originaltitle": "Lincoln"
+    }
+  ],
+  "tokens": 532,
+  "time": 2.8412868976593018
+}

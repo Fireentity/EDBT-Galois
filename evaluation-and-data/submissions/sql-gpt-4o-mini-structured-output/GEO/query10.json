@@ -4,10 +4,10 @@
       "lake_name": "Lake Superior"
     },
     {
-      "lake_name": "Lake Michigan"
+      "lake_name": "Lake Huron"
     },
     {
-      "lake_name": "Lake Huron"
+      "lake_name": "Lake Michigan"
     },
     {
       "lake_name": "Lake Erie"
@@ -17,5 +17,5 @@
     }
   ],
   "tokens": 1079,
-  "time": 1.634340763092041
+  "time": 1.4345643520355225
 }

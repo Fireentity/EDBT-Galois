@@ -62,7 +62,7 @@
     },
     {
       "state_name": "Washington",
-      "population": 7705281,
+      "population": 7693612,
       "capital": "Olympia"
     },
     {
@@ -99,28 +99,8 @@
       "state_name": "Wisconsin",
       "population": 5893718,
       "capital": "Madison"
-    },
-    {
-      "state_name": "Colorado",
-      "population": 5773714,
-      "capital": "Denver"
-    },
-    {
-      "state_name": "Minnesota",
-      "population": 5706494,
-      "capital": "Saint Paul"
-    },
-    {
-      "state_name": "South Carolina",
-      "population": 5118425,
-      "capital": "Columbia"
-    },
-    {
-      "state_name": "Alabama",
-      "population": 5024279,
-      "capital": "Montgomery"
     }
   ],
-  "tokens": 1473,
-  "time": 7.962337255477905
+  "tokens": 1407,
+  "time": 9.319474458694458
 }

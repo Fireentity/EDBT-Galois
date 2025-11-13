@@ -1,5 +1,36 @@
 {
-  "result_set": [],
-  "tokens": 0,
-  "time": 183.04296135902405
+  "result_set": [
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Houston"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "Philadelphia"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "San Diego"
+    },
+    {
+      "city_name": "Dallas"
+    },
+    {
+      "city_name": "San Jose"
+    },
+    {
+      "city_name": "Austin"
+    }
+  ],
+  "tokens": 1143,
+  "time": 3.478252410888672
 }

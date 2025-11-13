@@ -1,5 +1,15 @@
 {
-  "result_set": [],
-  "tokens": 1401,
-  "time": 0.9193248748779297
+  "result_set": [
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Europe"
+    },
+    {
+      "region": "Oceania"
+    }
+  ],
+  "tokens": 1417,
+  "time": 1.2162282466888428
 }

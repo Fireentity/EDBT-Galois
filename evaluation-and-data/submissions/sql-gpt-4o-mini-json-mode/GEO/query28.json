@@ -1,8 +1,8 @@
 {
   "result_set": [
     {
-      "state_name": "California",
-      "capital": "Sacramento"
+      "state_name": "Arizona",
+      "capital": "Phoenix"
     },
     {
       "state_name": "Texas",
@@ -11,22 +11,6 @@
     {
       "state_name": "Florida",
       "capital": "Tallahassee"
-    },
-    {
-      "state_name": "New York",
-      "capital": "Albany"
-    },
-    {
-      "state_name": "Illinois",
-      "capital": "Springfield"
-    },
-    {
-      "state_name": "Pennsylvania",
-      "capital": "Harrisburg"
-    },
-    {
-      "state_name": "Ohio",
-      "capital": "Columbus"
     },
     {
       "state_name": "Georgia",
@@ -39,8 +23,24 @@
     {
       "state_name": "Michigan",
       "capital": "Lansing"
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield"
     }
   ],
-  "tokens": 1228,
-  "time": 1.6887850761413574
+  "tokens": 1224,
+  "time": 5.0410521030426025
 }

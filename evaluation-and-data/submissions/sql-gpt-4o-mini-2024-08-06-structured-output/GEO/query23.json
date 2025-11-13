@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Frankfort"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Jefferson City"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Cheyenne"
+    },
+    {
+      "capital": "Carson City"
+    }
+  ],
+  "tokens": 1151,
+  "time": 3.3767669200897217
+}

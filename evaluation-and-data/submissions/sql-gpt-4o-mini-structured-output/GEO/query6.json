@@ -1,12 +1,9 @@
 {
   "result_set": [
     {
-      "lake_name": "Salton Sea"
-    },
-    {
-      "lake_name": "Lake Tahoe"
+      "lake_name": "Clear Lake"
     }
   ],
-  "tokens": 1068,
-  "time": 1.3102762699127197
+  "tokens": 1061,
+  "time": 1.2287802696228027
 }

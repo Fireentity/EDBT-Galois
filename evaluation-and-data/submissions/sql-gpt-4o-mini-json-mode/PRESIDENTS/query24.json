@@ -1,48 +1,13 @@
 {
   "result_set": [
     {
-      "name": "Woodrow Wilson",
+      "name": "Bill Clinton",
       "party": "Democratic",
-      "start_year": 1913,
-      "end_year": 1921,
-      "cardinal_number": "28th"
-    },
-    {
-      "name": "Franklin D. Roosevelt",
-      "party": "Democratic",
-      "start_year": 1933,
-      "end_year": 1945,
-      "cardinal_number": "32nd"
-    },
-    {
-      "name": "Harry S. Truman",
-      "party": "Democratic",
-      "start_year": 1945,
-      "end_year": 1953,
-      "cardinal_number": "33rd"
-    },
-    {
-      "name": "John F. Kennedy",
-      "party": "Democratic",
-      "start_year": 1961,
-      "end_year": 1963,
-      "cardinal_number": "35th"
-    },
-    {
-      "name": "Lyndon B. Johnson",
-      "party": "Democratic",
-      "start_year": 1963,
-      "end_year": 1969,
-      "cardinal_number": "36th"
-    },
-    {
-      "name": "Jimmy Carter",
-      "party": "Democratic",
-      "start_year": 1977,
-      "end_year": 1981,
-      "cardinal_number": "39th"
+      "start_year": 1993,
+      "end_year": 2001,
+      "cardinal_number": "42"
     }
   ],
-  "tokens": 744,
-  "time": 2.3545658588409424
+  "tokens": 483,
+  "time": 1.6341760158538818
 }

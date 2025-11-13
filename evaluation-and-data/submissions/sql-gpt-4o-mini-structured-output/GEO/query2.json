@@ -1,9 +1,6 @@
 {
   "result_set": [
     {
-      "city_name": "New York"
-    },
-    {
       "city_name": "Los Angeles"
     },
     {
@@ -31,6 +28,6 @@
       "city_name": "San Jose"
     }
   ],
-  "tokens": 1099,
-  "time": 1.7571344375610352
+  "tokens": 1093,
+  "time": 2.0436530113220215
 }
