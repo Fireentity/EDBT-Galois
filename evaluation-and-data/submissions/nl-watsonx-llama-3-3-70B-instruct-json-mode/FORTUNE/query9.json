@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "company_name": "Nvidia",
+      "headquarters_state": "CA",
+      "stock_ticker": "NVDA",
+      "ceo": "Jensen Huang",
+      "founder_is_ceo": true,
+      "ceo_is_female": false,
+      "number_of_employees": 27792
+    }
+  ],
+  "tokens": 1072,
+  "time": 2.583970546722412
+}

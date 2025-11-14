@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 102.4,
+      "population": 39512223
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "density": 113.2,
+      "population": 29145505
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 414.7,
+      "population": 19456005
+    }
+  ],
+  "tokens": 1310,
+  "time": 1.5975334644317627
+}

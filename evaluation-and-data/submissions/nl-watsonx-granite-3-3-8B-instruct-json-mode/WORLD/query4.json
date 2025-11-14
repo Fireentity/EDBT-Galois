@@ -1,0 +1,40 @@
+{
+  "result_set": [
+    {
+      "code_3_letters": "ENG",
+      "name": "United Kingdom",
+      "continent": "Europe",
+      "region": "Northern Europe",
+      "surface_area_in_km2": 242495,
+      "independence_year": 1066,
+      "population": 66460344,
+      "life_expectancy": 80.5,
+      "gnp": 2729.4,
+      "gnp_old": 2729,
+      "local_name": "United Kingdom",
+      "government_form": "Constitutional monarchy",
+      "head_of_state": "Queen Elizabeth II",
+      "capital": 1,
+      "code_2_letters": "GB"
+    },
+    {
+      "code_3_letters": "NLD",
+      "name": "Netherlands",
+      "continent": "Europe",
+      "region": "Western Europe",
+      "surface_area_in_km2": 41543,
+      "independence_year": 1581,
+      "population": 17296033,
+      "life_expectancy": 81.7,
+      "gnp": 5491.5,
+      "gnp_old": 5491,
+      "local_name": "Nederland",
+      "government_form": "Parliamentary constitutional monarchy",
+      "head_of_state": "King Willem-Alexander",
+      "capital": 1,
+      "code_2_letters": "NL"
+    }
+  ],
+  "tokens": 1840,
+  "time": 3.4251997470855713
+}

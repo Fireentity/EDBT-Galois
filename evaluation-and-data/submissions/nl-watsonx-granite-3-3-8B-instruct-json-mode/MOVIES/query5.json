@@ -1,0 +1,86 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Saving Private Ryan",
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 2000,
+      "endyear": 2000,
+      "runtimeminutes": 169,
+      "genres": "Drama|War",
+      "director": "Steven Spielberg",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Catch Me If You Can",
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "endyear": 2002,
+      "runtimeminutes": 140,
+      "genres": "Biography|Crime|Drama",
+      "director": "Steven Spielberg",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Munich",
+      "originaltitle": "Munich",
+      "startyear": 2005,
+      "endyear": 2005,
+      "runtimeminutes": 164,
+      "genres": "Drama|History|Thriller",
+      "director": "Steven Spielberg",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005,
+      "endyear": 2005,
+      "runtimeminutes": 116,
+      "genres": "Action|Sci-Fi|Thriller",
+      "director": "Steven Spielberg",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "endyear": 2008,
+      "runtimeminutes": 122,
+      "genres": "Action|Adventure|Fantasy",
+      "director": "Steven Spielberg",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Lincoln",
+      "originaltitle": "Lincoln",
+      "startyear": 2012,
+      "endyear": 2012,
+      "runtimeminutes": 149,
+      "genres": "Biography|Drama|History",
+      "director": "Steven Spielberg",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "originaltitle": "Bridge of Spies",
+      "startyear": 2015,
+      "endyear": 2015,
+      "runtimeminutes": 142,
+      "genres": "Biography|Drama|History",
+      "director": "Steven Spielberg",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Post",
+      "originaltitle": "The Post",
+      "startyear": 2017,
+      "endyear": 2017,
+      "runtimeminutes": 116,
+      "genres": "Drama|History|Thriller",
+      "director": "Steven Spielberg",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 1273,
+  "time": 8.914466381072998
+}

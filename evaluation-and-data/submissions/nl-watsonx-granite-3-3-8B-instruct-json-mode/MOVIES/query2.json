@@ -1,0 +1,57 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jaws"
+    },
+    {
+      "primarytitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "primarytitle": "Raiders of the Lost Ark"
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "primarytitle": "Jurassic Park"
+    },
+    {
+      "primarytitle": "Schindler's List"
+    },
+    {
+      "primarytitle": "Saving Private Ryan"
+    },
+    {
+      "primarytitle": "Munich"
+    },
+    {
+      "primarytitle": "War Horse"
+    },
+    {
+      "primarytitle": "Lincoln"
+    },
+    {
+      "primarytitle": "Bridge of Spies"
+    },
+    {
+      "primarytitle": "The Terminal"
+    },
+    {
+      "primarytitle": "The Adventures of Tintin"
+    },
+    {
+      "primarytitle": "War of the Worlds"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull"
+    },
+    {
+      "primarytitle": "The BFG"
+    },
+    {
+      "primarytitle": "Ready Player One"
+    }
+  ],
+  "tokens": 775,
+  "time": 3.619561195373535
+}

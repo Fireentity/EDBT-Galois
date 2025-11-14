@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82100,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58000,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25700,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 3110,
+      "country_name": "United States",
+      "state_name": "Utah"
+    },
+    {
+      "lake_name": "Oneida Lake",
+      "area_squared_km": 112,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Cayuga Lake",
+      "area_squared_km": 163,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Seneca Lake",
+      "area_squared_km": 168,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Keuka Lake",
+      "area_squared_km": 108,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Caney Fork Reservoir",
+      "area_squared_km": 10.4,
+      "country_name": "United States",
+      "state_name": "Tennessee"
+    }
+  ],
+  "tokens": 1617,
+  "time": 4.834636926651001
+}

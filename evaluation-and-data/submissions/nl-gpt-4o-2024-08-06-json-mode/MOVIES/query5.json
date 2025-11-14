@@ -1,0 +1,90 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography,Crime,Drama",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Terminal",
+      "startyear": 2004,
+      "genres": "Comedy,Drama,Romance",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "startyear": 2005,
+      "genres": "Adventure,Sci-Fi,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Munich",
+      "startyear": 2005,
+      "genres": "Drama,History,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Action,Adventure",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Adventures of Tintin",
+      "startyear": 2011,
+      "genres": "Animation,Action,Adventure",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Action,Adventure,Drama",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Drama,History,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The BFG",
+      "startyear": 2016,
+      "genres": "Adventure,Family,Fantasy",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Post",
+      "startyear": 2017,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Ready Player One",
+      "startyear": 2018,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "West Side Story",
+      "startyear": 2021,
+      "genres": "Crime,Drama,Musical",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 1087,
+  "time": 7.231201887130737
+}

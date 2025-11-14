@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alaska",
+      "capital": "Juneau"
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Montana",
+      "capital": "Helena"
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Santa Fe"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    }
+  ],
+  "tokens": 1175,
+  "time": 3.72990083694458
+}

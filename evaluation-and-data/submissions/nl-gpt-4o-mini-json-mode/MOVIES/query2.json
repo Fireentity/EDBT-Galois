@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jaws"
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "primarytitle": "Jurassic Park"
+    },
+    {
+      "primarytitle": "Schindler's List"
+    },
+    {
+      "primarytitle": "Saving Private Ryan"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Raiders of the Lost Ark"
+    },
+    {
+      "primarytitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "primarytitle": "The Terminal"
+    },
+    {
+      "primarytitle": "Catch Me If You Can"
+    },
+    {
+      "primarytitle": "War Horse"
+    }
+  ],
+  "tokens": 577,
+  "time": 2.8098442554473877
+}

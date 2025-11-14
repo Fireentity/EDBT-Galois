@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "Company": "Apple",
+      "Ticker": "AAPL",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": false
+    },
+    {
+      "Company": "Microsoft",
+      "Ticker": "MSFT",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": false
+    },
+    {
+      "Company": "Alphabet",
+      "Ticker": "GOOGL",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": false
+    },
+    {
+      "Company": "Meta Platforms",
+      "Ticker": "META",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": true
+    },
+    {
+      "Company": "NVIDIA",
+      "Ticker": "NVDA",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": true
+    },
+    {
+      "Company": "Tesla",
+      "Ticker": "TSLA",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": true
+    }
+  ],
+  "tokens": 1175,
+  "time": 2.535149574279785
+}

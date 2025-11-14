@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "name": "Dwight D. Eisenhower"
+    },
+    {
+      "name": "Richard Nixon"
+    },
+    {
+      "name": "Gerald R. Ford"
+    },
+    {
+      "name": "Ronald Reagan"
+    },
+    {
+      "name": "George H.W. Bush"
+    },
+    {
+      "name": "George W. Bush"
+    },
+    {
+      "name": "Donald Trump"
+    }
+  ],
+  "tokens": 498,
+  "time": 3.1122355461120605
+}

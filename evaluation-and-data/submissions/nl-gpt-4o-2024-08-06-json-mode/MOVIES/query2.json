@@ -1,0 +1,63 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jaws"
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "primarytitle": "Jurassic Park"
+    },
+    {
+      "primarytitle": "Schindler's List"
+    },
+    {
+      "primarytitle": "Saving Private Ryan"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Last Crusade"
+    },
+    {
+      "primarytitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "primarytitle": "Raiders of the Lost Ark"
+    },
+    {
+      "primarytitle": "The Lost World: Jurassic Park"
+    },
+    {
+      "primarytitle": "Catch Me If You Can"
+    },
+    {
+      "primarytitle": "War of the Worlds"
+    },
+    {
+      "primarytitle": "Minority Report"
+    },
+    {
+      "primarytitle": "The Terminal"
+    },
+    {
+      "primarytitle": "Munich"
+    },
+    {
+      "primarytitle": "Lincoln"
+    },
+    {
+      "primarytitle": "Bridge of Spies"
+    },
+    {
+      "primarytitle": "The Post"
+    },
+    {
+      "primarytitle": "Ready Player One"
+    },
+    {
+      "primarytitle": "West Side Story"
+    }
+  ],
+  "tokens": 670,
+  "time": 2.8932056427001953
+}

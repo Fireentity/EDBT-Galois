@@ -1,0 +1,17 @@
+{
+  "result_set": [
+    {
+      "primarytitle": null,
+      "originaltitle": null,
+      "startyear": null,
+      "endyear": null,
+      "runtimeminutes": null,
+      "genres": null,
+      "director": "John Ford",
+      "birthyear": 1894,
+      "deathyear": 1973
+    }
+  ],
+  "tokens": 450,
+  "time": 2.9418678283691406
+}

@@ -1,0 +1,45 @@
+{
+  "result_set": [
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Eastern Africa"
+    },
+    {
+      "region": "Eastern Asia"
+    },
+    {
+      "region": "Melanesia"
+    },
+    {
+      "region": "Micronesia/Polynesia"
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Northern America"
+    },
+    {
+      "region": "Northern Europe"
+    },
+    {
+      "region": "South America"
+    },
+    {
+      "region": "Southeastern Asia"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Western Europe"
+    }
+  ],
+  "tokens": 1507,
+  "time": 1.8793213367462158
+}

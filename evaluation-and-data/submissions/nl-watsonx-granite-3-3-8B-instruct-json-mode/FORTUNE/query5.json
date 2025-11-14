@@ -1,0 +1,40 @@
+{
+  "result_set": [
+    {
+      "Rank": 1,
+      "Company": "Apple Inc",
+      "Ticker": "AAPL",
+      "Sector": "Technology",
+      "Industry": "Consumer Electronics",
+      "Profitable": true,
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Growth_in_Jobs": true,
+      "Change_in_Rank": 1,
+      "Gained_in_Rank": true,
+      "Dropped_in_Rank": false,
+      "Newcomer_to_the_Fortune500": false,
+      "Global500": true,
+      "Worlds_Most_Admired_Companies": true,
+      "Best_Companies_to_Work_For": true,
+      "Number_of_employees": 147000,
+      "MarketCap_March28_M": 2250000000000,
+      "Revenues_M": 365600000000,
+      "RevenuePercentChange": 8.0,
+      "Profits_M": 57400000000,
+      "ProfitsPercentChange": 10.0,
+      "Assets_M": 274000000000,
+      "CEO": "Tim Cook",
+      "Country": "USA",
+      "HeadquartersCity": "Cupertino",
+      "HeadquartersState": "CA",
+      "Website": "www.apple.com",
+      "CompanyType": "Public",
+      "Footnote": "Fortune's 100 Best Companies to Work For rankings are based on an independent survey of employees at more than 1,000 companies.",
+      "MarketCap_Updated_M": 2250000000000,
+      "Updated": "2024-03-28"
+    }
+  ],
+  "tokens": 1476,
+  "time": 3.9160521030426025
+}

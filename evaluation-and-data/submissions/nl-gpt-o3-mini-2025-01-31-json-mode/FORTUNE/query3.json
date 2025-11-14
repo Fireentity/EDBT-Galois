@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "Company": "Walmart",
+      "HeadquartersState": "AR"
+    },
+    {
+      "Company": "Amazon.com",
+      "HeadquartersState": "WA"
+    }
+  ],
+  "tokens": 2417,
+  "time": 10.59874176979065
+}

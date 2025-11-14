@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "title": "Minority Report",
+      "year": 2002,
+      "genres": "Action, Sci-Fi, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "title": "War of the Worlds",
+      "year": 2005,
+      "genres": "Action, Adventure, Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "title": "Munich",
+      "year": 2005,
+      "genres": "Drama, History, War",
+      "birthyear": 1946
+    },
+    {
+      "title": "War Horse",
+      "year": 2011,
+      "genres": "Drama, War",
+      "birthyear": 1946
+    },
+    {
+      "title": "Lincoln",
+      "year": 2012,
+      "genres": "Biography, Drama, History",
+      "birthyear": 1946
+    },
+    {
+      "title": "Bridge of Spies",
+      "year": 2015,
+      "genres": "Drama, History, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "title": "The Post",
+      "year": 2017,
+      "genres": "Drama, History, Thriller",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 2561,
+  "time": 16.02311873435974
+}

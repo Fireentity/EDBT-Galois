@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Chavez",
+      "party": "Socialist Party of Venezuela"
+    },
+    {
+      "name": "Nicolas Maduro",
+      "party": "United Socialist Party of Venezuela"
+    }
+  ],
+  "tokens": 510,
+  "time": 1.6714401245117188
+}

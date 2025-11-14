@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "name": "Jos\u00e9 Mar\u00eda Vargas",
+      "country": "Venezuela"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Rafael Caldera",
+      "country": "Venezuela"
+    }
+  ],
+  "tokens": 500,
+  "time": 4.002923965454102
+}

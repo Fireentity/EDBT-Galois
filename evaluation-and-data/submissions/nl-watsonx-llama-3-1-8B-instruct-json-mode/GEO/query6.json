@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 160,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Berryessa",
+      "area_squared_km": 82,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Oroville",
+      "area_squared_km": 65,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Shasta",
+      "area_squared_km": 120,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 496,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Salton Sea",
+      "area_squared_km": 970,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Trinity Lake",
+      "area_squared_km": 82,
+      "country_name": "United States",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 1207,
+  "time": 10.651354312896729
+}

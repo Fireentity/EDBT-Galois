@@ -1,0 +1,16 @@
+{
+  "result_set": [
+    {
+      "player_name": "Player1",
+      "team": "Manchester United",
+      "goal_scored": 1
+    },
+    {
+      "player_name": "Player2",
+      "team": "Manchester United",
+      "goal_scored": 0
+    }
+  ],
+  "tokens": 873,
+  "time": 1.6253595352172852
+}

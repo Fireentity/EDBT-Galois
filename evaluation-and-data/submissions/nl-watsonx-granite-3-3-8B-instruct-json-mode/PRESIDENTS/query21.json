@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "name": "Bill Clinton",
+      "cardinal_number": "42nd"
+    },
+    {
+      "name": "George W. Bush",
+      "cardinal_number": "43rd"
+    }
+  ],
+  "tokens": 517,
+  "time": 0.7621769905090332
+}

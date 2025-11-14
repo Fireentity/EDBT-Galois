@@ -1,0 +1,23 @@
+{
+  "result_set": [
+    {
+      "Company": "Nvidia",
+      "Ticker": "NVDA",
+      "Sector": "Technology",
+      "Industry": "Semiconductors",
+      "Profitable": true,
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 33000,
+      "HeadquartersState": "California",
+      "CEO": "Jensen Huang",
+      "Country": "United States",
+      "HeadquartersCity": "Santa Clara",
+      "Global500": true,
+      "Worlds_Most_Admired_Companies": true,
+      "Best_Companies_to_Work_For": true
+    }
+  ],
+  "tokens": 1226,
+  "time": 1.6899468898773193
+}

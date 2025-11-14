@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "state_name": "New Mexico",
+      "population": 2117522,
+      "area_squared_miles": 121590,
+      "country_name": "United States",
+      "capital": "Santa Fe",
+      "density": 17.4
+    }
+  ],
+  "tokens": 1110,
+  "time": 1.8004627227783203
+}

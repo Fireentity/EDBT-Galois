@@ -1,0 +1,40 @@
+{
+  "result_set": [
+    {
+      "Rank": 123,
+      "Company": "Example Company",
+      "Ticker": "EXCO",
+      "Sector": "Technology",
+      "Industry": "Software",
+      "Profitable": true,
+      "Founder_is_CEO": false,
+      "FemaleCEO": true,
+      "Growth_in_Jobs": false,
+      "Change_in_Rank": 2,
+      "Gained_in_Rank": true,
+      "Dropped_in_Rank": false,
+      "Newcomer_to_the_Fortune500": false,
+      "Global500": true,
+      "Worlds_Most_Admired_Companies": true,
+      "Best_Companies_to_Work_For": true,
+      "Number_of_employees": 5000,
+      "MarketCap_March28_M": 123456789,
+      "Revenues_M": 1230000000,
+      "RevenuePercentChange": 5.2,
+      "Profits_M": 12345678,
+      "ProfitsPercentChange": 10.5,
+      "Assets_M": 87654321,
+      "CEO": "Jane Doe",
+      "Country": "USA",
+      "HeadquartersCity": "Austin",
+      "HeadquartersState": "Texas",
+      "Website": "www.example.com",
+      "CompanyType": "Public",
+      "Footnote": "N/A",
+      "MarketCap_Updated_M": 123456789,
+      "Updated": "2024-03-28"
+    }
+  ],
+  "tokens": 1428,
+  "time": 4.170043230056763
+}
