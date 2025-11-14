@@ -6,6 +6,8 @@ import logging
 
 from pydantic import BaseModel
 from langchain_ibm import ChatWatsonx
+from langchain_ibm import WatsonxLLM
+from ibm_watsonx_ai.metanames import GenTextParamsMetaNames as GenParams
 from langchain_core.messages import SystemMessage, HumanMessage
 from langchain_core.callbacks import BaseCallbackHandler
 
@@ -16,41 +18,16 @@ logger = logging.getLogger(__name__)
 
 class WatsonxModel(str, Enum):
     """JSON-serializable enum for Watsonx model selection with structured output support"""
-    # IBM Granite 3.x models (support function calling)
-    GRANITE_3_8B_INSTRUCT = "GRANITE_3_8B_INSTRUCT"
+
     GRANITE_3_3_8B_INSTRUCT = "GRANITE_3_3_8B_INSTRUCT"
-
-    # Meta Llama 3.1+ models (support function calling)
-    LLAMA_3_2_1B_INSTRUCT = "LLAMA_3_2_1B_INSTRUCT"
-    LLAMA_3_2_3B_INSTRUCT = "LLAMA_3_2_3B_INSTRUCT"
-    LLAMA_3_1_8B_INSTRUCT = "LLAMA_3_1_8B_INSTRUCT"
-    LLAMA_3_1_70B_INSTRUCT = "LLAMA_3_1_70B_INSTRUCT"
     LLAMA_3_3_70B_INSTRUCT = "LLAMA_3_3_70B_INSTRUCT"
-
     LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8 = "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8"
 
-    # Mistral (supports function calling)
-    MISTRAL_LARGE = "MISTRAL_LARGE"
 
-
-# Factory for creating Watsonx model instances
 WATSONX_MODEL_FACTORY = {
 
-    #model exists
-    WatsonxModel.GRANITE_3_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="ibm/granite-3-8b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ),
-
     WatsonxModel.GRANITE_3_3_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="ibm/granite-3-3-8b-instruct",
+        model_id="ibm/granite-3-8b-instruct",
         url=url,
         apikey=api_key,
         project_id=project_id,

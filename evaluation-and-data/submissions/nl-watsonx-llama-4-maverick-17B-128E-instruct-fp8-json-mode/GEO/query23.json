@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "capital": "Montgomery",
+      "city_name": "Montgomery",
+      "population": 198525
+    },
+    {
+      "capital": "Juneau",
+      "city_name": "Juneau",
+      "population": 32660
+    },
+    {
+      "capital": "Salem",
+      "city_name": "Salem",
+      "population": 175000
+    },
+    {
+      "capital": "Salem",
+      "city_name": "Salem",
+      "population": 168970
+    },
+    {
+      "capital": "Montpelier",
+      "city_name": "Montpelier",
+      "population": 7855
+    },
+    {
+      "capital": "Olympia",
+      "city_name": "Olympia",
+      "population": 52455
+    },
+    {
+      "capital": "Madison",
+      "city_name": "Madison",
+      "population": 269840
+    },
+    {
+      "capital": "Cheyenne",
+      "city_name": "Cheyenne",
+      "population": 64482
+    }
+  ],
+  "tokens": 1242,
+  "time": 2.599074363708496
+}

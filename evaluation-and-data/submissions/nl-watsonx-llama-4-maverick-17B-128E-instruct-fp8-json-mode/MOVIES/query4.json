@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "War Horse",
+      "startyear": 2011
+    },
+    {
+      "primarytitle": "Lincoln",
+      "startyear": 2012
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015
+    }
+  ],
+  "tokens": 528,
+  "time": 0.9515936374664307
+}

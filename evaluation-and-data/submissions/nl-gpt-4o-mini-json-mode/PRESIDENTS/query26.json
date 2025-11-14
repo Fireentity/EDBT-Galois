@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "column1": "Republican",
+      "column2": 13
+    },
+    {
+      "column1": "Democratic",
+      "column2": 9
+    }
+  ],
+  "tokens": 454,
+  "time": 1.5307505130767822
+}

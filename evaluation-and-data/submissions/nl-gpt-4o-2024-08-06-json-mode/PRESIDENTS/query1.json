@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "National Convergence"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "Social Christian Party"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Marcos P\u00e9rez Jim\u00e9nez",
+      "party": "Independent"
+    }
+  ],
+  "tokens": 572,
+  "time": 2.0908234119415283
+}

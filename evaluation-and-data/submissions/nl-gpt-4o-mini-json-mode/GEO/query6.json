@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 495,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 111,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Mono Lake",
+      "area_squared_km": 65,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Shasta Lake",
+      "area_squared_km": 116,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Berryessa",
+      "area_squared_km": 24,
+      "country_name": "United States",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 1220,
+  "time": 4.91200065612793
+}

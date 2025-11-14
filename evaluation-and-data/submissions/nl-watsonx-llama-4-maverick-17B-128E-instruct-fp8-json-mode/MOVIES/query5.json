@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "title": "War Horse",
+      "year": 2011,
+      "genres": "Drama,War",
+      "birthyear": 1946
+    },
+    {
+      "title": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "year": 2008,
+      "genres": "Action,Adventure,Fantasy",
+      "birthyear": 1946
+    },
+    {
+      "title": "Munich",
+      "year": 2005,
+      "genres": "Drama,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "title": "Catch Me If You Can",
+      "year": 2002,
+      "genres": "Biography,Crime,Drama",
+      "birthyear": 1946
+    },
+    {
+      "title": "Minority Report",
+      "year": 2002,
+      "genres": "Action,Crime,Mystery",
+      "birthyear": 1946
+    },
+    {
+      "title": "A.I. Artificial Intelligence",
+      "year": 2001,
+      "genres": "Drama,Sci-Fi",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 695,
+  "time": 3.55955171585083
+}

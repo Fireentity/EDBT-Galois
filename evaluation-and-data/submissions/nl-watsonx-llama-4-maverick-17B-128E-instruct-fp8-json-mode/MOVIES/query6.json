@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 127
+    },
+    {
+      "primarytitle": "The Lost World: Jurassic Park",
+      "startyear": 1997,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 129
+    },
+    {
+      "primarytitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Drama,War",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 169
+    }
+  ],
+  "tokens": 654,
+  "time": 2.0586533546447754
+}

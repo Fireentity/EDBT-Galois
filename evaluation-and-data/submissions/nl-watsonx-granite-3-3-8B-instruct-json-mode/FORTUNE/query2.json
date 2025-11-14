@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "Company": "Devon Energy",
+      "CEO": "David A. Stewart"
+    },
+    {
+      "Company": "Chesapeake Energy",
+      "CEO": "Doug Lawler"
+    }
+  ],
+  "tokens": 1091,
+  "time": 0.8924129009246826
+}

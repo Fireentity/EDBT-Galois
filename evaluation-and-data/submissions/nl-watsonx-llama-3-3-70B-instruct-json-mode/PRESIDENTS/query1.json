@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "party": "Fifth Republic Movement"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "COPEI"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "COPEI"
+    }
+  ],
+  "tokens": 586,
+  "time": 5.582986831665039
+}

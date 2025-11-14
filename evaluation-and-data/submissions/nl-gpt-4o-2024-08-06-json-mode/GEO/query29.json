@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 618.3,
+      "population": 6177224
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 884.0,
+      "population": 7029917
+    }
+  ],
+  "tokens": 1165,
+  "time": 2.242180347442627
+}

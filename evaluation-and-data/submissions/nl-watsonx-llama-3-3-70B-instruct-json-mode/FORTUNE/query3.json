@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "Company": "Walmart",
+      "HeadquartersState": "AR"
+    },
+    {
+      "Company": "Amazon",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "McDonald's",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "Exxon Mobil",
+      "HeadquartersState": "TX"
+    },
+    {
+      "Company": "Berkshire Hathaway",
+      "HeadquartersState": "NE"
+    },
+    {
+      "Company": "Apple",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "UnitedHealth Group",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "CVS Health",
+      "HeadquartersState": "RI"
+    },
+    {
+      "Company": "Alphabet",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Microsoft",
+      "HeadquartersState": "WA"
+    }
+  ],
+  "tokens": 1140,
+  "time": 5.766963958740234
+}

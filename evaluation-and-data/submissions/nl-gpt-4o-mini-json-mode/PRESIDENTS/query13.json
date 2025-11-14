@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "column1": "Democratic Action",
+      "column2": 5
+    },
+    {
+      "column1": "COPEI",
+      "column2": 4
+    },
+    {
+      "column1": "Movement for Socialism",
+      "column2": 2
+    },
+    {
+      "column1": "Venezuelan Communist Party",
+      "column2": 1
+    }
+  ],
+  "tokens": 494,
+  "time": 2.538841724395752
+}

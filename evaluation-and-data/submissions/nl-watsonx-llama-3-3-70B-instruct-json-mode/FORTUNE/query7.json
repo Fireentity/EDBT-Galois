@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "Company": "Alaska Air Group",
+      "Best_Companies_to_Work_For": true
+    },
+    {
+      "Company": "Delta Air Lines",
+      "Best_Companies_to_Work_For": true
+    },
+    {
+      "Company": "Southwest Airlines",
+      "Best_Companies_to_Work_For": true
+    }
+  ],
+  "tokens": 1035,
+  "time": 2.2060134410858154
+}

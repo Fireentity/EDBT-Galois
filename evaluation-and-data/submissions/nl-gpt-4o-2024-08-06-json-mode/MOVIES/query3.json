@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jailhouse Rock",
+      "startyear": 1957
+    },
+    {
+      "primarytitle": "Ivanhoe",
+      "startyear": 1952
+    },
+    {
+      "primarytitle": "The Student Prince",
+      "startyear": 1954
+    },
+    {
+      "primarytitle": "The Last Challenge",
+      "startyear": 1967
+    },
+    {
+      "primarytitle": "The Truth About Spring",
+      "startyear": 1965
+    }
+  ],
+  "tokens": 560,
+  "time": 1.6258189678192139
+}

@@ -1,0 +1,118 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Juan Guaid\u00f3",
+      "party": "Popular Will"
+    },
+    {
+      "name": "Pedro Carmona",
+      "party": null
+    },
+    {
+      "name": "Diosdado Cabello",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Crisanto Medina",
+      "party": null
+    },
+    {
+      "name": "Jos\u00e9 Antonio P\u00e1ez",
+      "party": null
+    },
+    {
+      "name": "Carlos Soublette",
+      "party": null
+    },
+    {
+      "name": "Jos\u00e9 Tadeo Monagas",
+      "party": null
+    },
+    {
+      "name": "Jos\u00e9 Gregorio Monagas",
+      "party": null
+    },
+    {
+      "name": "Juli\u00e1n Castro",
+      "party": null
+    },
+    {
+      "name": "Juan Cris\u00f3stomo Falc\u00f3n",
+      "party": null
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": null
+    },
+    {
+      "name": "Cipriano Castro",
+      "party": null
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "party": null
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "party": null
+    },
+    {
+      "name": "Isaias Medina Angarita",
+      "party": null
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "party": null
+    },
+    {
+      "name": "Germ\u00e1n Su\u00e1rez Flamerich",
+      "party": null
+    },
+    {
+      "name": "Marcos P\u00e9rez Jim\u00e9nez",
+      "party": "Nationalist Civic Crusade"
+    },
+    {
+      "name": "Wolfgang Larraz\u00e1bal",
+      "party": null
+    },
+    {
+      "name": "Edgar Sanabria",
+      "party": null
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "Copei"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "Copei"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action"
+    }
+  ],
+  "tokens": 884,
+  "time": 5.529181003570557
+}

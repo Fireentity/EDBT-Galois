@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "name": "Cristobal Mendoza",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "party": "Liberal"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Liberal"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Liberal"
+    },
+    {
+      "name": "Henrique Capriles Radonski",
+      "party": "Liberal"
+    }
+  ],
+  "tokens": 587,
+  "time": 1.5987119674682617
+}

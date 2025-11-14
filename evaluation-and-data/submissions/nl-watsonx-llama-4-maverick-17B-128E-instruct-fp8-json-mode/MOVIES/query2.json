@@ -1,0 +1,45 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jurassic Park"
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Raiders of the Lost Ark"
+    },
+    {
+      "primarytitle": "Jaws"
+    },
+    {
+      "primarytitle": "Catch Me If You Can"
+    },
+    {
+      "primarytitle": "Saving Private Ryan"
+    },
+    {
+      "primarytitle": "War of the Worlds"
+    },
+    {
+      "primarytitle": "Lincoln"
+    },
+    {
+      "primarytitle": "Bridge of Spies"
+    },
+    {
+      "primarytitle": "Minority Report"
+    },
+    {
+      "primarytitle": "A.I. Artificial Intelligence"
+    },
+    {
+      "primarytitle": "Munich"
+    },
+    {
+      "primarytitle": "War Horse"
+    }
+  ],
+  "tokens": 611,
+  "time": 1.7752702236175537
+}

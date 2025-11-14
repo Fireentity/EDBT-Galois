@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic",
+      "count": 6
+    },
+    {
+      "party": "Republican",
+      "count": 4
+    },
+    {
+      "party": "Whig",
+      "count": 2
+    }
+  ],
+  "tokens": 485,
+  "time": 2.148780107498169
+}

@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "Company": "Company1",
+      "HeadquartersState": "California",
+      "Ticker": "TICKER1",
+      "CEO": "CEO1",
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Number_of_employees": 10000
+    },
+    {
+      "Company": "Company2",
+      "HeadquartersState": "California",
+      "Ticker": "TICKER2",
+      "CEO": "CEO2",
+      "Founder_is_CEO": false,
+      "FemaleCEO": true,
+      "Number_of_employees": 5000
+    }
+  ],
+  "tokens": 1223,
+  "time": 1.6015353202819824
+}

@@ -3,6 +3,8 @@ from enum import Enum
 from typing import Optional
 import logging
 
+from langchain_ibm import WatsonxLLM
+from ibm_watsonx_ai.metanames import GenTextParamsMetaNames as GenParams
 from langchain_ibm import ChatWatsonx
 from langchain_core.callbacks import BaseCallbackHandler
 
@@ -13,140 +15,15 @@ logger = logging.getLogger(__name__)
 
 class WatsonxModel(str, Enum):
     """JSON-serializable enum for Watsonx model selection"""
-    # IBM Granite models (cost-effective)
-    GRANITE_3_8B_INSTRUCT = "GRANITE_3_8B_INSTRUCT"
-    GRANITE_13B_CHAT_V2 = "GRANITE_13B_CHAT_V2"
-    GRANITE_13B_INSTRUCT_V2 = "GRANITE_13B_INSTRUCT_V2"
-    GRANITE_20B_MULTILINGUAL = "GRANITE_20B_MULTILINGUAL"
-
-    # Meta Llama models
-    LLAMA_3_2_1B_INSTRUCT = "LLAMA_3_2_1B_INSTRUCT"
-    LLAMA_3_2_3B_INSTRUCT = "LLAMA_3_2_3B_INSTRUCT"
-    LLAMA_3_1_8B_INSTRUCT = "LLAMA_3_1_8B_INSTRUCT"
-    LLAMA_3_8B_INSTRUCT = "LLAMA_3_8B_INSTRUCT"
-    LLAMA_3_1_70B_INSTRUCT = "LLAMA_3_1_70B_INSTRUCT"
-    LLAMA_3_70B_INSTRUCT = "LLAMA_3_70B_INSTRUCT"
+    GRANITE_3_3_8B_INSTRUCT = "GRANITE_3_3_8B_INSTRUCT"
     LLAMA_3_3_70B_INSTRUCT = "LLAMA_3_3_70B_INSTRUCT"
-
-    # Other models
-    FLAN_T5_XL_3B = "FLAN_T5_XL_3B"
-    FLAN_UL2_20B = "FLAN_UL2_20B"
-    MISTRAL_LARGE = "MISTRAL_LARGE"
+    LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8 = "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8"
 
 
-# Factory for creating Watsonx model instances with JSON mode
 WATSONX_MODEL_FACTORY = {
-    WatsonxModel.GRANITE_3_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="ibm/granite-3-8b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
 
-    WatsonxModel.GRANITE_13B_CHAT_V2: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="ibm/granite-13b-chat-v2",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.GRANITE_13B_INSTRUCT_V2: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="ibm/granite-13b-instruct-v2",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.GRANITE_20B_MULTILINGUAL: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="ibm/granite-20b-multilingual",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    # Meta Llama models
-    WatsonxModel.LLAMA_3_2_1B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="meta-llama/llama-3-2-1b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.LLAMA_3_2_3B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="meta-llama/llama-3-2-3b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.LLAMA_3_1_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="meta-llama/llama-3-1-8b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.LLAMA_3_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="meta-llama/llama-3-8b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.LLAMA_3_1_70B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="meta-llama/llama-3-1-70b-instruct",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.LLAMA_3_70B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="meta-llama/llama-3-70b-instruct",
+    WatsonxModel.GRANITE_3_3_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+        model_id="ibm/granite-3-3-8b-instruct",
         url=url,
         apikey=api_key,
         project_id=project_id,
@@ -169,33 +46,8 @@ WATSONX_MODEL_FACTORY = {
         },
     ).bind(response_format={"type": "json_object"}),
 
-    # Other models
-    WatsonxModel.FLAN_T5_XL_3B: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="google/flan-t5-xl-3b",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.FLAN_UL2_20B: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="google/flan-ul2-20b",
-        url=url,
-        apikey=api_key,
-        project_id=project_id,
-        params={
-            "temperature": temperature,
-            "max_new_tokens": max_tokens,
-            "decoding_method": "greedy" if temperature == 0 else "sample",
-        },
-    ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.MISTRAL_LARGE: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
-        model_id="mistralai/mistral-large",
+    WatsonxModel.LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+        model_id="meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
         url=url,
         apikey=api_key,
         project_id=project_id,

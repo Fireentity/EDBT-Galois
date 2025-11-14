@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jaws"
+    },
+    {
+      "primarytitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Raiders of the Lost Ark"
+    },
+    {
+      "primarytitle": "Jurassic Park"
+    },
+    {
+      "primarytitle": "Schindler's List"
+    }
+  ],
+  "tokens": 1829,
+  "time": 9.494750738143921
+}
