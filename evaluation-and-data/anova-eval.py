@@ -28,7 +28,13 @@ def group_key(modelkey):
         return "structured"
     return None
 
-# Find all dataset names present in both groups
+print("Weighted AVG-Score per model (weighted by #Queries across all its datasets):")
+for model_name, model_results in data.items():
+    num = sum(m.avg_score * m.n_queries for m in model_results.values())
+    den = sum(m.n_queries for m in model_results.values())
+    w_avg = num / den if den > 0 else 0.0
+    print(f"{model_name}: {w_avg:.6f}")
+
 all_datasets = set()
 for model in data.values():
     all_datasets |= set(model)
@@ -36,22 +42,20 @@ for model in data.values():
 rows = []
 for d in sorted(all_datasets):
     for mode in ["json", "structured"]:
-        avgs = []
-        queries = []
+        num = 0.0
+        den = 0
         for k, results in data.items():
             if group_key(k) != mode:
                 continue
-            dm = results.get(d)
-            if dm:
-                avgs.append(dm.avg_score * dm.n_queries)
-                queries.append(dm.n_queries)
-        total_q = sum(queries)
-        weighted_avg = sum(avgs)/total_q if total_q > 0 else 0
-        rows.append({"dataset": d, "mode": mode, "weighted_avg": weighted_avg})
+            m = results.get(d)
+            if m:
+                num += m.avg_score * m.n_queries
+                den += m.n_queries
+        w_avg = num / den if den > 0 else 0.0
+        rows.append({"dataset": d, "mode": mode, "weighted_avg": w_avg})
 
 df = pd.DataFrame(rows)
 df = df.pivot(index="dataset", columns="mode", values="weighted_avg").dropna()
-# Back to long form for ANOVA
 long_df = df.reset_index().melt(id_vars="dataset", value_name="weighted_avg", var_name="mode")
 
 anova = AnovaRM(long_df, depvar="weighted_avg", subject="dataset", within=["mode"]).fit()
@@ -61,4 +65,4 @@ print(f"p-value: {p_value:.6f}")
 if p_value < 0.05:
     print("Difference is statistically significant at alpha = 0.05.")
 else:
-    print("No statistically significant difference at alpha = 0.05.")
+    print("No statistically significant difference at alpha = 0 = 0.05.")

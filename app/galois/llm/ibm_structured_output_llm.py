@@ -20,6 +20,8 @@ class WatsonxModel(str, Enum):
     """JSON-serializable enum for Watsonx model selection with structured output support"""
 
     GRANITE_3_3_8B_INSTRUCT = "GRANITE_3_3_8B_INSTRUCT"
+    GRANITE_4_H_SMALL = "GRANITE_4_H_SMALL"
+    MISTRAL_MEDIUM_2505 = "MISTRAL_MEDIUM_2505"
     LLAMA_3_3_70B_INSTRUCT = "LLAMA_3_3_70B_INSTRUCT"
     LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8 = "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8"
 
@@ -28,6 +30,30 @@ WATSONX_MODEL_FACTORY = {
 
     WatsonxModel.GRANITE_3_3_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
         model_id="ibm/granite-3-8b-instruct",
+        url=url,
+        apikey=api_key,
+        project_id=project_id,
+        params={
+            "temperature": temperature,
+            "max_new_tokens": max_tokens,
+            "decoding_method": "greedy" if temperature == 0 else "sample",
+        },
+    ),
+
+    WatsonxModel.GRANITE_4_H_SMALL: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+        model_id="ibm/granite-4-h-small",
+        url=url,
+        apikey=api_key,
+        project_id=project_id,
+        params={
+            "temperature": temperature,
+            "max_new_tokens": max_tokens,
+            "decoding_method": "greedy" if temperature == 0 else "sample",
+        },
+    ),
+
+    WatsonxModel.MISTRAL_MEDIUM_2505: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+        model_id="mistralai/mistral-medium-2505",
         url=url,
         apikey=api_key,
         project_id=project_id,

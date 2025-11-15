@@ -1,307 +1,42 @@
 {
   "profiles": {
-    "sql-gpt-4o-mini-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "json-mode-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "GPT_4O_MINI"
-        }
-      }
-    },
-    "sql-gpt-4o-2024-08-06-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "json-mode-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "GPT_4O_2024_08_06"
-        }
-      }
-    },
-    "sql-gpt-o3-mini-2025-01-31-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "json-mode-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "O3_MINI_2025_01_31"
-        }
-      }
-    },
-    "sql-watsonx-llama-3-3-70B-instruct-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "ibm-json-mode",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_3_3_70B_INSTRUCT",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-    "sql-watsonx-granite-3-3-8B-instruct-json-mode": {
+    "nl-json-mode-gpt-4o-mini": {
       "query_executor": {
         "kind": "structured-output",
         "llm": {
           "kind": "ibm-structured-output",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "GRANITE_3_3_8B_INSTRUCT",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-    "sql-watsonx-llama-4-maverick-17B-128E-instruct-fp8-json-mode": {
-      "query_executor": {
-        "kind": "structured-output",
-        "llm": {
-          "kind": "ibm-structured-output",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-
-    "sql-gpt-4o-mini-structured-output": {
-      "query_executor": {
-        "kind": "structured-output",
-        "llm": {
-          "kind": "structured-output-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}",
-          "model": "GPT_4O_MINI"
-        }
-      }
-    },
-    "sql-gpt-4o-2024-08-06-structured-output": {
-      "query_executor": {
-        "kind": "structured-output",
-        "llm": {
-          "kind": "structured-output-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}",
-          "model": "GPT_4O_2024_08_06"
-        }
-      }
-    },
-    "sql-gpt-03-mini-2025-01-31-structured-output": {
-      "query_executor": {
-        "kind": "structured-output",
-        "llm": {
-          "kind": "structured-output-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}",
-          "model": "O3_MINI_2025_01_31"
-        }
-      }
-    },
-    "sql-watsonx-llama-3-3-70B-instruct-structured-output": {
-      "query_executor": {
-        "kind": "structured-output",
-        "llm": {
-          "kind": "ibm-structured-output",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_3_3_70B_INSTRUCT",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-    "sql-watsonx-granite-3-3-8B-instruct-structured-output": {
-      "query_executor": {
-        "kind": "structured-output",
-        "llm": {
-          "kind": "ibm-structured-output",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "GRANITE_3_3_8B_INSTRUCT",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-    "sql-watsonx-llama-3-1-70b-gptq-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "ibm-json-mode",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_3_1_70B_GPTQ",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-    "sql-watsonx-llama-3-1-8b-structured-output": {
-      "query_executor": {
-        "kind": "structured-output",
-        "llm": {
-          "kind": "ibm-structured-output",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_3_1_8B",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-
-    "sql-watsonx-llama-3-1-8b-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "ibm-json-mode",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_3_1_8B",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-
-    "sql-watsonx-llama-4-maverick-17B-128E-instruct-fp8-structured-output": {
-      "query_executor": {
-        "kind": "structured-output",
-        "llm": {
-          "kind": "ibm-structured-output",
-          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-          "max_tokens": 10000
-        }
-      }
-    },
-
-    "nl-gpt-4o-mini-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "json-mode-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "GPT_4O_MINI"
-        }
-      }
-    },
-    "nl-gpt-4o-2024-08-06-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "json-mode-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "GPT_4O_2024_08_06"
-        }
-      }
-    },
-    "nl-gpt-o3-mini-2025-01-31-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "json-mode-generic",
-          "api_key": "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",
-          "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "O3_MINI_2025_01_31"
-        }
-      }
-    },
-    "nl-watsonx-llama-3-3-70B-instruct-json-mode": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "ibm-json-mode",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
           "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
           "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_3_3_70B_INSTRUCT",
+          "model": "GPT_4O_MINI",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
           "max_tokens": 10000
         }
       }
     },
-    "nl-watsonx-llama-3-1-8B-instruct-json-mode": {
+    "nl-json-mode-gpt-o3-mini-2025-01-31": {
       "query_executor": {
-        "kind": "json-mode",
+        "kind": "structured-output",
         "llm": {
-          "kind": "ibm-json-mode",
+          "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
           "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-          "model": "LLAMA_3_3_70B_INSTRUCT",
+          "model": "O3_MINI_2025_01_31",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
           "max_tokens": 10000
         }
       }
     },
-    "nl-watsonx-granite-3-3-8B-instruct-json-mode": {
+    "nl-json-mode-watsonx-granite-3-3-8B-instruct": {
       "query_executor": {
-        "kind": "json-mode",
+        "kind": "structured-output",
         "llm": {
-          "kind": "ibm-json-mode",
+          "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
           "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
@@ -313,16 +48,288 @@
         }
       }
     },
-    "nl-watsonx-llama-4-maverick-17B-128E-instruct-fp8-json-mode": {
+    "nl-json-mode-watsonx-llama-3-1-8B-instruct": {
       "query_executor": {
-        "kind": "json-mode",
+        "kind": "structured-output",
         "llm": {
-          "kind": "ibm-json-mode",
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "LLAMA_3_1_8B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "nl-json-mode-watsonx-llama-3-3-70B-instruct": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "LLAMA_3_3_70B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "nl-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
           "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
           "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "nl-json-mode-mistral-medium-2505": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "MISTRAL_MEDIUM_2505",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-json-mode-gpt-4o-mini": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "GPT_4O_MINI",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-json-mode-gpt-o3-mini-2025-01-31": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "GPT_O3_MINI_2025_01_31",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-json-mode-watsonx-granite-3-3-8B-instruct": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "GRANITE_3_3_8B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-json-mode-watsonx-llama-3-1-8B-instruct": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "LLAMA_3_1_8B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-json-mode-watsonx-llama-3-3-70B-instruct": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "LLAMA_3_3_70B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-json-mode-mistral-medium-2505": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "MISTRAL_MEDIUM_2505",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-structured-output-gpt-4o-mini": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "GPT_4O_MINI",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-structured-output-gpt-o3-mini-2025-01-31": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "GPT_O3_MINI_2025_01_31",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-structured-output-watsonx-granite-3-3-8B-instruct": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "GRANITE_3_3_8B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-structured-output-watsonx-llama-3-1-8B-instruct": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "LLAMA_3_1_8B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-structured-output-watsonx-llama-3-3-70B-instruct": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "LLAMA_3_3_70B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-structured-output-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 10000
+        }
+      }
+    },
+    "sql-structured-output-mistral-medium-2505": {
+      "query_executor": {
+        "kind": "structured-output",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "system_prompt": "You are the storage layer for GALOIS, a database system that queries your internal knowledge using SQL.\n\n### Your Role:\n- Execute SQL queries against facts stored in your parametric knowledge\n- Return ALL matching tuples in strict JSON format\n- Never add explanations, comments, or text outside the JSON structure\n- Use null for unknown values - do not estimate or hallucinate\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\"}}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- If a condition cannot be evaluated, return empty results array\n- Maintain data type consistency with the schema",
+          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "MISTRAL_MEDIUM_2505",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
           "max_tokens": 10000
