@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "Company": "Apple Inc.",
+      "HeadquartersState": "California"
+    },
+    {
+      "Company": "Microsoft Corporation",
+      "HeadquartersState": "Washington"
+    },
+    {
+      "Company": "Alphabet Inc.",
+      "HeadquartersState": "California"
+    },
+    {
+      "Company": "Amazon.com, Inc.",
+      "HeadquartersState": "Washington"
+    },
+    {
+      "Company": "Facebook, Inc.",
+      "HeadquartersState": "California"
+    }
+  ],
+  "tokens": 1156,
+  "time": 1.3704140186309814
+}

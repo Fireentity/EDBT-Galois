@@ -1,14 +1,8 @@
 {
-  "nl-watsonx-llama-3-3-70B-instruct-json-mode": {
-    "query_file": "queries_*.txt"
+  "sql-watsonx-llama-3-3-70B-instruct-structured-output": {
+    "query_file": "queries_*.sql"
   },
-  "nl-watsonx-llama-3-1-8B-instruct-json-mode": {
-    "query_file": "queries_*.txt"
-  },
-  "nl-watsonx-granite-3-3-8B-instruct-json-mode": {
-    "query_file": "queries_*.txt"
-  },
-  "nl-watsonx-llama-4-maverick-17B-128E-instruct-fp8-json-mode": {
-    "query_file": "queries_*.txt"
+  "sql-watsonx-llama-4-maverick-17B-128E-instruct-fp8-structured-output": {
+    "query_file": "queries_*.sql"
   }
 }

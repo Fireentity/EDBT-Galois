@@ -1,0 +1,153 @@
+{
+  "result_set": [
+    {
+      "city_name": "Atlanta"
+    },
+    {
+      "city_name": "Austin"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Bridgeport"
+    },
+    {
+      "city_name": "Charlotte"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Cincinnati"
+    },
+    {
+      "city_name": "Cleveland"
+    },
+    {
+      "city_name": "Colorado Springs"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Dallas"
+    },
+    {
+      "city_name": "Denver"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "El Paso"
+    },
+    {
+      "city_name": "Fort Wayne"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Hartford"
+    },
+    {
+      "city_name": "Houston"
+    },
+    {
+      "city_name": "Indianapolis"
+    },
+    {
+      "city_name": "Jacksonville"
+    },
+    {
+      "city_name": "Kansas City"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Little Rock"
+    },
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Louisville"
+    },
+    {
+      "city_name": "Mesa"
+    },
+    {
+      "city_name": "Miami"
+    },
+    {
+      "city_name": " Milwaukee "
+    },
+    {
+      "city_name": "Nashville-Davidson"
+    },
+    {
+      "city_name": "New Orleans"
+    },
+    {
+      "city_name": "New York"
+    },
+    {
+      "city_name": "Philadelphia"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "Portland"
+    },
+    {
+      "city_name": "Providence"
+    },
+    {
+      "city_name": "Raleigh"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "San Diego"
+    },
+    {
+      "city_name": "San Francisco"
+    },
+    {
+      "city_name": "San Jose"
+    },
+    {
+      "city_name": "Seattle"
+    },
+    {
+      "city_name": "St. Louis"
+    },
+    {
+      "city_name": "St. Paul"
+    },
+    {
+      "city_name": "Stockton"
+    },
+    {
+      "city_name": "Tucson"
+    },
+    {
+      "city_name": "Virginia Beach"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Wichita"
+    }
+  ],
+  "tokens": 1881,
+  "time": 6.4820215702056885
+}

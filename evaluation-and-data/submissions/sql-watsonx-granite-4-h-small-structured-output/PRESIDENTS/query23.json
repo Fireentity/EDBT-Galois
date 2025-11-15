@@ -1,0 +1,16 @@
+{
+  "result_set": [
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893
+    }
+  ],
+  "tokens": 502,
+  "time": 1.7483775615692139
+}

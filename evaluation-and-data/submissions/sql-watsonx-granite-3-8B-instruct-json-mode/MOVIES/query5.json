@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography, Comedy, Crime",
+      "birthyear": null
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005,
+      "genres": "Drama, History, Thriller",
+      "birthyear": null
+    },
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Action, Adventure",
+      "birthyear": null
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography, Drama, History",
+      "birthyear": null
+    },
+    {
+      "originaltitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Biography, Drama, History",
+      "birthyear": null
+    }
+  ],
+  "tokens": 766,
+  "time": 2.346562623977661
+}

@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "name": "Woodrow Wilson",
+      "party": "Democratic",
+      "start_year": 1913
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1945
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1963
+    },
+    {
+      "name": "Jimmy Carter",
+      "party": "Democratic",
+      "start_year": 1977
+    }
+  ],
+  "tokens": 623,
+  "time": 5.640665531158447
+}

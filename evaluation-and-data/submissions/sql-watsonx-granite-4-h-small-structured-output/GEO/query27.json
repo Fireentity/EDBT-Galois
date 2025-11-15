@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "state_name": "California"
+    },
+    {
+      "state_name": "Florida"
+    },
+    {
+      "state_name": "Georgia"
+    },
+    {
+      "state_name": "Illinois"
+    },
+    {
+      "state_name": "Michigan"
+    },
+    {
+      "state_name": "New York"
+    },
+    {
+      "state_name": "North Carolina"
+    },
+    {
+      "state_name": "Ohio"
+    },
+    {
+      "state_name": "Pennsylvania"
+    },
+    {
+      "state_name": "Texas"
+    },
+    {
+      "state_name": "Virginia"
+    },
+    {
+      "state_name": "Washington"
+    }
+  ],
+  "tokens": 1217,
+  "time": 4.752801179885864
+}
