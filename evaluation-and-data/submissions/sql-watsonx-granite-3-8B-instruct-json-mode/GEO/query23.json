@@ -1,0 +1,102 @@
+{
+  "result_set": [
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Sacramento"
+    },
+    {
+      "capital": "Phoenix"
+    },
+    {
+      "capital": "Austin"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Baton Rouge"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Columbus"
+    },
+    {
+      "capital": "Indianapolis"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Jefferson City"
+    },
+    {
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Boston"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Denver"
+    },
+    {
+      "capital": "Cheyenne"
+    },
+    {
+      "capital": "Salt Lake City"
+    },
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Honolulu"
+    }
+  ],
+  "tokens": 1585,
+  "time": 3.839949607849121
+}

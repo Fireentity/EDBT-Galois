@@ -1,0 +1,40 @@
+{
+  "result_set": [
+    {
+      "Rank": 69,
+      "Company": "Intel Corporation",
+      "Ticker": "INTC",
+      "Sector": "Technology",
+      "Industry": "Semiconductors",
+      "Profitable": true,
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Growth_in_Jobs": false,
+      "Change_in_Rank": 1,
+      "Gained_in_Rank": true,
+      "Dropped_in_Rank": false,
+      "Newcomer_to_the_Fortune500": false,
+      "Global500": true,
+      "Worlds_Most_Admired_Companies": true,
+      "Best_Companies_to_Work_For": true,
+      "Number_of_employees": 1109000,
+      "MarketCap_March28_M": 190000000000,
+      "Revenues_M": 72000000000,
+      "RevenuePercentChange": 1.5,
+      "Profits_M": 20000000000,
+      "ProfitsPercentChange": -10.5,
+      "Assets_M": 140000000000,
+      "CEO": "Patrick P. Gelsinger",
+      "Country": "USA",
+      "HeadquartersCity": "Santa Clara",
+      "HeadquartersState": "California",
+      "Website": "www.intel.com",
+      "CompanyType": "Public",
+      "Footnote": "",
+      "MarketCap_Updated_M": 190000000000,
+      "Updated": "2022-03-28"
+    }
+  ],
+  "tokens": 1474,
+  "time": 4.008948087692261
+}

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Drama|War",
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": 169
+    },
+    {
+      "originaltitle": "The Lost World: Jurassic Park",
+      "startyear": 1997,
+      "genres": "Action|Sci-Fi",
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": 127
+    },
+    {
+      "originaltitle": "Amistad",
+      "startyear": 1997,
+      "genres": "Biography|Drama|History",
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": 155
+    }
+  ],
+  "tokens": 740,
+  "time": 2.152345657348633
+}

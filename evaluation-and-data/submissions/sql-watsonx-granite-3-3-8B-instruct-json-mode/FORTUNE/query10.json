@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "company": "Intel Corporation",
+      "headquartersstate": "California",
+      "ticker": "INTC",
+      "ceo": "Patrick P. Gelsinger",
+      "founder_is_ceo": false,
+      "femaleceo": false,
+      "number_of_employees": 110800
+    },
+    {
+      "company": "Cisco Systems, Inc.",
+      "headquartersstate": "California",
+      "ticker": "CSCO",
+      "ceo": "Chuck Robbins",
+      "founder_is_ceo": false,
+      "femaleceo": false,
+      "number_of_employees": 78400
+    }
+  ],
+  "tokens": 1221,
+  "time": 1.6516687870025635
+}

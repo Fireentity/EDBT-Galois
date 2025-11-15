@@ -1,0 +1,58 @@
+{
+  "result_set": [
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "party": "PSUV"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "party": "PSUV"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "COPEI"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "AD"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "AD"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "AD"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "AD"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "AD"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "party": "AD"
+    },
+    {
+      "name": "Isa\u00edas Medina Angarita",
+      "party": "AD"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "party": "AD"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "party": "GOMEZ"
+    },
+    {
+      "name": "Cipriano Castro",
+      "party": "LIBERAL"
+    }
+  ],
+  "tokens": 648,
+  "time": 5.609842538833618
+}

@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Clear Lake"
+    },
+    {
+      "lake_name": "Lake Shasta"
+    },
+    {
+      "lake_name": "Mono Lake"
+    },
+    {
+      "lake_name": "Lake Oroville"
+    },
+    {
+      "lake_name": "Lake Berryessa"
+    },
+    {
+      "lake_name": "Lake Havasu"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Mohave"
+    }
+  ],
+  "tokens": 1164,
+  "time": 2.472853660583496
+}

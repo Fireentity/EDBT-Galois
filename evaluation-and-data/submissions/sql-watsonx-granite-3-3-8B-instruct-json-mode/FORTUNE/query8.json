@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "company": "Exxon Mobil Corporation",
+      "ceo": "Darren W. Woods"
+    },
+    {
+      "company": "AT&T Inc.",
+      "ceo": "John T. Stankey"
+    }
+  ],
+  "tokens": 1101,
+  "time": 0.8416152000427246
+}
