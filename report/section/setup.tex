@@ -32,4 +32,11 @@ chmod +x ./run-galois.sh && ./run-galois.sh
 \end{verbatim}
 This command initializes the required submodules, builds and starts the containers, launches the FastAPI server on port~8000, executes all queries, and runs the evaluation automatically. Upon completion, results are saved in \texttt{evaluation-and-data/submissions}.
 
+(include that the formatting of the config name for an experiment is done like this:
+
+[sql/nl]-[json-mode/strcutured-output]-[model and provider name]  )
+
+at runtime models that are written in the config file are instantiated and up. for experimenting with a model, it is enough to write the name of the model in the experiment-config.json file following the given format and define the regex of the input query file type (usually it is .sql for sql queries and .txt for nl queries)
+
+
 \subsubsection*{Experiment Configurations}
