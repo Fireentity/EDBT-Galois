@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    }
+  ],
+  "tokens": 1140,
+  "time": 0.7915534973144531
+}

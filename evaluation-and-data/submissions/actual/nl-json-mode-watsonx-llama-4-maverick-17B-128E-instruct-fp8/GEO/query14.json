@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 31800,
+      "country_name": "United States",
+      "state_name": "Minnesota, Wisconsin, Michigan"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58000,
+      "country_name": "United States",
+      "state_name": "Wisconsin, Michigan, Illinois, Indiana"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25700,
+      "country_name": "United States",
+      "state_name": "Michigan, Ohio, Pennsylvania, New York"
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": 18960,
+      "country_name": "United States",
+      "state_name": "New York"
+    }
+  ],
+  "tokens": 1183,
+  "time": 2.2834417819976807
+}

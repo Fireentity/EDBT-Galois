@@ -13,6 +13,8 @@ class IBMStructuredOutputLLMConfig(BaseModel):
     url: str = "https://us-south.ml.cloud.ibm.com"
     project_id: str
     max_tokens: int
+    min_tokens: Optional[int] = 1
+    repetition_penalty: Optional[float] = 1.0
 
     def to_runtime(self) -> StructuredOutputIBMLLM:
         return StructuredOutputIBMLLM(
@@ -23,5 +25,7 @@ class IBMStructuredOutputLLMConfig(BaseModel):
             model=self.model,
             url=self.url,
             project_id=self.project_id,
-            max_tokens=self.max_tokens
+            max_tokens=self.max_tokens,
+            min_tokens=self.min_tokens,
+            repetition_penalty=self.repetition_penalty,
         )

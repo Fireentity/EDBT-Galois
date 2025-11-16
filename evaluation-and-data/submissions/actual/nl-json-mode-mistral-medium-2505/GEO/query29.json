@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "density": 94.65,
+      "population": 4887871
+    },
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "density": 56.39,
+      "population": 2988248
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "density": 50.25,
+      "population": 5540545
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 182.99,
+      "population": 6691878
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "density": 110.33,
+      "population": 4468402
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "density": 67.14,
+      "population": 5611179
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "density": 87.26,
+      "population": 6126452
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Santa Fe",
+      "density": 17.16,
+      "population": 2095428
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "density": 55.22,
+      "population": 3930864
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 155.36,
+      "population": 5024369
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 159.06,
+      "population": 6770010
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 105.23,
+      "population": 5813568
+    }
+  ],
+  "tokens": 1640,
+  "time": 11.192227363586426
+}

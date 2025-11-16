@@ -1,0 +1,186 @@
+{
+  "result_set": [
+    {
+      "Company": "Walmart Inc.",
+      "HeadquartersState": "AR"
+    },
+    {
+      "Company": "Amazon.com Inc.",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "The Kroger Co.",
+      "HeadquartersState": "OH"
+    },
+    {
+      "Company": "Costco Wholesale Corp.",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "Target Corp.",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "UnitedHealth Group Inc.",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "CVS Health Corp.",
+      "HeadquartersState": "RI"
+    },
+    {
+      "Company": "General Motors Co.",
+      "HeadquartersState": "MI"
+    },
+    {
+      "Company": "AT&T Inc.",
+      "HeadquartersState": "TX"
+    },
+    {
+      "Company": "Chevron Corp.",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Ford Motor Co.",
+      "HeadquartersState": "MI"
+    },
+    {
+      "Company": "Berkshire Hathaway Inc.",
+      "HeadquartersState": "NE"
+    },
+    {
+      "Company": "Apple Inc.",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Exxon Mobil Corp.",
+      "HeadquartersState": "TX"
+    },
+    {
+      "Company": "Walgreens Boots Alliance Inc.",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "Comcast Corp.",
+      "HeadquartersState": "PA"
+    },
+    {
+      "Company": "Procter & Gamble Co.",
+      "HeadquartersState": "OH"
+    },
+    {
+      "Company": "Verizon Communications Inc.",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Home Depot Inc.",
+      "HeadquartersState": "GA"
+    },
+    {
+      "Company": "Johnson & Johnson",
+      "HeadquartersState": "NJ"
+    },
+    {
+      "Company": "JPMorgan Chase & Co.",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Bank of America Corp.",
+      "HeadquartersState": "NC"
+    },
+    {
+      "Company": "Intel Corp.",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "McDonald's Corp.",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "Citigroup Inc.",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "American Express Co.",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "ConocoPhillips",
+      "HeadquartersState": "TX"
+    },
+    {
+      "Company": "Nike Inc.",
+      "HeadquartersState": "OR"
+    },
+    {
+      "Company": "PepsiCo Inc.",
+      "HeadquartersState": "NC"
+    },
+    {
+      "Company": "Caterpillar Inc.",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "3M Co.",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "Honeywell International Inc.",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "IBM Corp.",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Kroger Co.",
+      "HeadquartersState": "OH"
+    },
+    {
+      "Company": "AmerisourceBergen Corp.",
+      "HeadquartersState": "PA"
+    },
+    {
+      "Company": "Merck & Co. Inc.",
+      "HeadquartersState": "NJ"
+    },
+    {
+      "Company": "United Parcel Service Inc.",
+      "HeadquartersState": "GA"
+    },
+    {
+      "Company": "Boeing Co.",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "Cisco Systems Inc.",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Oracle Corp.",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "General Electric Co.",
+      "HeadquartersState": "MA"
+    },
+    {
+      "Company": "Walt Disney Co.",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Abbott Laboratories",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "Allstate Corp.",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "Alphabet Inc.",
+      "HeadquartersState": "CA"
+    }
+  ],
+  "tokens": 1911,
+  "time": 23.440160751342773
+}

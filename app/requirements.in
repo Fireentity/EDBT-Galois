@@ -14,3 +14,4 @@ langchain-ibm>=1.0.0,<2
 outlines>=1.2.8,<2
 sqlglot>=27.29.0,<28
 pytest>=9.0.0,<10
+json-repair>=0.53.0,<1

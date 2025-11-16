@@ -1,0 +1,74 @@
+{
+  "result_set": [
+    {
+      "column1": "The Last Challenge",
+      "column2": 1967
+    },
+    {
+      "column1": "The Big Operator",
+      "column2": 1959
+    },
+    {
+      "column1": "That Funny Feeling",
+      "column2": 1965
+    },
+    {
+      "column1": "The Tartars",
+      "column2": 1961
+    },
+    {
+      "column1": "The Horizontal Lieutenant",
+      "column2": 1962
+    },
+    {
+      "column1": "Fun in Acapulco",
+      "column2": 1963
+    },
+    {
+      "column1": "The Young Racers",
+      "column2": 1963
+    },
+    {
+      "column1": "The Golden Arrow",
+      "column2": 1962
+    },
+    {
+      "column1": "The Adventures of Quentin Durward",
+      "column2": 1955
+    },
+    {
+      "column1": "Ivanhoe",
+      "column2": 1952
+    },
+    {
+      "column1": "Tip on a Dead Jockey",
+      "column2": 1957
+    },
+    {
+      "column1": "Killers from Space",
+      "column2": 1954
+    },
+    {
+      "column1": "Jailhouse Rock",
+      "column2": 1957
+    },
+    {
+      "column1": "The Prisoner of Zenda",
+      "column2": 1952
+    },
+    {
+      "column1": "It Happened in Athens",
+      "column2": 1962
+    },
+    {
+      "column1": "The Rains of Ranchipur",
+      "column2": 1955
+    },
+    {
+      "column1": "Athena",
+      "column2": 1954
+    }
+  ],
+  "tokens": 742,
+  "time": 3.7483084201812744
+}

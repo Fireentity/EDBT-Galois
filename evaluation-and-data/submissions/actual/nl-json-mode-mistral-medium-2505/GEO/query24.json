@@ -1,0 +1,144 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "population": 4779736,
+      "area": 52420
+    },
+    {
+      "state_name": "Alaska",
+      "population": 710231,
+      "area": 665384
+    },
+    {
+      "state_name": "Arizona",
+      "population": 6392017,
+      "area": 113990
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 2915918,
+      "area": 53179
+    },
+    {
+      "state_name": "California",
+      "population": 37253956,
+      "area": 163695
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5029196,
+      "area": 104094
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 3574097,
+      "area": 5543
+    },
+    {
+      "state_name": "Delaware",
+      "population": 897934,
+      "area": 2489
+    },
+    {
+      "state_name": "Florida",
+      "population": 18801310,
+      "area": 65758
+    },
+    {
+      "state_name": "Georgia",
+      "population": 9687653,
+      "area": 59425
+    },
+    {
+      "state_name": "Hawaii",
+      "population": 1360301,
+      "area": 10932
+    },
+    {
+      "state_name": "Idaho",
+      "population": 1567582,
+      "area": 83569
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12830632,
+      "area": 57914
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6483802,
+      "area": 36420
+    },
+    {
+      "state_name": "Iowa",
+      "population": 3046355,
+      "area": 56273
+    },
+    {
+      "state_name": "Kansas",
+      "population": 2853118,
+      "area": 82278
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 4339367,
+      "area": 40408
+    },
+    {
+      "state_name": "Louisiana",
+      "population": 4533372,
+      "area": 52378
+    },
+    {
+      "state_name": "Maine",
+      "population": 1328361,
+      "area": 35380
+    },
+    {
+      "state_name": "Maryland",
+      "population": 5773552,
+      "area": 12406
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 6547629,
+      "area": 10555
+    },
+    {
+      "state_name": "Michigan",
+      "population": 9883640,
+      "area": 96714
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5303925,
+      "area": 86936
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 2967297,
+      "area": 48432
+    },
+    {
+      "state_name": "Missouri",
+      "population": 5988927,
+      "area": 69707
+    },
+    {
+      "state_name": "Montana",
+      "population": 989415,
+      "area": 147040
+    },
+    {
+      "state_name": "Nebraska",
+      "population": 1826341,
+      "area": 77348
+    },
+    {
+      "state_name": "Nevada"
+    }
+  ],
+  "tokens": 2053,
+  "time": 21.069495916366577
+}

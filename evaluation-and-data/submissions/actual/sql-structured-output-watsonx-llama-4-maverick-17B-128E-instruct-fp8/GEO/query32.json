@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": null,
+      "population": null,
+      "area_squared_miles": null
+    }
+  ],
+  "tokens": 983,
+  "time": 0.8665921688079834
+}

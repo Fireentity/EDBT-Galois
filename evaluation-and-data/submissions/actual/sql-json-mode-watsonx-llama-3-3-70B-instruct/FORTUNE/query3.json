@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "Company": "Walmart",
+      "HeadquartersState": "AR"
+    },
+    {
+      "Company": "Amazon",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "Apple",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Berkshire Hathaway",
+      "HeadquartersState": "NE"
+    },
+    {
+      "Company": "UnitedHealth Group",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "McKesson",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Cardinal Health",
+      "HeadquartersState": "OH"
+    },
+    {
+      "Company": "Costco",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "AmerisourceBergen",
+      "HeadquartersState": "PA"
+    },
+    {
+      "Company": "Alphabet",
+      "HeadquartersState": "CA"
+    }
+  ],
+  "tokens": 1088,
+  "time": 4.670761585235596
+}

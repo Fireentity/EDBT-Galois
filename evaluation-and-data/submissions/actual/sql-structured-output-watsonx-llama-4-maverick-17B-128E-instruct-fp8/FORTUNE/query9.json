@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "Company": null,
+      "HeadquartersState": null,
+      "Ticker": null,
+      "CEO": null,
+      "Founder_is_CEO": null,
+      "FemaleCEO": null,
+      "Number_of_employees": null
+    }
+  ],
+  "tokens": 889,
+  "time": 1.099083423614502
+}

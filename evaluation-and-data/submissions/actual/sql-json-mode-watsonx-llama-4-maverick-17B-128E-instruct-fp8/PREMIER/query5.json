@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "home_team": "Manchester City",
+      "away_team": null,
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "home_team": "Arsenal",
+      "away_team": null,
+      "home_goals": null,
+      "away_goals": null
+    },
+    {
+      "home_team": "Tottenham",
+      "away_team": null,
+      "home_goals": null,
+      "away_goals": null
+    }
+  ],
+  "tokens": 777,
+  "time": 1.502655029296875
+}

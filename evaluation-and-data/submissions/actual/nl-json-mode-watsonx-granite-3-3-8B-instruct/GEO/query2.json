@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York City",
+      "population": 8336817,
+      "country_name": "USA",
+      "state_name": "New York"
+    },
+    {
+      "city_name": "Los Angeles",
+      "population": 3979576,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Chicago",
+      "population": 2693976,
+      "country_name": "USA",
+      "state_name": "Illinois"
+    },
+    {
+      "city_name": "Houston",
+      "population": 2320268,
+      "country_name": "USA",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Phoenix",
+      "population": 1680992,
+      "country_name": "USA",
+      "state_name": "Arizona"
+    },
+    {
+      "city_name": "Philadelphia",
+      "population": 1584138,
+      "country_name": "USA",
+      "state_name": "Pennsylvania"
+    },
+    {
+      "city_name": "San Antonio",
+      "population": 1547253,
+      "country_name": "USA",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "San Diego",
+      "population": 1423851,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Dallas",
+      "population": 1343573,
+      "country_name": "USA",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "San Jose",
+      "population": 1021795,
+      "country_name": "USA",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 1543,
+  "time": 5.023298263549805
+}

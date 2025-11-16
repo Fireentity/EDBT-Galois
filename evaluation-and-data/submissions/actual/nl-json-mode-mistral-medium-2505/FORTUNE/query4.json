@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "HeadquartersCity": "Atlanta"
+    },
+    {
+      "HeadquartersCity": "Dallas"
+    }
+  ],
+  "tokens": 969,
+  "time": 0.8791706562042236
+}

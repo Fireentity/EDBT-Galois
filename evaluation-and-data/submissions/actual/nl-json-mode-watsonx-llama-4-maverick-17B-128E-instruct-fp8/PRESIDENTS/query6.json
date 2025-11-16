@@ -1,0 +1,76 @@
+{
+  "result_set": [
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1974,
+      "end_year": 1979,
+      "cardinal_number": "57",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "start_year": 1979,
+      "end_year": 1984,
+      "cardinal_number": "58",
+      "party": "Partido Social Cristiano COPEI"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "start_year": 1984,
+      "end_year": 1989,
+      "cardinal_number": "59",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1989,
+      "end_year": 1993,
+      "cardinal_number": "60",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    },
+    {
+      "name": "Ram\u00f3n Jos\u00e9 Vel\u00e1squez",
+      "start_year": 1993,
+      "end_year": 1994,
+      "cardinal_number": "61",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "62",
+      "party": "Convergencia"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez Fr\u00edas",
+      "start_year": 1999,
+      "end_year": 2000,
+      "cardinal_number": "63",
+      "party": "Movimiento Quinta Rep\u00fablica"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez Fr\u00edas",
+      "start_year": 2000,
+      "end_year": 2007,
+      "cardinal_number": "64",
+      "party": "Movimiento Quinta Rep\u00fablica"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez Fr\u00edas",
+      "start_year": 2007,
+      "end_year": 2013,
+      "cardinal_number": "65",
+      "party": "Partido Socialista Unido de Venezuela"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro Moros",
+      "start_year": 2013,
+      "end_year": null,
+      "cardinal_number": "66",
+      "party": "Partido Socialista Unido de Venezuela"
+    }
+  ],
+  "tokens": 809,
+  "time": 5.000572681427002
+}

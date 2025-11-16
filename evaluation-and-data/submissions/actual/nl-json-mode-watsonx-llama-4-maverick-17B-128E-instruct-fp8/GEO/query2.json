@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York City"
+    },
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Houston"
+    },
+    {
+      "city_name": "Phoenix"
+    }
+  ],
+  "tokens": 1038,
+  "time": 0.8188583850860596
+}

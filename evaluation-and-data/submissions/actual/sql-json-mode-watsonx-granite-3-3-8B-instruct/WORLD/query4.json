@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "region": "Antarctica"
+    },
+    {
+      "region": "Arctic"
+    },
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Europe"
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Oceania"
+    },
+    {
+      "region": "South America"
+    }
+  ],
+  "tokens": 1553,
+  "time": 1.9159884452819824
+}

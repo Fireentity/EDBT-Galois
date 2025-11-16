@@ -1,0 +1,33 @@
+{
+  "result_set": [
+    {
+      "Company": "Intel",
+      "HeadquartersState": "California",
+      "Ticker": "INTC",
+      "CEO": "Pat Gelsinger",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 128000
+    },
+    {
+      "Company": "NVIDIA",
+      "HeadquartersState": "California",
+      "Ticker": "NVDA",
+      "CEO": "Jensen Huang",
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Number_of_employees": 29600
+    },
+    {
+      "Company": "Cisco Systems",
+      "HeadquartersState": "California",
+      "Ticker": "CSCO",
+      "CEO": "Charles H. Robbins",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 83900
+    }
+  ],
+  "tokens": 1104,
+  "time": 2.3590779304504395
+}

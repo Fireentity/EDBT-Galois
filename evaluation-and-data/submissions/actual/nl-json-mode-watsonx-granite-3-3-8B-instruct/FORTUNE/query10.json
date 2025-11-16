@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "Company": "Apple Inc.",
+      "HeadquartersState": "CA",
+      "Ticker": "AAPL",
+      "CEO": "Tim Cook",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 193000
+    },
+    {
+      "Company": "Google LLC",
+      "HeadquartersState": "CA",
+      "Ticker": "GOOGL",
+      "CEO": "Sundar Pichai",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 169000
+    },
+    {
+      "Company": "Facebook, Inc.",
+      "HeadquartersState": "CA",
+      "Ticker": "FB",
+      "CEO": "Mark Zuckerberg",
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Number_of_employees": 68900
+    },
+    {
+      "Company": "Hewlett-Packard Co.",
+      "HeadquartersState": "CA",
+      "Ticker": "HPQ",
+      "CEO": "Enrique Lores",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 267000
+    },
+    {
+      "Company": "Cisco Systems, Inc.",
+      "HeadquartersState": "CA",
+      "Ticker": "CSCO",
+      "CEO": "Chuck Robbins",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 80000
+    },
+    {
+      "Company": "Intel Corporation",
+      "HeadquartersState": "CA",
+      "Ticker": "INTC",
+      "CEO": "Patrick Gelsinger",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 119000
+    }
+  ],
+  "tokens": 1487,
+  "time": 4.432716131210327
+}

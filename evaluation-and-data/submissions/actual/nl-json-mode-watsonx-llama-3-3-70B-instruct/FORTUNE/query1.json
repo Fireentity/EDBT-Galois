@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "Rank": 1,
+      "Company": "Walmart Inc."
+    },
+    {
+      "Rank": 2,
+      "Company": "Amazon.com Inc."
+    },
+    {
+      "Rank": 3,
+      "Company": "Exxon Mobil Corp."
+    },
+    {
+      "Rank": 4,
+      "Company": "Apple Inc."
+    },
+    {
+      "Rank": 5,
+      "Company": "UnitedHealth Group Inc."
+    },
+    {
+      "Rank": 6,
+      "Company": "Berkshire Hathaway Inc."
+    },
+    {
+      "Rank": 7,
+      "Company": "McKesson Corp."
+    },
+    {
+      "Rank": 8,
+      "Company": "Cardinal Health Inc."
+    },
+    {
+      "Rank": 9,
+      "Company": "AmerisourceBergen Corp."
+    },
+    {
+      "Rank": 10,
+      "Company": "Alphabet Inc."
+    }
+  ],
+  "tokens": 1082,
+  "time": 4.927724123001099
+}

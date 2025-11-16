@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "title": "War Horse",
+      "year": 2011,
+      "genres": "Drama,War",
+      "birthyear": 1946
+    },
+    {
+      "title": "Lincoln",
+      "year": 2012,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "title": "Bridge of Spies",
+      "year": 2015,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "title": "The Post",
+      "year": 2017,
+      "genres": "Drama,History",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 560,
+  "time": 1.7715263366699219
+}

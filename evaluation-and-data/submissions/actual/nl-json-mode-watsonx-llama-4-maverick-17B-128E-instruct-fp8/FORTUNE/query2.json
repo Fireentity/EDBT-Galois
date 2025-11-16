@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "Company": "Chesapeake Energy",
+      "CEO": "Domenic J. Dell'Osso Jr."
+    },
+    {
+      "Company": "Love's Travel Stops & Country Stores",
+      "CEO": "Tom Love"
+    },
+    {
+      "Company": "Huntington Bancshares",
+      "CEO": "Stephen D. Steinour was CEO; now it is Zach Mauer, though not confirmed in the data provided"
+    },
+    {
+      "Company": "Oklahoma Natural Gas (ONG)",
+      "CEO": null
+    },
+    {
+      "Company": "OGE Energy",
+      "CEO": "Sean Trauschke"
+    },
+    {
+      "Company": "Oneok Inc",
+      "CEO": "Pierce H. Norton II"
+    }
+  ],
+  "tokens": 1047,
+  "time": 1.813218116760254
+}

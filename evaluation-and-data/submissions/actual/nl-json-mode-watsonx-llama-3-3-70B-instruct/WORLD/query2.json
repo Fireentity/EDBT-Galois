@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "name": "Bangladesh",
+      "independence_year": 1971
+    },
+    {
+      "name": "Djibouti",
+      "independence_year": 1977
+    },
+    {
+      "name": "Eritrea",
+      "independence_year": 1993
+    },
+    {
+      "name": "Namibia",
+      "independence_year": 1990
+    },
+    {
+      "name": "South Sudan",
+      "independence_year": 2011
+    }
+  ],
+  "tokens": 1441,
+  "time": 2.9187324047088623
+}

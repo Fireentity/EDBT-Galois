@@ -1,0 +1,16 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": null,
+      "capital": null
+    },
+    {
+      "state_name": "Texas",
+      "population": null,
+      "capital": null
+    }
+  ],
+  "tokens": 1067,
+  "time": 0.9425199031829834
+}

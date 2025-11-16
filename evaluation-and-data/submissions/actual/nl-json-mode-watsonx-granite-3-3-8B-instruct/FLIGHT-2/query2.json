@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "airline": 1,
+      "flightno": 101,
+      "sourceairport": "JFK",
+      "destairport": "LAX"
+    },
+    {
+      "airline": 2,
+      "flightno": 202,
+      "sourceairport": "ATL",
+      "destairport": "SFO"
+    },
+    {
+      "airline": 3,
+      "flightno": 303,
+      "sourceairport": "ORD",
+      "destairport": "LAX"
+    }
+  ],
+  "tokens": 1048,
+  "time": 1.2762424945831299
+}

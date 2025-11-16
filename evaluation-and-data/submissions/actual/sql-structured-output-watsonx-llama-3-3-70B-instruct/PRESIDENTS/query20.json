@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic', num': 16}]} is incorrect due to the following reasons - The query asks to return 'party' and 'count(party)' which is aliased as 'num'. Also, the count of parties should be an integer. Here is the correct response - {",
+      "num": null
+    }
+  ],
+  "tokens": 1314,
+  "time": 24.683818340301514
+}

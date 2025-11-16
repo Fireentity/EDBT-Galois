@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "count(DISTINCT river_name)": null
+    }
+  ],
+  "tokens": 932,
+  "time": 0.5552513599395752
+}

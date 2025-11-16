@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "state_name": "California, United States of America (USA)",
+      "capital": null
+    },
+    {
+      "state_name": null,
+      "capital": "Sacramento"
+    }
+  ],
+  "tokens": 1135,
+  "time": 0.6424386501312256
+}

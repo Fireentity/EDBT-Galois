@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Ch\u0000e1vez",
+      "party": "Fifth Republic Movement"
+    },
+    {
+      "name": "Nicol\u0000e1s Maduro",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Pedro Carmona",
+      "party": "Independent"
+    },
+    {
+      "name": "Diosdado Cabello",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Juan Guaid\u0000f3",
+      "party": "Popular Will"
+    }
+  ],
+  "tokens": 469,
+  "time": 1.8571710586547852
+}

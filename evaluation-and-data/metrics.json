@@ -1,594 +1,167 @@
 {
-  "sql-gpt-4o-2024-08-06-json-mode": {
-    "FLIGHT-2": {
-      "F1-Cell": 0,
-      "Cardinality": 0,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0,
-      "#Queries": 3,
-      "#Tokens": 2843,
-      "Avg-Time": 1.2979573408762615
-    },
-    "FLIGHT-4": {
-      "F1-Cell": 0,
-      "Cardinality": 0,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0,
-      "#Queries": 3,
-      "#Tokens": 4008,
-      "Avg-Time": 0.7785428365071615
-    },
-    "FORTUNE": {
-      "F1-Cell": 0,
-      "Cardinality": 0,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0,
-      "#Queries": 10,
-      "#Tokens": 9528,
-      "Avg-Time": 0.9110189199447631
-    },
-    "GEO": {
-      "F1-Cell": 0.4000733595612361,
-      "Cardinality": 0.6875468774086101,
-      "Tuple-Constraint": 0.31549452385849447,
-      "AVG-Score": 0.46770492027611354,
-      "#Queries": 32,
-      "#Tokens": 36878,
-      "Avg-Time": 7.398231528699398
-    },
-    "MOVIES": {
-      "F1-Cell": 0.45043412629168245,
-      "Cardinality": 0.4509398242055443,
-      "Tuple-Constraint": 0.2574532341672301,
-      "AVG-Score": 0.3862757282214856,
-      "#Queries": 9,
-      "#Tokens": 5651,
-      "Avg-Time": 4.345569213231404
-    },
-    "PREMIER": {
-      "F1-Cell": 0,
-      "Cardinality": 0.2,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.06666666666666667,
-      "#Queries": 5,
-      "#Tokens": 3599,
-      "Avg-Time": 1.1660122394561767
-    },
-    "PRESIDENTS": {
-      "F1-Cell": 0.46036869639027783,
-      "Cardinality": 0.6122130749221051,
-      "Tuple-Constraint": 0.34636947720471745,
-      "AVG-Score": 0.4729837495057001,
-      "#Queries": 26,
-      "#Tokens": 14875,
-      "Avg-Time": 1.6183403088496282
-    },
-    "WORLD": {
-      "F1-Cell": 0,
-      "Cardinality": 0.25,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.08333333333333333,
-      "#Queries": 4,
-      "#Tokens": 5591,
-      "Avg-Time": 0.8951600790023804
+  "nl-json-mode-watsonx-granite-3-3-8B-instruct": {
+    "ALL": {
+      "F1-Cell": 0.1653968208574555,
+      "Cardinality": 0.43243405977726257,
+      "Tuple-Constraint": 0.06401678547593206,
+      "AVG-Score": 0.2206158887035501,
+      "#Queries": 92,
+      "#Tokens": 97086,
+      "Avg-Time": 3.654031947903011
     }
   },
-  "sql-gpt-4o-mini-json-mode": {
-    "FLIGHT-2": {
-      "F1-Cell": 0.3333333333333333,
-      "Cardinality": 0.6666666666666666,
-      "Tuple-Constraint": 0.3333333333333333,
-      "AVG-Score": 0.4444444444444444,
-      "#Queries": 3,
-      "#Tokens": 2865,
-      "Avg-Time": 1.3433383305867512
-    },
-    "FLIGHT-4": {
-      "F1-Cell": 0.14814814814814817,
-      "Cardinality": 0.5833333333333334,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.24382716049382713,
-      "#Queries": 3,
-      "#Tokens": 4145,
-      "Avg-Time": 3.6773644288380942
-    },
-    "FORTUNE": {
-      "F1-Cell": 0.14126984126984127,
-      "Cardinality": 0.16363636363636364,
-      "Tuple-Constraint": 0.045454545454545456,
-      "AVG-Score": 0.1167869167869168,
-      "#Queries": 10,
-      "#Tokens": 9665,
-      "Avg-Time": 1.5824872970581054
-    },
-    "GEO": {
-      "F1-Cell": 0.3459603344565614,
-      "Cardinality": 0.6585063493151728,
-      "Tuple-Constraint": 0.25047014872382517,
-      "AVG-Score": 0.4183122774985198,
-      "#Queries": 32,
-      "#Tokens": 38092,
-      "Avg-Time": 3.9123984649777412
-    },
-    "MOVIES": {
-      "F1-Cell": 0.26286635472681985,
-      "Cardinality": 0.3120134119386815,
-      "Tuple-Constraint": 0.12784242553645778,
-      "AVG-Score": 0.23424073073398638,
-      "#Queries": 9,
-      "#Tokens": 5163,
-      "Avg-Time": 4.501088725195991
-    },
-    "PREMIER": {
-      "F1-Cell": 0,
-      "Cardinality": 0,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0,
-      "#Queries": 5,
-      "#Tokens": 3586,
-      "Avg-Time": 1.3928579330444335
-    },
-    "PRESIDENTS": {
-      "F1-Cell": 0.23996372681605707,
-      "Cardinality": 0.49005930700174677,
-      "Tuple-Constraint": 0.16662363824835222,
-      "AVG-Score": 0.298882224022052,
-      "#Queries": 26,
-      "#Tokens": 14199,
-      "Avg-Time": 4.114792191065275
-    },
-    "WORLD": {
-      "F1-Cell": 0.008333333333333333,
-      "Cardinality": 0.2727272727272727,
-      "Tuple-Constraint": 0.004545454545454545,
-      "AVG-Score": 0.0952020202020202,
-      "#Queries": 4,
-      "#Tokens": 5666,
-      "Avg-Time": 1.4547364711761475
+  "nl-json-mode-watsonx-granite-4-h-small": {
+    "ALL": {
+      "F1-Cell": 0.30961586531628404,
+      "Cardinality": 0.6465899466054542,
+      "Tuple-Constraint": 0.20161182087486082,
+      "AVG-Score": 0.3859392109321998,
+      "#Queries": 92,
+      "#Tokens": 91392,
+      "Avg-Time": 5.8864872896152995
     }
   },
-  "sql-gpt-o3-mini-2025-01-31-json-mode": {
-    "FLIGHT-2": {
-      "F1-Cell": 0.6666666666666666,
-      "Cardinality": 1,
-      "Tuple-Constraint": 0.6666666666666666,
-      "AVG-Score": 0.7777777777777778,
-      "#Queries": 3,
-      "#Tokens": 5799,
-      "Avg-Time": 9.385306199391684
-    },
-    "FLIGHT-4": {
-      "F1-Cell": 0.16666666666666666,
-      "Cardinality": 0.5,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.2222222222222222,
-      "#Queries": 3,
-      "#Tokens": 5983,
-      "Avg-Time": 12.300988912582397
-    },
-    "FORTUNE": {
-      "F1-Cell": 0.08571428571428572,
-      "Cardinality": 0.1,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.06190476190476191,
-      "#Queries": 10,
-      "#Tokens": 16180,
-      "Avg-Time": 7.250640869140625
-    },
-    "GEO": {
-      "F1-Cell": 0.3086960403674838,
-      "Cardinality": 0.5847678975436328,
-      "Tuple-Constraint": 0.26543410633484166,
-      "AVG-Score": 0.38629934808198607,
-      "#Queries": 32,
-      "#Tokens": 72352,
-      "Avg-Time": 13.23468742519617
-    },
-    "MOVIES": {
-      "F1-Cell": 0.3628379857016812,
-      "Cardinality": 0.3723867478025693,
-      "Tuple-Constraint": 0.16093306288032455,
-      "AVG-Score": 0.29871926546152505,
-      "#Queries": 9,
-      "#Tokens": 17685,
-      "Avg-Time": 18.829479667875503
-    },
-    "PREMIER": {
-      "F1-Cell": 0,
-      "Cardinality": 0.2,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.06666666666666667,
-      "#Queries": 5,
-      "#Tokens": 4747,
-      "Avg-Time": 5.2437779903411865
-    },
-    "PRESIDENTS": {
-      "F1-Cell": 0.4476786529436293,
-      "Cardinality": 0.6092204559507851,
-      "Tuple-Constraint": 0.35866142502298104,
-      "AVG-Score": 0.4718535113057985,
-      "#Queries": 26,
-      "#Tokens": 51587,
-      "Avg-Time": 15.890942509357746
-    },
-    "WORLD": {
-      "F1-Cell": 0,
-      "Cardinality": 0.5,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.16666666666666666,
-      "#Queries": 4,
-      "#Tokens": 10143,
-      "Avg-Time": 10.239843606948853
+  "nl-json-mode-watsonx-llama-3-3-70B-instruct": {
+    "ALL": {
+      "F1-Cell": 0.3414764742534952,
+      "Cardinality": 0.6563143049975629,
+      "Tuple-Constraint": 0.18606617839986567,
+      "AVG-Score": 0.3946189858836413,
+      "#Queries": 92,
+      "#Tokens": 86637,
+      "Avg-Time": 5.320008746955706
     }
   },
-  "sql-watsonx-llama-3-3-70B-instruct-json-mode": {
-    "FLIGHT-2": {
-      "F1-Cell": 0.3333333333333333,
-      "Cardinality": 1,
-      "Tuple-Constraint": 0.3333333333333333,
-      "AVG-Score": 0.5555555555555555,
-      "#Queries": 3,
-      "#Tokens": 2939,
-      "Avg-Time": 1.405678669611613
-    },
-    "FLIGHT-4": {
-      "F1-Cell": 0.18602800018729224,
-      "Cardinality": 0.5837539432176656,
-      "Tuple-Constraint": 0.08375527426160338,
-      "AVG-Score": 0.28451240588885374,
-      "#Queries": 3,
-      "#Tokens": 4254,
-      "Avg-Time": 2.1511011918385825
-    },
-    "FORTUNE": {
-      "F1-Cell": 0.2509383753501401,
-      "Cardinality": 0.36866340055293545,
-      "Tuple-Constraint": 0.06727272727272728,
-      "AVG-Score": 0.22895816772526761,
-      "#Queries": 10,
-      "#Tokens": 11998,
-      "Avg-Time": 6.193559527397156
-    },
-    "GEO": {
-      "F1-Cell": 0.359425076227164,
-      "Cardinality": 0.6998883061383061,
-      "Tuple-Constraint": 0.3082573676323676,
-      "AVG-Score": 0.4558569166659459,
-      "#Queries": 32,
-      "#Tokens": 35821,
-      "Avg-Time": 4.8883069306612015
-    },
-    "MOVIES": {
-      "F1-Cell": 0.43362604138592853,
-      "Cardinality": 0.568892605640764,
-      "Tuple-Constraint": 0.18926064315623406,
-      "AVG-Score": 0.3972597633943089,
-      "#Queries": 9,
-      "#Tokens": 5945,
-      "Avg-Time": 6.236082077026367
-    },
-    "PREMIER": {
-      "F1-Cell": 0.42184031507339775,
-      "Cardinality": 0.5048717948717949,
-      "Tuple-Constraint": 0.20384615384615384,
-      "AVG-Score": 0.3768527545971155,
-      "#Queries": 5,
-      "#Tokens": 5193,
-      "Avg-Time": 9.76473789215088
-    },
-    "PRESIDENTS": {
-      "F1-Cell": 0.3677155955655809,
-      "Cardinality": 0.602660277096996,
-      "Tuple-Constraint": 0.23124156545209176,
-      "AVG-Score": 0.4005391460382229,
-      "#Queries": 26,
-      "#Tokens": 13061,
-      "Avg-Time": 3.483458638191223
-    },
-    "WORLD": {
-      "F1-Cell": 0.21130952380952378,
-      "Cardinality": 0.6818181818181818,
-      "Tuple-Constraint": 0.15113636363636362,
-      "AVG-Score": 0.34808802308802306,
-      "#Queries": 4,
-      "#Tokens": 6241,
-      "Avg-Time": 4.811888933181763
+  "nl-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+    "ALL": {
+      "F1-Cell": 0.30201415096027395,
+      "Cardinality": 0.602215242854611,
+      "Tuple-Constraint": 0.2065017706403296,
+      "AVG-Score": 0.37024372148507156,
+      "#Queries": 92,
+      "#Tokens": 76891,
+      "Avg-Time": 1.8335155844688416
     }
   },
-  "sql-gpt-4o-2024-08-06-structured-output": {
-    "FLIGHT-2": {
-      "F1-Cell": 0,
-      "Cardinality": 0,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0,
-      "#Queries": 3,
-      "#Tokens": 2803,
-      "Avg-Time": 1.159989833831787
-    },
-    "FLIGHT-4": {
-      "F1-Cell": 0,
-      "Cardinality": 0.3333333333333333,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.1111111111111111,
-      "#Queries": 3,
-      "#Tokens": 4018,
-      "Avg-Time": 1.5039403438568115
-    },
-    "FORTUNE": {
-      "F1-Cell": 0,
-      "Cardinality": 0,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0,
-      "#Queries": 10,
-      "#Tokens": 9588,
-      "Avg-Time": 0.9624361991882324
-    },
-    "GEO": {
-      "F1-Cell": 0.4228335641615397,
-      "Cardinality": 0.792212394570657,
-      "Tuple-Constraint": 0.32487693066737183,
-      "AVG-Score": 0.5133076297998561,
-      "#Queries": 32,
-      "#Tokens": 36953,
-      "Avg-Time": 3.273153856396675
-    },
-    "MOVIES": {
-      "F1-Cell": 0.30655496766607876,
-      "Cardinality": 0.3386297047554654,
-      "Tuple-Constraint": 0.15280594996619337,
-      "AVG-Score": 0.26599687412924583,
-      "#Queries": 9,
-      "#Tokens": 4920,
-      "Avg-Time": 2.5988210837046304
-    },
-    "PREMIER": {
-      "F1-Cell": 0,
-      "Cardinality": 0.2,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.06666666666666667,
-      "#Queries": 5,
-      "#Tokens": 3623,
-      "Avg-Time": 1.0625402450561523
-    },
-    "PRESIDENTS": {
-      "F1-Cell": 0.47410740088219244,
-      "Cardinality": 0.6231941228596747,
-      "Tuple-Constraint": 0.3651728960081363,
-      "AVG-Score": 0.4874914732500011,
-      "#Queries": 26,
-      "#Tokens": 14077,
-      "Avg-Time": 2.476924777030945
-    },
-    "WORLD": {
-      "F1-Cell": 0.25,
-      "Cardinality": 0.25,
-      "Tuple-Constraint": 0.25,
-      "AVG-Score": 0.25,
-      "#Queries": 4,
-      "#Tokens": 5561,
-      "Avg-Time": 1.0229072570800781
+  "nl-json-mode-mistral-medium-2505": {
+    "ALL": {
+      "F1-Cell": 0.4029360792603133,
+      "Cardinality": 0.6812716051770262,
+      "Tuple-Constraint": 0.3119321466554655,
+      "AVG-Score": 0.4653799436976017,
+      "#Queries": 92,
+      "#Tokens": 96659,
+      "Avg-Time": 5.678264249926028
     }
   },
-  "sql-gpt-4o-mini-structured-output": {
-    "FLIGHT-2": {
-      "F1-Cell": 0.3333333333333333,
-      "Cardinality": 1,
-      "Tuple-Constraint": 0.3333333333333333,
-      "AVG-Score": 0.5555555555555555,
-      "#Queries": 3,
-      "#Tokens": 2824,
-      "Avg-Time": 1.1285987695058186
-    },
-    "FLIGHT-4": {
-      "F1-Cell": 0.11111111111111109,
-      "Cardinality": 0.5833333333333334,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.23148148148148148,
-      "#Queries": 3,
-      "#Tokens": 4095,
-      "Avg-Time": 1.5955407619476318
-    },
-    "FORTUNE": {
-      "F1-Cell": 0.24626984126984128,
-      "Cardinality": 0.3023863636363636,
-      "Tuple-Constraint": 0.15545454545454546,
-      "AVG-Score": 0.23470358345358347,
-      "#Queries": 10,
-      "#Tokens": 9905,
-      "Avg-Time": 3.3381593942642214
-    },
-    "GEO": {
-      "F1-Cell": 0.3588049752818312,
-      "Cardinality": 0.6975343590233296,
-      "Tuple-Constraint": 0.26359164732326495,
-      "AVG-Score": 0.4399769938761419,
-      "#Queries": 32,
-      "#Tokens": 37092,
-      "Avg-Time": 3.0593128576874733
-    },
-    "MOVIES": {
-      "F1-Cell": 0.32234693829576244,
-      "Cardinality": 0.45732931607811506,
-      "Tuple-Constraint": 0.08208319988612506,
-      "AVG-Score": 0.28725315142000085,
-      "#Queries": 9,
-      "#Tokens": 5033,
-      "Avg-Time": 2.760141796535916
-    },
-    "PREMIER": {
-      "F1-Cell": 0,
-      "Cardinality": 0.2,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.06666666666666667,
-      "#Queries": 5,
-      "#Tokens": 3623,
-      "Avg-Time": 0.9692028999328614
-    },
-    "PRESIDENTS": {
-      "F1-Cell": 0.22277155208862115,
-      "Cardinality": 0.4984029084803596,
-      "Tuple-Constraint": 0.11374464589567565,
-      "AVG-Score": 0.27830636882155213,
-      "#Queries": 26,
-      "#Tokens": 13074,
-      "Avg-Time": 2.8515530732961802
-    },
-    "WORLD": {
-      "F1-Cell": 0.03840579710144928,
-      "Cardinality": 0.5602272727272727,
-      "Tuple-Constraint": 0.02159090909090909,
-      "AVG-Score": 0.20674132630654368,
-      "#Queries": 4,
-      "#Tokens": 5636,
-      "Avg-Time": 1.2305905222892761
+  "sql-json-mode-watsonx-granite-3-3-8B-instruct": {
+    "ALL": {
+      "F1-Cell": 0.1868331847003404,
+      "Cardinality": 0.5197377117038093,
+      "Tuple-Constraint": 0.1408849247760221,
+      "AVG-Score": 0.282485273726724,
+      "#Queries": 92,
+      "#Tokens": 94756,
+      "Avg-Time": 2.144262256829635
     }
   },
-  "sql-gpt-o3-mini-2025-01-31-structured-output": {
-    "FLIGHT-2": {
-      "F1-Cell": 0.3333333333333333,
-      "Cardinality": 0.6666666666666666,
-      "Tuple-Constraint": 0.3333333333333333,
-      "AVG-Score": 0.4444444444444444,
-      "#Queries": 3,
-      "#Tokens": 4222,
-      "Avg-Time": 5.462642192840576
-    },
-    "FLIGHT-4": {
-      "F1-Cell": 0,
-      "Cardinality": 0.3333333333333333,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.1111111111111111,
-      "#Queries": 3,
-      "#Tokens": 5733,
-      "Avg-Time": 8.458215395609537
-    },
-    "FORTUNE": {
-      "F1-Cell": 0.12571428571428572,
-      "Cardinality": 0.13958333333333334,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.0884325396825397,
-      "#Queries": 10,
-      "#Tokens": 19514,
-      "Avg-Time": 10.59840476512909
-    },
-    "GEO": {
-      "F1-Cell": 0.2786419837491764,
-      "Cardinality": 0.5664445465686274,
-      "Tuple-Constraint": 0.21840120663650076,
-      "AVG-Score": 0.3544959123181015,
-      "#Queries": 32,
-      "#Tokens": 76175,
-      "Avg-Time": 16.507747821509838
-    },
-    "MOVIES": {
-      "F1-Cell": 0.3378250295323466,
-      "Cardinality": 0.43896025843287506,
-      "Tuple-Constraint": 0.20689655172413793,
-      "AVG-Score": 0.3278939465631199,
-      "#Queries": 9,
-      "#Tokens": 19217,
-      "Avg-Time": 24.805879831314087
-    },
-    "PREMIER": {
-      "F1-Cell": 0,
-      "Cardinality": 0.2,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.06666666666666667,
-      "#Queries": 5,
-      "#Tokens": 6204,
-      "Avg-Time": 6.614226675033569
-    },
-    "PRESIDENTS": {
-      "F1-Cell": 0.48595837346234305,
-      "Cardinality": 0.606001486436269,
-      "Tuple-Constraint": 0.365395861448493,
-      "AVG-Score": 0.48578524044903504,
-      "#Queries": 26,
-      "#Tokens": 50426,
-      "Avg-Time": 18.514449999882626
-    },
-    "WORLD": {
-      "F1-Cell": 0,
-      "Cardinality": 0.5,
-      "Tuple-Constraint": 0,
-      "AVG-Score": 0.16666666666666666,
-      "#Queries": 4,
-      "#Tokens": 10842,
-      "Avg-Time": 14.010789632797241
+  "sql-json-mode-watsonx-granite-4-h-small": {
+    "ALL": {
+      "F1-Cell": 0.256895836036812,
+      "Cardinality": 0.6177470672814366,
+      "Tuple-Constraint": 0.18806209811113414,
+      "AVG-Score": 0.3542350004764609,
+      "#Queries": 92,
+      "#Tokens": 93964,
+      "Avg-Time": 6.394849349623141
     }
   },
-  "sql-watsonx-llama-3-3-70B-instruct-structured-output": {
-    "FLIGHT-2": {
-      "F1-Cell": 0.3333333333333333,
-      "Cardinality": 1,
-      "Tuple-Constraint": 0.3333333333333333,
-      "AVG-Score": 0.5555555555555555,
-      "#Queries": 3,
-      "#Tokens": 2940,
-      "Avg-Time": 2.7048164208730063
-    },
-    "FLIGHT-4": {
-      "F1-Cell": 0.0008428150021070375,
-      "Cardinality": 0.417087276550999,
-      "Tuple-Constraint": 0.0004219409282700422,
-      "AVG-Score": 0.139450677493792,
-      "#Queries": 3,
-      "#Tokens": 5167,
-      "Avg-Time": 14.012880563735962
-    },
-    "FORTUNE": {
-      "F1-Cell": 0.14311827956989248,
-      "Cardinality": 0.30269370534614437,
-      "Tuple-Constraint": 0.03636363636363636,
-      "AVG-Score": 0.1607252070932244,
-      "#Queries": 10,
-      "#Tokens": 11743,
-      "Avg-Time": 6.3211133003234865
-    },
-    "GEO": {
-      "F1-Cell": 0.29150035803070673,
-      "Cardinality": 0.6341335866611602,
-      "Tuple-Constraint": 0.28661032594856123,
-      "AVG-Score": 0.40408142354680937,
-      "#Queries": 32,
-      "#Tokens": 45330,
-      "Avg-Time": 9.517686665058136
-    },
-    "MOVIES": {
-      "F1-Cell": 0.36140572638641877,
-      "Cardinality": 0.5776072025906551,
-      "Tuple-Constraint": 0.12953560371517028,
-      "AVG-Score": 0.3561828442307481,
-      "#Queries": 9,
-      "#Tokens": 5623,
-      "Avg-Time": 4.376601351632012
-    },
-    "PREMIER": {
-      "F1-Cell": 0.20784313725490197,
-      "Cardinality": 0.4356410256410256,
-      "Tuple-Constraint": 0.20487804878048782,
-      "AVG-Score": 0.28278740389213847,
-      "#Queries": 5,
-      "#Tokens": 5914,
-      "Avg-Time": 11.230192613601684
-    },
-    "PRESIDENTS": {
-      "F1-Cell": 0.28909158764940196,
-      "Cardinality": 0.5917767050763002,
-      "Tuple-Constraint": 0.18850652271704904,
-      "AVG-Score": 0.35645827181425044,
-      "#Queries": 26,
-      "#Tokens": 19461,
-      "Avg-Time": 7.66360711134397
-    },
-    "WORLD": {
-      "F1-Cell": 0.16607142857142856,
-      "Cardinality": 0.6181818181818182,
-      "Tuple-Constraint": 0.1034090909090909,
-      "AVG-Score": 0.29588744588744587,
-      "#Queries": 4,
-      "#Tokens": 6002,
-      "Avg-Time": 3.541753113269806
+  "sql-json-mode-watsonx-llama-3-3-70B-instruct": {
+    "ALL": {
+      "F1-Cell": 0.2641519374402605,
+      "Cardinality": 0.5776218282420185,
+      "Tuple-Constraint": 0.19239262604050109,
+      "AVG-Score": 0.34472213057426,
+      "#Queries": 92,
+      "#Tokens": 97488,
+      "Avg-Time": 7.984663683435191
+    }
+  },
+  "sql-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+    "ALL": {
+      "F1-Cell": 0.22217288205191416,
+      "Cardinality": 0.5722517594797462,
+      "Tuple-Constraint": 0.1444446361734379,
+      "AVG-Score": 0.31295642590169936,
+      "#Queries": 92,
+      "#Tokens": 83034,
+      "Avg-Time": 1.884969993777897
+    }
+  },
+  "sql-json-mode-mistral-medium-2505": {
+    "ALL": {
+      "F1-Cell": 0.3125860056525435,
+      "Cardinality": 0.6336137073185745,
+      "Tuple-Constraint": 0.2279330473261352,
+      "AVG-Score": 0.39137758676575113,
+      "#Queries": 92,
+      "#Tokens": 105520,
+      "Avg-Time": 7.278070050737132
+    }
+  },
+  "sql-structured-output-watsonx-granite-3-3-8B-instruct": {
+    "ALL": {
+      "F1-Cell": 0.17726466385330888,
+      "Cardinality": 0.5118581254784865,
+      "Tuple-Constraint": 0.12925489256600997,
+      "AVG-Score": 0.27279256063260177,
+      "#Queries": 92,
+      "#Tokens": 84916,
+      "Avg-Time": 2.205199736615886
+    }
+  },
+  "sql-structured-output-watsonx-granite-4-h-small": {
+    "ALL": {
+      "F1-Cell": 0.25941619081144085,
+      "Cardinality": 0.6729889646462631,
+      "Tuple-Constraint": 0.17515544303644645,
+      "AVG-Score": 0.36918686616471674,
+      "#Queries": 92,
+      "#Tokens": 93247,
+      "Avg-Time": 8.256968710733497
+    }
+  },
+  "sql-structured-output-watsonx-llama-3-3-70B-instruct": {
+    "ALL": {
+      "F1-Cell": 0.24676537119102263,
+      "Cardinality": 0.4898199130590771,
+      "Tuple-Constraint": 0.1921958216379551,
+      "AVG-Score": 0.309593701962685,
+      "#Queries": 92,
+      "#Tokens": 83194,
+      "Avg-Time": 6.13459013596825
+    }
+  },
+  "sql-structured-output-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+    "ALL": {
+      "F1-Cell": 0.25339256147658457,
+      "Cardinality": 0.5944994746391749,
+      "Tuple-Constraint": 0.15340366359069266,
+      "AVG-Score": 0.333765233235484,
+      "#Queries": 92,
+      "#Tokens": 75514,
+      "Avg-Time": 2.0382879972457886
+    }
+  },
+  "sql-structured-output-mistral-medium-2505": {
+    "ALL": {
+      "F1-Cell": 0.3137462694025428,
+      "Cardinality": 0.6427788623870508,
+      "Tuple-Constraint": 0.24435901416425485,
+      "AVG-Score": 0.40029471531794947,
+      "#Queries": 92,
+      "#Tokens": 103561,
+      "Avg-Time": 8.96627000103826
     }
   }
 }

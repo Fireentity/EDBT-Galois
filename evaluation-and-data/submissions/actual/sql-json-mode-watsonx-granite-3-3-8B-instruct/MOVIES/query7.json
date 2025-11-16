@@ -1,0 +1,58 @@
+{
+  "result_set": [
+    {
+      "startyear": 1975,
+      "numMovies": null
+    },
+    {
+      "startyear": 1982,
+      "numMovies": null
+    },
+    {
+      "startyear": 1983,
+      "numMovies": null
+    },
+    {
+      "startyear": 1984,
+      "numMovies": null
+    },
+    {
+      "startyear": 1985,
+      "numMovies": null
+    },
+    {
+      "startyear": 1988,
+      "numMovies": null
+    },
+    {
+      "startyear": 1993,
+      "numMovies": null
+    },
+    {
+      "startyear": 1998,
+      "numMovies": null
+    },
+    {
+      "startyear": 2001,
+      "numMovies": null
+    },
+    {
+      "startyear": 2002,
+      "numMovies": null
+    },
+    {
+      "startyear": 2005,
+      "numMovies": null
+    },
+    {
+      "startyear": 2011,
+      "numMovies": null
+    },
+    {
+      "startyear": 2018,
+      "numMovies": null
+    }
+  ],
+  "tokens": 648,
+  "time": 1.841069221496582
+}

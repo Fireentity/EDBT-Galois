@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Frankfort"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Cheyenne"
+    }
+  ],
+  "tokens": 1148,
+  "time": 2.0136218070983887
+}

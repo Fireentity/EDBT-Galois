@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "HeadquartersCity": "Fort Worth"
+    },
+    {
+      "HeadquartersCity": "Seattle"
+    }
+  ],
+  "tokens": 919,
+  "time": 0.5169110298156738
+}

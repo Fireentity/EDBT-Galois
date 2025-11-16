@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "CEO": "Safra A. Catz"
+    },
+    {
+      "CEO": "Mary T. Barra"
+    },
+    {
+      "CEO": "Jane E. Fraser"
+    },
+    {
+      "CEO": "Virginia M. Rometty"
+    },
+    {
+      "CEO": "Arne Sorenson"
+    },
+    {
+      "CEO": "Marillyn A. Hewson"
+    },
+    {
+      "CEO": "Ursula M. Burns"
+    },
+    {
+      "CEO": "Indra K. Nooyi"
+    },
+    {
+      "CEO": "Meg Whitman"
+    },
+    {
+      "CEO": "Ginni Rometty"
+    }
+  ],
+  "tokens": 1015,
+  "time": 3.4093422889709473
+}

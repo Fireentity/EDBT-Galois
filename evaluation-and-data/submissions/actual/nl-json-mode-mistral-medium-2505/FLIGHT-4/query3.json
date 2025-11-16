@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "name": "La Guardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 22
+    },
+    {
+      "name": "John F Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "Newark Liberty International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 18
+    }
+  ],
+  "tokens": 1488,
+  "time": 2.593186855316162
+}

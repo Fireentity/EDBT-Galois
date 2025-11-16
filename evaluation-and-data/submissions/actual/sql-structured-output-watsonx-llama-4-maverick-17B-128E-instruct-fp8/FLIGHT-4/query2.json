@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "max(elevation_in_ft)": 2100
+    }
+  ],
+  "tokens": 1206,
+  "time": 1.1804993152618408
+}

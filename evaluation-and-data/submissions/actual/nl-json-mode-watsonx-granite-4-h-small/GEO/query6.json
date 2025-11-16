@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 505,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Mono Lake",
+      "area_squared_km": 195,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Salton Sea",
+      "area_squared_km": 987,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 180,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Honey Lake",
+      "area_squared_km": 300,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Almanor",
+      "area_squared_km": 190,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Berryessa",
+      "area_squared_km": 190,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Shasta",
+      "area_squared_km": 1200,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Owens Lake",
+      "area_squared_km": 200,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Isabella",
+      "area_squared_km": 100,
+      "country_name": "United States",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 1400,
+  "time": 9.357986211776733
+}

@@ -90,7 +90,6 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
     output_dir = os.path.join("submissions", experiment, dataset_name.upper())
 
     for query_num, query_text in queries.items():
-        logging.info(f"Processing {experiment} query{query_num}...")
         # Modified: Pass creational_queries
         start_time = time.time()
         response = send_query(endpoint, query_text, experiment, db_description, creational_queries)
@@ -99,7 +98,6 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
 
 
 def process_dataset(dataset_path, dataset_name, config, endpoint):
-    logging.info(f"Processing dataset: {dataset_name}")
     for experiment, exp_config in config.experiments.items():
         process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint)
 

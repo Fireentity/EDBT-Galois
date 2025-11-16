@@ -1,0 +1,58 @@
+{
+  "result_set": [
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "Christian Democratic Party"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "Action Democratic Party"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "National Convergence"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "party": "Fifth Republic Movement"
+    },
+    {
+      "name": "Pedro Carmona",
+      "party": "Convergence"
+    },
+    {
+      "name": "Diosdado Cabello",
+      "party": "Fifth Republic Movement"
+    },
+    {
+      "name": "Vice President Diosdado Cabello",
+      "party": "Fifth Republic Movement"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "party": "United Socialist Party of Venezuela"
+    }
+  ],
+  "tokens": 606,
+  "time": 6.241754531860352
+}

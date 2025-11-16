@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    }
+  ],
+  "tokens": 1122,
+  "time": 0.7631089687347412
+}

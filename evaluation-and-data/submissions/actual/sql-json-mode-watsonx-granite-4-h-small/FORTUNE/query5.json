@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "Company": "Apple"
+    },
+    {
+      "Company": "Microsoft"
+    },
+    {
+      "Company": "Alphabet"
+    },
+    {
+      "Company": "Amazon"
+    },
+    {
+      "Company": "NVIDIA"
+    },
+    {
+      "Company": "Meta Platforms"
+    },
+    {
+      "Company": "Tesla"
+    },
+    {
+      "Company": "Advanced Micro Devices"
+    },
+    {
+      "Company": "Salesforce"
+    },
+    {
+      "Company": "Adobe"
+    }
+  ],
+  "tokens": 980,
+  "time": 1.9605398178100586
+}

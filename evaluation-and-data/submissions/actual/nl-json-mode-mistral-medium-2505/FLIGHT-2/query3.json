@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "uid": 1,
+      "airline": "United Air Lines Inc.",
+      "call_sign": "UAL",
+      "country": "United States"
+    }
+  ],
+  "tokens": 960,
+  "time": 1.1069865226745605
+}

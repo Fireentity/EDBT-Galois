@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "name": "Amsterdam Airport"
+    },
+    {
+      "name": "Rotterdam Airport"
+    },
+    {
+      "name": "Eindhoven Airport"
+    },
+    {
+      "name": "Groningen Airport Eelde"
+    },
+    {
+      "name": "Maastricht Aachen Airport"
+    }
+  ],
+  "tokens": 1424,
+  "time": 1.9244117736816406
+}

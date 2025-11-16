@@ -3,7 +3,8 @@ from enum import Enum
 from typing import Optional, Type, Tuple, List
 import logging
 
-from pydantic import BaseModel
+from pydantic import BaseModel, TypeAdapter
+from json_repair import repair_json
 
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import SystemMessage, HumanMessage
@@ -25,46 +26,78 @@ class StructuredOutputModel(str, Enum):
 
 # Factory for creating model instances
 STRUCTURED_MODEL_FACTORY = {
-    StructuredOutputModel.GPT_4O: lambda key, temperature, max_tokens: ChatOpenAI(
+    StructuredOutputModel.GPT_4O: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o",
         temperature=temperature,
         max_tokens=max_tokens,
+        model_kwargs={
+            "min_tokens": min_tokens,
+            "frequency_penalty": frequency_penalty,
+        },
     ),
-    StructuredOutputModel.GPT_4O_2024_11_20: lambda key, temperature, max_tokens: ChatOpenAI(
+    StructuredOutputModel.GPT_4O_2024_11_20: lambda key, temperature, max_tokens, min_tokens,
+                                                    frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-2024-11-20",
         temperature=temperature,
         max_tokens=max_tokens,
+        model_kwargs={
+            "min_tokens": min_tokens,
+            "frequency_penalty": frequency_penalty,
+        },
     ),
-    StructuredOutputModel.GPT_4O_2024_08_06: lambda key, temperature, max_tokens: ChatOpenAI(
+    StructuredOutputModel.GPT_4O_2024_08_06: lambda key, temperature, max_tokens, min_tokens,
+                                                    frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-2024-08-06",
         temperature=temperature,
         max_tokens=max_tokens,
+        model_kwargs={
+            "min_tokens": min_tokens,
+            "frequency_penalty": frequency_penalty,
+        },
     ),
-    StructuredOutputModel.GPT_4O_MINI: lambda key, temperature, max_tokens: ChatOpenAI(
+    StructuredOutputModel.GPT_4O_MINI: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-mini",
         temperature=temperature,
         max_tokens=max_tokens,
+        model_kwargs={
+            "min_tokens": min_tokens,
+            "frequency_penalty": frequency_penalty,
+        },
     ),
-    StructuredOutputModel.GPT_4O_MINI_2024_07_18: lambda key, temperature, max_tokens: ChatOpenAI(
+    StructuredOutputModel.GPT_4O_MINI_2024_07_18: lambda key, temperature, max_tokens, min_tokens,
+                                                         frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-mini-2024-07-18",
         temperature=temperature,
         max_tokens=max_tokens,
+        model_kwargs={
+            "min_tokens": min_tokens,
+            "frequency_penalty": frequency_penalty,
+        },
     ),
     # Reasoning models - no temperature parameter
-    StructuredOutputModel.O3_MINI: lambda key, temperature, max_tokens: ChatOpenAI(
+    StructuredOutputModel.O3_MINI: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="o3-mini",
         max_tokens=max_tokens,
+        model_kwargs={
+            "min_tokens": min_tokens,
+            "frequency_penalty": frequency_penalty,
+        },
     ),
-    StructuredOutputModel.O3_MINI_2025_01_31: lambda key, temperature, max_tokens: ChatOpenAI(
+    StructuredOutputModel.O3_MINI_2025_01_31: lambda key, temperature, max_tokens, min_tokens,
+                                                     frequency_penalty: ChatOpenAI(
         api_key=key,
         model="o3-mini-2025-01-31",
         max_tokens=max_tokens,
+        model_kwargs={
+            "min_tokens": min_tokens,
+            "frequency_penalty": frequency_penalty,
+        },
     ),
 }
 
@@ -83,7 +116,6 @@ class _UsageCallback(BaseCallbackHandler):
 
 
 class StructuredOutputLLM:
-
     def __init__(
             self,
             api_key: str,
@@ -92,54 +124,56 @@ class StructuredOutputLLM:
             user_prompt: str,
             model: StructuredOutputModel,
             max_tokens: Optional[int] = None,
+            min_tokens: Optional[int] = None,
+            frequency_penalty: Optional[float] = None,
     ):
         """Initialize the ChatGPT LLM wrapper with structured outputs support."""
         self.model = model
         self.system_prompt = system_prompt
         self.user_prompt = user_prompt
         self.max_tokens = max_tokens
+        self.min_tokens = min_tokens
+        self.frequency_penalty = frequency_penalty
         self.temperature = temperature
-
-        self._client = STRUCTURED_MODEL_FACTORY[model](key=api_key, temperature=temperature, max_tokens=max_tokens)
+        self._client = STRUCTURED_MODEL_FACTORY[model](
+            key=api_key,
+            temperature=temperature,
+            max_tokens=max_tokens,
+            min_tokens=min_tokens,
+            frequency_penalty=frequency_penalty,
+        )
 
         logger.info(
-            "Initialized ChatGPT LLM: model=%s, temperature=%.2f, max_tokens=%s",
-            model, temperature, max_tokens if max_tokens else "default"
+            "Initialized ChatGPT LLM: model=%s, temperature=%.2f, max_tokens=%s, min_tokens=%s, frequency_penalty=%s",
+            model, temperature, max_tokens, min_tokens, frequency_penalty
         )
 
     def send_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
-        logger.info("Executing query: %s", query.strip())
-
         replacements = {
             'SQL_QUERY': query,
             'DB_DESCRIPTION': db_description,
             'SCHEMA_INFO': json.dumps(result_model.model_json_schema())
         }
 
-        schema_info = result_model.model_json_schema()
-        logger.info("Schema JSON:\n%s", json.dumps(schema_info, indent=2))
-
         lc_messages = [
             SystemMessage(content=self.system_prompt.format(**replacements)),
             HumanMessage(content=self.user_prompt.format(**replacements)),
         ]
 
-        # Bind structured output to the model using Pydantic schema
         structured_llm = self._client.with_structured_output(
             result_model,
             method="json_schema",
             strict=True,
-            include_raw=True
         )
 
-        # Capture token usage via callbacks
         usage_cb = _UsageCallback()
-        response = structured_llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
-        parsed_result = response["parsed"]
-
-        token_count = usage_cb.total_tokens
-        result_count = len(getattr(parsed_result, 'results', []))
-        logger.info("LLM Response:\n%s", response["raw"])
-        logger.info("Query completed: %d result(s) returned, %d token(s) used", result_count, token_count)
-
-        return getattr(parsed_result, 'results', []), token_count
+        llm_response = structured_llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
+        response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
+        logger.info("\n:LLM: %s\nQuery: %s\nStructured output schema: %s\nResponse:\n%s",
+                    self.model.value,
+                    query,
+                    json.dumps(result_model.model_json_schema(), indent=2),
+                    response_text)
+        adapter = TypeAdapter(result_model)
+        response_data = adapter.validate_json(repair_json(response_text))
+        return getattr(result_model.model_validate(response_data), 'results', []), usage_cb.total_tokens

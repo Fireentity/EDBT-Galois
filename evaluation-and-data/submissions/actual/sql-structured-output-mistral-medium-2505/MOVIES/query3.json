@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jailhouse Rock",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The House of the Seven Hawks",
+      "startyear": 1959
+    },
+    {
+      "originaltitle": "The Hound of the Baskervilles",
+      "startyear": 1959
+    },
+    {
+      "originaltitle": "The Gallant Hours",
+      "startyear": 1960
+    },
+    {
+      "originaltitle": "Follow the Boys",
+      "startyear": 1963
+    },
+    {
+      "originaltitle": "That Funny Feeling",
+      "startyear": 1965
+    },
+    {
+      "originaltitle": "The Truth About Spring",
+      "startyear": 1965
+    },
+    {
+      "originaltitle": "The Last Challenge",
+      "startyear": 1967
+    },
+    {
+      "originaltitle": "The Undefeated",
+      "startyear": 1969
+    }
+  ],
+  "tokens": 573,
+  "time": 5.0244667530059814
+}

@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "The Lost World: Jurassic Park",
+      "startyear": 1997,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "Amistad",
+      "startyear": 1997,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    }
+  ],
+  "tokens": 498,
+  "time": 2.6118195056915283
+}

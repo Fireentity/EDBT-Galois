@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "Company": "Alphabet",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": true
+    },
+    {
+      "Company": "Microsoft",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": false
+    },
+    {
+      "Company": "NVIDIA",
+      "Sector": "Technology",
+      "Profitable": true,
+      "Founder_is_CEO": true
+    }
+  ],
+  "tokens": 1011,
+  "time": 2.77878999710083
+}

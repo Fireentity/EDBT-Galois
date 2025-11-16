@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Frankfort"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Salem"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Cheyenne"
+    }
+  ],
+  "tokens": 1179,
+  "time": 3.223639726638794
+}

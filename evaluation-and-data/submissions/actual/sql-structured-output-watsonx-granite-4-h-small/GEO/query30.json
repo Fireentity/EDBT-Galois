@@ -1,0 +1,50 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": null
+    },
+    {
+      "state_name": "Florida",
+      "capital": null
+    },
+    {
+      "state_name": "Georgia",
+      "capital": null
+    },
+    {
+      "state_name": "Illinois",
+      "capital": null
+    },
+    {
+      "state_name": "Michigan",
+      "capital": null
+    },
+    {
+      "state_name": "New York",
+      "capital": null
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": null
+    },
+    {
+      "state_name": "Ohio",
+      "capital": null
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": null
+    },
+    {
+      "state_name": "Texas",
+      "capital": null
+    },
+    {
+      "state_name": "Virginia",
+      "capital": null
+    }
+  ],
+  "tokens": 1066,
+  "time": 3.4826500415802
+}

@@ -1,0 +1,126 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama (AL) - Alabama's state capital is Montgomery and its area is 52419 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alaska (AK) - The state capital of Alaska is Juneau and it covers an area of 663268 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arizona (AZ) - Phoenix is the capital city of Arizona which spans over an area of 113998 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arkansas (AR) - Little Rock serves as the capital of Arkansas with an area of 53179 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "California (CA) - Sacramento is California's capital covering an area of 163696 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Colorado (CO) - Denver is Colorado's capital spanning across an area of 104094 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Connecticut (CT) - Hartford is Connecticut's capital occupying an area of 5543 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Delaware (DE) - Dover is Delaware's capital with an area of 2485 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Florida (FL) - Tallahassee is Florida's capital covering an area of 65758 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Georgia (GA) - Atlanta is Georgia's capital spanning across an area of 59425 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Hawaii (HI) - Honolulu is Hawaii's capital situated on an area of 10972 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Idaho (ID) - Boise is Idaho's capital occupying an area of 83573 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Illinois (IL) - Springfield is Illinois' capital covering an area of 55500 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Indiana (IN) - Indianapolis is Indiana's capital situated on an area of 36418 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Iowa (IA) - Des Moines is Iowa's capital spanning across an area of 56272 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kansas (KS) - Topeka is Kansas' capital occupying an area of 82278 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kentucky (KY) - Frankfort is Kentucky's capital covering an area of 40409 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Louisiana (LA) - Baton Rouge is Louisiana's capital situated on an area of 51843 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Maine (ME) - Augusta is Maine's capital spanning across an area of 35385 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Maryland (MD) - Annapolis is Maryland's capital occupying an area of 12407 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Massachusetts (MA) - Boston is Massachusetts' capital covering an area of 10555 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Michigan (MI) - Lansing is Michigan's capital situated on an area of 96716 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Minnesota (MN) - Saint Paul is Minnesota's capital spanning across an area of 86937 square miles.",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Mississippi (MS) - Jackson is Mississippi's capital occupying an area of",
+      "capital": null,
+      "area_squared_miles": null
+    }
+  ],
+  "tokens": 1988,
+  "time": 9.545119285583496
+}

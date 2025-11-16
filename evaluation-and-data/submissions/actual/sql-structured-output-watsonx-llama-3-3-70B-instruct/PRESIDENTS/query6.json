@@ -1,0 +1,55 @@
+{
+  "result_set": [
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1989,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "start_year": 1984,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "start_year": 1979,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1974,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    }
+  ],
+  "tokens": 453,
+  "time": 5.734973669052124
+}

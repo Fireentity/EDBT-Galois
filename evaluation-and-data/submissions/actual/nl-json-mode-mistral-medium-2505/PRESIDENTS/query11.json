@@ -1,0 +1,69 @@
+{
+  "result_set": [
+    {
+      "name": "John Adams",
+      "party": "Federalist",
+      "start_year": 1797,
+      "end_year": 1801,
+      "cardinal_number": "2nd"
+    },
+    {
+      "name": "James Madison",
+      "party": "Democratic-Republican",
+      "start_year": 1809,
+      "end_year": 1817,
+      "cardinal_number": "4th"
+    },
+    {
+      "name": "Andrew Jackson",
+      "party": "Democratic",
+      "start_year": 1829,
+      "end_year": 1837,
+      "cardinal_number": "7th"
+    },
+    {
+      "name": "William Henry Harrison",
+      "party": "Whig",
+      "start_year": 1841,
+      "end_year": 1841,
+      "cardinal_number": "9th"
+    },
+    {
+      "name": "Zachary Taylor",
+      "party": "Whig",
+      "start_year": 1849,
+      "end_year": 1850,
+      "cardinal_number": "12th"
+    },
+    {
+      "name": "Rutherford B. Hayes",
+      "party": "Republican",
+      "start_year": 1877,
+      "end_year": 1881,
+      "cardinal_number": "19th"
+    },
+    {
+      "name": "James A. Garfield",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1881,
+      "cardinal_number": "20th"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "party": "Republican",
+      "start_year": 1889,
+      "end_year": 1893,
+      "cardinal_number": "23rd"
+    },
+    {
+      "name": "William McKinley",
+      "party": "Republican",
+      "start_year": 1897,
+      "end_year": 1901,
+      "cardinal_number": "25th"
+    }
+  ],
+  "tokens": 860,
+  "time": 9.977592945098877
+}

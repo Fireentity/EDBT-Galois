@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "name": "Singapore"
+    },
+    {
+      "name": "Brunei"
+    },
+    {
+      "name": "Angola"
+    },
+    {
+      "name": "Bahrain"
+    },
+    {
+      "name": "Cape Verde"
+    },
+    {
+      "name": "Mozambique"
+    },
+    {
+      "name": "S\u00e3o Tom\u00e9 and Principe"
+    },
+    {
+      "name": "Suriname"
+    },
+    {
+      "name": "Djibouti"
+    },
+    {
+      "name": "Belize"
+    },
+    {
+      "name": "Seychelles"
+    }
+  ],
+  "tokens": 1390,
+  "time": 1.8875148296356201
+}

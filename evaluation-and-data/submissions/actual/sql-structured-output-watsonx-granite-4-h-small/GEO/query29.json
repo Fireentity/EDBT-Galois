@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "state_name": "Connecticut",
+      "capital": null,
+      "density": null,
+      "population": null
+    },
+    {
+      "state_name": "Delaware",
+      "capital": null,
+      "density": null,
+      "population": null
+    },
+    {
+      "state_name": "Maryland",
+      "capital": null,
+      "density": null,
+      "population": null
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": null,
+      "density": null,
+      "population": null
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": null,
+      "density": null,
+      "population": null
+    },
+    {
+      "state_name": "New York",
+      "capital": null,
+      "density": null,
+      "population": null
+    },
+    {
+      "state_name": "Rhode Island",
+      "capital": null,
+      "density": null,
+      "population": null
+    }
+  ],
+  "tokens": 1032,
+  "time": 2.880976676940918
+}

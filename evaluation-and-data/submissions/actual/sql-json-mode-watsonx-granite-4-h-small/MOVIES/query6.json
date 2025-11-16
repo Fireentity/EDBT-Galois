@@ -1,0 +1,62 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "The Adventures of Tintin",
+      "startyear": 2011,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "Ready Player One",
+      "startyear": 2018,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    }
+  ],
+  "tokens": 619,
+  "time": 4.286843538284302
+}

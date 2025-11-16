@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jaws"
+    },
+    {
+      "originaltitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "originaltitle": "Jurassic Park"
+    },
+    {
+      "originaltitle": "Indiana Jones and the Raiders of the Lost Ark"
+    },
+    {
+      "originaltitle": "Saving Private Ryan"
+    }
+  ],
+  "tokens": 493,
+  "time": 2.44130539894104
+}

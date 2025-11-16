@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "name": "John F Kennedy International Airport (JFK) - New York City, NY, USA; Elevation 13 ft (4 m). IATA: JFK, ICAO:KJFK, alid:201, active:Y, country:USA, x:-73.7895, y:40.6417, elevation_in_ft:13",
+      "city": null,
+      "country": null,
+      "elevation_in_ft": null
+    },
+    {
+      "name": "LaGuardia Airport (LGA) - New York City, NY, USA; Elevation 14 ft (4 m). IATA: LGA, ICAO:KLGA, alid:202, active:Y, country:USA, x:-73.8726, y:40.7772, elevation_in_ft:14",
+      "city": null,
+      "country": null,
+      "elevation_in_ft": null
+    },
+    {
+      "name": "Newark Liberty International Airport (EWR) - Newark, NJ, USA; Elevation 49 ft (15 m). IATA: EWR, ICAO:KEWR, alid:203, active:Y, country:USA, x:-74.1729, y:40.6928, elevation_in_ft:49",
+      "city": null,
+      "country": null,
+      "elevation_in_ft": null
+    }
+  ],
+  "tokens": 1514,
+  "time": 2.730848789215088
+}

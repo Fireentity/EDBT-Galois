@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "Nicolas Maduro",
+      "start_year": 2013,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Hugo Chavez",
+      "start_year": 1999,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    }
+  ],
+  "tokens": 417,
+  "time": 1.521787166595459
+}

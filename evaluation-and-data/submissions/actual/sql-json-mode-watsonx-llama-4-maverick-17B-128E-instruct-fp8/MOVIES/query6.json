@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    }
+  ],
+  "tokens": 489,
+  "time": 0.6695685386657715
+}
