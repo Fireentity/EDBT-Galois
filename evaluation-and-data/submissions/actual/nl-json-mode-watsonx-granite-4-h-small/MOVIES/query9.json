@@ -1,0 +1,17 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "The Last Picture Show",
+      "originaltitle": "The Last Picture Show",
+      "startyear": 1971,
+      "endyear": null,
+      "runtimeminutes": 119,
+      "genres": "Drama",
+      "director": "Peter Bogdanovich",
+      "birthyear": 1939,
+      "deathyear": null
+    }
+  ],
+  "tokens": 492,
+  "time": 2.4987494945526123
+}

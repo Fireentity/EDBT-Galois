@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Great Bear Lake"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Ontario"
+    }
+  ],
+  "tokens": 1173,
+  "time": 1.1075139045715332
+}

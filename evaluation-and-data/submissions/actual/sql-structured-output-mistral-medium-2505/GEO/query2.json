@@ -1,0 +1,237 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York City"
+    },
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Houston"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "Philadelphia"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "San Diego"
+    },
+    {
+      "city_name": "Dallas"
+    },
+    {
+      "city_name": "San Jose"
+    },
+    {
+      "city_name": "Austin"
+    },
+    {
+      "city_name": "Jacksonville"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Charlotte"
+    },
+    {
+      "city_name": "San Francisco"
+    },
+    {
+      "city_name": "Indianapolis"
+    },
+    {
+      "city_name": "Seattle"
+    },
+    {
+      "city_name": "Denver"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "El Paso"
+    },
+    {
+      "city_name": "Nashville"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Oklahoma City"
+    },
+    {
+      "city_name": "Portland"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Memphis"
+    },
+    {
+      "city_name": "Louisville"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Albuquerque"
+    },
+    {
+      "city_name": "Tucson"
+    },
+    {
+      "city_name": "Fresno"
+    },
+    {
+      "city_name": "Mesa"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Atlanta"
+    },
+    {
+      "city_name": "Kansas City"
+    },
+    {
+      "city_name": "Colorado Springs"
+    },
+    {
+      "city_name": "Raleigh"
+    },
+    {
+      "city_name": "Omaha"
+    },
+    {
+      "city_name": "Miami"
+    },
+    {
+      "city_name": "Long Beach"
+    },
+    {
+      "city_name": "Virginia Beach"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Tulsa"
+    },
+    {
+      "city_name": "Tampa"
+    },
+    {
+      "city_name": "Arlington"
+    },
+    {
+      "city_name": "New Orleans"
+    },
+    {
+      "city_name": "Wichita"
+    },
+    {
+      "city_name": "Cleveland"
+    },
+    {
+      "city_name": "Bakersfield"
+    },
+    {
+      "city_name": "Aurora"
+    },
+    {
+      "city_name": "Anaheim"
+    },
+    {
+      "city_name": "Honolulu"
+    },
+    {
+      "city_name": "Santa Ana"
+    },
+    {
+      "city_name": "Riverside"
+    },
+    {
+      "city_name": "Corpus Christi"
+    },
+    {
+      "city_name": "Lexington"
+    },
+    {
+      "city_name": "Henderson"
+    },
+    {
+      "city_name": "Stockton"
+    },
+    {
+      "city_name": "Saint Paul"
+    },
+    {
+      "city_name": "Cincinnati"
+    },
+    {
+      "city_name": "St. Louis"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Greensboro"
+    },
+    {
+      "city_name": "Anchorage"
+    },
+    {
+      "city_name": "Plano"
+    },
+    {
+      "city_name": "Lincoln"
+    },
+    {
+      "city_name": "Orlando"
+    },
+    {
+      "city_name": "Irvine"
+    },
+    {
+      "city_name": "Newark"
+    },
+    {
+      "city_name": "Durham"
+    },
+    {
+      "city_name": "Chula Vista"
+    },
+    {
+      "city_name": "Toledo"
+    },
+    {
+      "city_name": "Fort Wayne"
+    }
+  ],
+  "tokens": 1955,
+  "time": 19.941177368164062
+}

@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002
+    },
+    {
+      "originaltitle": "The Terminal",
+      "startyear": 2004
+    },
+    {
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005
+    },
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008
+    },
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012
+    },
+    {
+      "originaltitle": "Bridge of Spies",
+      "startyear": 2015
+    },
+    {
+      "originaltitle": "The Post",
+      "startyear": 2017
+    }
+  ],
+  "tokens": 598,
+  "time": 2.184361696243286
+}

@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "Company": "Nvidia",
+      "HeadquartersState": "California",
+      "Ticker": "NVDA",
+      "CEO": null,
+      "Founder_is_CEO": null,
+      "FemaleCEO": null,
+      "Number_of_employees": null
+    }
+  ],
+  "tokens": 994,
+  "time": 1.3135321140289307
+}

@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "state_name": "Illinois (IL) - Springfield (Capital) - Population: 12,812,508 - Area: 57,914 sq mi - Density: 221.5/sq mi",
+      "capital": null,
+      "population": null
+    },
+    {
+      "state_name": "Michigan (MI) - Lansing (Capital) - Population: 9,986,857 - Area: 96,716 sq mi - Density: 103.3/sq mi",
+      "capital": null,
+      "population": null
+    },
+    {
+      "state_name": "Ohio (OH) - Columbus (Capital) - Population: 11,799,448 - Area: 44,825 sq mi - Density: 263.1/sq mi",
+      "capital": null,
+      "population": null
+    }
+  ],
+  "tokens": 1085,
+  "time": 4.011212110519409
+}

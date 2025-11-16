@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic Party (United States): Woodrow Wilson (1913 - 1921), Franklin D. Roosevelt (1933 - 1945), Harry S. Truman (1945 - 1953), John F. Kennedy (1961 - 1963), Lyndon B. Johnson (1963 - 1969), Jimmy Carter (1977 - 1981), Bill Clinton (1993 - 2001); Barack Obama (2009 - 2017). Total: 8 presidents.\n\nParty: Democratic Party (United States):\nWoodrow Wilson (1913 - 1921)\nFranklin D. Roosevelt (1933 - 1945)\nHarry S. Truman (1945 - 1953)\nJohn F. Kennedy (1961 - 1963)\nLyndon B. Johnson (1963 - 1969)\nJimmy Carter (1977 - 1981)\nBill Clinton (1993 - 2001)\nBarrack Obama (2009 - 2017).\nTotal: 8 presidents.\n\nParty: Republican Party (United States):\nTheodore Roosevelt (1901 - 1909)\nWarren G. Harding (1921 - 1923)\nCalvin Coolidge (1923 - 1929)\nHerbert Hoover (1929 - 1933)\nDwight D. Eisenhower (1953 - 1961)\nRichard Nixon (1969 - 1974)\nGerald Ford (1974 - 1977)\nRonald Reagan (1981 - 1989)\nGeorge H. W. Bush (1989 - 1993)\nGeorge W. Bush (2001 - 2009). Total: 10 presidents.",
+      "num": null
+    },
+    {
+      "party": null,
+      "num": 8
+    }
+  ],
+  "tokens": 980,
+  "time": 5.7587854862213135
+}

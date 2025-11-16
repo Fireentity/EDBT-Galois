@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": null,
+      "density": null,
+      "population": null
+    },
+    {
+      "state_name": "Texas",
+      "capital": null,
+      "density": null,
+      "population": null
+    },
+    {
+      "state_name": "Florida",
+      "capital": null,
+      "density": null,
+      "population": null
+    }
+  ],
+  "tokens": 998,
+  "time": 2.4483771324157715
+}

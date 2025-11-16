@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic",
+      "num": null
+    },
+    {
+      "party": "Republican",
+      "num": null
+    },
+    {
+      "party": "Whig",
+      "num": null
+    }
+  ],
+  "tokens": 324,
+  "time": 0.7383875846862793
+}

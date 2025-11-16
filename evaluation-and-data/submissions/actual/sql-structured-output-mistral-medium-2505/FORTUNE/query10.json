@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "Company": "Intel",
+      "HeadquartersState": "California",
+      "Ticker": "INTC\t\tQCOM\t\tAMD\t\tNVDA\t\tCRWD\t\tNTAP\t\tCDNS\t\tKLAC\t\tMCHP\t\tADI\t\tMRVL\t\tSWKS\t\tLSI\t\tALTR\t\tXLNX\t\tIDTI\t\tCY\t\tATML\t\tISIL\t\tPMCS\t\tLLTC\t\tAMCC\t\tFORM\t\tSIGM\t\tVSH\t\tVSEA\t\tVIT\t\tVICR\t\tVIS\t\tVIAV\t\tVIMC\t\tVOD\t\tVOC\t\tVOXX\t\tVRNG\t\tVRSN\t\tVRTU\t\tVRTX\t\tVSAT\t\tVSCP\t\tVSGN\t\tVSI\t\tVSS\t\tVST\t\tVTAE\t\tVTGN\t\tVTL\t\tVTM\t\tVTRB\t\tVTS\t\tVTVT\t\tVUG\t\tVVC\t\tVVPR\t\tVVUS\t\tVVV\t\tVW\t\tVWR\t\tVXF\t\tVXUS\t\tVYGR\t\tVYM\t\tVZ\t\tVZA\t\tVZIO\t\tVZLA\t\tVZM\t\tVZW\t\tVZWP\t\tVZWWO\t\tVZWWOA\t\tVZWWOB\t\tVZWWOC\t\tVZWWOD\t\tVZWWOE\t\tVZWWOF\t\tVZWWOG\t\tVZWWOH\t\tVZWWOK\t\tVZWWOL\t\tVZWWOM\t\tVZWWON\t\tVZWWOO\t\tVZWWOP\t\tVZWWOR\t\tVZWWOS\t\tVZWWOT\t\tVZWWOU\t\tVZWWOW\t\tVZWWOX\t\tVZWWOY\t\tVZWWPA\t\tVZWWPB\t\tVZWWPC\t\tVZWWPD\t\tVZWWPE\t\tVZWWPF\t\tVZWWPG\t\tVZWWPH\t\tVZWWPI\t\tVZWWPK\t\tVZWWPL\t\tVZWWPM\t\tVZWWPN\t\tVZWWPO\t\tVZWWPP\t\tVZWWPR\t\tVZWWPS\t\tVZWWPT\t\tVZWWPU\t\tVZWWPV\t\tVZWWPW\t\tVZWWPY\t\tVZWWQA\t\tVZWWQB\t\tVZWWQC\t\tVZWWQD\t\tVZWWQE\t\tVZWWQF\t\tVZWWQG\t\tVZWWQH\t\tVZWWQI\t\tVZWWQK\t\tVZWWQL\t\tVZWWQM\t\tVZWWQN\t\tVZWWQO\t\tVZWWQP\t\tVZWWQR\t\tVZWWQS\t\tVZWWQT\t\tVZWWQU\t\tVZWWQV\t\tVZWWQW\t\tVZWWQX\t\tVZWWQY\t\tVZWWRA\t\tVZWWRB\t\tVZWWRC\t\tVZWWRD\t\tVZWWRE\t\tVZWWRF\t\tVZWWRG\t\tVZWWRH\t\tVZWWRI\t\tVZWWRK\t\tVZWWRL\t\tVZWWRM\t\tVZWWRN\t\tVZWWRO\t\tVZWWRP\t\tVZWWRR\t\tVZWWRS\t\tVZWWRT\t\tVZWWRU\t\tVZWWRV\t\tVZWWRW\t\tVZWWRX\t\tVZWWRY\t\tVZWWSA\t\tVZWWSB\t\tVZWWSC\t\tVZWWSD\t\tVZWWSE\t\tVZWWSF\t\tVZWWSG\t\tVZWWSH\t\tVZWWSI\t\tVZWWSK\t\tVZWWSL\t\tVZWWSM\t\tVZWWSN\t\tVZWWSO\t\tVZWWSP\t\tVZWWSR\t\tVZWWSS\t\tVZWWST",
+      "CEO": null,
+      "Founder_is_CEO": null,
+      "FemaleCEO": null,
+      "Number_of_employees": null
+    }
+  ],
+  "tokens": 1884,
+  "time": 20.353002548217773
+}

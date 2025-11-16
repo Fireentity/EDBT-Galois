@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "HeadquartersCity": "Chicago"
+    },
+    {
+      "HeadquartersCity": "Dallas"
+    },
+    {
+      "HeadquartersCity": "Fort Worth"
+    },
+    {
+      "HeadquartersCity": "Houston"
+    },
+    {
+      "HeadquartersCity": "Irving"
+    },
+    {
+      "HeadquartersCity": "Minneapolis"
+    },
+    {
+      "HeadquartersCity": "New York"
+    },
+    {
+      "HeadquartersCity": "San Antonio"
+    }
+  ],
+  "tokens": 978,
+  "time": 2.306356906890869
+}

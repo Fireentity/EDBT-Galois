@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "apid": 35,
+      "name": "Keflavik International Airport",
+      "country": "ISL",
+      "elevation_in_ft": 19
+    },
+    {
+      "apid": 47,
+      "name": "Reykjavik Airport",
+      "country": "ISL",
+      "elevation_in_ft": 24
+    }
+  ],
+  "tokens": 1422,
+  "time": 1.7552566528320312
+}

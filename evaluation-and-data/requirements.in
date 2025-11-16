@@ -5,3 +5,4 @@ rapidfuzz>=3.10.0,<4
 python-Levenshtein>=0.25.0,<1
 orjson>=3.9.0,<4
 pydantic>=2.0.0,<3
+json-repair>=0.53.0,<1

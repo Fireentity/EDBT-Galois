@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "name": "Juan Pablo P\u00e1ez",
+      "party": "Liberal"
+    },
+    {
+      "name": "Jos\u00e9 Ruperto Monagas",
+      "party": "Liberal"
+    },
+    {
+      "name": "Jos\u00e9 Gregorio Valera",
+      "party": "Liberal"
+    },
+    {
+      "name": "Cipriano Castro",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "party": "Liberal"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "party": "Liberal"
+    },
+    {
+      "name": "Isa\u00edas Medina Angarita",
+      "party": "Liberal"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Gerardo Machado",
+      "party": "Liberal"
+    },
+    {
+      "name": "Fulgencio Batista",
+      "party": "Liberal"
+    }
+  ],
+  "tokens": 583,
+  "time": 5.449058532714844
+}

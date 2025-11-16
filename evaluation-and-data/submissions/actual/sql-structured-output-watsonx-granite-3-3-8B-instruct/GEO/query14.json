@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Great Bear Lake"
+    },
+    {
+      "lake_name": "Lake Superior"
+    }
+  ],
+  "tokens": 995,
+  "time": 0.5664942264556885
+}

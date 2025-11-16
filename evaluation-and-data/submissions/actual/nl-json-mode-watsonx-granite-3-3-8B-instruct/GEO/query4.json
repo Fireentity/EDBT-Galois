@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "city_name": "Tempe",
+      "population": 171354,
+      "country_name": "United States",
+      "state_name": "Arizona"
+    }
+  ],
+  "tokens": 1119,
+  "time": 0.7401013374328613
+}

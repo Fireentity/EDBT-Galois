@@ -1,0 +1,249 @@
+{
+  "result_set": [
+    {
+      "Company": "Walmart",
+      "HeadquartersState": "AR"
+    },
+    {
+      "Company": "Amazon.com",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "Costco Wholesale",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "Target",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "UnitedHealth Group",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "CVS Health",
+      "HeadquartersState": "RI"
+    },
+    {
+      "Company": "Kroger",
+      "HeadquartersState": "OH"
+    },
+    {
+      "Company": "AmerisourceBergen",
+      "HeadquartersState": "PA"
+    },
+    {
+      "Company": "McDonald's",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "Home Depot",
+      "HeadquartersState": "GA"
+    },
+    {
+      "Company": "Walgreens Boots Alliance",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "FedEx",
+      "HeadquartersState": "TN"
+    },
+    {
+      "Company": "General Motors",
+      "HeadquartersState": "MI"
+    },
+    {
+      "Company": "AT&T",
+      "HeadquartersState": "TX"
+    },
+    {
+      "Company": "Chevron",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Verizon Communications",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Ford Motor",
+      "HeadquartersState": "MI"
+    },
+    {
+      "Company": "Oracle",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Apple",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Comcast",
+      "HeadquartersState": "PA"
+    },
+    {
+      "Company": "Exxon Mobil",
+      "HeadquartersState": "TX"
+    },
+    {
+      "Company": "Berkshire Hathaway",
+      "HeadquartersState": "NE"
+    },
+    {
+      "Company": "Johnson & Johnson",
+      "HeadquartersState": "NJ"
+    },
+    {
+      "Company": "Procter & Gamble",
+      "HeadquartersState": "OH"
+    },
+    {
+      "Company": "JPMorgan Chase",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Bank of America",
+      "HeadquartersState": "NC"
+    },
+    {
+      "Company": "Citigroup",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Wells Fargo",
+      "HeadquartersState": "NC"
+    },
+    {
+      "Company": "PepsiCo",
+      "HeadquartersState": "NC"
+    },
+    {
+      "Company": "3M",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "Caterpillar",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "Intel",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "Nike",
+      "HeadquartersState": "OR"
+    },
+    {
+      "Company": "Boeing",
+      "HeadquartersState": "WA"
+    },
+    {
+      "Company": "Cisco Systems",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "IBM",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "American Express",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Merck & Co.",
+      "HeadquartersState": "NJ"
+    },
+    {
+      "Company": "Honeywell International",
+      "HeadquartersState": "MN"
+    },
+    {
+      "Company": "United Technologies",
+      "HeadquartersState": "CT"
+    },
+    {
+      "Company": "Lockheed Martin",
+      "HeadquartersState": "MD"
+    },
+    {
+      "Company": "Goldman Sachs",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Morgan Stanley",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Philip Morris International",
+      "HeadquartersState": "VA"
+    },
+    {
+      "Company": "Abbott Laboratories",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "AbbVie",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "Anthem",
+      "HeadquartersState": "IN"
+    },
+    {
+      "Company": "AstraZeneca",
+      "HeadquartersState": "MA"
+    },
+    {
+      "Company": "Baxter International",
+      "HeadquartersState": "IL"
+    },
+    {
+      "Company": "BlackRock",
+      "HeadquartersState": "NY"
+    },
+    {
+      "Company": "Cardinal Health",
+      "HeadquartersState": "OH"
+    },
+    {
+      "Company": "Charles Schwab",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "ConocoPhillips",
+      "HeadquartersState": "TX"
+    },
+    {
+      "Company": "Dow Inc.",
+      "HeadquartersState": "MI"
+    },
+    {
+      "Company": "DuPont de Nemours",
+      "HeadquartersState": "DE"
+    },
+    {
+      "Company": "Eli Lilly and Company",
+      "HeadquartersState": "IN"
+    },
+    {
+      "Company": "Emerson Electric",
+      "HeadquartersState": "MO"
+    },
+    {
+      "Company": "Facebook",
+      "HeadquartersState": "CA"
+    },
+    {
+      "Company": "General Electric",
+      "HeadquartersState": "MA"
+    },
+    {
+      "Company": "Hewlett Packard Enterprise",
+      "HeadquartersState": "TX"
+    },
+    {
+      "Company": "Humana"
+    }
+  ],
+  "tokens": 1920,
+  "time": 23.8653724193573
+}

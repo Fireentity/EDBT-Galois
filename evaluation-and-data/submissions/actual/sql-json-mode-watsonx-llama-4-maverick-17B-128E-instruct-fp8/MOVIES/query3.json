@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "The Great Adventure",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The Jailbreakers",
+      "startyear": 1960
+    },
+    {
+      "originaltitle": "The Strange Door",
+      "startyear": 1951
+    },
+    {
+      "originaltitle": "That Funny Feeling",
+      "startyear": 1965
+    },
+    {
+      "originaltitle": "The Student Prince",
+      "startyear": 1954
+    },
+    {
+      "originaltitle": "Athena",
+      "startyear": 1954
+    },
+    {
+      "originaltitle": "The Girl Who Had Everything",
+      "startyear": 1953
+    },
+    {
+      "originaltitle": "Ivanhoe",
+      "startyear": 1952
+    },
+    {
+      "originaltitle": "Tip on a Dead Jockey",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "All the Fine Young Cannibals",
+      "startyear": 1960
+    },
+    {
+      "originaltitle": "The Honeymoon Machine",
+      "startyear": 1961
+    },
+    {
+      "originaltitle": "The Adventures of Quentin Durward",
+      "startyear": 1955
+    }
+  ],
+  "tokens": 659,
+  "time": 2.7916781902313232
+}

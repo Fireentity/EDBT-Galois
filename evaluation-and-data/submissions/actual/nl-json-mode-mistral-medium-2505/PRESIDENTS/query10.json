@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action",
+      "start_year": 1984,
+      "end_year": 1989,
+      "cardinal_number": "57th"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action",
+      "start_year": 1989,
+      "end_year": 1993,
+      "cardinal_number": "58th"
+    }
+  ],
+  "tokens": 492,
+  "time": 2.6329338550567627
+}

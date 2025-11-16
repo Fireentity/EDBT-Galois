@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Great Slave Lake"
+    },
+    {
+      "lake_name": "Lake Erie"
+    }
+  ],
+  "tokens": 966,
+  "time": 0.9505491256713867
+}

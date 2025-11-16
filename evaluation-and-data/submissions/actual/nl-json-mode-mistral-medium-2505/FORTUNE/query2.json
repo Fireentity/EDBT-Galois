@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "Company": "ONEOK",
+      "CEO": "Pierce H. Norton II"
+    },
+    {
+      "Company": "ON Semiconductor",
+      "CEO": "Hassane El-Khoury"
+    },
+    {
+      "Company": "Williams",
+      "CEO": "Alan S. Armstrong"
+    }
+  ],
+  "tokens": 1028,
+  "time": 2.54217529296875
+}

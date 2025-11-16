@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party_name": "Military",
+      "number_of_times": 1
+    },
+    {
+      "party_name": "AD",
+      "number_of_times": 4
+    },
+    {
+      "party_name": "COPEI",
+      "number_of_times": 2
+    }
+  ],
+  "tokens": 429,
+  "time": 1.452369213104248
+}

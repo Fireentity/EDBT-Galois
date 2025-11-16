@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "state_name": "New Jersey",
+      "capital": null,
+      "population": null,
+      "area_squared_miles": null
+    }
+  ],
+  "tokens": 1069,
+  "time": 0.7849514484405518
+}

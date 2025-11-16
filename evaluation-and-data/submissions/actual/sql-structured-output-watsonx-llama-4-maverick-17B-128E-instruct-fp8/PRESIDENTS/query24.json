@@ -1,0 +1,41 @@
+{
+  "result_set": [
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933,
+      "end_year": null,
+      "cardinal_number": null
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1945,
+      "end_year": null,
+      "cardinal_number": null
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": null,
+      "cardinal_number": null
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1963,
+      "end_year": null,
+      "cardinal_number": null
+    },
+    {
+      "name": "Jimmy Carter",
+      "party": "Democratic",
+      "start_year": 1977,
+      "end_year": null,
+      "cardinal_number": null
+    }
+  ],
+  "tokens": 544,
+  "time": 2.98594331741333
+}

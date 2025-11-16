@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "Rank": 1000,
+      "Company": null
+    },
+    {
+      "Rank": 999,
+      "Company": null
+    },
+    {
+      "Rank": 998,
+      "Company": null
+    },
+    {
+      "Rank": 997,
+      "Company": null
+    },
+    {
+      "Rank": 996,
+      "Company": null
+    },
+    {
+      "Rank": 995,
+      "Company": null
+    },
+    {
+      "Rank": 994,
+      "Company": null
+    },
+    {
+      "Rank": 993,
+      "Company": null
+    },
+    {
+      "Rank": 992,
+      "Company": null
+    },
+    {
+      "Rank": 991,
+      "Company": null
+    }
+  ],
+  "tokens": 979,
+  "time": 3.114522695541382
+}

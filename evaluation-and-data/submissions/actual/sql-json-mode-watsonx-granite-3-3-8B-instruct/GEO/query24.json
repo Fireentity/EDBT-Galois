@@ -1,0 +1,181 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama (AL)",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alaska (AK)",
+      "population": 4903185,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arizona (AZ)",
+      "population": 704764,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arkansas (AR)",
+      "population": 5894124,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "California (CA)",
+      "population": 3011525,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Colorado (CO)",
+      "population": 1567257,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Connecticut (CT)",
+      "population": 5638805,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Delaware (DE)",
+      "population": 1068778,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Florida (FL)",
+      "population": 6045684,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Georgia (GA)",
+      "population": 1068778,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Hawaii (HI)",
+      "population": 1346583,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Idaho (ID)",
+      "population": 5894124,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Illinois (IL)",
+      "population": 1316917,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Indiana (IN)",
+      "population": 2913314,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Iowa (IA)",
+      "population": 1646981,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kansas (KS)",
+      "population": 1341435,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kentucky (KY)",
+      "population": 4029101,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Louisiana (LA)",
+      "population": 6045684,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Maine (ME)",
+      "population": 1822503,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Maryland (MD)",
+      "population": 6045684,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Massachusetts (MA)",
+      "population": 10084443,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Michigan (MI)",
+      "population": 2976149,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Minnesota (MN)",
+      "population": 2976149,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Mississippi (MS)",
+      "population": 2976149,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Missouri (MO)",
+      "population": 5773717,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Montana (MT)",
+      "population": 1945388,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Nebraska (NE)",
+      "population": 1267182,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Nevada (NV)",
+      "population": 2570821,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "New Hampshire (NH)",
+      "population": 1001291,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "New Jersey (NJ)",
+      "population": 1984314,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "New Mexico (NM)",
+      "population": 1001291,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "New York (NY)",
+      "population": 1954262,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "North Carolina (NC)",
+      "population": 1001291,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "North Dakota (ND)",
+      "population": 762062,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": null,
+      "population": 100,
+      "area_squared_miles": null
+    }
+  ],
+  "tokens": 2093,
+  "time": 8.932360410690308
+}

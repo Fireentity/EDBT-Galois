@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "home_team": "Arsenal",
+      "away_team": "Team A",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "home_team": "Arsenal",
+      "away_team": "Team B",
+      "home_goals": 3,
+      "away_goals": 0
+    },
+    {
+      "home_team": "Arsenal",
+      "away_team": "Team C",
+      "home_goals": 1,
+      "away_goals": 1
+    }
+  ],
+  "tokens": 877,
+  "time": 1.4237370491027832
+}

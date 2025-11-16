@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Ch\u0000e1vez",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Nicol\u0000e1s Maduro",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "G\u0000f3mez",
+      "party": "Independent"
+    },
+    {
+      "name": "Juan Vicente G\u0000f3mez",
+      "party": "Independent"
+    },
+    {
+      "name": "Eleazar L\u0000f3pez Contreras",
+      "party": "Independent"
+    },
+    {
+      "name": "Isa\u0000edas Medina Angarita",
+      "party": "Democratic Party"
+    },
+    {
+      "name": "R\u0000f3mulo Betancourt",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "R\u0000f3mulo Gallegos",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "party": "Military"
+    },
+    {
+      "name": "Germ\u0000e1n Su\u0000e1rez Flamerich",
+      "party": "Junta"
+    },
+    {
+      "name": "Marcos P\u0000e9rez Jim\u0000e9nez",
+      "party": "Independent"
+    },
+    {
+      "name": "Wolfgang Larraz\u0000e1bal",
+      "party": "Military Junta"
+    },
+    {
+      "name": "Edgar Sanabria",
+      "party": "Independent"
+    },
+    {
+      "name": "Ra\u0000fal Caldera",
+      "party": "COPEI"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "COPEI"
+    }
+  ],
+  "tokens": 691,
+  "time": 5.030419588088989
+}

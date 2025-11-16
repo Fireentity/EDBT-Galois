@@ -99,6 +99,8 @@ jmespath==1.0.1
     # via
     #   ibm-cos-sdk
     #   ibm-cos-sdk-core
+json-repair==0.53.0
+    # via -r requirements.in
 jsonpatch==1.33
     # via langchain-core
 jsonpath-ng==1.7.0

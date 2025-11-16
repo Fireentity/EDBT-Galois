@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton",
+      "density": 1165.9,
+      "population": 8882190
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 840.0,
+      "population": 6692824
+    }
+  ],
+  "tokens": 1098,
+  "time": 1.0161316394805908
+}

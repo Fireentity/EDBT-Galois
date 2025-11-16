@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 173,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Tahoe",
+      "area_squared_km": 495,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Mono Lake",
+      "area_squared_km": 72,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 3198,
+      "country_name": "USA",
+      "state_name": "Utah"
+    }
+  ],
+  "tokens": 1258,
+  "time": 1.9109046459197998
+}

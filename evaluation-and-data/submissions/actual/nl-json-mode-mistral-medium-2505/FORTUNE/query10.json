@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "Company": "Apple",
+      "HeadquartersState": "California",
+      "Ticker": "AAPL",
+      "CEO": "Tim Cook",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 165000
+    },
+    {
+      "Company": "Nvidia",
+      "HeadquartersState": "California",
+      "Ticker": "NVDA",
+      "CEO": "Jensen Huang",
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Number_of_employees": 29600
+    },
+    {
+      "Company": "Intel",
+      "HeadquartersState": "California",
+      "Ticker": "INTC",
+      "CEO": "Pat Gelsinger",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 124500
+    },
+    {
+      "Company": "Applied Materials",
+      "HeadquartersState": "California",
+      "Ticker": "AMAT",
+      "CEO": "Gary Dickerson",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 34000
+    }
+  ],
+  "tokens": 1268,
+  "time": 5.114036560058594
+}

@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "name": "Fuerteventura Airport"
+    },
+    {
+      "name": "Gran Canaria Airport"
+    },
+    {
+      "name": "Lanzarote Airport"
+    },
+    {
+      "name": "Tenerife Norte-Ciudad de La Laguna"
+    },
+    {
+      "name": "Tenerife Sur-Reina Sofia"
+    }
+  ],
+  "tokens": 1289,
+  "time": 1.3399903774261475
+}

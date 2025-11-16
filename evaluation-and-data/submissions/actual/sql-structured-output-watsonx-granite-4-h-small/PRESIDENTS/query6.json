@@ -1,0 +1,153 @@
+{
+  "result_set": [
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "start_year": 1945,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "start_year": 1947,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "start_year": 1948,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Gerardo Machado",
+      "start_year": 1948,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Vicente Lecuna",
+      "start_year": 1950,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Domingo Russo",
+      "start_year": 1952,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Marcelo Salazar",
+      "start_year": 1953,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Joaqu\u00edn Vargas",
+      "start_year": 1954,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Wolfgang Larraz\u00e1bal",
+      "start_year": 1958,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "start_year": 1959,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "start_year": 1964,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1969,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1974,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "start_year": 1984,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1989,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Adriana Gonz\u00e1lez",
+      "start_year": 2002,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Pedro Carmona",
+      "start_year": 2002,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Diosdado Cabello",
+      "start_year": 2002,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    }
+  ],
+  "tokens": 790,
+  "time": 11.431969404220581
+}

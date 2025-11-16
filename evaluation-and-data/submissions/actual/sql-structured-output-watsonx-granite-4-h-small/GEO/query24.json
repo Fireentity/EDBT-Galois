@@ -1,0 +1,91 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama (AL) - USA State Code: AL, Capital: Montgomery, Population: 5024279, Area (sq mi): 52423, Density: 95.9 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alaska (AK) - USA State Code: AK, Capital: Juneau, Population: 733391, Area (sq mi): 656424, Density: 1.3 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arizona (AZ) - USA State Code: AZ, Capital: Phoenix, Population: 7278717, Area (sq mi): 114006, Density: 63.8 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arkansas (AR) - USA State Code: AR, Capital: Little Rock, Population: 3011521, Area (sq mi): 53182, Density: 56.6 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "California (CA) - USA State Code: CA, Capital: Sacramento, Population: 39538223, Area (sq mi): 163696, Density: 241.7 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Colorado (CO) - USA State Code: CO, Capital: Denver, Population: 5758736, Area (sq mi): 104094, Density: 55.3 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Connecticut (CT) - USA State Code: CT, Capital: Hartford, Population: 3565287, Area (sq mi): 5544, Density: 643.0 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Delaware (DE) - USA State Code: DE, Capital: Dover, Population: 973764, Area (sq mi): 2489, Density: 390.8 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Florida (FL) - USA State Code: FL, Capital: Tallahassee, Population: 21477737, Area (sq mi): 65758, Density: 326.5 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Georgia (GA) - USA State Code: GA, Capital: Atlanta, Population: 10617423, Area (sq mi): 59425, Density: 178.8 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Hawaii (HI) - USA State Code: HI, Capital: Honolulu, Population: 1415872, Area (sq mi): 10932, Density: 129.5 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Idaho (ID) - USA State Code: ID, Capital: Boise, Population: 1787065, Area (sq mi): 83574, Density: 21.4 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Illinois (IL) - USA State Code: IL, Capital: Springfield, Population: 12812508, Area (sq mi): 57915, Density: 221.2 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Indiana (IN) - USA State Code: IN, Capital: Indianapolis, Population: 6732219, Area (sq mi): 36420, Density: 184.9 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Iowa (IA) - USA State Code: IA, Capital: Des Moines, Population: 3155070, Area (sq mi): 56273, Density: 56.1 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kansas (KS) - USA State Code: KS, Capital: Topeka, Population: 2913123, Area (sq mi): 82278, Density: 35.4 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kentucky (KY) - USA State Code: KY, Capital: Frankfort, Population: 4505836, Area (sq mi): 40408, Density: 111.4 people per sq mi, Country: United States of America",
+      "population": null,
+      "area_squared_miles": null
+    }
+  ],
+  "tokens": 1922,
+  "time": 21.638033628463745
+}

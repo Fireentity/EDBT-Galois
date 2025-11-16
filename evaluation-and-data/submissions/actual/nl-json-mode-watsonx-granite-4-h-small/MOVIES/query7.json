@@ -1,0 +1,58 @@
+{
+  "result_set": [
+    {
+      "startyear": 1975,
+      "count": 3
+    },
+    {
+      "startyear": 1977,
+      "count": 1
+    },
+    {
+      "startyear": 1981,
+      "count": 1
+    },
+    {
+      "startyear": 1982,
+      "count": 1
+    },
+    {
+      "startyear": 1984,
+      "count": 1
+    },
+    {
+      "startyear": 1985,
+      "count": 1
+    },
+    {
+      "startyear": 1987,
+      "count": 1
+    },
+    {
+      "startyear": 1993,
+      "count": 1
+    },
+    {
+      "startyear": 1998,
+      "count": 1
+    },
+    {
+      "startyear": 2002,
+      "count": 1
+    },
+    {
+      "startyear": 2005,
+      "count": 1
+    },
+    {
+      "startyear": 2012,
+      "count": 1
+    },
+    {
+      "startyear": 2015,
+      "count": 1
+    }
+  ],
+  "tokens": 611,
+  "time": 4.655436754226685
+}

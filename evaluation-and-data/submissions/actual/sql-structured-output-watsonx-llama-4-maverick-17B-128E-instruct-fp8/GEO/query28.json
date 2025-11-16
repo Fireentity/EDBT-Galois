@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "state_name": "Florida",
+      "capital": null
+    },
+    {
+      "state_name": "New York",
+      "capital": null
+    }
+  ],
+  "tokens": 969,
+  "time": 0.8179214000701904
+}

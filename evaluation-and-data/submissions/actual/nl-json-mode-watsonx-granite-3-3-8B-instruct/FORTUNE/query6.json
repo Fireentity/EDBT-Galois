@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "CEO": "Jessica O. Matthews",
+      "Company": "BrightSource Energy, Inc.",
+      "FemaleCEO": true,
+      "CompanyType": "Privately Held Company"
+    },
+    {
+      "CEO": "Kathryn Petralia",
+      "Company": "Kyckr Limited",
+      "FemaleCEO": true,
+      "CompanyType": "Privately Held Company"
+    },
+    {
+      "CEO": "Alexandra Lebenthal",
+      "Company": "Lebenthal Global Investors LLC",
+      "FemaleCEO": true,
+      "CompanyType": "Privately Held Company"
+    }
+  ],
+  "tokens": 1120,
+  "time": 1.5795109272003174
+}

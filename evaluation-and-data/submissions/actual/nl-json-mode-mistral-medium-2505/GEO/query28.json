@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alaska",
+      "capital": "Juneau"
+    },
+    {
+      "state_name": "Montana",
+      "capital": "Helena"
+    },
+    {
+      "state_name": "North Dakota",
+      "capital": "Bismarck"
+    },
+    {
+      "state_name": "South Dakota",
+      "capital": "Pierre"
+    },
+    {
+      "state_name": "Wyoming",
+      "capital": "Cheyenne"
+    }
+  ],
+  "tokens": 1166,
+  "time": 2.5101380348205566
+}

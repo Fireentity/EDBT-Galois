@@ -24,7 +24,8 @@ class WatsonxModel(str, Enum):
 
 WATSONX_MODEL_FACTORY = {
 
-    WatsonxModel.GRANITE_3_3_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+    WatsonxModel.GRANITE_3_3_8B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens, min_tokens,
+                                                 repetition_penalty: ChatWatsonx(
         model_id="ibm/granite-3-3-8b-instruct",
         url=url,
         apikey=api_key,
@@ -32,11 +33,13 @@ WATSONX_MODEL_FACTORY = {
         params={
             "temperature": temperature,
             "max_new_tokens": max_tokens,
+            "min_new_tokens": min_tokens,
+            "repetition_penalty": repetition_penalty,
             "decoding_method": "greedy" if temperature == 0 else "sample",
         },
     ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.GRANITE_4_H_SMALL: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+    WatsonxModel.GRANITE_4_H_SMALL: lambda api_key, url, project_id, temperature, max_tokens, min_tokens,
+                                           repetition_penalty: ChatWatsonx(
         model_id="ibm/granite-4-h-small",
         url=url,
         apikey=api_key,
@@ -44,11 +47,13 @@ WATSONX_MODEL_FACTORY = {
         params={
             "temperature": temperature,
             "max_new_tokens": max_tokens,
+            "min_new_tokens": min_tokens,
+            "repetition_penalty": repetition_penalty,
             "decoding_method": "greedy" if temperature == 0 else "sample",
         },
     ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.MISTRAL_MEDIUM_2505: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+    WatsonxModel.MISTRAL_MEDIUM_2505: lambda api_key, url, project_id, temperature, max_tokens, min_tokens,
+                                             repetition_penalty: ChatWatsonx(
         model_id="mistralai/mistral-medium-2505",
         url=url,
         apikey=api_key,
@@ -56,11 +61,13 @@ WATSONX_MODEL_FACTORY = {
         params={
             "temperature": temperature,
             "max_new_tokens": max_tokens,
+            "min_new_tokens": min_tokens,
+            "repetition_penalty": repetition_penalty,
             "decoding_method": "greedy" if temperature == 0 else "sample",
         },
     ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.LLAMA_3_3_70B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+    WatsonxModel.LLAMA_3_3_70B_INSTRUCT: lambda api_key, url, project_id, temperature, max_tokens, min_tokens,
+                                                repetition_penalty: ChatWatsonx(
         model_id="meta-llama/llama-3-3-70b-instruct",
         url=url,
         apikey=api_key,
@@ -68,11 +75,13 @@ WATSONX_MODEL_FACTORY = {
         params={
             "temperature": temperature,
             "max_new_tokens": max_tokens,
+            "min_new_tokens": min_tokens,
+            "repetition_penalty": repetition_penalty,
             "decoding_method": "greedy" if temperature == 0 else "sample",
         },
     ).bind(response_format={"type": "json_object"}),
-
-    WatsonxModel.LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8: lambda api_key, url, project_id, temperature, max_tokens: ChatWatsonx(
+    WatsonxModel.LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8: lambda api_key, url, project_id, temperature, max_tokens,
+                                                                min_tokens, repetition_penalty: ChatWatsonx(
         model_id="meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
         url=url,
         apikey=api_key,
@@ -80,6 +89,8 @@ WATSONX_MODEL_FACTORY = {
         params={
             "temperature": temperature,
             "max_new_tokens": max_tokens,
+            "min_new_tokens": min_tokens,
+            "repetition_penalty": repetition_penalty,
             "decoding_method": "greedy" if temperature == 0 else "sample",
         },
     ).bind(response_format={"type": "json_object"}),
@@ -112,6 +123,8 @@ class JsonModeIBMLLM(JsonModeLLM):
             url: str = "https://us-south.ml.cloud.ibm.com",
             project_id: Optional[str] = None,
             max_tokens: Optional[int] = None,
+            min_tokens: Optional[int] = 1,
+            repetition_penalty: Optional[float] = 1.0,
     ):
         """
         Initialize the Watsonx LLM wrapper with JSON mode enforced.
@@ -125,11 +138,15 @@ class JsonModeIBMLLM(JsonModeLLM):
             url: Watsonx API URL (default: US South)
             project_id: Watsonx project ID
             max_tokens: Maximum tokens to generate
+            min_tokens: Minimum tokens to generate (default: 1)
+            repetition_penalty: Repetition penalty (default: 1.0)
         """
         self.model = model
         self.system_prompt = system_prompt
         self.user_prompt = user_prompt
         self.max_tokens = max_tokens
+        self.min_tokens = min_tokens
+        self.repetition_penalty = repetition_penalty
         self.temperature = temperature
         self.url = url
         self.project_id = project_id
@@ -141,4 +158,6 @@ class JsonModeIBMLLM(JsonModeLLM):
             project_id=project_id,
             temperature=temperature,
             max_tokens=max_tokens,
+            min_tokens=min_tokens,
+            repetition_penalty=repetition_penalty,
         )

@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "region": "British Islands"
+    },
+    {
+      "region": "Northern Europe"
+    },
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "North America"
+    }
+  ],
+  "tokens": 1416,
+  "time": 1.753889560699463
+}

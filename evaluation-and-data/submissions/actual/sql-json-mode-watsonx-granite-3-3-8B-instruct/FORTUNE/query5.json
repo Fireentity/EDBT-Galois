@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "Company": "Apple Inc."
+    },
+    {
+      "Company": "Microsoft Corporation"
+    },
+    {
+      "Company": "Alphabet Inc."
+    },
+    {
+      "Company": "Amazon.com, Inc."
+    },
+    {
+      "Company": "Facebook, Inc."
+    }
+  ],
+  "tokens": 1044,
+  "time": 0.9085385799407959
+}

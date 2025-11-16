@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "player_of_the_match": "Erling Haaland"
+    },
+    {
+      "player_of_the_match": "Cole Palmer"
+    },
+    {
+      "player_of_the_match": "Phil Foden"
+    },
+    {
+      "player_of_the_match": "Mohamed Salah"
+    },
+    {
+      "player_of_the_match": "Bukayo Saka"
+    }
+  ],
+  "tokens": 647,
+  "time": 1.2521684169769287
+}

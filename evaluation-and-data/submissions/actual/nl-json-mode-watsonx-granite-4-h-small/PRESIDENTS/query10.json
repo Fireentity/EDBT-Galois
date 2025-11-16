@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action",
+      "start_year": 1945,
+      "end_year": 1948,
+      "cardinal_number": "1"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action",
+      "start_year": 1959,
+      "end_year": 1964,
+      "cardinal_number": "1"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action",
+      "start_year": 1984,
+      "end_year": 1989,
+      "cardinal_number": "1"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "National Convergence",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "1"
+    }
+  ],
+  "tokens": 580,
+  "time": 5.108179330825806
+}

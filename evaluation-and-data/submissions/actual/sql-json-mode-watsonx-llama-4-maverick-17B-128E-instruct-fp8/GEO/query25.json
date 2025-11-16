@@ -1,0 +1,201 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alaska",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arizona",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arkansas",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "California",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Colorado",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Delaware",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Florida",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Georgia",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Hawaii",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Idaho",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Illinois",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Indiana",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Iowa",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kansas",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Maine",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Maryland",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Michigan",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Mississippi",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Missouri",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Montana",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Nebraska",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Nevada",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "New Hampshire",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "New York",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "North Dakota",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Ohio",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Oregon",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Rhode Island",
+      "capital": null,
+      "area_squared_miles": null
+    }
+  ],
+  "tokens": 2027,
+  "time": 11.151990413665771
+}

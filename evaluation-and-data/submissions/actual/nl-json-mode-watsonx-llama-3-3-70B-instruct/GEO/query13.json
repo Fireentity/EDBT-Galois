@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25799,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58140,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": 19477,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82334,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    }
+  ],
+  "tokens": 1183,
+  "time": 5.678555011749268
+}

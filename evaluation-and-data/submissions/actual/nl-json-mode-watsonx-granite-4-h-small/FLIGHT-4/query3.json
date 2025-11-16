@@ -1,0 +1,102 @@
+{
+  "result_set": [
+    {
+      "name": "John F. Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 13
+    },
+    {
+      "name": "LaGuardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 21
+    },
+    {
+      "name": "Newark Liberty International Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 7
+    },
+    {
+      "name": "Stewart International Airport",
+      "city": "Newburgh",
+      "country": "United States",
+      "altitude": 318
+    },
+    {
+      "name": "Westchester County Airport",
+      "city": "White Plains",
+      "country": "United States",
+      "altitude": 439
+    },
+    {
+      "name": "MacArthur Airport",
+      "city": "Islip",
+      "country": "United States",
+      "altitude": 25
+    },
+    {
+      "name": "Republic Airport",
+      "city": "Farmingdale",
+      "country": "United States",
+      "altitude": 98
+    },
+    {
+      "name": "Long Island MacArthur Airport",
+      "city": "Islip",
+      "country": "United States",
+      "altitude": 99
+    },
+    {
+      "name": "Brookhaven Airport",
+      "city": "Brookhaven",
+      "country": "United States",
+      "altitude": 83
+    },
+    {
+      "name": "Calverton Executive Airpark",
+      "city": "Calverton",
+      "country": "United States",
+      "altitude": 66
+    },
+    {
+      "name": "Danbury Municipal Airport",
+      "city": "Danbury",
+      "country": "United States",
+      "altitude": 374
+    },
+    {
+      "name": "Dutchess County Airport",
+      "city": "Poughkeepsie",
+      "country": "United States",
+      "altitude": 315
+    },
+    {
+      "name": "Hudson Valley Regional Airport",
+      "city": "Newburgh",
+      "country": "United States",
+      "altitude": 256
+    },
+    {
+      "name": "Putnam County Airport",
+      "city": "Carmel",
+      "country": "United States",
+      "altitude": 515
+    },
+    {
+      "name": "Sullivan County International Airport",
+      "city": "Fallsburg",
+      "country": "United States",
+      "altitude": 1240
+    },
+    {
+      "name": "Westchester Airport",
+      "city": "White Plains",
+      "country": "United States",
+      "altitude": 439
+    }
+  ],
+  "tokens": 1908,
+  "time": 14.040730953216553
+}

@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Saving Private Ryan",
+      "startyear": 1998
+    },
+    {
+      "primarytitle": "Artificial Intelligence: AI",
+      "startyear": 2001
+    },
+    {
+      "primarytitle": "Minority Report",
+      "startyear": 2002
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "startyear": 2005
+    },
+    {
+      "primarytitle": "Munich",
+      "startyear": 2005
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008
+    },
+    {
+      "primarytitle": "The Adventures of Tintin",
+      "startyear": 2011
+    },
+    {
+      "primarytitle": "Lincoln",
+      "startyear": 2012
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015
+    },
+    {
+      "primarytitle": "Ready Player One",
+      "startyear": 2018
+    }
+  ],
+  "tokens": 712,
+  "time": 2.513359785079956
+}

@@ -1,0 +1,86 @@
+{
+  "result_set": [
+    {
+      "Company": "Walmart",
+      "Ticker": "WMT"
+    },
+    {
+      "Company": "Costco Wholesale",
+      "Ticker": "COST"
+    },
+    {
+      "Company": "Target",
+      "Ticker": "TGT"
+    },
+    {
+      "Company": "Kroger",
+      "Ticker": "KR"
+    },
+    {
+      "Company": "Amazon.com",
+      "Ticker": "AMZN"
+    },
+    {
+      "Company": "UnitedHealth Group",
+      "Ticker": "UNH"
+    },
+    {
+      "Company": "Home Depot",
+      "Ticker": "HD"
+    },
+    {
+      "Company": "Apple",
+      "Ticker": "AAPL"
+    },
+    {
+      "Company": "CVS Health",
+      "Ticker": "CVS"
+    },
+    {
+      "Company": "McDonald's",
+      "Ticker": "MCD"
+    },
+    {
+      "Company": "Alphabet",
+      "Ticker": "GOOGL"
+    },
+    {
+      "Company": "Chevron",
+      "Ticker": "CVX"
+    },
+    {
+      "Company": "Nike",
+      "Ticker": "NKE"
+    },
+    {
+      "Company": "Exxon Mobil",
+      "Ticker": "XOM"
+    },
+    {
+      "Company": "Berkshire Hathaway",
+      "Ticker": "BRK.B"
+    },
+    {
+      "Company": "AT&T",
+      "Ticker": "T"
+    },
+    {
+      "Company": "Meta Platforms",
+      "Ticker": "META"
+    },
+    {
+      "Company": "PepsiCo",
+      "Ticker": "PEP"
+    },
+    {
+      "Company": "Verizon Communications",
+      "Ticker": "VZ"
+    },
+    {
+      "Company": "Procter & Gamble",
+      "Ticker": "PG"
+    }
+  ],
+  "tokens": 1212,
+  "time": 7.290248155593872
+}

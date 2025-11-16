@@ -1,7 +1,9 @@
 import argparse
+import re
 import pandas as pd
-from pydantic import RootModel, Field, BaseModel
 from statsmodels.stats.anova import AnovaRM
+from pydantic import BaseModel, Field, RootModel
+
 
 class DatasetMetrics(BaseModel):
     f1_cell: float = Field(alias="F1-Cell")
@@ -12,57 +14,52 @@ class DatasetMetrics(BaseModel):
     n_tokens: int = Field(alias="#Tokens")
     avg_time: float = Field(alias="Avg-Time")
 
+
 AllResults = RootModel[dict[str, dict[str, DatasetMetrics]]]
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--metrics", required=True)
+parser.add_argument("--metrics")
+parser.add_argument("--pattern1", required=True)
+parser.add_argument("--pattern2", required=True)
+parser.add_argument("--pattern3", required=True)
+parser.add_argument("--model_pattern", default=r"(.+?)(?:_json|_structured)?$")
 args = parser.parse_args()
 
-parsed = AllResults.model_validate_json(open(args.metrics).read())
-data = parsed.root
-
-def group_key(modelkey):
-    if "json-mode" in modelkey:
-        return "json"
-    if "structured-output" in modelkey:
-        return "structured"
-    return None
-
-print("Weighted AVG-Score per model (weighted by #Queries across all its datasets):")
-for model_name, model_results in data.items():
-    num = sum(m.avg_score * m.n_queries for m in model_results.values())
-    den = sum(m.n_queries for m in model_results.values())
-    w_avg = num / den if den > 0 else 0.0
-    print(f"{model_name}: {w_avg:.6f}")
-
-all_datasets = set()
-for model in data.values():
-    all_datasets |= set(model)
-
+data = AllResults.model_validate_json(open(args.metrics).read())
 rows = []
-for d in sorted(all_datasets):
-    for mode in ["json", "structured"]:
-        num = 0.0
-        den = 0
-        for k, results in data.items():
-            if group_key(k) != mode:
-                continue
-            m = results.get(d)
-            if m:
-                num += m.avg_score * m.n_queries
-                den += m.n_queries
-        w_avg = num / den if den > 0 else 0.0
-        rows.append({"dataset": d, "mode": mode, "weighted_avg": w_avg})
+for k1, v1 in data.root.items():
+    for k2, v2 in v1.items():
+        name = f"{k1}_{k2}"
+        model_match = re.match(args.model_pattern, name)
+        model_base = model_match.group(1) if model_match else name
+        rows.append({"name": name, "model_base": model_base, **v2.model_dump()})
 
 df = pd.DataFrame(rows)
-df = df.pivot(index="dataset", columns="mode", values="weighted_avg").dropna()
-long_df = df.reset_index().melt(id_vars="dataset", value_name="weighted_avg", var_name="mode")
+group1 = df[df["name"].str.match(args.pattern1)].sort_values("model_base")
+group2 = df[df["name"].str.match(args.pattern2)].sort_values("model_base")
+group3 = df[df["name"].str.match(args.pattern3)].sort_values("model_base")
 
-anova = AnovaRM(long_df, depvar="weighted_avg", subject="dataset", within=["mode"]).fit()
-print(anova.summary())
-p_value = float(anova.anova_table["Pr > F"]["mode"])
-print(f"p-value: {p_value:.6f}")
-if p_value < 0.05:
-    print("Difference is statistically significant at alpha = 0.05.")
-else:
-    print("No statistically significant difference at alpha = 0 = 0.05.")
+metrics = ["avg_time", "n_tokens", "n_queries", "f1_cell", "cardinality", "tuple_constraint", "avg_score"]
+results = []
+
+for metric in metrics:
+    # Reshape to long format for AnovaRM
+    long_data = []
+    for i in range(len(group1)):
+        long_data.append({"subject": i, "group": "pattern1", "value": group1[metric].iloc[i]})
+        long_data.append({"subject": i, "group": "pattern2", "value": group2[metric].iloc[i]})
+        long_data.append({"subject": i, "group": "pattern3", "value": group3[metric].iloc[i]})
+
+    df_long = pd.DataFrame(long_data)
+
+    # Perform repeated measures ANOVA
+    aovrm = AnovaRM(df_long, 'value', 'subject', within=['group'])
+    res = aovrm.fit()
+
+    # Extract F-statistic and p-value
+    f_stat = res.anova_table['F Value']['group']
+    pval = res.anova_table['Pr > F']['group']
+
+    results.append({"metric": metric, "F_statistic": f_stat, "pvalue": pval})
+
+print(pd.DataFrame(results).to_string(index=False))

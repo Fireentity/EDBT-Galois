@@ -1,0 +1,96 @@
+{
+  "result_set": [
+    {
+      "Company": "Apple Inc.",
+      "HeadquartersState": "California",
+      "Ticker": "AAPL",
+      "CEO": "Tim Cook",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 154300
+    },
+    {
+      "Company": "Microsoft Corporation",
+      "HeadquartersState": "Washington",
+      "Ticker": "MSFT",
+      "CEO": "Satya Nadella",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 221000
+    },
+    {
+      "Company": "Alphabet Inc.",
+      "HeadquartersState": "California",
+      "Ticker": "GOOGL",
+      "CEO": "Sundar Pichai",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 190100
+    },
+    {
+      "Company": "Amazon.com Inc.",
+      "HeadquartersState": "Washington",
+      "Ticker": "AMZN",
+      "CEO": "Andy Jassy",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 1298000
+    },
+    {
+      "Company": "NVIDIA Corporation",
+      "HeadquartersState": "California",
+      "Ticker": "NVDA",
+      "CEO": "Jensen Huang",
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Number_of_employees": 31000
+    },
+    {
+      "Company": "Meta Platforms Inc.",
+      "HeadquartersState": "California",
+      "Ticker": "META",
+      "CEO": "Mark Zuckerberg",
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Number_of_employees": 71100
+    },
+    {
+      "Company": "Tesla Inc.",
+      "HeadquartersState": "Texas",
+      "Ticker": "TSLA",
+      "CEO": "Elon Musk",
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Number_of_employees": 128300
+    },
+    {
+      "Company": "Berkshire Hathaway Inc.",
+      "HeadquartersState": "Nebraska",
+      "Ticker": "BRK.A",
+      "CEO": "Warren Buffett",
+      "Founder_is_CEO": true,
+      "FemaleCEO": false,
+      "Number_of_employees": 370000
+    },
+    {
+      "Company": "Walmart Inc.",
+      "HeadquartersState": "Arkansas",
+      "Ticker": "WMT",
+      "CEO": "Doug McMillon",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 2200000
+    },
+    {
+      "Company": "UnitedHealth Group Incorporated",
+      "HeadquartersState": "Minnesota",
+      "Ticker": "UNH",
+      "CEO": "Andrew Witty",
+      "Founder_is_CEO": false,
+      "FemaleCEO": false,
+      "Number_of_employees": 400000
+    }
+  ],
+  "tokens": 1602,
+  "time": 16.333211183547974
+}

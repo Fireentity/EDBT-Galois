@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "river_name": "Rio Grande",
+      "length_in_km": 3035,
+      "country_name": "USA",
+      "usa_state_traversed": "Texas"
+    }
+  ],
+  "tokens": 1042,
+  "time": 1.3418126106262207
+}
