@@ -65,24 +65,23 @@ The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-w
 \subsection{LLM Orchestration Layer}
 
 The LLM orchestration layer is responsible for turning normalized query requests into concrete calls to the configured Large Language Model and for mapping the model's responses back into typed Python objects that can be evaluated.
-It is built around an abstract \texttt{LargeLanguageModel} interface with concrete implementations for JSON mode and structured output, and around query executors that decide how many calls to perform and which SQL text to send.
+It is built around an abstract \texttt{LargeLanguageModel} interface with concrete implementations for JSON mode and structured output, and around query executors that decide how many calls to perform, which query text to send (NL or SQL), and how to post-process the response.
 Profiles defined in \texttt{config.json} bind each experiment name to a specific combination of LLM implementation, prompting mode, and executor, so that switching from, for example, a JSON-mode SQL baseline to a structured-output baseline is purely a configuration change, without any modification to the FastAPI endpoints or the evaluation scripts.
 
+As for the output, we decided to explain it in a dedicated subsection in this report so that we can explain the different approaches of our system in detail.
 
-(structured output technically should be a subsection here but since it took a lot of work, we moved the description to new decdicated section so it can eb explained in detail.)
 
 \subsubsection{SQL Parsing Layer}
 
 In the original Galois system, SQL queries are first parsed into a logical plan over relational algebra operators such as \texttt{Selection}, \texttt{Projection}, \texttt{Join}, and \texttt{Grouping}, and then rewritten into multiple alternative plans by varying the pushdown of \texttt{WHERE} conditions before any physical scan operator is chosen.
-This design assumes a full SQL parser and planner that can decompose queries of the form ??????? into logical trees, which are subsequently optimized for both result quality and token cost.
+This design assumes a full SQL parser and planner that can decompose queries of the form \texttt{SELECT attr, agg(attr) FROM ST WHERE predicate GROUP BY attr HAVING \dots} into logical trees, which are subsequently optimized for both result quality and token cost.
 
 In our implementation, we preserve the assumption that SQL scripts are the main query language but deliberately restrict the parsing layer to the minimal functionality needed by the current baselines, leaving the full logical planning and operator graph construction for future work.
 
 Concretely, the SQL parsing responsibilities are split between lightweight in-process parsing using \texttt{sqlglot} and delegated introspection to DuckDB.
 For the Galois-style executors in \texttt{app/galois/query\_executors/galois\_query\_executor.py}, helper functions such as \texttt{projected\_columns(sql)}, \texttt{key\_column(sql)}, \texttt{key\_only\_query(sql, key)}, \texttt{tuple\_query(sql, key, value)}, and \texttt{cell\_query(sql, key, value, col)} use \texttt{sqlglot.parse\_one} and the \texttt{exp} AST to inspect the \texttt{SELECT} list and synthesize derived SQL queries for Table-Scan, Key-Scan, and cell-wise extraction without building an explicit logical operator tree.
-Another instance of SQL parsing happens in the structured-output pipeline that uses DuckDB schema creation for dynamic Pydantic model generation (further explained in Section~\ref{strcutured-output}).
+Another instance of SQL parsing happens in the structured-output pipeline that uses DuckDB schema creation for dynamic Pydantic model generation (further explained in Section~\ref{structured-output}).
 As a result, our SQL parsing layer focuses on query introspection and schema extraction needed for the current baselines and structured outputs, while the more advanced logical rewrites (e.g., multiple plans with different condition pushdowns) described in the Galois paper remain outside the scope of this implementation stage.
-
 
 \subsubsection{Logical Planning and Operator Implementation}
 
@@ -90,10 +89,9 @@ At the logical level, the original Galois system parses each SQL query into a re
 This logical optimization step explicitly separates LLM-facing operators (which fetch tuples from the model) from purely in-memory relational operators (which run without further LLM calls), enabling Galois to explore different trade-offs between recall and token cost by choosing between no pushdown, single-condition pushdown, and all-conditions pushdown strategies.
 In particular, the paper shows that pushing down all conditions minimizes cost but can harm recall when prompts become too complex, whereas selectively pushing down only conditions for which the LLM is confident can improve overall result quality.
 
-
 In the current implementation, the logical planning layer is deliberately simplified: there is no explicit construction of a full algebra tree with separate nodes for \texttt{LLMScan}, joins, and aggregations, and most of the relational reasoning is delegated either to DuckDB or to the SQL itself.
 For baseline executors such as \texttt{SimpleQueryExecutor} and \texttt{JsonModeQueryExecutor} in \texttt{app/galois/queryexecutors}, the "logical plan" reduces to a single step where the entire SQL script is sent to the LLM and the resulting tuples are parsed, or to a direct DuckDB execution for reference runs, with any additional filtering or projection handled in Python post-processing rather than through explicit logical operators.
-The more Galois-like executor in \texttt{galoisqueryexecutor.py} partially mirrors the logical decomposition of the paper by generating auxiliary queries such as \texttt{key\_only\_query}, \texttt{tuple\_query}, and \texttt{cell\_query} on top of the original SQL using helper functions like \texttt{projected\_columns} and \texttt{key\_column}, but this logic is still encoded as a fixed control flow rather than as a general-purpose logical plan enumerator.
+The more Galois-like executor in \texttt{galois\_query\_executor.py} partially mirrors the logical decomposition of the paper by generating auxiliary queries such as \texttt{key\_only\_query}, \texttt{tuple\_query}, and \texttt{cell\_query} on top of the original SQL using helper functions like \texttt{projected\_columns} and \texttt{key\_column}, but this logic is still encoded as a fixed control flow rather than as a general-purpose logical plan enumerator.
 
 
 \subsubsection{Physical Operator Implementation}
@@ -102,9 +100,8 @@ On the physical side, Galois introduces two concrete implementations of the logi
 Table-Scan trades higher recall for fewer prompt steps by repeatedly asking the LLM to "list more tuples" in JSON form until no new rows are returned, while Key-Scan approximates an index scan by issuing focused prompts of the form "list all keys satisfying the condition" and then, for each key, "give the remaining attributes for this key," at the cost of more LLM calls but often with better precision.
 These physical operators are responsible for turning a logical \texttt{LLMScan} node into a concrete sequence of prompt-response interactions, managing JSON repair, deduplication of tuples, and stopping criteria based on convergence.
 
-
 In the Python implementation, the physical behavior of scans is encapsulated inside the concrete query executor classes rather than in a separate physical planner component.
-The Galois-style executor \texttt{GaloisQueryExecutor} in \texttt{app/galois/queryexecutors/galoisqueryexecutor.py} encodes deterministic variants of Table-Scan and Key-Scan by composing the auxiliary SQL fragments produced by \texttt{projected\_columns}, \texttt{key\_only\_query}, \texttt{tuple\_query}, and \texttt{cell\_query} with calls to the configured \texttt{LargeLanguageModel} implementation, looping until no new keys or tuples are observed and handling JSON parsing and merging in Python.
+The Galois-style executor \texttt{GaloisQueryExecutor} in \texttt{app/galois/query\_executors/galois\_query\_executor.py} encodes deterministic variants of Table-Scan and Key-Scan by composing the auxiliary SQL fragments produced by \texttt{projected\_columns}, \texttt{key\_only\_query}, \texttt{tuple\_query}, and \texttt{cell\_query} with calls to the configured \texttt{LargeLanguageModel} implementation, looping until no new keys or tuples are observed and handling JSON parsing and merging in Python.
 Other executors, such as \texttt{StructuredOutputQueryExecutor}, implement a simpler physical strategy closer to a single-step Table-Scan: they extract a schema via DuckDB, dynamically build Pydantic models to describe the output shape, and delegate the actual tuple generation to \texttt{StructuredOutputLLM}, which uses the LLM provider's structured-output API to enforce JSON schemas instead of relying on free-form prompts and post-hoc repair.
 In all cases, the choice of physical behavior (e.g., whether to use a Table-Scan-like or Key-Scan-like strategy) is fixed per experiment via configuration rather than decided dynamically at runtime.
 
@@ -116,23 +113,19 @@ In addition, Galois introduces cost optimizations that restrict the attributes r
 
 In contrast, the current system does not implement a full-fledged optimizer that enumerates and scores multiple plans; instead, plan "selection" is encoded statically through the configuration mechanism and the choice of query executor for each profile.
 For each experiment name (e.g., \texttt{sql-structured-output-gpt4o-openai} or \texttt{nl-json-mode-gpt4o-openai}), \texttt{config.json} specifies a single executor class and LLM backend, and \texttt{GaloisServer} simply routes all \texttt{/query} calls for that experiment to the corresponding pipeline without exploring alternative logical or physical variants.
-The evaluation layer, implemented in scripts such as \texttt{run\_batch\_export.py} and \texttt{galoiseval.py} under \texttt{evaluation-and-data}, measures the same quality and cost metrics used in the paper (F1-Cell, Cardinality, Tuple Constraint, AVG-Score, tokens, and time), but these metrics are only used offline to compare fixed baselines rather than fed back into an online optimizer.
-As a result, the current implementation can be viewed as a modular baseline platform that reproduces specific logical-physical choices from Galois (e.g., particular Table-Scan or Key-Scan variants) under different configurations, while leaving the general LLM-driven optimization layer as future work.
-
-
+The evaluation layer, implemented in scripts such as \texttt{run\_batch\_export.py} and \texttt{galois\_eval.py} under \texttt{evaluation-and-data}, measures the same quality and cost metrics used in the paper (F1-Cell, Cardinality, Tuple Constraint, AVG-Score, tokens, and time), but these metrics are only used offline to compare fixed baselines rather than fed back into an online optimizer. As a result, the current implementation can be viewed as a modular baseline platform that reproduces specific logical–physical choices from Galois (e.g., particular Table-Scan or Key-Scan variants) under different configurations, while leaving the general LLM-driven optimization layer as future work.
 
 \subsubsection*{Prompting}
 
-Prompting is organized into two main components: a \emph{system prompt}, which defines the global behavior of the model for a given profile, and a \emph{user prompt}, which is instantiated per query with the actual SQL text and schema.
+Prompting is organized into two main components: a \emph{system prompt}, which defines the global behavior of the model for a given profile, and a \emph{user prompt}, which is instantiated per query with the actual task description.
 The system prompt is stored in the configuration and is shared across all queries of a dataset for a given experiment profile.
-This system prompt instructs the model to behave as "the storage layer for ?????????", to execute the provided query against its internal knowledge and the supplied database schema, and to return only a JSON object with an array, with no natural-language explanations and with \texttt{null} for unknown values.
+This system prompt instructs the model to behave as "the storage layer for GALOIS", to execute the provided query (in natural language or SQL) against its internal knowledge and the supplied database schema, and to return only a JSON object with a \texttt{results} array, with no natural-language explanations and with \texttt{null} for unknown values.
 The same high-level template is used for both JSON-mode and structured-output profiles, with minor variations in how strictly the output format is described (free-form JSON vs.\ JSON Schema).
 
 The user prompt is constructed dynamically for each query from the fields of the \texttt{QueryRequest} object and abstracts over the input modality.
-For either baselines, the user prompt embeds the raw query text.
-For the SQL baseline, the database description (plus optional \texttt{creational\_queries} that reconstruct the schema for the structured-output) are also included.
-and asks the model to produce all tuples satisfying that statement.
-For NL baselines, the same template is used, but the system prompt clarifies that the model must interpret this description as a declarative query and still respond with a structured \texttt{results} array.
+For SQL baselines, the user prompt embeds the raw SQL text and the database description (plus optional \texttt{creational\_queries} that reconstruct the schema for structured-output profiles) and asks the model to produce all tuples satisfying that statement.
+For NL baselines, the \texttt{query} field contains a natural language description of the desired result (attributes and conditions), and the system prompt clarifies that the model must interpret this description as a declarative query over the given schema and still respond with a structured \texttt{results} array.
+Across an entire evaluation run, the system prompt remains constant per profile, while only the user prompt varies with each query file, regardless of whether the query is written in natural language or SQL, which simplifies comparison of models and output formats under consistent high-level instructions.
 
 
 
