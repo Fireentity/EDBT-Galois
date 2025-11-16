@@ -7,9 +7,71 @@ We use Python 3.11
 (the llm models we used, the database we used)
 (containerization)
 
+
+\begin{itemize}
+  \item \textbf{LLM models we used for our system execution:}
+  \begin{itemize}
+    \item \texttt{gpt-4o}
+    \item \texttt{gpt-4o-2024-11-20}
+    \item \texttt{gpt-4o-2024-08-06}
+    \item \texttt{gpt-4o-mini}
+    \item \texttt{gpt-4o-mini-2024-07-18}
+    \item \texttt{o3-mini}
+    \item \texttt{o3-mini-2025-01-31}
+    \item \texttt{ibm/granite-3-8b-instruct}
+    \item \texttt{meta-llama/llama-3-3-70b-instruct}
+    \item \texttt{meta-llama/llama-4-maverick-17b-128e-instruct-fp8}
+  \end{itemize}
+\end{itemize}
+
+
 %% TODO: mention the what is being evaluated against what
-\subsection{Evaluation Metrics}
+\subsection{Evaluation}
 discuss the project resources repo and the data that were provided to us by the tutor in that repo
+
+
+\subsubsection*{Datasets}
+for our evaluations we used this five datasets containing factual information provided to us by the teaching assistant, eahc dataset has a series of sql queries and their equivalent nl queries. along with the ground truth for the evaluation of the responses.
+
+The original galois system also included in-context querying and datasets for this purpose, but since it was outside the scope of this stage of our project, we excluded them for the time being.
+
+\begin{table}[t]
+  \centering
+  \caption{Statistics of the evaluation datasets in the experiments}
+  \label{tab:datasets-table}
+  \begin{tabular}{l l r r l}
+    \hline
+    Dataset     & \#Queries     &Type \\
+    \hline
+    FLIGHT-2    & 3   & IK (internal knowledge) \\
+    FLIGHT-4    & 3   & IK (internal knowledge) \\
+    GEO         & 32  & IK (internal knowledge) \\
+    WORLD       & 4   & IK (internal knowledge) \\
+    MOVIES      & 9  & IK (internal knowledge) \\
+    PRESIDENTS  & 26  & IK (internal knowledge) \\
+    \hline
+  \end{tabular}
+\end{table}
+
+
+\subsubsection*{Metrics}
+
+\subsubsection*{Evaluation Metrics}
+
+For consistency with the original GALOIS work, we reuse the same tuple- and cell-level quality metrics to compare LLM outputs against the ground truth:
+
+\begin{itemize}
+  \item \textsc{F1-Cell}: harmonic mean of precision and recall computed at the \emph{cell} level, measuring how accurately individual attribute values in the predicted table match those in the ground-truth result set.
+
+  \item \textsc{Cardinality}: ratio between the sizes of the predicted and ground-truth result sets, defined as \(\min(|Predicted|, |Ground-truth|) / \max(|Predicted|, |Ground-truth|)\), capturing how well the system reproduces the correct number of tuples.
+
+  \item \textsc{Tuple-Constraint}: tuple-level score that checks whether predicted tuples satisfy the same constraints as ground-truth tuples (e.g., all required attributes jointly correct), thus penalizing partially correct rows.
+
+  \item \textsc{AVG-Score}: overall quality metric obtained as the arithmetic mean of F1-Cell, Cardinality, and Tuple-Constraint for each query, used as the main scalar indicator when comparing different models and configurations.
+
+  \item \textsc{Tokens and Time}: for each query, we also record the total number of tokens consumed by the LLM and the wall-clock execution time in seconds; at dataset level we report the average tokens and average time per query, to study the quality--cost trade-off.
+\end{itemize}
+
 
 As quality metrics to compare two sets of tuples, we adopt metrics used to benchmark the original Galois system and SQL queries on LLMs in general, that are:
 \textsc{F1 Cell},
