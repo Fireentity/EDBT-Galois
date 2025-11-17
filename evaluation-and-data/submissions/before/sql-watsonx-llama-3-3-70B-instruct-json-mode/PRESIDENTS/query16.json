@@ -1,9 +1,0 @@
-{
-  "result_set": [
-    {
-      "count(p.party)": 24
-    }
-  ],
-  "tokens": 450,
-  "time": 1.5126793384552002
-}
