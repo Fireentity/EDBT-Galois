@@ -10,7 +10,7 @@ The implemented system is a fully containerized architecture with two main servi
 
 Internally, the application is organized into modular components for LLM access, query execution, and data seeding, each defined by abstract interfaces and instantiated at runtime from a JSON configuration file, which makes it straightforward to swap between different LLM models (and their parameters), input query formats, output format, and prompting strategies.
 As baselines, this report uses the original Galois comparisons: direct NL questions and direct SQL prompts, with a JSON output as described in the evaluation guidelines.
-In addition to the original baselines, we have included a structured-output SQL baseline that forces the LLM to produce JSON tuples compatible with the schema of the table result of the very same sql query.
+In addition to the original baselines, we have included a structured output SQL baseline where the LLM is constrained to produce JSON tuples that comply with a table schema derived from the result of the same SQL query.
 
 
 The expected outcome of this system and report is a reproduction of the Galois experimental pipeline for the baseline methods, enabling quantitative comparison of NL versus SQL performance on the official datasets using metrics such as F1-Cell, cardinality, and tuple-level correctness.

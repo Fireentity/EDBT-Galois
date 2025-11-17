@@ -3,26 +3,31 @@
 
 %% TODO: mention the important technologies that are beign used: programming language, tools, models, providers, etc
 \subsection{System Architecture}
-Our system is designed as an API-driven architecture that exposes the Galois functionality through REST endpoints implemented with FastAPI, separating query handling concerns from experiment orchestration and evaluation.
-At the core, the application service provides a uniform HTTP interface that accepts both natural language and SQL queries, normalizes them into an internal representation, and delegates the actual execution to configurable back-end components.
-This design makes it possible to plug the system into external clients or evaluation scripts without changing internal logic, while also supporting different deployment scenarios (local development, containerized runs, or automated batch evaluation) through the same stable API surface.
-Under the hood, the system follows a modular design philosophy where key responsibilities (LLM interaction, query execution, seeding of auxiliary data sources, configuration loading) are captured by abstract interfaces and realized by multiple concrete implementations.
-These components are selected at runtime via configuration files, allowing us to switch between NL and SQL baselines, or between different LLM providers and prompting strategies, without modifying the core server code.
+Our system adopts an API-first architecture that exposes Galois-style functionality through a FastAPI service, which cleanly separates online query handling from offline experiment orchestration and evaluation.
 
-To ensure reproducibility and ease of deployment, the entire stack is containerized using Docker and orchestrated with Docker Compose, separating the application service from the evaluation and data-handling environment.
-One container runs the FastAPI server and hosts the modular Galois-like execution engine, while a second container is responsible for running the tutor-provided batch export and evaluation scripts against standardized datasets.
-This separation not only reflects the logical boundary between online query processing and offline evaluation, but also allows each component to have its own dependency set, resource limits, and lifecycle.
-The remaining sections of this chapter refine this high-level view by detailing: how configuration and dependency management are handled; how the SQL parsing layer feeds into logical planning and operator implementation; how physical operators and the (future) optimization layer are structured; how the LLM orchestration, prompting, and structured output mechanisms are realized; how output schemas are generated and aligned with the evaluation tooling; and finally how testing and logging are integrated to support observability and iterative development.
+The server provides a uniform HTTP interface that currently accepts both natural language and SQL queries and delegates execution to modular back-end components for large language model interaction, query execution, and database seeding.
+These responsibilities are captured by abstract interfaces (for example, \texttt{LargeLanguageModel}, \texttt{QueryExecutor}, and \texttt{DatabaseSeeder}) with multiple concrete implementations (such as \texttt{WatsonxModel} or \texttt{JsonModeModel}, \texttt{JsonModeQueryExecutor}, and \texttt{DuckdbSeeder}), which are instantiated at startup from a JSON configuration via the \texttt{SystemConfig} / \texttt{ProfileSystemConfig} layer and the \texttt{py\_galois.py} entrypoint.
+
+This configuration-driven design allows switching between NL and SQL baselines, as well as between different LLM providers or prompting strategies, without modifying the core FastAPI server or its routing logic.
 
 
+For deployment and reproducibility, the stack is fully containerized with Docker and orchestrated via Docker Compose, with a clear separation between the application service and the evaluation environment.
 
-\subsection{REST API Architecture}
+The \texttt{app} service runs the FastAPI-based \texttt{GaloisServer} using the selected configuration profile, exposes a \texttt{/query} endpoint and a health endpoint, and hosts the modular execution engine that mediates between SQL (or NL) inputs and the LLM-backed storage layer.
 
-The core of the system is exposed as a REST API implemented with FastAPI in the \texttt{GaloisServer} class \texttt{app/py\_galois\_server.py} module, which is responsible for creating the \texttt{FastAPI} application instance, wiring routes, and orchestrating query execution.
+A separate \texttt{eval} service mounts the tutor-provided \texttt{evaluation-and-data} repository and runs \texttt{run\_batch\_export.py} to issue batched POST requests against the \texttt{/query} endpoint, followed by \texttt{galoiseval.py} to compare the obtained results with the ground truth; the \texttt{run-galois.sh} script orchestrates this workflow by bringing up the stack, waiting for the app service to become healthy, running evaluation, and then shutting everything down.
+
+This layout mirrors the conceptual boundary between the online query processor and the offline evaluation pipeline, and lets each container evolve independently in terms of dependencies, resource limits, and lifecycle management.
+
+
+The remainder of this chapter refines this high-level view by detailing how configuration and dependency management are handled, how the SQL (and future NL-to-SQL) layer feeds into logical planning and Galois-inspired logical operators, how physical scan operators and optimization strategies over LLMs are structured, how LLM orchestration and prompting templates are implemented, how output schemas are aligned with the evaluation tooling, and how testing and logging support observability during iterative development.
+
+
+\subsection{API Architecture}
+
+The core of the system is exposed as an API implemented with FastAPI in the \texttt{GaloisServer} class \texttt{app/py\_galois\_server.py} module, which is responsible for creating the \texttt{FastAPI} application instance, wiring routes, and orchestrating query execution.
 Two Pydantic models, \texttt{QueryResponse} and \texttt{HealthCheck}, encapsulate the response payloads for the main endpoints: \texttt{/query}, which returns query results and token statistics, and \texttt{/health}, which reports a simple status flag used by Docker health checks.
-The server maintains a dictionary \texttt{self.pipelines} that maps experiment/profile names from the configuration (instances of \texttt{ProfileSystemConfig} in \texttt{galois/config/profile\_system\_config.py}) to concrete query executor instances, allowing the same API surface to route different requests to different execution strategies depending on the \texttt{experiment} field of the incoming request.
-
-%Query requests are validated as instances of \texttt{QueryRequest} (defined in \texttt{galois/requests/queryrequest.py}) and include, among others, the SQL or NL query text, the experiment/profile identifier, the database schema description, and any \texttt{creationalqueries} (e.g., \texttt{ingest.sql} contents) needed to reconstruct the logical schema for that dataset.
+The server maintains a dictionary \texttt{self.pipelines} that maps experiment/profile names from the configuration (instances of \texttt{ProfileSystemConfig} in \texttt{galois/config/profile\_system\_config.py}) to concrete query executor instances, allowing the same API surface to route different requests to different execution strategies depending on the \texttt{experiment} field of the incoming request (an example of a profile and more information about its fields are provided in the Subsection~\ref{config} ).
 
 The entry point \texttt{app/py\_galois.py} uses \texttt{argparse} to load a JSON configuration file into a \texttt{ProfileSystemConfig} object, instantiates a \texttt{GaloisServer}, and starts the FastAPI application with \texttt{uvicorn}, binding by default to host \texttt{0.0.0.0} and port \texttt{8000}, which are also referenced by the Docker Compose configuration.
 The \texttt{/query} endpoint is registered with \texttt{add\_api\_route} as a \texttt{POST} handler that calls \texttt{GaloisServer.run\_queries}, which in turn selects the appropriate pipeline via \texttt{self.pipelines[request.experiment].execute(request)}, logs the outcome, and normalizes the executor's output to a list of dictionaries that is returned inside a \texttt{QueryResponse} object together with the total token count and any error string.
@@ -32,34 +37,83 @@ The evaluation pipeline in \texttt{evaluation-and-data/run\_batch\_export.py} in
 
 %% TODO: mention different configuration profiles
 \subsection{Configurations and Modularity}
-
+\label{config}
 The configuration layer is split between a global system configuration file \texttt{config.json} and an experiment-level configuration file \texttt{experiment-config.json}, which together control how profiles, models, and datasets are wired without changing application code.
+
+
+At the global system configuration file, \texttt{config.json} defines a set of named profiles under a single \texttt{"profiles"} object.
+Each profile corresponds to one concrete pipeline, identified by a self-describing string that encodes the query language, output mode, and LLM back end.
+
+\begin{verbatim}
+    "profiles": {
+        "nl-json-mode-watsonx-llama-3-3-70B-instruct": {...},
+        "sql-structured-output-watsonx-granite-3-3-8B-instruct": {...},
+        "sql-json-mode-gpt-4o-mini":{...},
+        ...
+    }
+\end{verbatim}
+
+
+To keep configurations systematic and self-describing, profile/experiment names follow the pattern:
+\begin{verbatim}
+[sql/nl]-[json-mode/structured-output]-[model and provider name]
+\end{verbatim}
+
+A single profile specifies which query execution strategy, LLM configuration, and database seeding strategy should be combined into a pipeline.
+A typical JSON fragment therefore nests a query-executor block and an LLM block (and, in the full system in the future work, a seeder block), for example:
+\begin{verbatim}
+    "nl-json-mode-watsonx-granite-4-h-small": {
+      "query_executor": {
+        "kind": "json-mode",
+        "llm": {
+          "kind": "ibm-json-mode",
+          "api_key": "[API KEY]",
+          "temperature": 0,
+          "system_prompt": " ... system prompt ...",
+          "user_prompt": " ... user prompt ...",
+          "model": "GRANITE_4_H_SMALL",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "[PROJECT ID]",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    }
+\end{verbatim}
+
+
 At startup, \texttt{app/py\_galois.py} loads \texttt{config.json} into a \texttt{ProfileSystemConfig} object, which aggregates lower-level configuration structures from modules such as \texttt{system\_config.py}, \texttt{query\_executor\_config.py}, \texttt{large\_language\_model\_config.py}, and \texttt{duckdb\_seeder\_config.py}.
 Each profile entry describes which concrete implementations to instantiate for the abstract interfaces in the core modules (\texttt{llm}, \texttt{query\_executors}, \texttt{seeder}), so that selecting a different \texttt{LargeLanguageModel} subclass or \texttt{QueryExecutor} strategy is a matter of editing JSON fields rather than touching the FastAPI or orchestration code.
 The \texttt{GaloisServer} builds a dictionary of pipelines from these profiles, keyed by profile/experiment name, and the \texttt{/query} endpoint simply dispatches to \texttt{self.pipelines[request.experiment].execute(request)}, making the system modular and configuration-driven at the API boundary.
 
 The second configuration file, \texttt{experiment-config.json} (located under the \texttt{evaluation-and-data} tree), defines which experiments to run during batch evaluation and how they map to server-side profiles, models, and input query files.
-Each experiment entry specifies a profile/experiment name, a regex that selects the input query files for that experiment (typically \texttt{*.sql} for SQL baselines and \texttt{*.txt} for NL baselines), and the model identifier, so that adding a new model or prompting variant only requires adding a new JSON block.
-To keep configurations systematic and self-describing, profile and experiment names follow the pattern:
+As shown in the JSON snippet bellow, each experiment entry specifies a profile/experiment name and a regex that selects the input query files for that experiment (typically \texttt{queries\_*.sql} for SQL baselines and \texttt{queries\_*.txt} for NL baselines), so that adding a new model or prompting variant only requires adding a new JSON block.
+
 \begin{verbatim}
-[sql/nl]-[json-mode/structured-output]-[model and provider name]
+    {
+        "nl-json-mode-watsonx-llama-3-3-70B-instruct": {
+            "query_file": "queries_*.txt"
+        },
+        "sql-structured-output-watsonx-granite-3-3-8B-instruct": {
+            "query_file": "queries_*.sql"
+        },
+        "sql-json-mode-gpt-4o-mini":{
+            "query_file": "queries_*.sql"
+        },
+        ...
+    }
 \end{verbatim}
-, for example \texttt{sql-structured-output-gpt4o-openai} or \texttt{nl-json-mode-gpt4o-openai}, which encodes the query language, output mode, and LLM backend directly in the identifier used in both \texttt{config.json} and \texttt{experiment-config.json}.
-This convention ensures that the evaluation scripts (such as \texttt{run\_batch\_export.py}) and the FastAPI server stay loosely coupled: experiments can be added, removed, or renamed purely through configuration, while the underlying modular components are instantiated dynamically based on these configuration profiles.
 
 
 \subsection{Dependency Management}
 
 To ensure reproducible environments across development, evaluation, and containerized deployment, the project adopts a two-level dependency specification based on a lightweight, \emph{source of truth} file \texttt{requirements.in} and a fully resolved \texttt{requirements.txt} file.
-Developers only list direct, high-level Python dependencies in \texttt{requirements.in}, while the \texttt{update-requirements.sh} script invokes \texttt{pip-compile} to resolve the full transitive dependency graph and generate a pinned \texttt{requirements.txt} with exact versions for all packages.
+Developers only list direct, high-level Python dependencies in \texttt{requirements.in} (a list of the more important dependecies and their versions is available in the Subsection~\ref{software-setup}), while the \texttt{update-requirements.sh} script invokes \texttt{pip-compile} to resolve the full transitive dependency graph and generate a pinned \texttt{requirements.txt} with exact versions for all packages.
 Both the application image (\texttt{Dockerfile.app}) and the evaluation image (\texttt{Dockerfile.eval}) install dependencies exclusively from \texttt{requirements.txt}.
 The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-wide parameters such as the Python version and image names,  so that updating the runtime version or renaming images can be done in one place without editing Dockerfiles or scripts.
 
 %For interactive development, the repository includes a dedicated devcontainer configuration that allows IDEs such as PyCharm to attach to a container where dependencies have been installed according to the same \texttt{requirements.txt}, preserving consistency between development and production-like environments without polluting the host system.
 %This arrangement aligns with best practices for Python dependency management, where a single locked specification file drives all installation commands, minimizing version drift and avoiding subtle discrepancies between local runs, CI pipelines, and graded Docker executions.
-
-
-
 
 
 \subsection{LLM Orchestration Layer}
@@ -113,7 +167,8 @@ In addition, Galois introduces cost optimizations that restrict the attributes r
 
 In contrast, the current system does not implement a full-fledged optimizer that enumerates and scores multiple plans; instead, plan "selection" is encoded statically through the configuration mechanism and the choice of query executor for each profile.
 For each experiment name (e.g., \texttt{sql-structured-output-gpt4o-openai} or \texttt{nl-json-mode-gpt4o-openai}), \texttt{config.json} specifies a single executor class and LLM backend, and \texttt{GaloisServer} simply routes all \texttt{/query} calls for that experiment to the corresponding pipeline without exploring alternative logical or physical variants.
-The evaluation layer, implemented in scripts such as \texttt{run\_batch\_export.py} and \texttt{galois\_eval.py} under \texttt{evaluation-and-data}, measures the same quality and cost metrics used in the paper (F1-Cell, Cardinality, Tuple Constraint, AVG-Score, tokens, and time), but these metrics are only used offline to compare fixed baselines rather than fed back into an online optimizer. As a result, the current implementation can be viewed as a modular baseline platform that reproduces specific logical–physical choices from Galois (e.g., particular Table-Scan or Key-Scan variants) under different configurations, while leaving the general LLM-driven optimization layer as future work.
+The evaluation layer, implemented in scripts such as \texttt{run\_batch\_export.py} and \texttt{galois\_eval.py} under \texttt{evaluation-and-data}, measures the same quality and cost metrics used in the paper (F1-Cell, Cardinality, Tuple Constraint, AVG-Score, tokens, and time), but these metrics are only used offline to compare fixed baselines rather than fed back into an online optimizer.
+As a result, the current implementation can be viewed as a modular baseline platform that reproduces specific logical--physical choices from Galois (e.g., particular Table-Scan or Key-Scan variants) under different configurations, while leaving the general LLM-driven optimization layer as future work.
 
 \subsubsection*{Prompting}
 

@@ -3,7 +3,90 @@
 
 
 \subsection{Quality of Results}
+
+\subsubsection*{Different LLMs Evaluations}
+
+\begin{table}[t]
+  \centering
+  \caption{AVG-Score of different LLMs for the three baselines (averaged over all IK datasets).}
+  \label{tab:llm-comparison}
+  \begin{tabular}{l c c c}
+    \hline
+    LLM                         & NL            & SQL (JSON mode) & SQL (structured output) \\
+    \hline
+    GPT-4o mini                 & --            & --              & -- \\
+    GPT-4o                      & --            & --              & -- \\
+    GPT-4o-mini (structured)    & --            & --              & -- \\
+    LLaMA~3.1 8B (watsonx)      & --            & --              & -- \\
+    LLaMA~3.1 70B (watsonx)     & --            & --              & -- \\
+    Granite~3 8B (watsonx)      & --            & --              & -- \\
+    LLaMA~4 Maverick 17B (watsonx) & --         & --              & -- \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \centering
+  \caption{AVG-Score of different LLMs for the original GALOIS baselines (NL and SQL), taken from \cite{galois2025}.}
+  \label{tab:galois-table5-ref}
+  \begin{tabular}{l c c}
+    \hline
+    LLM              & NL    & SQL   \\
+    \hline
+    GPT\textendash4o mini     & 0.258 & 0.240 \\
+    LLaMA 3.1 8B     & 0.230 & 0.372 \\
+    LLaMA 3.1 70B    & 0.254 & 0.481 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+
+
+
 \subsubsection*{Overall Evaluation}
 
+\begin{table}[t]
+  \centering
+  \caption{Overall quality and cost of the three baselines on all IK datasets (AVG over all queries).}
+  \label{tab:overall-baselines}
+  \begin{tabular}{l c c c}
+    \hline
+    Metric      & NL                    & SQL (JSON mode)        & SQL (structured output) \\
+    \hline
+    F1-Cell     & --                    & --                     & -- \\
+    Cardinality & --                    & --                     & -- \\
+    Tuple-Constr.& --                   & --                     & -- \\
+    AVG-Score   & --                    & --                     & -- \\
+    Tokens (M)  & --                    & --                     & -- \\
+    Avg.\ Time (s) & --                 & --                     & -- \\
+    \hline
+  \end{tabular}
+\end{table}
 
-for example with chatgpt, another trend we have noticed is that queries about more modern events rturn an empty response. this is because we haven't activated web research. web research consumes a lot of tokens so the queries that are about recent stuff have the chace to be empty. This is because we haven’t explicitly told chatgpt to do we search and we are using its old knowledge base
+
+\begin{table}[t]
+  \centering
+  \caption{Results for NL and SQL baselines from the original GALOIS paper (Table~3 in \cite{galois2025}).}
+  \label{tab:galois-table3-ref}
+  \begin{tabular}{l c c}
+    \hline
+    Metric          & NL     & SQL    \\
+    \hline
+    F1-Cell         & 0.237  & 0.431  \\
+    Cardinality     & 0.462  & 0.659  \\
+    Tuple Constr.   & 0.065  & 0.351  \\
+    AVG-Score       & 0.254  & 0.481  \\
+    Tokens (M)      & 0.83   & 0.33   \\
+    Avg Time (s)    & 120.0  & 61.4   \\
+    \hline
+  \end{tabular}
+\end{table}
+
+
+
+
+
+for example with chatgpt, another trend we have noticed is that queries about more modern events rturn an empty response.
+this is because we haven't activated web research.
+web research consumes a lot of tokens so the queries that are about recent stuff have the chace to be empty.
+This is because we haven’t explicitly told chatgpt to do we search and we are using its old knowledge base
