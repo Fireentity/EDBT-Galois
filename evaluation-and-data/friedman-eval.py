@@ -43,13 +43,43 @@ for metric in metrics:
     stat, pval = friedmanchisquare(group0[metric].values, group1[metric].values, group2[metric].values)
     results.append({"metric": metric, "statistic": stat, "pvalue": pval})
 
+
+print("--- Full DataFrame ---")
 print(df)
+print("\n" + "="*80 + "\n")
 
+print("--- Friedman Test Results ---")
 print(pd.DataFrame(results).to_string(index=False))
+print("\n" + "="*80 + "\n")
 
+print("--- Nemenyi Post-Hoc Test Results ---")
 for metric in metrics:
-    data_matrix = np.array([group0[metric].values, group1[metric].values, group2[metric].values])
-    nemenyi_result = sp.posthoc_nemenyi_friedman(data_matrix.T)
-    print(f"\n{metric}:")
-    print(nemenyi_result.to_string())
+    # Only run Nemenyi if the metric has variance
+    if not results[metrics.index(metric)]['pvalue'] is np.nan:
+        print(f"\n{metric}:")
+        data_matrix = np.array([group0[metric].values, group1[metric].values, group2[metric].values])
+        nemenyi_result = sp.posthoc_nemenyi_friedman(data_matrix.T)
+        print(nemenyi_result.to_string())
+    else:
+        print(f"\n{metric}: Skipped (no variance)")
 
+print("\n" + "="*80 + "\n")
+
+# --- NEW SECTION: GROUP MEANS ---
+print("--- Group Means ---")
+print(f"Group 0 Regex: {args.group0}")
+print(f"Group 1 Regex: {args.group1}")
+print(f"Group 2 Regex: {args.group2}")
+print("\n")
+
+mean_results = []
+for metric in metrics:
+    mean_results.append({
+        "Metric": metric,
+        "Group 0 Mean": group0[metric].mean(),
+        "Group 1 Mean": group1[metric].mean(),
+        "Group 2 Mean": group2[metric].mean()
+    })
+
+print(pd.DataFrame(mean_results).to_string(index=False))
+print("\n" + "="*80 + "\n")
