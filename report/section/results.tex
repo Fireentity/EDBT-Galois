@@ -14,13 +14,14 @@
     \hline
     LLM                         & NL            & SQL (JSON mode) & SQL (structured output) \\
     \hline
-    GPT-4o mini                 & --            & --              & -- \\
-    GPT-4o                      & --            & --              & -- \\
-    GPT-4o-mini (structured)    & --            & --              & -- \\
-    LLaMA~3.1 8B (watsonx)      & --            & --              & -- \\
-    LLaMA~3.1 70B (watsonx)     & --            & --              & -- \\
-    Granite~3 8B (watsonx)      & --            & --              & -- \\
-    LLaMA~4 Maverick 17B (watsonx) & --         & --              & -- \\
+		gpt-4o-2024-08-06					& 0.438 & 0.404 & 0.426 \\
+        gpt-4o-mini							& 0.300 & 0.334 & 0.352 \\
+        gpt-o3-mini-2025-01-31				& 0.366 & 0.402 & 0.380 \\
+        watsonx-granite-3-3-8B-instruct		& 0.229 & 0.313 & 0.296 \\
+        watsonx-granite-4-h-small			& 0.415 & 0.386 & 0.408 \\
+        watsonx-llama-3-3-70B-instruct		& 0.423 & 0.376 & 0.357 \\
+        watsonx-llama-4-maverick-17B-128E-i & 0.377 & 0.343 & 0.367 \\
+        mistral-medium-2505					& 0.479 & 0.405 & 0.427 \\
     \hline
   \end{tabular}
 \end{table}
@@ -42,7 +43,7 @@
 
 
 
-
+a
 \subsubsection*{Overall Evaluation}
 
 \begin{table}[t]
@@ -53,12 +54,12 @@
     \hline
     Metric      & NL                    & SQL (JSON mode)        & SQL (structured output) \\
     \hline
-    F1-Cell     & --                    & --                     & -- \\
-    Cardinality & --                    & --                     & -- \\
-    Tuple-Constr.& --                   & --                     & -- \\
-    AVG-Score   & --                    & --                     & -- \\
-    Tokens (M)  & --                    & --                     & -- \\
-    Avg.\ Time (s) & --                 & --                     & -- \\
+        F1-Cell				& 0.406		& 0.374		& 0.385 \\
+        Cardinality			& 0.722		& 0.663		& 0.729 \\
+        Tuple-Constr.   	& 0.311		& 0.278		& 0.289 \\
+        AVG-Score			& 0.479		& 0.405		& 0.427 \\
+        Tokens (M)			& 175365	& 163549	& 166615 \\
+        Avg-Time (s)		& 12.657	& 14.444	& 17.282 \\
     \hline
   \end{tabular}
 \end{table}

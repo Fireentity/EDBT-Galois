@@ -2,85 +2,34 @@
 \label{sec:setup}
 
 %% TODO: llm models we use
+
 \subsection{Software Environment}
 \label{software-setup}
 
 % Software and higher-level tools
+
 \paragraph{Software and higher-level tools}
 \begin{itemize}
-  \item Python 3.11 (base image: \texttt{python:3.11-slim})
-  \item Docker Engine (Compose v2), containerized two-service stack (API + evaluation)
-  \item Git and Github for version control
-  \item TeX Live (image: \texttt{texlive/texlive:latest}) with \texttt{latexmk} for report build
-  \item \texttt{pip-tools} (\texttt{pip-compile}) for locked \texttt{requirements.txt} generation
+    \item Python 3.11 (base image: \texttt{python:3.11-slim})
+    \item Docker Engine (Compose v2), containerized two-service stack (API + evaluation)
+    \item Git and Github for version control
+    \item TeX Live (image: \texttt{texlive/texlive:latest}) with \texttt{latexmk} for report build
+    \item \texttt{pip-tools} (\texttt{pip-compile}) for locked \texttt{requirements.txt} generation
 \end{itemize}
 
 % Application (API) Python dependencies
-\paragraph{Application (API) Python dependencies}
-\begin{itemize}
-  \item \texttt{fastapi} 0.121.1
-  \item \texttt{uvicorn[standard]} 0.38.0
-  \item \texttt{pydantic} 2.12.4
-  \item \texttt{openai} 2.7.0
-  \item \texttt{langchain} 1.0.5
-  \item \texttt{langchain-community} 0.4.1
-  \item \texttt{langchain-openai} 1.0.2
-  \item \texttt{langchain-ibm} 1.0.0
-  \item \texttt{duckdb} 1.4.1
-  \item \texttt{sqlglot} 27.29.0
-  \item \texttt{sqlalchemy} 2.0.36
-  \item \texttt{psycopg2-binary} 2.9.9
-  \item \texttt{requests} 2.32.5
-  \item \texttt{python-dotenv} 1.2.1
-  \item \texttt{outlines} 1.2.8
-  \item \texttt{json-repair} 0.53.0
-  \item \texttt{pytest} 9.0.0
-\end{itemize}
 
-% Evaluation Python dependencies
-\paragraph{Evaluation Python dependencies}
-\begin{itemize}
-  \item \texttt{duckdb} 1.0.0
-  \item \texttt{pandas} 2.2.0
-  \item \texttt{requests} 2.31.0
-  \item \texttt{rapidfuzz} 3.10.0
-  \item \texttt{python-Levenshtein} 0.25.0
-  \item \texttt{orjson} 3.9.0
-  \item \texttt{pydantic} 2.0.0
-  \item \texttt{json-repair} 0.53.0
-\end{itemize}
+\subsection{Python dependencies}
 
+At the web layer the project uses \texttt{FastAPI} with \texttt{Uvicorn} to define the API endpoints. \texttt{Pydantic} v2 provides the \texttt{BaseModel} abstractions used for request/response schemas and for strongly typed configuration objects such as \texttt{ProfileSystemConfig}. The LLM layer is built around \texttt{langchain} and is responsible for sending prompts, enforcing structured outputs, and integrating callbacks. Even with structured output and JSON mode enforced, the LLM can still produce malformed or truncated responses due to max token limits; for this purpose, \texttt{json-repair} post-processes and fixes the result returned by the model.
 
+On the data side, the project uses \texttt{duckdb} as a fast in-memory database because persistence is not required, for example when extracting query result schemas to provide to the LLMs.
 
+Infrastructure and configuration utilities include \texttt{python-dotenv} for environment variable loading, and because the system must be reproducible the library versions are pinned up to the next major release while \texttt{pip-compile} is used to pre-generate \texttt{requirements.txt} to reduce dependency resolution and download time. For testing and development the project relies on \texttt{pytest} for unit and integration tests.
 
 \subsection{Models and Providers}
 
-
-\paragraph{LLM providers}
-\begin{itemize}
-  \item OpenAI API, accessed via the official \texttt{openai} Python client, with support for JSON mode and Structured Outputs.
-  \item IBM watsonx.ai, accessed via LangChain wrappers (\texttt{ChatWatsonx} / \texttt{WatsonxLLM}) for both JSON-mode and structured-output generation.
-\end{itemize}
-
-\paragraph{LLM models used in experiments}
-\begin{itemize}
-  \item \textbf{LLM models we used for our system execution:}
-  \begin{itemize}
-    \item \texttt{gpt-4o}
-    \item \texttt{gpt-4o-2024-11-20}
-    \item \texttt{gpt-4o-2024-08-06}
-    \item \texttt{gpt-4o-mini}
-    \item \texttt{gpt-4o-mini-2024-07-18}
-    \item \texttt{o3-mini}
-    \item \texttt{o3-mini-2025-01-31}
-    \item \texttt{ibm/granite-3-8b-instruct}
-    \item \texttt{meta-llama/llama-3-3-70b-instruct}
-    \item \texttt{meta-llama/llama-4-maverick-17b-128e-instruct-fp8}
-  \end{itemize}
-\end{itemize}
-
-
-
+Our experimental setup can interface with multiple foundation models, but for this study we restrict evaluation to eight representative systems: \texttt{gpt-4o-2024-08-06}, \texttt{gpt-4o-mini}, \texttt{gpt-o3-mini-2025-01-31}, \texttt{granite-3-3-8B-instruct}, \texttt{granite-4-h-small}, \texttt{llama-3-3-70B-instruct}, \texttt{llama-4-maverick-17B-128E-instruct-fp8}, and \texttt{mistral-medium-2505}. Building on the GALOIS paper, which originally considered GPT-4o mini, LLaMA 3.1 8B, and LLaMA 3.1 70B, we broaden the experiment by adding additional models to obtain a wider coverage of architectures, parameter scales, and providers. Although the original LLaMA 3.1 models are available, they are exposed through different endpoints than those targeted by our current infrastructure; therefore, we approximate the experiment by using the closest newer release \texttt{llama-3-3-70B-instruct} and pairing LLaMA 3.1 8B with an IBM Granite model of comparable size, \texttt{granite-3-3-8B-instruct}, to preserve the intended parameter-scale comparison across vendors.
 
 
 \subsection{Setup Instructions}
@@ -105,7 +54,7 @@ At runtime, the profiles that are written in \texttt{config.json} file are insta
 For running the experiments a profile, it is enough to write the name of the profile in the \texttt{experiment-config.json} according to the described format and include the regex of the query files.
 
 For the purposes of this homework, these are the profiles that were experimented on:
-  \begin{itemize}
+\begin{itemize}
     \item \texttt{nl-json-mode-watsonx-granite-4-h-small}
     \item \texttt{nl-json-mode-watsonx-granite-4-h-small}
     \item \texttt{nl-json-mode-watsonx-granite-4-h-small}
@@ -113,9 +62,7 @@ For the purposes of this homework, these are the profiles that were experimented
     \item \texttt{......to be filled....}
 
 
-  \end{itemize}
-
-
+\end{itemize}
 
 \subsection{Experiment Configurations}
 
@@ -123,8 +70,6 @@ For the purposes of this homework, these are the profiles that were experimented
 
 \subsubsection*{Prompts}
 Across experiments we use a small set of hyperparameters to make results comparable: zero temperature for deterministic behaviour, fixed maximum output token number set to 5000, and a repetition penalty of around 1.17 where supported by the provider.
-
-
 
 \paragraph{System prompt template (SQL / NL baselines).}
 \begin{verbatim}
@@ -143,9 +88,9 @@ Across experiments we use a small set of hyperparameters to make results compara
 \end{verbatim}
 
 %% TODO: mention the what is being evaluated against what
+
 \subsection{Evaluation}
 discuss the project resources repo and the data that were provided to us by the tutor in that repo
-
 
 \subsubsection*{Datasets}
 for our evaluations we used this five datasets containing factual information provided to us by the teaching assistant, eahc dataset has a series of sql queries and their equivalent nl queries. along with the ground truth for the evaluation of the responses.
@@ -153,31 +98,30 @@ for our evaluations we used this five datasets containing factual information pr
 The original galois system also included in-context querying and datasets for this purpose, but since it was outside the scope of this stage of our project, we excluded them for the time being.
 
 \begin{table}[t]
-  \centering
-  \caption{Statistics of the evaluation datasets in the experiments}
-  \label{tab:datasets-table}
-  \begin{tabular}{l l r r l}
-    \hline
-    Dataset     & \#Queries     &Type \\
-    \hline
-    FLIGHT-2    & 3   & IK (internal knowledge) \\
-    FLIGHT-4    & 3   & IK (internal knowledge) \\
-    GEO         & 32  & IK (internal knowledge) \\
-    WORLD       & 4   & IK (internal knowledge) \\
-    MOVIES      & 9  & IK (internal knowledge) \\
-    PRESIDENTS  & 26  & IK (internal knowledge) \\
-    \hline
-  \end{tabular}
+    \centering
+    \caption{Statistics of the evaluation datasets in the experiments}
+    \label{tab:datasets-table}
+    \begin{tabular}{l l r r l}
+        \hline
+        Dataset    & \#Queries & Type                    \\
+        \hline
+        FLIGHT-2   & 3         & IK (internal knowledge) \\
+        FLIGHT-4   & 3         & IK (internal knowledge) \\
+        GEO        & 32        & IK (internal knowledge) \\
+        WORLD      & 4         & IK (internal knowledge) \\
+        MOVIES     & 9         & IK (internal knowledge) \\
+        PRESIDENTS & 26        & IK (internal knowledge) \\
+        \hline
+    \end{tabular}
 \end{table}
-
 
 \subsubsection*{Baselines}
 \begin{itemize}
-  \item \textbf{NL}: natural language questions are sent directly to the LLM, which receives a textual description of the desired table (attributes and conditions) and is asked to return the answer as JSON; no intermediate SQL is provided, so this baseline corresponds to a pure NL-to-table scenario.
+    \item \textbf{NL}: natural language questions are sent directly to the LLM, which receives a textual description of the desired table (attributes and conditions) and is asked to return the answer as JSON; no intermediate SQL is provided, so this baseline corresponds to a pure NL-to-table scenario.
 
-  \item \textbf{SQL (JSON mode)}: the input is a SQL query together with a natural language description of the database schema; the LLM is instructed via the system prompt to behave as the storage layer and to execute the SQL against its knowledge, returning all matching tuples as a JSON array of objects, relying on the provider's JSON mode and light post-processing.
+    \item \textbf{SQL (JSON mode)}: the input is a SQL query together with a natural language description of the database schema; the LLM is instructed via the system prompt to behave as the storage layer and to execute the SQL against its knowledge, returning all matching tuples as a JSON array of objects, relying on the provider's JSON mode and light post-processing.
 
-  \item \textbf{SQL (structured output)}: this baseline uses the same SQL queries and schema descriptions, but instead of free-form JSON it attaches a JSON Schema derived from the query (via DuckDB and Pydantic), and the LLM is called through a structured-output interface that enforces this schema, reducing parsing errors and type mismatches while keeping the rest of the evaluation pipeline identical.
+    \item \textbf{SQL (structured output)}: this baseline uses the same SQL queries and schema descriptions, but instead of free-form JSON it attaches a JSON Schema derived from the query (via DuckDB and Pydantic), and the LLM is called through a structured-output interface that enforces this schema, reducing parsing errors and type mismatches while keeping the rest of the evaluation pipeline identical.
 \end{itemize}
 
 
