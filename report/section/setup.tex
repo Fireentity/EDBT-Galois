@@ -29,7 +29,21 @@ Infrastructure and configuration utilities include \texttt{python-dotenv} for en
 
 \subsection{Models and Providers}
 
-Our experimental setup can interface with multiple foundation models, but for this study we restrict evaluation to eight representative systems: \texttt{gpt-4o-2024-08-06}, \texttt{gpt-4o-mini}, \texttt{gpt-o3-mini-2025-01-31}, \texttt{granite-3-3-8B-instruct}, \texttt{granite-4-h-small}, \texttt{llama-3-3-70B-instruct}, \texttt{llama-4-maverick-17B-128E-instruct-fp8}, and \texttt{mistral-medium-2505}. Building on the GALOIS paper, which originally considered GPT-4o mini, LLaMA 3.1 8B, and LLaMA 3.1 70B, we broaden the experiment by adding additional models to obtain a wider coverage of architectures, parameter scales, and providers. Although the original LLaMA 3.1 models are available, they are exposed through different endpoints than those targeted by our current infrastructure; therefore, we approximate the experiment by using the closest newer release \texttt{llama-3-3-70B-instruct} and pairing LLaMA 3.1 8B with an IBM Granite model of comparable size, \texttt{granite-3-3-8B-instruct}, to preserve the intended parameter-scale comparison across vendors.
+Our experimental setup can interface with multiple foundation models, but for this study we restrict evaluation to eight representative systems:
+
+\begin{itemize}
+  \item OpenAI \texttt{gpt-4o-2024-08-06}
+  \item OpenAI \texttt{gpt-4o-mini}
+  \item OpenAI \texttt{gpt-o3-mini-2025-01-31}
+  \item IBM watsonx \texttt{granite-3-3-8b-instruct}
+  \item IBM watsonx \texttt{granite-4-h-small}
+  \item IBM watsonx \texttt{llama-3-3-70b-instruct}
+  \item IBM watsonx \texttt{llama-4-maverick-17b-128e-instruct-fp8}
+  \item IBM watsonx \texttt{mistral-medium-2505}
+\end{itemize}
+
+Building on the GALOIS paper, which originally considered GPT-4o mini, LLaMA 3.1 8B, and LLaMA 3.1 70B, we broaden the experiment by adding additional models to obtain a wider coverage of architectures, parameter scales, and providers.
+Although the original LLaMA 3.1 models are available, they are exposed through different endpoints than those targeted by our current infrastructure; therefore, we approximate the experiment by using the closest newer release \texttt{llama-3-3-70B-instruct} and pairing LLaMA 3.1 8B with an IBM Granite model of comparable size, \texttt{granite-3-3-8B-instruct}, to preserve the intended parameter-scale comparison across vendors.
 
 
 \subsection{Setup Instructions}
@@ -53,16 +67,12 @@ Upon completion, results are saved in \texttt{evaluation-and-data/submissions/[P
 At runtime, the profiles that are written in \texttt{config.json} file are instantiated and up.
 For running the experiments a profile, it is enough to write the name of the profile in the \texttt{experiment-config.json} according to the described format and include the regex of the query files.
 
-For the purposes of this homework, these are the profiles that were experimented on:
-\begin{itemize}
-    \item \texttt{nl-json-mode-watsonx-granite-4-h-small}
-    \item \texttt{nl-json-mode-watsonx-granite-4-h-small}
-    \item \texttt{nl-json-mode-watsonx-granite-4-h-small}
-    \item \texttt{nl-json-mode-watsonx-granite-4-h-small}
-    \item \texttt{......to be filled....}
+
+For the purposes of this homework, we experimented with NL and SQL queries on our eight models.
+For profiles with NL queries, we chose JSON mode as the output format, while for profiles with SQL queries we used both structured-output and JSON-mode configurations.
 
 
-\end{itemize}
+
 
 \subsection{Experiment Configurations}
 

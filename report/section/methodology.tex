@@ -13,12 +13,20 @@ This configuration-driven design allows switching between NL and SQL baselines, 
 For deployment and reproducibility, the stack is fully containerized with Docker and orchestrated via Docker Compose, with a clear separation between the application service and the evaluation environment.
 The \texttt{app} service runs the FastAPI-based \texttt{GaloisServer} using the selected configuration profile, exposes a \texttt{/query} endpoint and a health endpoint, and hosts the modular execution engine that mediates between SQL (or NL) inputs and the LLM-backed storage layer.
 
-A separate \texttt{eval} service mounts the tutor-provided \texttt{evaluation-and-data} repository and runs \texttt{run\_batch\_export.py} to issue batched POST requests against the \texttt{/query} endpoint, followed by \texttt{galoiseval.py} to compare the obtained results with the ground truth; the \texttt{run-galois.sh} script orchestrates this workflow by bringing up the stack, waiting for the app service to become healthy, running evaluation, and then shutting everything down.
+A separate \texttt{eval} service mounts the tutor-provided \texttt{evaluation-and-data} repository and runs \texttt{run\_batch\_export.py} to issue batched POST requests against the \texttt{/query} endpoint, followed by \texttt{galois\_eval.py} to compare the obtained results with the ground truth; the \texttt{run-galois.sh} script orchestrates this workflow by bringing up the stack, waiting for the app service to become healthy, running evaluation, and then shutting everything down.
 
-This layout mirrors the conceptual boundary between the online query processor and the offline evaluation pipeline, and lets each container evolve independently in terms of dependencies, resource limits, and lifecycle management.
+As shown in Figure~\ref{fig:system-overview} This layout mirrors the conceptual boundary between the online query processor and the offline evaluation pipeline, and lets each container evolve independently in terms of dependencies, resource limits, and lifecycle management.
 
 
 The remainder of this chapter refines this high-level view by detailing how configuration and dependency management are handled, how the SQL (and future NL-to-SQL) layer feeds into logical planning and Galois-inspired logical operators, how physical scan operators and optimization strategies over LLMs are structured, how LLM orchestration and prompting templates are implemented, how output schemas are aligned with the evaluation tooling, and how testing and logging support observability during iterative development.
+
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/system-overview}
+  \caption{A simplified overview of the two important components of our system and how they communicate.}
+  \label{fig:system-overview}
+\end{figure}
 
 
 \subsection{API Architecture}
