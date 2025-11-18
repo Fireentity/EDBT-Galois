@@ -1,3 +1,31 @@
-
 \section{Conclusions}
 \label{sec:conclusion}
+
+In this project, we successfully reproduced the baseline architecture of the Galois system, implementing a modular,
+containerized environment capable of executing both Natural Language (NL) and SQL queries over Large Language Models.
+By expanding the experimental scope to eight different models across multiple providers (OpenAI and IBM WatsonX), we
+observed results that offer a nuanced perspective compared to the original study.
+
+\paragraph*{The Narrow Gap Between NL and SQL}
+Contrary to the original Galois findings, which suggested a distinct performance advantage for SQL-based prompting, our
+broader evaluation reveals that the performance gap between NL and SQL strategies is remarkably narrow.
+In fact, regarding result quality, our Natural Language baseline slightly outperformed the SQL variants.
+Specifically, the statistical analysis identified \texttt{nl-json-mode} as the top-performing strategy for the F1-Cell
+metric ($p < 0.05$), suggesting that for pure information retrieval tasks, modern models may respond more accurately to semantic
+instructions than to rigid SQL constraints.
+
+\paragraph*{Statistical Significance and Training Bias}
+The Friedman and Nemenyi tests confirmed that for the majority of metrics, including AVG-Score, cardinality, and tuple
+constraints, there is no statistically significant difference between asking the model in plain English or via SQL.
+We hypothesize that this behavior stems from the fundamental nature of LLMs: being trained primarily on vast corpora of natural language,
+these models effectively act as soft reasoning engines. Forcing them to process SQL logic and strict JSON schemas simultaneously may introduce
+an overhead that does not necessarily yield better retrieval accuracy compared to direct natural language prompts.
+
+\paragraph*{Trade-offs and Discrepancies}
+While NL showed a slight edge in quality, the SQL Structured Output strategy demonstrated an advantage
+in cost efficiency, consuming the fewest tokens. The divergence of our quality results from the original paper can
+be attributed to several factors: (1) our use of a significantly larger and more diverse sample of models (eight vs.\ three);
+(2) the use of newer model generations (e.g., Llama 3.3 vs.\ 3.1); and (3) the lack of transparency regarding specific hyperparameters
+in the original study (beyond temperature), which prevents an exact replication of their generation conditions. Ultimately,
+while SQL allows for easier integration into existing database systems, our results suggest that direct Natural Language querying
+remains a baseline for LLM-based knowledge retrieval.
