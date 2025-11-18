@@ -27,12 +27,27 @@ The remainder of this chapter refines this high-level view by detailing how conf
 
 The core of the system is exposed as an API implemented with FastAPI in the \texttt{GaloisServer} class \texttt{app/py\_galois\_server.py} module, which is responsible for creating the \texttt{FastAPI} application instance, wiring routes, and orchestrating query execution.
 Two Pydantic models, \texttt{QueryResponse} and \texttt{HealthCheck}, encapsulate the response payloads for the main endpoints: \texttt{/query}, which returns query results and token statistics, and \texttt{/health}, which reports a simple status flag used by Docker health checks.
-The server maintains a dictionary \texttt{self.pipelines} that maps experiment/profile names from the configuration (instances of \texttt{ProfileSystemConfig} in \texttt{galois/config/profile\_system\_config.py}) to concrete query executor instances, allowing the same API surface to route different requests to different execution strategies depending on the \texttt{experiment} field of the incoming request (an example of a profile and more information about its fields are provided in the Subsection~\ref{config} ).
 
-The entry point \texttt{app/py\_galois.py} uses \texttt{argparse} to load a JSON configuration file into a \texttt{ProfileSystemConfig} object, instantiates a \texttt{GaloisServer}, and starts the FastAPI application with \texttt{uvicorn}, binding by default to host \texttt{0.0.0.0} and port \texttt{8000}, which are also referenced by the Docker Compose configuration.
-The \texttt{/query} endpoint is registered with \texttt{add\_api\_route} as a \texttt{POST} handler that calls \texttt{GaloisServer.run\_queries}, which in turn selects the appropriate pipeline via \texttt{self.pipelines[request.experiment].execute(request)}, logs the outcome, and normalizes the executor's output to a list of dictionaries that is returned inside a \texttt{QueryResponse} object together with the total token count and any error string.
-The evaluation pipeline in \texttt{evaluation-and-data/run\_batch\_export.py} interacts with this API by reading query files and database descriptions from each dataset, constructing \texttt{QueryRequest}-compatible JSON payloads (including the \texttt{experiment} name and optional \texttt{creational\_queries}), and sending them as \texttt{POST} requests to the \texttt{/query} endpoint via the \texttt{--apiurl} parameter, while Docker health checks rely on \texttt{/health} to ensure the server is ready before batch evaluation starts.
+The system entry point \texttt{app/py\_galois.py} uses \texttt{argparse} to load a JSON configuration file into a \texttt{ProfileSystemConfig} object, instantiates a \texttt{GaloisServer}, and starts the FastAPI application with \texttt{uvicorn}, binding by default to the localhost and port \texttt{8000}, which are also referenced by the Docker Compose configuration.
 
+The server maintains a dictionary of pipelines that maps experiment/profile names from the configuration (instances of \texttt{ProfileSystemConfig} to concrete query executor instances, allowing the same API surface to route different requests to different execution strategies depending on the \texttt{experiment} field of the incoming request (more information about these profiles and their fields are provided in the Subsection~\ref{config}).
+
+
+The \texttt{/query} endpoint is registered with \texttt{add\_api\_route} as a \texttt{POST} handler that calls \texttt{GaloisServer.\run\_queries}, which in turn selects the appropriate pipeline via \texttt{self.pipelines[request.experiment].execute(request)}, logs the outcome, and normalizes the executor's output to a list of dictionaries that is returned inside a \texttt{QueryResponse} object together with the total token count and any error string.
+
+Figure~\ref{fig:api-pipeline} visually summarizes the end-to-end request lifecycle.
+The clinet, the evaluation pipeline in \texttt{evaluation-and-data/run\_batch\_export.py} interacts with this API by reading query files and database descriptions from each dataset, constructing \texttt{QueryRequest}-compatible JSON payloads (including the \texttt{experiment} name and optional \texttt{creational\_queries}), and sending them as \texttt{POST} requests to the \texttt{/query} endpoint.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/api-pipeline}
+  \caption{High-level request--response flow for the \texttt{/query} endpoint:
+  a client sends a POST request with the query, experiment name, and database
+  description; FastAPI validates the request, dispatches it to the configured
+  execution pipeline, and returns a JSON response containing the result rows,
+  token statistics, and an error field.}
+  \label{fig:api-pipeline}
+\end{figure}
 
 
 %% TODO: mention different configuration profiles
@@ -59,27 +74,12 @@ To keep configurations systematic and self-describing, profile/experiment names 
 [sql/nl]-[json-mode/structured-output]-[model and provider name]
 \end{verbatim}
 
-A single profile specifies which query execution strategy, LLM configuration, and database seeding strategy should be combined into a pipeline.
-A typical JSON fragment therefore nests a query-executor block and an LLM block (and, in the full system in the future work, a seeder block), for example:
-\begin{verbatim}
-    "nl-json-mode-watsonx-granite-4-h-small": {
-      "query_executor": {
-        "kind": "json-mode",
-        "llm": {
-          "kind": "ibm-json-mode",
-          "api_key": "[API KEY]",
-          "temperature": 0,
-          "system_prompt": " ... system prompt ...",
-          "user_prompt": " ... user prompt ...",
-          "model": "GRANITE_4_H_SMALL",
-          "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "[PROJECT ID]",
-          "max_tokens": 5000,
-          "repetition_penalty": 1.05
-        }
-      }
-    }
-\end{verbatim}
+
+A single profile specifies which query execution strategy and LLM configuration should be combined into a pipeline.
+An LLM block specifies the provider kind, authentication credentials, shared system and user prompt templates, and the chosen model identifier.
+The LLM block also encodes connection details (service URL and project identifier) together with generation hyperparameters such as temperature, maximum number of output tokens, and a repetition-penalty setting.
+In the full system in the future work, configuration options for other components such as a database seeder will be added to this JSON)
+
 
 
 At startup, \texttt{app/py\_galois.py} loads \texttt{config.json} into a \texttt{ProfileSystemConfig} object, which aggregates lower-level configuration structures from modules such as \texttt{system\_config.py}, \texttt{query\_executor\_config.py}, \texttt{large\_language\_model\_config.py}, and \texttt{duckdb\_seeder\_config.py}.
@@ -170,11 +170,11 @@ For each experiment name (e.g., \texttt{sql-structured-output-gpt4o-openai} or \
 The evaluation layer, implemented in scripts such as \texttt{run\_batch\_export.py} and \texttt{galois\_eval.py} under \texttt{evaluation-and-data}, measures the same quality and cost metrics used in the paper (F1-Cell, Cardinality, Tuple Constraint, AVG-Score, tokens, and time), but these metrics are only used offline to compare fixed baselines rather than fed back into an online optimizer.
 As a result, the current implementation can be viewed as a modular baseline platform that reproduces specific logical--physical choices from Galois (e.g., particular Table-Scan or Key-Scan variants) under different configurations, while leaving the general LLM-driven optimization layer as future work.
 
-\subsubsection*{Prompting}
+\subsubsection{Prompting}
 
 Prompting is organized into two main components: a \emph{system prompt}, which defines the global behavior of the model for a given profile, and a \emph{user prompt}, which is instantiated per query with the actual task description.
 The system prompt is stored in the configuration and is shared across all queries of a dataset for a given experiment profile.
-This system prompt instructs the model to behave as "the storage layer for GALOIS", to execute the provided query (in natural language or SQL) against its internal knowledge and the supplied database schema, and to return only a JSON object with a \texttt{results} array, with no natural-language explanations and with \texttt{null} for unknown values.
+This system prompt sets the role of the model as "storage layer for a database system", instructs it to execute the provided query (in natural language or SQL) using its internal knowledge and the supplied database schema, and to return only a JSON object with a \texttt{results} array, with no natural-language explanations and with \texttt{null} for unknown values.
 The same high-level template is used for both JSON-mode and structured-output profiles, with minor variations in how strictly the output format is described (free-form JSON vs.\ JSON Schema).
 
 The user prompt is constructed dynamically for each query from the fields of the \texttt{QueryRequest} object and abstracts over the input modality.
