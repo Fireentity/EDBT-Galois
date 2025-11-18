@@ -1,5 +1,5 @@
 #!/bin/bash
 
-docker-compose down --remove-orphans
-docker-compose up
-docker-compose down
+docker compose down --remove-orphans
+docker compose up
+docker compose down
