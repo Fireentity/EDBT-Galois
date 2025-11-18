@@ -104,12 +104,14 @@ To evaluate our strategies (\texttt{nl-json-mode}, \texttt{sql-json-mode}, and \
 a statistical analysis. Our goal was to determine if the performance differences we observed were statistically significant
 or the mere result of random variance.
 
-\subsubsection*{Friedman test}
-//TODO deterministic (temperature 0 in LLM) choice for friedman
+\paragraph*{Friedman test}
 We chose the Friedman test as it is a non-parametric test that was well-suited for our experimental design. This
 choice was deliberate because our performance metrics, such as F1-scores or token counts, are rarely normally distributed.
 By being non-parametric, the Friedman test does not require us to assume a normal data distribution (unlike a repeated-measures ANOVA),
-which makes our results consistent with the type of samples we got.
+which makes our results consistent with the type of samples we got. Moreover, since all LLM outputs are deterministic (temperature = 0),
+each strategy produces a single stable value per subject, eliminating stochastic noise; this property fits with the Friedman
+test, which relies on comparing fixed rankings.
+
 
 Also, our experimental setup is a "repeated measures" (or "randomized block") design: each "subject" is a unique
 (LLM, Dataset) combination which was tested with \textit{all three} of our strategies. The Friedman test is specifically
@@ -145,7 +147,7 @@ tight grouping, indicating that one method delivers better result quality (\text
 The Friedman test is an \textit{omnibus} test, meaning it can tell us \textit{if} a significant difference exists among
 the groups, but not \textit{which} groups are different. To answer that, we subsequently applied the Nemenyi post-hoc test.
 
-\subsubsection*{Nemenyi Post-Hoc Test}
+\paragraph*{Nemenyi Post-Hoc Test}
 
 To identify which strategies differ from each other, we applied the Nemenyi post-hoc test to all metrics. The pairwise
 p-values in Table~\ref{tab:nemenyi-results} show that most metrics remain tightly grouped, but \texttt{f1\_cell} and

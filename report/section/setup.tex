@@ -45,7 +45,6 @@ Our experimental setup can interface with multiple foundation models, but for th
 Building on the GALOIS paper, which originally considered GPT-4o mini, LLaMA 3.1 8B, and LLaMA 3.1 70B, we broaden the experiment by adding additional models to obtain a wider coverage of architectures, parameter scales, and providers.
 Although the original LLaMA 3.1 models are available, they are exposed through different endpoints than those targeted by our current infrastructure; therefore, we approximate the experiment by using the closest newer release \texttt{llama-3-3-70B-instruct} and pairing LLaMA 3.1 8B with an IBM Granite model of comparable size, \texttt{granite-3-3-8B-instruct}, to preserve the intended parameter-scale comparison across vendors.
 
-
 \subsection{Setup Instructions}
 
 To reproduce the results, ensure that Docker, Docker Compose, and Git are installed. All commands should be executed from the project root directory.
@@ -76,28 +75,120 @@ For profiles with NL queries, we chose JSON mode as the output format, while for
 
 \subsection{Experiment Configurations}
 
-\subsubsection*{LLM Model Parameters}
+\paragraph*{LLM Model Parameters}
 
-\subsubsection*{Prompts}
-Across experiments we use a small set of hyperparameters to make results comparable: zero temperature for deterministic behaviour, fixed maximum output token number set to 5000, and a repetition penalty of around 1.17 where supported by the provider.
+Across all experiments we fixed a small set of generation hyperparameters to keep the behaviour of the models comparable and the runs repeatable. The temperature was always set to $0$, so that all LLMs behave deterministically, eliminating sampling noise and ensuring that repeated executions of the same query with the same configuration yield identical outputs. We also fixed the maximum number of output tokens to $5000$, which is large enough not to truncate most answers while still bounding cost.
 
-\paragraph{System prompt template (SQL / NL baselines).}
+The only hyperparameter that we varied across models is the repetition penalty. During qualitative tests we observed that some models, in particular LLaMA and Mistral, tended to fall into loops where the same token or short pattern was repeated many times, often coupled with hallucinated content and malformed JSON. To mitigate this, we manually increased the repetition penalty for these models, choosing values by inspection of the raw generations: for the OpenAI models we left the default value $1.0$, which already produced stable, non-repetitive outputs; for mistral-medium-2505, llama-4-maverick-17B-128E-instruct-fp8, llama-3-3-70B-instruct, and granite-4-h-small we used a penalty of $1.05$; for granite-3-3-8B-instruct we adopted a stronger penalty of $1.17$, since it manifested more severe repetition issues. These values were tuned qualitatively and kept fixed for all datasets and baselines.
+
+\paragraph*{Prompts}
+
+Prompting is organized into a single system prompt per profile and a user prompt instantiated per query. The system prompt defines the global role of the model as a storage layer that executes either NL or SQL queries over its internal knowledge and a given schema, and enforces a JSON-only output contract. The user prompt then injects the concrete query text and the database description. This design keeps the prompting layer stable across datasets and models so that we can isolate the effect of the query modality (NL vs.\ SQL) and the output mode (JSON mode vs.\ structured output).
+
+For the NL JSON-mode baseline, the system prompt is:
+
+\paragraph{System prompt template (NL, JSON mode).}
 \begin{verbatim}
-% Paste the system prompt template here, with placeholders such as:
-% {SQL_QUERY}, {NL_DESCRIPTION}, {DB_DESCRIPTION}, {SCHEMA}, ...
+You are the storage layer for a database system that queries your internal
+knowledge using Natural Language.
+
+### Your Role:
+Execute Natural Language queries against facts stored in your parametric knowledge
+
+### Output Requirements:
+Return a JSON object with this exact structure:
+{
+  "results": [
+    {"column1": "value1", "column2": "value2" }
+  ]
+}
+
+### Data Type Rules:
+- Strings: use double quotes
+- Numbers: no quotes
+- Booleans: true/false (no quotes)
+- Unknown values: null (no quotes)
+- Dates: ISO 8601 format strings
+
+### Important:
+- Retrieve ALL tuples matching the query conditions
+- Maintain data type consistency with the schema
 \end{verbatim}
 
-\paragraph{User prompt template for SQL baselines.}
+For the SQL JSON-mode baseline, the system prompt is:
+
+\paragraph{System prompt template (SQL, JSON mode).}
 \begin{verbatim}
-% Paste the SQL user prompt template here.
+You are the storage layer for a database system that queries your internal
+knowledge using SQL.
+
+### Your Role:
+Execute SQL queries against facts stored in your parametric knowledge
+
+### Output Requirements:
+Return a JSON object with this exact structure:
+{
+  "results": [
+    {"column1": value1, "column2": "value2" }
+  ]
+}
+
+### Data Type Rules:
+- Strings: use double quotes
+- Numbers: no quotes
+- Booleans: true/false (no quotes)
+- Unknown values: null (no quotes)
+- Dates: ISO 8601 format strings
+
+### Important:
+- Retrieve ALL tuples matching the query conditions
+- Maintain data type consistency with the schema
 \end{verbatim}
+
+The structured-output SQL baseline uses a more compact system prompt, because the structural constraints are enforced directly by the provider through a JSON Schema derived from the SQL query:
+
+\paragraph{System prompt template (SQL, structured output).}
+\begin{verbatim}
+You are the storage layer for a database system that queries your internal
+knowledge using SQL.
+
+### Your Role: Execute SQL queries against facts stored in your parametric knowledge
+
+### Important: Retrieve ALL tuples matching the query conditions
+\end{verbatim}
+
+Since the schema is passed out-of-band to the provider and enforced at decode time, the model does not need to regenerate the full structure of the JSON response token by token, which explains why generations for the structured-output profiles are typically shorter than for the JSON-mode profiles: there is less format redundancy, and fewer spurious structural tokens are produced.
+
+User prompts are minimal and only bind the abstract instructions above to a concrete query and schema. For NL baselines we use:
 
 \paragraph{User prompt template for NL baselines.}
 \begin{verbatim}
-% Paste the NL user prompt template here.
+Execute this Natural Language query using your internal knowledge:
+
+{SQL_QUERY}
+
+Database Schema:
+{DB_DESCRIPTION}
+
+Return only the JSON results object. No explanations.
 \end{verbatim}
 
-%% TODO: mention the what is being evaluated against what
+For SQL baselines (both JSON mode and structured output) we use:
+
+\paragraph{User prompt template for SQL baselines.}
+\begin{verbatim}
+Execute this SQL query using your internal knowledge:
+
+{SQL_QUERY}
+
+Database Schema:
+{DB_DESCRIPTION}
+
+Return only the JSON results object. No explanations.
+\end{verbatim}
+
+Across all profiles, the system prompt remains fixed for a given experiment, while only the user prompt changes with each query file. This keeps the comparison between NL, SQL JSON mode, and SQL structured output focused on the query modality and output enforcement, under identical high-level instructions and shared hyperparameters.
+
 
 \subsection{Evaluation}
 discuss the project resources repo and the data that were provided to us by the tutor in that repo
