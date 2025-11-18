@@ -72,14 +72,25 @@ print(f"Group 1 Regex: {args.group1}")
 print(f"Group 2 Regex: {args.group2}")
 print("\n")
 
+def weighted_tokens_mean(g):
+    return (g["n_tokens"]).sum() / g["n_queries"].sum()
+
 mean_results = []
 for metric in metrics:
-    mean_results.append({
-        "Metric": metric,
-        "Group 0 Mean": group0[metric].mean(),
-        "Group 1 Mean": group1[metric].mean(),
-        "Group 2 Mean": group2[metric].mean()
-    })
+    if metric == "n_tokens":
+        mean_results.append({
+            "Metric": metric,
+            "Group 0 Mean": weighted_tokens_mean(group0),
+            "Group 1 Mean": weighted_tokens_mean(group1),
+            "Group 2 Mean": weighted_tokens_mean(group2)
+        })
+    else:
+        mean_results.append({
+            "Metric": metric,
+            "Group 0 Mean": group0[metric].mean(),
+            "Group 1 Mean": group1[metric].mean(),
+            "Group 2 Mean": group2[metric].mean()
+        })
 
 print(pd.DataFrame(mean_results).to_string(index=False))
 print("\n" + "="*80 + "\n")
