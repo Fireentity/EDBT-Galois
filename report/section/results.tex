@@ -1,107 +1,111 @@
 \section{Experiments and Results}
 \label{sec:results}
 
+This section presents the experimental evaluation of the reproduced baselines. We analyze the quality of results across
+different Large Language Models (LLMs) and compare the overall performance of Natural Language (NL) versus SQL strategies
+(JSON mode and Structured Output). Finally, we conduct a statistical analysis to determine the significance of the observed differences.
 
 \subsection{Quality of Results}
+\label{subsec:quality-of-results}
 
-\subsubsection*{Different LLMs Evaluations}
+To evaluate the impact of model selection on query performance, we tested eight different LLMs ranging from lightweight
+models (e.g., Granite 8B) to large models (e.g., Llama 3.3 70B).
+It is important to note that the specific model versions used in this reproduction differ slightly from the original Galois paper.
+Due to API access limitations and the rapid deprecation of older model endpoints, which would require specific per-model tweaks
+that we reserve for a later stage of the project, we have not yet implemented the exact versions of LLMs (e.g. \texttt{Llama 3.1}) used in the original study.
+Instead, we utilized the nearest available equivalents (e.g., \texttt{Llama 3.3 70B}) and included additional models such as \texttt{Mistral Medium}
+and \texttt{Granite} to expand the statistical sample, aiming to obtain a statistically more adequate result.
 
-\begin{table}[t]
-  \centering
-  \caption{AVG-Score of different LLMs for the three baselines (averaged over all IK datasets).}
-  \label{tab:llm-comparison}
-  \begin{tabular}{l c c c}
-    \hline
-    LLM                         & NL            & SQL (JSON mode) & SQL (structured output) \\
-    \hline
-		gpt-4o-2024-08-06					& 0.438 & 0.404 & 0.426 \\
-        gpt-4o-mini							& 0.300 & 0.334 & 0.352 \\
-        gpt-o3-mini-2025-01-31				& 0.366 & 0.402 & 0.380 \\
-        watsonx-granite-3-3-8B-instruct		& 0.229 & 0.313 & 0.296 \\
-        watsonx-granite-4-h-small			& 0.415 & 0.386 & 0.408 \\
-        watsonx-llama-3-3-70B-instruct		& 0.423 & 0.376 & 0.357 \\
-        watsonx-llama-4-maverick-17B-128E-i & 0.377 & 0.343 & 0.367 \\
-        mistral-medium-2505					& 0.479 & 0.405 & 0.427 \\
-    \hline
-  \end{tabular}
+
+As the Table~\ref{tab:llm-comparison} illustrates, the \texttt{AVG-Score} exhibits a fluctuating trend where certain models perform marginally better
+with the NL baseline while others favor the SQL approach; however, the performance gaps remain consistently narrow.
+This behavior anticipates the findings of our statistical analysis (Section~\ref{subsec:statistical-analysis}), which
+confirms that these variations do not represent a statistically significant divergence in the actual quality of the responses.
+
+
+
+\begin{table}[h!]
+    \centering
+    \caption{AVG-Score of different LLMs for the three baselines (averaged over all IK datasets).}
+    \label{tab:llm-comparison}
+    \begin{tabular}{l c c c}
+        \hline
+        LLM                                 & NL    & SQL (JSON mode) & SQL (structured output) \\
+        \hline
+        gpt-4o-2024-08-06                   & 0.438 & 0.404           & 0.426                   \\
+        gpt-4o-mini                         & 0.300 & 0.334           & 0.352                   \\
+        gpt-o3-mini-2025-01-31              & 0.366 & 0.402           & 0.380                   \\
+        watsonx-granite-3-3-8B-instruct     & 0.229 & 0.313           & 0.296                   \\
+        watsonx-granite-4-h-small           & 0.415 & 0.386           & 0.408                   \\
+        watsonx-llama-3-3-70B-instruct      & 0.423 & 0.376           & 0.357                   \\
+        watsonx-llama-4-maverick-17B-128E-i & 0.377 & 0.343           & 0.367                   \\
+        mistral-medium-2505                 & 0.479 & 0.405           & 0.427                   \\
+        \hline
+    \end{tabular}
 \end{table}
 
-\begin{table}[t]
-  \centering
-  \caption{AVG-Score of different LLMs for the original GALOIS baselines (NL and SQL), taken from \cite{galois2025}.}
-  \label{tab:galois-table5-ref}
-  \begin{tabular}{l c c}
-    \hline
-    LLM              & NL    & SQL   \\
-    \hline
-    GPT\textendash4o mini     & 0.258 & 0.240 \\
-    LLaMA 3.1 8B     & 0.230 & 0.372 \\
-    LLaMA 3.1 70B    & 0.254 & 0.481 \\
-    \hline
-  \end{tabular}
-\end{table}
-
-
-
-a
-\subsubsection*{Overall Evaluation}
-
-\begin{table}[t]
-  \centering
-  \caption{Overall quality and cost of the three baselines on all IK datasets (AVG over all queries).}
-  \label{tab:overall-baselines}
-  \begin{tabular}{l c c c}
-    \hline
-    Metric      & NL                    & SQL (JSON mode)        & SQL (structured output) \\
-    \hline
-        F1-Cell				& 0.406		& 0.374		& 0.385 \\
-        Cardinality			& 0.722		& 0.663		& 0.729 \\
-        Tuple-Constr.   	& 0.311		& 0.278		& 0.289 \\
-        AVG-Score			& 0.479		& 0.405		& 0.427 \\
-        Tokens (M)			& 175365	& 163549	& 166615 \\
-        Avg-Time (s)		& 12.657	& 14.444	& 17.282 \\
-    \hline
-  \end{tabular}
+\begin{table}[h!]
+    \centering
+    \caption{AVG-Score of different LLMs for the original GALOIS baselines (NL and SQL), taken from \cite{galois2025}.}
+    \label{tab:galois-table5-ref}
+    \begin{tabular}{l c c}
+        \hline
+        LLM                   & NL    & SQL   \\
+        \hline
+        GPT\textendash4o mini & 0.258 & 0.240 \\
+        LLaMA 3.1 8B          & 0.230 & 0.372 \\
+        LLaMA 3.1 70B         & 0.254 & 0.481 \\
+        \hline
+    \end{tabular}
 \end{table}
 
 
-\begin{table}[t]
-  \centering
-  \caption{Results for NL and SQL baselines from the original GALOIS paper (Table~3 in \cite{galois2025}).}
-  \label{tab:galois-table3-ref}
-  \begin{tabular}{l c c}
-    \hline
-    Metric          & NL     & SQL    \\
-    \hline
-    F1-Cell         & 0.237  & 0.431  \\
-    Cardinality     & 0.462  & 0.659  \\
-    Tuple Constr.   & 0.065  & 0.351  \\
-    AVG-Score       & 0.254  & 0.481  \\
-    Tokens (M)      & 0.83   & 0.33   \\
-    Avg Time (s)    & 120.0  & 61.4   \\
-    \hline
-  \end{tabular}
+\begin{table}[h]
+    \centering
+    \caption{Overall quality and cost of the three baselines on all IK datasets (AVG over all queries).}
+    \label{tab:overall-baselines}
+    \begin{tabular}{l c c c}
+        \hline
+        Metric        & NL     & SQL (JSON mode) & SQL (structured output) \\
+        \hline
+        F1-Cell       & 0.406  & 0.374           & 0.385                   \\
+        Cardinality   & 0.722  & 0.663           & 0.729                   \\
+        Tuple-Constr. & 0.311  & 0.278           & 0.289                   \\
+        AVG-Score     & 0.479  & 0.405           & 0.427                   \\
+        Tokens (M)    & 175365 & 163549          & 166615                  \\
+        Avg-Time (s)  & 12.657 & 14.444          & 17.282                  \\
+        \hline
+    \end{tabular}
 \end{table}
 
 
-
-
-
-for example with chatgpt, another trend we have noticed is that queries about more modern events rturn an empty response.
-this is because we haven't activated web research.
-web research consumes a lot of tokens so the queries that are about recent stuff have the chace to be empty.
-This is because we haven’t explicitly told chatgpt to do we search and we are using its old knowledge base
-
-
+\begin{table}[h]
+    \centering
+    \caption{Results for NL and SQL baselines from the original GALOIS paper (Table~3 in \cite{galois2025}).}
+    \label{tab:galois-table3-ref}
+    \begin{tabular}{l c c}
+        \hline
+        Metric        & NL    & SQL   \\
+        \hline
+        F1-Cell       & 0.237 & 0.431 \\
+        Cardinality   & 0.462 & 0.659 \\
+        Tuple Constr. & 0.065 & 0.351 \\
+        AVG-Score     & 0.254 & 0.481 \\
+        Tokens (M)    & 0.83  & 0.33  \\
+        Avg Time (s)  & 120.0 & 61.4  \\
+        \hline
+    \end{tabular}
+\end{table}
 
 \subsection{Statistical Analysis}
+\label{subsec:statistical-analysis}
+
 To evaluate our strategies (\texttt{nl-json-mode}, \texttt{sql-json-mode}, and \texttt{sql-structured-output}), we performed
 a statistical analysis. Our goal was to determine if the performance differences we observed were statistically significant
 or the mere result of random variance.
 
-
 \subsubsection*{Friedman test}
-
+//TODO deterministic (temperature 0 in LLM) choice for friedman
 We chose the Friedman test as it is a non-parametric test that was well-suited for our experimental design. This
 choice was deliberate because our performance metrics, such as F1-scores or token counts, are rarely normally distributed.
 By being non-parametric, the Friedman test does not require us to assume a normal data distribution (unlike a repeated-measures ANOVA),
@@ -115,21 +119,21 @@ would not be. The primary advantage of this block design is that it allows the t
 test becomes significantly more sensitive at detecting the true performance differences that are due \textit{only} to our strategies.
 
 \begin{table}[h!]
-\centering
-\caption{Friedman Test Results for Query Strategy Metrics. This table shows the test statistic and p-value for each metric, comparing the three query strategies across all (LLM, Dataset) combinations.}
-\label{tab:friedman-results}
+    \centering
+    \caption{Friedman Test Results for Query Strategy Metrics. This table shows the test statistic and p-value for each metric, comparing the three query strategies across all (LLM, Dataset) combinations.}
+    \label{tab:friedman-results}
     \begin{tabular}{lrr}
-    \hline
-    \textbf{Metric} & \textbf{Statistic} & \textbf{p-value} \\
-    \hline
-        avg\_time & 0.500000 & 0.778801 \\
-        n\_tokens & 23.041667 & 0.000010 \\
-        n\_queries & NaN & NaN \\
-        f1\_cell & 7.034091 & 0.029687 \\
-        cardinality & 1.083333 & 0.581778 \\
-        tuple\_constraint & 0.360465 & 0.835076 \\
-        avg\_score & 1.461538 & 0.481538 \\
-    \hline
+        \hline
+        \textbf{Metric}   & \textbf{Statistic} & \textbf{p-value} \\
+        \hline
+        avg\_time         & 0.500000           & 0.778801         \\
+        n\_tokens         & 23.041667          & 0.000010         \\
+        n\_queries        & NaN                & NaN              \\
+        f1\_cell          & 7.034091           & 0.029687         \\
+        cardinality       & 1.083333           & 0.581778         \\
+        tuple\_constraint & 0.360465           & 0.835076         \\
+        avg\_score        & 1.461538           & 0.481538         \\
+        \hline
     \end{tabular}
 \end{table}
 
@@ -148,22 +152,22 @@ p-values in Table~\ref{tab:nemenyi-results} show that most metrics remain tightl
 \texttt{n\_tokens} stand out with clear separations between at least one pair of strategies.
 
 \begin{table}[h!]
-\centering
-\caption{Nemenyi Post-Hoc Test p-values for all pairwise comparisons among the three strategies. In bold the significant ($p<0.05$) metrics.}
-\label{tab:nemenyi-results}
-\begin{tabular}{lccc}
-\hline
-\textbf{Metric} & \textbf{(nl-json vs sql-json)} & \textbf{(nl-json vs sql-struct)} & \textbf{(sql-json vs sql-struct)} \\
-\hline
-avg\_time         & 0.813357 & 1.000000 & 0.813357 \\
-n\_tokens         & 0.866324 & \textbf{0.000310} & \textbf{0.000034} \\
-n\_queries        & 1.000000 & 1.000000 & 1.000000 \\
-f1\_cell          & \textbf{0.033195} & 0.231725 & 0.660817 \\
-cardinality       & 0.692783 & 0.998565 & 0.660817 \\
-tuple\_constraint & 0.840624 & 0.977292 & 0.932083 \\
-avg\_score        & 0.500032 & 0.964747 & 0.660817 \\
-\hline
-\end{tabular}
+    \centering
+    \caption{Nemenyi Post-Hoc Test p-values for all pairwise comparisons among the three strategies. In bold the significant ($p<0.05$) metrics.}
+    \label{tab:nemenyi-results}
+    \begin{tabular}{lccc}
+        \hline
+        \textbf{Metric}   & \textbf{(nl-json vs sql-json)} & \textbf{(nl-json vs sql-struct)} & \textbf{(sql-json vs sql-struct)} \\
+        \hline
+        avg\_time         & 0.813357                       & 1.000000                         & 0.813357                          \\
+        n\_tokens         & 0.866324                       & \textbf{0.000310}                & \textbf{0.000034}                 \\
+        n\_queries        & 1.000000                       & 1.000000                         & 1.000000                          \\
+        f1\_cell          & \textbf{0.033195}              & 0.231725                         & 0.660817                          \\
+        cardinality       & 0.692783                       & 0.998565                         & 0.660817                          \\
+        tuple\_constraint & 0.840624                       & 0.977292                         & 0.932083                          \\
+        avg\_score        & 0.500032                       & 0.964747                         & 0.660817                          \\
+        \hline
+    \end{tabular}
 \end{table}
 
 From Table~\ref{tab:nemenyi-results} we see that \texttt{f1\_cell} and \texttt{n\_tokens} are the only metrics where at least one
@@ -174,22 +178,22 @@ produces the lowest \texttt{n\_tokens} value, showing its advantage in cost effi
 with the statistical evidence and clarify which strategies drive the separation observed in the post-hoc analysis.
 
 \begin{table}[h!]
-\centering
-\caption{Group means for each metric across the three strategies.}
-\label{tab:group-means}
-\begin{tabular}{lccc}
-\hline
-\textbf{Metric} & \textbf{nl-json} & \textbf{sql-json} & \textbf{sql-struct} \\
-\hline
-avg\_time         & 4.290646  & 5.177904  & 5.215639 \\
-n\_tokens         & 1113.274351 & 1128.875000 & 1073.706169 \\
-n\_queries        & 12.833333 & 12.833333 & 12.833333 \\
-f1\_cell          & 0.289509  & 0.256457  & 0.257531 \\
-cardinality       & 0.595945  & 0.587677  & 0.593903 \\
-tuple\_constraint & 0.187442  & 0.186824  & 0.188933 \\
-avg\_score        & 0.357632  & 0.343653  & 0.346789 \\
-\hline
-\end{tabular}
+    \centering
+    \caption{Group means for each metric across the three strategies (for every combination of LLMs and dataset).}
+    \label{tab:group-means}
+    \begin{tabular}{lccc}
+        \hline
+        \textbf{Metric}   & \textbf{nl-json} & \textbf{sql-json} & \textbf{sql-struct} \\
+        \hline
+        avg\_time         & 4.290646         & 5.177904          & 5.215639            \\
+        n\_tokens         & 1113.274351      & 1128.875000       & 1073.706169         \\
+        n\_queries        & 12.833333        & 12.833333         & 12.833333           \\
+        f1\_cell          & 0.289509         & 0.256457          & 0.257531            \\
+        cardinality       & 0.595945         & 0.587677          & 0.593903            \\
+        tuple\_constraint & 0.187442         & 0.186824          & 0.188933            \\
+        avg\_score        & 0.357632         & 0.343653          & 0.346789            \\
+        \hline
+    \end{tabular}
 \end{table}
 
 A final note: the means from Table~\ref{tab:group-means} and Fig~\ref{fig:f1-tokens-side} are not
