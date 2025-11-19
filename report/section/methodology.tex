@@ -112,7 +112,7 @@ As shown in the JSON snippet below, each experiment entry specifies a profile/ex
 \subsection{Dependency Management}
 
 To ensure reproducible environments, the project adopts a two-level dependency specification based on a lightweight, \emph{source of truth} file \texttt{requirements.in} and a fully resolved \texttt{requirements.txt} file.
-Developers only list direct, high-level Python dependencies in \texttt{requirements.in} (a description of the more important dependecies and how they were utilized is available in the Subsection~\ref{python-dependencies}), while the \texttt{update-requirements.sh} script invokes \texttt{pip-compile} to resolve the full transitive dependency graph and generate a \texttt{requirements.txt} with exact versions for all packages.
+Developers only list direct, high-level Python dependencies in \texttt{requirements.in} (a description of the more important dependencies and how they were utilized is available in the Subsection~\ref{python-dependencies}), while the \texttt{update-requirements.sh} script invokes \texttt{pip-compile} to resolve the full transitive dependency graph and generate a \texttt{requirements.txt} with exact versions for all packages.
 Both the application image (\texttt{Dockerfile.app}) and the evaluation image (\texttt{Dockerfile.eval}) install dependencies exclusively from \texttt{requirements.txt}.
 
 The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-wide parameters such as the Python version and image names,  so that updating the runtime version or renaming images can be done in one place without editing Dockerfiles or scripts.
