@@ -60,23 +60,25 @@ confirms that these variations do not represent a statistically significant dive
 \end{table}
 
 
-\begin{table}[h]
+\begin{table}[h!]
     \centering
-    \caption{Overall quality and cost of the three baselines on all IK datasets (AVG over all queries).}
-    \label{tab:overall-baselines}
-    \begin{tabular}{l c c c}
+    \caption{Group means for each metric across the three strategies (weighted by number of queries).}
+    \label{tab:group-means}
+    \begin{tabular}{lccc}
         \hline
-        Metric        & NL     & SQL (JSON mode) & SQL (structured output) \\
+        \textbf{Metric}   & \textbf{nl-json} & \textbf{sql-json} & \textbf{sql-structured} \\
         \hline
-        F1-Cell       & 0.406  & 0.374           & 0.385                   \\
-        Cardinality   & 0.722  & 0.663           & 0.729                   \\
-        Tuple-Constr. & 0.311  & 0.278           & 0.289                   \\
-        AVG-Score     & 0.479  & 0.405           & 0.427                   \\
-        Tokens (M)    & 175365 & 163549          & 166615                  \\
-        Avg-Time (s)  & 12.657 & 14.444          & 17.282                  \\
+        Avg Time (s)      & 5.2246           & 5.9919            & 6.1176                  \\
+        Tokens            & 1113.27          & 1128.88           & 1073.71                 \\
+        Number of Queries & 23.57            & 23.57             & 23.57                   \\
+        F1-Cell           & 0.3228           & 0.2966            & 0.3025                  \\
+        Cardinality       & 0.6024           & 0.5962            & 0.6103                  \\
+        Tuple Constr.     & 0.2094           & 0.2182            & 0.2172                  \\
+        AVG-Score         & 0.3782           & 0.3703            & 0.3767                  \\
         \hline
     \end{tabular}
 \end{table}
+
 
 
 \begin{table}[h]
@@ -96,6 +98,19 @@ confirms that these variations do not represent a statistically significant dive
         \hline
     \end{tabular}
 \end{table}
+A direct comparison between our aggregated results (Tables~\ref{tab:llm-comparison} and \ref{tab:group-means}) and the
+original GALOIS baselines (Tables~\ref{tab:galois-table5-ref} and \ref{tab:galois-table3-ref}) makes the contrast clear.
+In the GALOIS study, SQL achieves a pronounced advantage over NL: their best-model baselines show a jump in \texttt{AVG-Score}
+from (0.254) to (0.481) and similarly large gains across \texttt{F1-Cell}, \texttt{Cardinality}, and \texttt{Tuple Constraint}.
+In our reproduction, however, when averaging across all tested LLMs, the three strategies remain tightly clustered, with
+\texttt{AVG-Score} values of (0.3782), (0.3703), and (0.3767) in Table~\ref{tab:group-means}.
+Even when looking at individual models in Table~\ref{tab:llm-comparison}, the SQL variants do not reproduce the strong
+dominance reported in the original work; in several cases NL is slightly ahead, and in others SQL is marginally better, but
+the gaps remain modest.
+This divergence is consistent with our statistical analysis: unlike the sharp separations observed in Tables~\ref{tab:galois-table5-ref}
+and \ref{tab:galois-table3-ref}, our Friedman and Nemenyi results indicate no significant advantage for SQL over NL on overall quality
+metrics, reinforcing that the strong SQL lead in the GALOIS paper does not generalize once multiple LLMs are considered rather than a
+single best performer.
 
 \subsection{Statistical Analysis}
 \label{subsec:statistical-analysis}
@@ -122,22 +137,23 @@ test becomes significantly more sensitive at detecting the true performance diff
 
 \begin{table}[h!]
     \centering
-    \caption{Friedman Test Results for Query Strategy Metrics. This table shows the test statistic and p-value for each metric, comparing the three query strategies across all (LLM, Dataset) combinations.}
+    \caption{Friedman Test Results for Query Strategy Metrics.}
     \label{tab:friedman-results}
     \begin{tabular}{lrr}
         \hline
         \textbf{Metric}   & \textbf{Statistic} & \textbf{p-value} \\
         \hline
-        avg\_time         & 0.500000           & 0.778801         \\
-        n\_tokens         & 23.041667          & 0.000010         \\
-        n\_queries        & NaN                & NaN              \\
-        f1\_cell          & 7.034091           & 0.029687         \\
-        cardinality       & 1.083333           & 0.581778         \\
-        tuple\_constraint & 0.360465           & 0.835076         \\
-        avg\_score        & 1.461538           & 0.481538         \\
+        Avg Time (s)      & 0.500000           & 0.778801         \\
+        Tokens            & 23.041667          & 0.000010         \\
+        Number of Queries & NaN                & NaN              \\
+        F1-Cell           & 7.034091           & 0.029687         \\
+        Cardinality       & 1.083333           & 0.581778         \\
+        Tuple Constr.     & 0.360465           & 0.835076         \\
+        AVG-Score         & 1.461538           & 0.481538         \\
         \hline
     \end{tabular}
 \end{table}
+
 
 From Table~\ref{tab:friedman-results} we see that most metrics show no meaningful separation among the three strategies over the
 majority of metrics ($p>0.05$), in fact it makes clear that at least one strategy departs from the others only when we
@@ -161,16 +177,17 @@ p-values in Table~\ref{tab:nemenyi-results} show that most metrics remain tightl
         \hline
         \textbf{Metric}   & \textbf{(nl-json vs sql-json)} & \textbf{(nl-json vs sql-structured)} & \textbf{(sql-json vs sql-structured)} \\
         \hline
-        avg\_time         & 0.813357                       & 1.000000                         & 0.813357                          \\
-        n\_tokens         & 0.866324                       & \textbf{0.000310}                & \textbf{0.000034}                 \\
-        n\_queries        & 1.000000                       & 1.000000                         & 1.000000                          \\
-        f1\_cell          & \textbf{0.033195}              & 0.231725                         & 0.660817                          \\
-        cardinality       & 0.692783                       & 0.998565                         & 0.660817                          \\
-        tuple\_constraint & 0.840624                       & 0.977292                         & 0.932083                          \\
-        avg\_score        & 0.500032                       & 0.964747                         & 0.660817                          \\
+        Avg Time (s)      & 0.813357                       & 1.000000                             & 0.813357                              \\
+        Tokens            & 0.866324                       & \textbf{0.000310}                    & \textbf{0.000034}                     \\
+        Number of Queries & 1.000000                       & 1.000000                             & 1.000000                              \\
+        F1-Cell           & \textbf{0.033195}              & 0.231725                             & 0.660817                              \\
+        Cardinality       & 0.692783                       & 0.998565                             & 0.660817                              \\
+        Tuple Constr.     & 0.840624                       & 0.977292                             & 0.932083                              \\
+        AVG-Score         & 0.500032                       & 0.964747                             & 0.660817                              \\
         \hline
     \end{tabular}
 \end{table}
+
 
 From Table~\ref{tab:nemenyi-results} we see that \texttt{f1\_cell} and \texttt{n\_tokens} are the only metrics where at least one
 strategy diverges from the others with statistically significant differences.To interpret the direction of these differences,
@@ -178,25 +195,6 @@ we computed the group means for each metric across the three strategies. The mea
 test: \texttt{nl-json-mode} achieves the highest \texttt{f1\_cell} score, indicating better result quality, while \texttt{sql-structured-output}
 produces the lowest \texttt{n\_tokens} value, showing its advantage in cost efficiency. These descriptive differences align
 with the statistical evidence and clarify which strategies drive the separation observed in the post-hoc analysis.
-
-\begin{table}[h!]
-    \centering
-    \caption{Group means for each metric across the three strategies (weighted by number of queries).}
-    \label{tab:group-means}
-    \begin{tabular}{lccc}
-        \hline
-        \textbf{Metric}   & \textbf{nl-json} & \textbf{sql-json} & \textbf{sql-structured} \\
-        \hline
-        avg\_time         & 5.2246           & 5.9919            & 6.1176              \\
-        n\_tokens         & 1113.27          & 1128.88           & 1073.71             \\
-        n\_queries        & 23.57            & 23.57             & 23.57               \\
-        f1\_cell          & 0.3228           & 0.2966            & 0.3025              \\
-        cardinality       & 0.6024           & 0.5962            & 0.6103              \\
-        tuple\_constraint & 0.2094           & 0.2182            & 0.2172              \\
-        avg\_score        & 0.3782           & 0.3703            & 0.3767              \\
-        \hline
-    \end{tabular}
-\end{table}
 
 
 A final note: the means from Table~\ref{tab:group-means} and Fig~\ref{fig:f1-tokens-side} are not

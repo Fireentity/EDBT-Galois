@@ -42,7 +42,7 @@ The server maintains a dictionary of pipelines that maps experiment/profile name
 The \texttt{/query} endpoint is registered with \texttt{add\_api\_route} as a \texttt{POST} handler that calls \texttt{GaloisServer.\run\_queries}, which in turn selects the appropriate pipeline via \texttt{self.pipelines[request.experiment].execute(request)}, logs the outcome, and normalizes the executor's output to a list of dictionaries that is returned inside a \texttt{QueryResponse} object together with the total token count and any error string.
 
 Figure~\ref{fig:api-pipeline} visually summarizes the end-to-end request lifecycle.
-The clinet, the evaluation pipeline in \texttt{evaluation-and-data/run\_batch\_export.py} interacts with this API by reading query files and database descriptions from each dataset, constructing \texttt{QueryRequest}-compatible JSON payloads (including the \texttt{experiment} name and optional \texttt{creational\_queries}), and sending them as \texttt{POST} requests to the \texttt{/query} endpoint.
+The client, the evaluation pipeline in \texttt{evaluation-and-data/run\_batch\_export.py} interacts with this API by reading query files and database descriptions from each dataset, constructing \texttt{QueryRequest}-compatible JSON payloads (including the \texttt{experiment} name and optional \texttt{creational\_queries}), and sending them as \texttt{POST} requests to the \texttt{/query} endpoint.
 
 \begin{figure}[t]
   \centering
@@ -93,7 +93,7 @@ Each profile entry describes which concrete implementations to instantiate for t
 The \texttt{GaloisServer} builds a dictionary of pipelines from these profiles, keyed by profile/experiment name, and the \texttt{/query} endpoint simply dispatches to \texttt{self.pipelines[request.experiment].execute(request)}, making the system modular and configuration-driven at the API boundary.
 
 The second configuration file, \texttt{experiment-config.json} (located under the \texttt{evaluation-and-data} tree), defines which experiments to run during batch evaluation and how they map to server-side profiles, models, and input query files.
-As shown in the JSON snippet bellow, each experiment entry specifies a profile/experiment name and a regex that selects the input query files for that experiment (typically \texttt{queries\_*.sql} for SQL baselines and \texttt{queries\_*.txt} for NL baselines), so that adding a new model or prompting variant only requires adding a new JSON block.
+As shown in the JSON snippet below, each experiment entry specifies a profile/experiment name and a regex that selects the input query files for that experiment (typically \texttt{queries\_*.sql} for SQL baselines and \texttt{queries\_*.txt} for NL baselines), so that adding a new model or prompting variant only requires adding a new JSON block.
 
 \begin{verbatim}
     {
