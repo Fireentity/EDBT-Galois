@@ -16,7 +16,7 @@ A natural extension is to systematically explore sampling parameters such as \te
 This can be realized by exposing \texttt{top\_p} and \texttt{top\_k} explicitly in the configuration layer of the \texttt{LargeLanguageModel} implementations and running controlled sweeps where only these parameters vary per experiment profile.
 
 \subsection{RAG execution with Palimpzest.}
-Beyond treating the LLM as a purely parametric storage layer, the project will explore the integration of the Palimpzest~\cite{palimpzestCIDR}~\cite{palimpzest_github} framework as a RAG execution baseline for in-context datasets.
+Beyond treating the LLM as a purely parametric storage layer, the project will explore the integration of the Palimpzest~~\cite{palimpzestCIDR,palimpzest_github} framework as a RAG execution baseline for in-context datasets.
 Palimpzest offers a declarative way to describe multi-step AI pipelines which can be used to express  workflows that are closer in spirit to Galois RAG pipeline.
 
 
