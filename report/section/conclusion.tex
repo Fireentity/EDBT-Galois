@@ -1,7 +1,7 @@
 \section{Conclusions}
 \label{sec:conclusion}
 
-In this project, we reproduced the baseline architecture of the Galois system within a modular, containerized environment
+In this project, we reproduced the baseline architecture of the Galois system
  capable of handling both Natural Language and SQL queries over Large Language Models.
  Expanding the evaluation to eight models from multiple providers allowed us to obtain a broader and more updated picture
 compared to the original study.
@@ -11,8 +11,7 @@ In particular, \texttt{nl-json-mode} emerged as the best strategy
 for the F1-Cell metric, indicating that, for information-retrieval tasks, modern models may respond more effectively to
 semantic instructions than to rigid query structures.
 
-A key aspect of these findings lies in understanding why NL and SQL behave so similarly.
-This outcome is likely the result of several combined factors: not only the natural language-centric training of LLMs,
+The fact that NL and SQL behave so similarly is likely the result of several combined factors: not only the natural language-centric training of LLMs,
 but also the fact that ambiguity in NL is substantially reduced when the prompt provides a clear and well-described database schema.
 With a sufficiently explicit description, the model can "understand" the database layout and generate precise answers even
 without the structural guidance of SQL. At the same time, this balance could shift in more complex settings: databases with
