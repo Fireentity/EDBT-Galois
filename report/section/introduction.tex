@@ -1,0 +1,39 @@
+\section{Introduction}
+\label{sec:introduction}
+
+
+\paragraph{Problem Explanation}
+Modern Large Language Models (LLMs) are increasingly queried through declarative and structured prompts such as SQL scripts or other schema-aware formats, to extract relational views from either their internal parametric knowledge or from documents provided in context.
+This creates a new class of systems where the LLM is treated as a data source that can be queried with high-level specifications rather than as a generic text generator, enabling applications such as bias auditing, factual benchmarking, and structured data extraction from large text corpora~\cite{seattleReport2022}.
+
+However, when the goal is to obtain complete and accurate structured outputs (tables of tuples) rather than individual answers, current LLMs exhibit low precision and recall, especially for complex queries with multiple predicates, joins, or aggregations.
+Direct declarative prompting in natural language or even in SQL often leads to missing tuples, hallucinated values, and malformed structures, since models are not optimized for database-style completeness or for faithfully respecting a target schema.
+
+At the same time, naïvely improving quality by decomposing queries into many simpler prompts increases token consumption and latency, creating a non-trivial trade-off between result quality and execution cost.
+Traditional query optimization techniques, which focus almost exclusively on reducing runtime and I/O, do not directly apply in this setting because they ignore LLM-specific quality effects (for example, that simpler prompts may yield better recall) and because there is no catalogue with statistics or indexes available inside the model~\cite{galois2025}.
+
+The broader problem studied by Galois~\cite{galois2025}, and by this project at the baseline level, is therefore how to execute declarative, schema-aware queries over LLMs so as to obtain structured results that are both as accurate and as complete as possible, while keeping token and time costs under control.
+
+
+
+%In this first stage, we concentrate on NL and SQL baselines that directly query the model with structured prompts and JSON outputs, providing a reference point against which future logical and physical optimizations for LLM-based query execution can be systematically evaluated~\cite{galois2025}.
+
+
+\paragraph{Our Work}
+This project investigates how to execute SQL queries over LLMs, focusing on the quality and completeness of the structured results when the LLM is treated as a storage layer rather than a traditional text generator.
+
+The goal is to create a Python application that reproduces the Galois system~\cite{galois2025} and comes up with improvements; in this stage of the project the focus is to concentrate on the implementation and evaluation of natural language (NL) and SQL baselines that query the model directly, without the logical and physical optimizations introduced in the original work.
+This report therefore documents how these baselines have been engineered and how closely their behavior aligns with the ones described in the Galois paper, in particular the trade-off between query result quality and token cost.
+
+The implemented system is a fully containerized architecture with two main services: an application service exposing a FastAPI endpoint that accepts NL and SQL queries and forwards them to a configurable LLM back end, and an evaluation service that runs the provided batch exporter and grading scripts over multiple benchmark datasets.
+
+Internally, the application is organized into modular components for LLM access and query execution, each defined by abstract interfaces and instantiated at runtime from a JSON configuration file, which makes it straightforward to swap between different LLM models (and their parameters), input query formats, output format, and prompting strategies.
+As baselines, this report uses the original Galois comparisons: direct NL questions and direct SQL prompts, with a JSON output as described in the evaluation guidelines.
+In addition to the original baselines, we have included a structured output SQL baseline where the LLM is constrained to produce JSON tuples that comply with a table schema derived from the result of the same SQL query.
+
+
+The expected outcome of this system and report is a reproduction of the Galois experimental pipeline for the baseline methods, enabling quantitative comparison of NL versus SQL performance on the official datasets using metrics such as F1-Cell, cardinality, and tuple-level correctness.
+For this purpose, the project relies on benchmark datasets and their ground truth, together with the corresponding evaluation metrics and automated scripts that are distributed in the Git repository provided by the teaching assistant.
+
+Beyond raw numbers, the report aims to analyze where the reproduced baselines succeed or fail relative to the original results, focusing on factors such as prompt design, model choice, and implementation details that influence the quality--cost trade-off.
+Ultimately, this work is expected to position the current implementation as a solid baseline platform on top of which future logical and physical optimizations (in the spirit of Galois' LLMScan variants and predicate pushdown strategies) can be added and systematically evaluated.

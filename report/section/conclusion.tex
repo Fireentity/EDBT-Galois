@@ -1,0 +1,30 @@
+\section{Conclusions}
+\label{sec:conclusion}
+
+In this project, we reproduced the baseline architecture of the Galois system
+ capable of handling both Natural Language and SQL queries over Large Language Models.
+ Expanding the evaluation to eight models from multiple providers allowed us to obtain a broader and more updated picture
+compared to the original study.
+Our results show that the performance gap between Natural Language and SQL prompting is minimal, with the NL baseline slightly
+outperforming SQL variants in terms of result quality.
+In particular, \texttt{nl-json-mode} emerged as the best strategy
+for the F1-Cell metric, indicating that, for information-retrieval tasks, modern models may respond more effectively to
+semantic instructions than to rigid query structures.
+
+The fact that NL and SQL behave so similarly is likely the result of several combined factors: not only the natural language-centric training of LLMs,
+but also the fact that ambiguity in NL is substantially reduced when the prompt provides a clear and well-described database schema.
+With a sufficiently explicit description, the model can "understand" the database layout and generate precise answers even
+without the structural guidance of SQL. At the same time, this balance could shift in more complex settings: databases with
+repeated column names across multiple tables, or generally more intricate schemas, would maybe introduce ambiguities that NL
+alone may not handle as effectively, possibly making SQL better in those scenarios.
+
+From a statistical standpoint, the Friedman and Nemenyi tests confirmed that, for most metrics, including AVG-Score, cardinality,
+and tuple constraints, there is no significant difference between NL and SQL strategies:
+NL shows a slight edge in quality while the SQL Structured Output approach has an advantage in cost efficiency, consuming fewer
+tokens (primarily due to the shorter prompts).
+
+The discrepancies between our results and those reported in the original Galois study can be attributed to the broader
+model set we used, the inclusion of newer model generations, and the limited information regarding hyperparameters in the original
+work, which prevents a perfect reproduction of their setup.
+So overall, while SQL remains appealing for integration into database systems, our findings indicate that well-designed
+Natural Language prompts provide a strong baseline for LLM-driven knowledge retrieval.
