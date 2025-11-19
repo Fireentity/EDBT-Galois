@@ -1,29 +1,32 @@
 \section{Experimental Setup}
 \label{sec:setup}
+This chapter describes the environment and configuration used to run our experiments, including software dependencies, model and prompt settings, and the evaluation protocol.
+The goal is to separate implementation choices from the subsequent analysis of the results.
 
 \subsection{Software Environment}
-\label{software-setup}
 
-% Software and higher-level tools
+
+
+\label{software-setup}
 
 Below are the main software components used to build, run, and document the system.
 
 
 \begin{itemize}
     \item Python 3.11 (base image: \texttt{python:3.11-slim})
+    \item DuckDB 1.0.0
     \item Docker Engine (Compose v2), containerized two-service stack (API + evaluation)
     \item Git and Github for version control
     \item TeX Live (image: \texttt{texlive/texlive:latest}) with \texttt{latexmk} for report build
     \item \texttt{pip-tools} (\texttt{pip-compile}) for locked \texttt{requirements.txt} generation
 \end{itemize}
 
-% Application (API) Python dependencies
-
 \subsection{Python dependencies}
+\label{python-dependencies}
 
-At the web layer the project uses \texttt{FastAPI} with \texttt{Uvicorn} to define the API endpoints. \texttt{Pydantic} v2 provides the \texttt{BaseModel} abstractions used for request/response schemas and for strongly typed configuration objects such as \texttt{ProfileSystemConfig}. The LLM layer is built around \texttt{langchain} and is responsible for sending prompts, enforcing structured outputs, and integrating callbacks. Even with structured output and JSON mode enforced, the LLM can still produce malformed or truncated responses due to max token limits; for this purpose, \texttt{json-repair} post-processes and fixes the result returned by the model.
+At the web layer the project uses \texttt{FastAPI} with \texttt{Uvicorn} to define the API endpoints. \texttt{Pydantic} v2 provides the \texttt{BaseModel} abstractions used for request/response schemas and for strongly typed configuration objects such as \texttt{ProfileSystemConfig}. The LLM layer is built around \texttt{LangChain} and is responsible for sending prompts, enforcing structured outputs, and integrating callbacks. Even with structured output and JSON mode enforced, the LLM can still produce malformed or truncated responses due to max token limits; for this purpose, \texttt{json-repair} post-processes and fixes the result returned by the model.
 
-On the data side, the project uses \texttt{duckdb} as a fast in-memory database because persistence is not required, for example when extracting query result schemas to provide to the LLMs.
+On the data side, the project uses \texttt{Duckdb} as a fast in-memory database because persistence is not required, for example when extracting query result schemas to provide to the LLMs.
 
 Infrastructure and configuration utilities include \texttt{python-dotenv} for environment variable loading, and because the system must be reproducible the library versions are pinned up to the next major release while \texttt{pip-compile} is used to pre-generate \texttt{requirements.txt} to reduce dependency resolution and download time. For testing and development the project relies on \texttt{pytest} for unit and integration tests.
 
@@ -60,15 +63,15 @@ After building the ground truth, our system can be executed and evaluated with:
 \begin{verbatim}
 chmod +x ./run-galois.sh && ./run-galois.sh
 \end{verbatim}
-This command initializes the required submodules, builds and starts the containers, launches the FastAPI server on port~8000, executes all queries, and runs the evaluation automatically.
+This command builds and starts the containers, launches the FastAPI server on port~8000, executes all queries, and runs the evaluation automatically.
 Upon completion, results are saved in \texttt{evaluation-and-data/submissions/[PROFILE\_NAME]}, where \texttt{[PROFILE\_NAME]} follows the name formatting described in Subsection~\ref{config}.
 
-At runtime, the profiles that are written in \texttt{config.json} file are instantiated and up.
-For running the experiments a profile, it is enough to write the name of the profile in the \texttt{experiment-config.json} according to the described format and include the regex of the query files.
-
-
-For the purposes of this homework, we experimented with NL and SQL queries on our eight models.
-For profiles with NL queries, we chose JSON mode as the output format, while for profiles with SQL queries we used both structured-output and JSON-mode configurations.
+%At runtime, the profiles that are written in \texttt{config.json} file are instantiated and up.
+%For running the experiments a profile, it is enough to write the name of the profile in the \texttt{experiment-config.json} according to the described format and include the regex of the query files.
+%
+%
+%For the purposes of this homework, we experimented with NL and SQL queries on our eight models.
+%For profiles with NL queries, we chose JSON mode as the output format, while for profiles with SQL queries we used both structured-output and JSON-mode configurations.
 
 \subsection{Experiment Configurations}
 
@@ -78,12 +81,9 @@ The only hyperparameter that we varied across models is the repetition penalty. 
 
 \subsection{Prompt}
 
-This section defines the templates used to control the model's behaviour.
-The goal is to enforce strict constraints on how queries are interpreted, how results are produced, and how output formats are normalised.
-The system prompt fixes the overall behaviour for an entire experiment and does not change across queries; it establishes the query mode, the output mode, and the rules the model must follow.
-The user prompt changes at every query and carries the actual request: the specific NL or SQL query, the schema, and the instruction to return only the results.
-As a final note, SQL structured output consumes fewer tokens because the JSON shape is imposed externally by the decoder through a schema, so the prompt does not need
-to explicitly restate structural patterns or formatting rules; the model only fills in values rather than emitting the whole JSON structure.
+This section showcases the templates used to control the model's behaviour.
+The structured-output variant produces shorter generations because the provider enforces the JSON structure at decode time, reducing the need for explicit structural tokens inside the prompt.
+%It is important to note that SQL structured output consumes fewer tokens because the JSON shape is imposed externally by the decoder through a schema, so the prompt does not need to explicitly restate structural patterns or formatting rules; the model only fills in values rather than emitting the whole JSON structure.
 
 \subsubsection*{Unified system prompt template (parameterised for NL or SQL).}
 
@@ -126,7 +126,6 @@ This single template covers:
 \item SQL structured output by setting \texttt{QUERY\_MODE = SQL} and disabling the JSON-mode block (schema enforced externally)
 \end{itemize}
 
-The structured-output variant produces shorter generations because the provider enforces the JSON structure at decode time, reducing the need for explicit structural tokens inside the prompt.
 
 \subsubsection*{Unified user prompt template (parameterised for NL or SQL).}
 
@@ -171,11 +170,11 @@ The original Galois system also supports in-context querying over document colle
 
 \paragraph*{Baselines}
 \begin{itemize}
-    \item \textbf{NL}: natural language questions are sent directly to the LLM, which receives a textual description of the desired table (attributes and conditions) and is asked to return the answer as JSON; no intermediate SQL is provided, so this baseline corresponds to a pure NL-to-table scenario.
+    \item \textbf{NL}: natural language questions are sent directly to the LLM, which is asked to return the answer as JSON; no intermediate SQL is provided, so this baseline corresponds to a pure NL-to-table scenario.
 
-    \item \textbf{SQL (JSON mode)}: the input is a SQL query together with a natural language description of the database schema; the LLM is instructed via the system prompt to behave as the storage layer and to execute the SQL against its knowledge, returning all matching tuples as a JSON array of objects, relying on the provider's JSON mode and light post-processing.
+    \item \textbf{SQL (JSON mode)}: the input is a SQL query together with a JSON description of the database schema; the LLM is instructed to execute the SQL against its knowledge, returning all matching tuples as a JSON array of objects, relying on the provider's JSON mode and light post-processing.
 
-    \item \textbf{SQL (structured output)}: this baseline uses the same SQL queries and schema descriptions, but instead of free-form JSON it attaches a JSON Schema derived from the query (via DuckDB and Pydantic), and the LLM is called through a structured-output interface that enforces this schema, reducing parsing errors and type mismatches while keeping the rest of the evaluation pipeline identical.
+    \item \textbf{SQL (structured output)}: this baseline uses the same SQL queries and schema descriptions, but instead of free-form JSON it attaches a JSON Schema derived from the query (via DuckDB and Pydantic), and the LLM is called through a structured-output interface that enforces this schema.
 \end{itemize}
 
 \paragraph*{Evaluation Metrics}

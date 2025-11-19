@@ -1,8 +1,9 @@
 \section{Experiments and Results}
 \label{sec:results}
 
-This section presents the experimental evaluation of the reproduced baselines. We analyze the quality of results across
-different Large Language Models (LLMs) and compare the overall performance of Natural Language (NL) versus SQL strategies
+This section presents the experimental evaluation of the reproduced baselines.
+We analyze the quality of results across
+different LLMs and compare the overall performance of NL versus SQL strategies
 (JSON mode and Structured Output). Finally, we conduct a statistical analysis to determine the significance of the observed differences.
 
 \subsection{Quality of Results}
@@ -19,8 +20,8 @@ and \texttt{Granite} to expand the statistical sample, aiming to obtain a statis
 
 As the Table~\ref{tab:llm-comparison} illustrates, the \texttt{AVG-Score} exhibits a fluctuating trend where certain models perform marginally better
 with the NL baseline while others favor the SQL approach; however, the performance gaps remain consistently narrow.
-This behavior anticipates the findings of our statistical analysis (Section~\ref{subsec:statistical-analysis}), which
-confirms that these variations do not represent a statistically significant divergence in the actual quality of the responses.
+%This behavior anticipates the findings of our statistical analysis (Section~\ref{subsec:statistical-analysis}), which
+%confirms that these variations do not represent a statistically significant divergence in the actual quality of the responses.
 
 
 
@@ -62,7 +63,7 @@ confirms that these variations do not represent a statistically significant dive
 
 \begin{table}[h!]
     \centering
-    \caption{Group means for each metric across the three strategies (weighted by number of queries).}
+    \caption{Average of all our models for each metric across the three strategies (weighted by number of queries).}
     \label{tab:group-means}
     \begin{tabular}{lccc}
         \hline
@@ -115,7 +116,7 @@ single best performer.
 \subsection{Statistical Analysis}
 \label{subsec:statistical-analysis}
 
-To evaluate our strategies (\texttt{nl-json-mode}, \texttt{sql-json-mode}, and \texttt{sql-structured-output}), we performed
+To evaluate our three baselines, we performed
 a statistical analysis. Our goal was to determine if the performance differences we observed were statistically significant
 or the mere result of random variance.
 
@@ -190,8 +191,10 @@ p-values in Table~\ref{tab:nemenyi-results} show that most metrics remain tightl
 
 
 From Table~\ref{tab:nemenyi-results} we see that \texttt{f1\_cell} and \texttt{n\_tokens} are the only metrics where at least one
-strategy diverges from the others with statistically significant differences.To interpret the direction of these differences,
-we computed the group means for each metric across the three strategies. The means from Table~\ref{tab:group-means}, visible in Fig~\ref{fig:f1-tokens-side}, confirm the pattern suggested by the Nemenyi
+strategy diverges from the others with statistically significant differences.
+To interpret the direction of these differences,
+we computed the weighted average of all of our models for each metric across the three strategies.
+The means from Table~\ref{tab:group-means}, visible in Fig~\ref{fig:f1-tokens-side}, confirm the pattern suggested by the Nemenyi
 test: \texttt{nl-json-mode} achieves the highest \texttt{f1\_cell} score, indicating better result quality, while \texttt{sql-structured-output}
 produces the lowest \texttt{n\_tokens} value, showing its advantage in cost efficiency. These descriptive differences align
 with the statistical evidence and clarify which strategies drive the separation observed in the post-hoc analysis.
