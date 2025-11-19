@@ -1,6 +1,9 @@
-## Graph Databases Course Main Path Project: Reproducing Galois
+## Graph Databases Course Main Path Project: Reimplementing the Galois System
 
 ### Abstract
+This project presents a baseline reimplementation and evaluation of the Galois framework for executing declarative queries over Large Language Models (LLMs).
+We build a containerised Python system that exposes a FastAPI endpoint, supports configuration-driven NL and SQL query profiles, and integrates multiple LLM models in JSON-mode and structured-output mode.
+Using the official Galois project resources and the factual benchmark datasets, we compare NL and SQL baselines in terms of F1-Cell, Cardinality, Tuple-Constraint, AVG-Score, token usage, and response time.
 
 ### How to Run
 

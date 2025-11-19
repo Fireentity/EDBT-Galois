@@ -1,14 +1,14 @@
 \section{Experimental Setup}
 \label{sec:setup}
 
-%% TODO: llm models we use
-
 \subsection{Software Environment}
 \label{software-setup}
 
 % Software and higher-level tools
 
-\paragraph{Software and higher-level tools}
+Below are the main software components used to build, run, and document the system.
+
+
 \begin{itemize}
     \item Python 3.11 (base image: \texttt{python:3.11-slim})
     \item Docker Engine (Compose v2), containerized two-service stack (API + evaluation)
@@ -143,12 +143,13 @@ Return only the JSON results object. No explanations.
 \end{promptbox}
 
 \subsection{Evaluation}
-discuss the project resources repo and the data that were provided to us by the tutor in that repo
 
-\subsubsection*{Datasets}
-for our evaluations we used this five datasets containing factual information provided to us by the teaching assistant, eahc dataset has a series of sql queries and their equivalent nl queries. along with the ground truth for the evaluation of the responses.
+\paragraph*{Datasets}
+For our evaluations we used six datasets containing factual information provided in the project resources repository by the teaching assistant; each dataset comes with a set of SQL queries, their corresponding NL formulations, and ground-truth result tables for grading the model outputs.
+Table~\ref{tab:datasets-table} summarises the datasets and the number of queries used in our experiments.
 
-The original galois system also included in-context querying and datasets for this purpose, but since it was outside the scope of this stage of our project, we excluded them for the time being.
+The original Galois system also supports in-context querying over document collections with additional datasets, but this functionality lies outside the scope of the current stage of our project, so we restrict ourselves to the internal-knowledge datasets listed in Table~\ref{tab:datasets-table}.
+
 
 \begin{table}[h!]
     \centering
@@ -168,7 +169,7 @@ The original galois system also included in-context querying and datasets for th
     \end{tabular}
 \end{table}
 
-\subsubsection*{Baselines}
+\paragraph*{Baselines}
 \begin{itemize}
     \item \textbf{NL}: natural language questions are sent directly to the LLM, which receives a textual description of the desired table (attributes and conditions) and is asked to return the answer as JSON; no intermediate SQL is provided, so this baseline corresponds to a pure NL-to-table scenario.
 
@@ -176,6 +177,11 @@ The original galois system also included in-context querying and datasets for th
 
     \item \textbf{SQL (structured output)}: this baseline uses the same SQL queries and schema descriptions, but instead of free-form JSON it attaches a JSON Schema derived from the query (via DuckDB and Pydantic), and the LLM is called through a structured-output interface that enforces this schema, reducing parsing errors and type mismatches while keeping the rest of the evaluation pipeline identical.
 \end{itemize}
+
+\paragraph*{Evaluation Metrics}
+For each query and dataset, we compare the tuples returned by our system with the ground-truth tuples using the same quality metrics as Galois.
+We report \emph{F1-Cell} (F1 score over individual cell values), \emph{Cardinality} (ratio between predicted and expected number of tuples), \emph{Tuple Constraint} (fraction of ground-truth tuples that are exactly matched in the output), and their arithmetic mean, denoted as \emph{AVG-Score}, which serves as a single aggregate quality indicator for all experiments.
+In addition to these quality metrics, we also track the total number of tokens consumed per query and the execution time.
 
 
 

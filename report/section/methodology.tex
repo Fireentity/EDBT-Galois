@@ -124,7 +124,7 @@ The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-w
 
 \subsection{LLM Orchestration Layer}
 
-The LLM orchestration layer is responsible for turning query requests into  into typed Python objects that can be evaluated.
+The LLM orchestration layer is responsible for turning query requests into typed Python objects that can be evaluated.
 It is built around an abstract \texttt{LargeLanguageModel} interface, and around query executors that decide which query type to send (NL or SQL), and how to post-process the response.
 Profiles defined in \texttt{config.json} bind each experiment name to a specific combination of LLM implementation, prompting mode, and executor, so that switching from one experiment to another, or even introducing new profiles for new experiments is purely a configuration change, without any modification to the FastAPI endpoints or the evaluation scripts.
 
@@ -230,7 +230,7 @@ The corresponding response is then parsed into a Pydantic model and performs min
 \paragraph*{Structured Output}
 \label{structured-output}
 To ensure type-safety in the fields of the response returned by the LLM, our system also implements a \emph{structured-output} pipeline in which the expected result format is automatically derived from the SQL query and enforced using the native structured output capabilities of the underlying models.
-For OpenAI models, the \texttt{StructuredOutputLLM} class uses the provider's Structured Outputs API [REF].
+For OpenAI models, the \texttt{StructuredOutputLLM} class uses the provider's \emph{Structured Outputs API}~\cite{openai2025structured}.
 This has two important consequences: (i) token-level constraint enforcement happens on the server side, so the FastAPI application no longer needs to run client-side finite-state machines or logit masking; and (ii) schema definitions do not count as input tokens, which is beneficial when running large batches of structurally similar queries.
 
 For the models accessed through IBM's WatsonX provider, we have used LangChain as a wrapper to use the structured output functionality of the models more easily
