@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 505,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Shasta Lake",
+      "area_squared_km": 300,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 180,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Mono Lake",
+      "area_squared_km": 170,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Almanor",
+      "area_squared_km": 150,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Pyramid Lake",
+      "area_squared_km": 130,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Hemet",
+      "area_squared_km": 120,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Isabella",
+      "area_squared_km": 110,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Folsom Lake",
+      "area_squared_km": 90,
+      "country_name": "USA",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 1656,
+  "time": 13.171440839767456
+}

@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Artificial Intelligence: AI",
+      "year": 2001
+    },
+    {
+      "primarytitle": "Minority Report",
+      "year": 2002
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "year": 2005
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "year": 2008
+    },
+    {
+      "primarytitle": "Lincoln",
+      "year": 2012
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "year": 2015
+    },
+    {
+      "primarytitle": "Ready Player One",
+      "year": 2018
+    },
+    {
+      "primarytitle": "West Side Story",
+      "year": 2021
+    }
+  ],
+  "tokens": 811,
+  "time": 3.4848873615264893
+}

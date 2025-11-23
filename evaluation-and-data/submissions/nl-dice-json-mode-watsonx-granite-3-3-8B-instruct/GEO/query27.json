@@ -1,0 +1,11 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39500000,
+      "capital": "Sacramento"
+    }
+  ],
+  "tokens": 1297,
+  "time": 2.431684970855713
+}

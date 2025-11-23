@@ -1,0 +1,55 @@
+{
+  "result_set": [
+    {
+      "name": "Abraham Lincoln",
+      "party": "Republican",
+      "start_year": 1861,
+      "end_year": 1865,
+      "cardinal_number": "16th"
+    },
+    {
+      "name": "Ulysses S. Grant",
+      "party": "Republican",
+      "start_year": 1869,
+      "end_year": 1877,
+      "cardinal_number": "18th"
+    },
+    {
+      "name": "Rutherford B. Hayes",
+      "party": "Republican",
+      "start_year": 1877,
+      "end_year": 1881,
+      "cardinal_number": "19th"
+    },
+    {
+      "name": "James A. Garfield",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1881,
+      "cardinal_number": "20th"
+    },
+    {
+      "name": "Chester A. Arthur",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1885,
+      "cardinal_number": "21st"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "party": "Republican",
+      "start_year": 1889,
+      "end_year": 1893,
+      "cardinal_number": "23rd"
+    },
+    {
+      "name": "William McKinley",
+      "party": "Republican",
+      "start_year": 1897,
+      "end_year": 1901,
+      "cardinal_number": "25th"
+    }
+  ],
+  "tokens": 1703,
+  "time": 15.631596326828003
+}

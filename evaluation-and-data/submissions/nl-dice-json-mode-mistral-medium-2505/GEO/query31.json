@@ -1,0 +1,111 @@
+{
+  "result_set": [
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7700000
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7400000
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6900000
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "population": 7000000
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 6800000
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "population": 6100000
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "population": 6200000
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 5900000
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5800000
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul",
+      "population": 5700000
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "population": 5100000
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 5000000
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "population": 4600000
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "population": 4500000
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "population": 4200000
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 4000000
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "population": 3600000
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "population": 3300000
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "population": 3200000
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "population": 3100000
+    },
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "population": 3000000
+    }
+  ],
+  "tokens": 2704,
+  "time": 30.885343313217163
+}

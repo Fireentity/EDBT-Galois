@@ -1,0 +1,56 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39500000,
+      "area_squared_miles": 163696
+    },
+    {
+      "state_name": "Texas",
+      "population": 29400000,
+      "area_squared_miles": 268596
+    },
+    {
+      "state_name": "Florida",
+      "population": 21500000,
+      "area_squared_miles": 65755
+    },
+    {
+      "state_name": "New York",
+      "population": 19500000,
+      "area_squared_miles": 54555
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12800000,
+      "area_squared_miles": 44817
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12700000,
+      "area_squared_miles": 57914
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11700000,
+      "area_squared_miles": 41660
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10700000,
+      "area_squared_miles": 58930
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10400000,
+      "area_squared_miles": 53819
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10100000,
+      "area_squared_miles": 96713
+    }
+  ],
+  "tokens": 1869,
+  "time": 7.435606241226196
+}

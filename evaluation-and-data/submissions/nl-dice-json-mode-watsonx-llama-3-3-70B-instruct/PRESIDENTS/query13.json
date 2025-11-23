@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "party": "Acci\u00f3n Democr\u00e1tica (AD)",
+      "cardinal_number": "6"
+    },
+    {
+      "party": "COPEI (Comit\u00e9 de Organizaci\u00f3n Pol\u00edtica Electoral Independiente)",
+      "cardinal_number": "3"
+    },
+    {
+      "party": "Partido Democr\u00e1tico Venezolano (PDV)",
+      "cardinal_number": "1"
+    },
+    {
+      "party": "Partido Republicano Progresista (PRP)",
+      "cardinal_number": "1"
+    },
+    {
+      "party": "Partido Liberal (PL)",
+      "cardinal_number": "1"
+    },
+    {
+      "party": "Uni\u00f3n Republicana Democr\u00e1tica (URD)",
+      "cardinal_number": "1"
+    },
+    {
+      "party": "Independent",
+      "cardinal_number": "5"
+    }
+  ],
+  "tokens": 1001,
+  "time": 12.846511602401733
+}

@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Hook",
+      "startyear": 1991,
+      "genres": "Adventure, Family, Fantasy",
+      "runtimeminutes": 146,
+      "director": "Steven Spielberg",
+      "birthyear": null,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Action, Adventure, Sci-Fi",
+      "runtimeminutes": 127,
+      "director": "Steven Spielberg",
+      "birthyear": null,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Biography, Drama, History",
+      "runtimeminutes": 195,
+      "director": "Steven Spielberg",
+      "birthyear": null,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "The Lost World: Jurassic Park",
+      "startyear": 1997,
+      "genres": "Action, Adventure, Sci-Fi",
+      "runtimeminutes": 129,
+      "director": "Steven Spielberg",
+      "birthyear": null,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Drama, War",
+      "runtimeminutes": 169,
+      "director": "Steven Spielberg",
+      "birthyear": null,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "The Sixth Sense",
+      "startyear": 1999,
+      "genres": "Mystery, Thriller",
+      "runtimeminutes": 107,
+      "director": "Steven Spielberg",
+      "birthyear": null,
+      "deathyear": null
+    }
+  ],
+  "tokens": 1140,
+  "time": 14.002643585205078
+}

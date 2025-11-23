@@ -1,0 +1,16 @@
+{
+  "result_set": [
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "population": 10723715
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "population": 12671821
+    }
+  ],
+  "tokens": 1825,
+  "time": 9.123807668685913
+}

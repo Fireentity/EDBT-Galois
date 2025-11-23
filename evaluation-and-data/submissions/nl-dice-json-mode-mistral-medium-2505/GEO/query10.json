@@ -1,0 +1,174 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": null
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Utah"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "California/Nevada"
+    },
+    {
+      "lake_name": "Lake Okeechobee",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Florida"
+    },
+    {
+      "lake_name": "Lake Champlain",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "New York/Vermont"
+    },
+    {
+      "lake_name": "Crater Lake",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Oregon"
+    },
+    {
+      "lake_name": "Lake Powell",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Utah/Arizona"
+    },
+    {
+      "lake_name": "Lake Mead",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Nevada/Arizona"
+    },
+    {
+      "lake_name": "Lake Pontchartrain",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Louisiana"
+    },
+    {
+      "lake_name": "Lake of the Woods",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Iliamna Lake",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Becharof Lake",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Clark",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Teshekpuk",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Redington",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Minchumina",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Chignik",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Aleknagik",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Nerka",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Naknek",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Kvichak",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Ugashik",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Tustumena",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Skilak",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alaska"
+    }
+  ],
+  "tokens": 3077,
+  "time": 36.19910383224487
+}

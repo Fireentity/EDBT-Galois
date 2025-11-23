@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7506223
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7421401
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "population": 6106951
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5839384
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul",
+      "population": 5706494
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 5212469
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "population": 4657757
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3959353
+    }
+  ],
+  "tokens": 2275,
+  "time": 24.42454171180725
+}

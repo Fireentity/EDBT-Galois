@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "capital": "Bern"
+    },
+    {
+      "capital": "Sucre"
+    },
+    {
+      "capital": "Canberra"
+    },
+    {
+      "capital": "Ottawa"
+    },
+    {
+      "capital": "The Hague"
+    },
+    {
+      "capital": "Nuuk"
+    }
+  ],
+  "tokens": 1285,
+  "time": 4.302990198135376
+}

@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "Liberal Party",
+      "cardinal_number": "5"
+    },
+    {
+      "party": "Conservative Party",
+      "cardinal_number": "4"
+    }
+  ],
+  "tokens": 729,
+  "time": 7.861719369888306
+}

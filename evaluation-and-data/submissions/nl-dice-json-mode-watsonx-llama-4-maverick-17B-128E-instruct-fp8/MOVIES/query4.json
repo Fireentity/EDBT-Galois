@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "A.I. Artificial Intelligence",
+      "startyear": 2001
+    },
+    {
+      "primarytitle": "Minority Report",
+      "startyear": 2002
+    },
+    {
+      "primarytitle": "Catch Me If You Can",
+      "startyear": 2002
+    },
+    {
+      "primarytitle": "The Terminal",
+      "startyear": 2004
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "startyear": 2005
+    },
+    {
+      "primarytitle": "Munich",
+      "startyear": 2005
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008
+    },
+    {
+      "primarytitle": "Tintin",
+      "startyear": 2011
+    },
+    {
+      "primarytitle": "War Horse",
+      "startyear": 2011
+    },
+    {
+      "primarytitle": "Lincoln",
+      "startyear": 2012
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015
+    },
+    {
+      "primarytitle": "The BFG",
+      "startyear": 2016
+    },
+    {
+      "primarytitle": "The Post",
+      "startyear": 2017
+    },
+    {
+      "primarytitle": "Ready Player One",
+      "startyear": 2018
+    },
+    {
+      "primarytitle": "West Side Story",
+      "startyear": 2021
+    }
+  ],
+  "tokens": 852,
+  "time": 6.3849098682403564
+}

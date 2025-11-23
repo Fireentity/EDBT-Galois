@@ -1,0 +1,51 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jaws"
+    },
+    {
+      "primarytitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "primarytitle": "Raiders of the Lost Ark"
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Temple of Doom"
+    },
+    {
+      "primarytitle": "The Color Purple"
+    },
+    {
+      "primarytitle": "Empire of the Sun"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Last Crusade"
+    },
+    {
+      "primarytitle": "Always"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull"
+    },
+    {
+      "primarytitle": "War Horse"
+    },
+    {
+      "primarytitle": "Lincoln"
+    },
+    {
+      "primarytitle": "Bridge of Spies"
+    },
+    {
+      "primarytitle": "The Post"
+    },
+    {
+      "primarytitle": "Ready Player One"
+    }
+  ],
+  "tokens": 799,
+  "time": 8.003614664077759
+}

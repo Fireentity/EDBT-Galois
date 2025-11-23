@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic Party",
+      "cardinal_number": "7"
+    },
+    {
+      "party": "Republican Party",
+      "cardinal_number": "9"
+    }
+  ],
+  "tokens": 666,
+  "time": 6.540589809417725
+}

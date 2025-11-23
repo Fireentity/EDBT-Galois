@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "density": 63.8,
+      "population": 7151502
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 184.9,
+      "population": 6732219
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 625.4,
+      "population": 6045680
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 884.4,
+      "population": 6892503
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul",
+      "density": 70.0,
+      "population": 5639632
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "density": 88.1,
+      "population": 6137428
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 162.2,
+      "population": 6829174
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "density": 115.6,
+      "population": 7614893
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 108.0,
+      "population": 5822434
+    }
+  ],
+  "tokens": 1928,
+  "time": 16.73258328437805
+}

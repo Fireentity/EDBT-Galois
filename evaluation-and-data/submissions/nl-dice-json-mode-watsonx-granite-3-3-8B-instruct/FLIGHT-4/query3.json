@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "name": "John F. Kennedy International Airport",
+      "city": "New York",
+      "country": "New York, USA",
+      "elevation_in_ft": 18
+    },
+    {
+      "name": "LaGuardia Airport",
+      "city": "New York",
+      "country": "New York, USA",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "Newark Liberty International Airport",
+      "city": "Elizabeth, NJ",
+      "country": "New Jersey, USA",
+      "elevation_in_ft": 24
+    }
+  ],
+  "tokens": 1727,
+  "time": 3.804861307144165
+}

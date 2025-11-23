@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic-Republican Party",
+      "election_count": 6
+    },
+    {
+      "party": "National Republican Party",
+      "election_count": 1
+    },
+    {
+      "party": "Whig Party",
+      "election_count": 2
+    },
+    {
+      "party": "Republican Party",
+      "election_count": 6
+    }
+  ],
+  "tokens": 911,
+  "time": 4.956550359725952
+}

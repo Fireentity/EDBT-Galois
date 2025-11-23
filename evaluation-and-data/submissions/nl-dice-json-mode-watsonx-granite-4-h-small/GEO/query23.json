@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "capital": "Canberra"
+    },
+    {
+      "capital": "Wellington"
+    },
+    {
+      "capital": "Ottawa"
+    },
+    {
+      "capital": "Bern"
+    },
+    {
+      "capital": "Dublin"
+    },
+    {
+      "capital": "Reykjavik"
+    },
+    {
+      "capital": "Nassau"
+    },
+    {
+      "capital": "Port-au-Prince"
+    },
+    {
+      "capital": "Tegucigalpa"
+    },
+    {
+      "capital": "Kingston"
+    }
+  ],
+  "tokens": 1407,
+  "time": 8.320158004760742
+}

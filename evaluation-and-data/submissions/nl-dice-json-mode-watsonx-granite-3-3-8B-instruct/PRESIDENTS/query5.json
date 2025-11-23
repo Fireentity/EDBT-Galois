@@ -1,0 +1,70 @@
+{
+  "result_set": [
+    {
+      "name": "Juan Felipe Tejera",
+      "start_year": 1860,
+      "end_year": 1861,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "start_year": 1870,
+      "end_year": 1888,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Joaqu\u00edn Crespo",
+      "start_year": 1884,
+      "end_year": 1888,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Crist\u00f3bal Mendoza",
+      "start_year": 1913,
+      "end_year": 1913,
+      "cardinal_number": "interim",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "start_year": 1941,
+      "end_year": 1945,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "start_year": 1948,
+      "end_year": 1948,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "start_year": 1959,
+      "end_year": 1964,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Ra\u00fal Baduel",
+      "start_year": 1993,
+      "end_year": 1993,
+      "cardinal_number": "briefly as Interim President",
+      "party": "Liberal",
+      "country": "Venezuela"
+    }
+  ],
+  "tokens": 1261,
+  "time": 9.595666408538818
+}

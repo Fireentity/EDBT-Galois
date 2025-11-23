@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Houghton Lake",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Mullett Lake",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Charlevoix Lake",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Saginaw Bay",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Grand Traverse Bay",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Manistique Lake",
+      "area_squared_km": null,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    }
+  ],
+  "tokens": 1671,
+  "time": 14.024426221847534
+}

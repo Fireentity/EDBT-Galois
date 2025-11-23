@@ -1,0 +1,69 @@
+{
+  "result_set": [
+    {
+      "name": "Julian Castro",
+      "start_year": 1858,
+      "end_year": 1859,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Manuel Felipe de Tovar",
+      "start_year": 1859,
+      "end_year": 1861,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Juan Cris\u00f3stomo Falc\u00f3n",
+      "start_year": 1863,
+      "end_year": 1868,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Guillermo Tell Villegas",
+      "start_year": 1868,
+      "end_year": 1869,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Guillermo Tell Villegas",
+      "start_year": 1870,
+      "end_year": 1870,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Guillermo Tell Villegas",
+      "start_year": 1892,
+      "end_year": 1892,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "start_year": 1870,
+      "end_year": 1877,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "start_year": 1879,
+      "end_year": 1884,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "start_year": 1886,
+      "end_year": 1887,
+      "party": "Liberal",
+      "country": "Venezuela"
+    }
+  ],
+  "tokens": 1058,
+  "time": 13.812016725540161
+}

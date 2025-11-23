@@ -1,0 +1,138 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Iliamna Lake"
+    },
+    {
+      "lake_name": "Becharof Lake"
+    },
+    {
+      "lake_name": "Naknek Lake"
+    },
+    {
+      "lake_name": "Tustumena Lake"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Clear Lake"
+    },
+    {
+      "lake_name": "Lake Berryessa"
+    },
+    {
+      "lake_name": "Shasta Lake"
+    },
+    {
+      "lake_name": "Oroville Lake"
+    },
+    {
+      "lake_name": "Lake Okeechobee"
+    },
+    {
+      "lake_name": "Lake George"
+    },
+    {
+      "lake_name": "Lake Kissimmee"
+    },
+    {
+      "lake_name": "Lake Tohopekaliga"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Houghton Lake"
+    },
+    {
+      "lake_name": "Torch Lake"
+    },
+    {
+      "lake_name": "Higgins Lake"
+    },
+    {
+      "lake_name": "Lake Mille Lacs"
+    },
+    {
+      "lake_name": "Lake Vermilion"
+    },
+    {
+      "lake_name": "Lake Leech"
+    },
+    {
+      "lake_name": "Lake Winnibigoshish"
+    },
+    {
+      "lake_name": "Cayuga Lake"
+    },
+    {
+      "lake_name": "Seneca Lake"
+    },
+    {
+      "lake_name": "Keuka Lake"
+    },
+    {
+      "lake_name": "Oneida Lake"
+    },
+    {
+      "lake_name": "Crater Lake"
+    },
+    {
+      "lake_name": "Lake Wallula"
+    },
+    {
+      "lake_name": "Lake Umatilla"
+    },
+    {
+      "lake_name": "Lake Texoma"
+    },
+    {
+      "lake_name": "Lake Sam Rayburn"
+    },
+    {
+      "lake_name": "Lake Livingston"
+    },
+    {
+      "lake_name": "Lake Conroe"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Utah Lake"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Lake Chelan"
+    },
+    {
+      "lake_name": "Lake Wenatchee"
+    },
+    {
+      "lake_name": "Lake Roosevelt"
+    },
+    {
+      "lake_name": "Lake Winnebago"
+    }
+  ],
+  "tokens": 1943,
+  "time": 11.306747198104858
+}

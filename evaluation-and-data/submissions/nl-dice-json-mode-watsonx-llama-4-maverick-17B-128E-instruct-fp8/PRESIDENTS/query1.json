@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "name": "Carlos Andr\u0000e9s P\u0000e9rez",
+      "party": "Acci\u0000f3n Democr\u0000e1tica (AD)"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "COPEI"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Acci\u0000f3n Democr\u0000e1tica (AD)"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "Convergencia Nacional"
+    },
+    {
+      "name": "Hugo Ch\u0000e1vez",
+      "party": "Movimiento Quinta Rep\u0000fablica (MVR), later Partido Socialista Unido de Venezuela (PSUV)"
+    },
+    {
+      "name": "Nicol\u0000e1s Maduro",
+      "party": "Partido Socialista Unido de Venezuela (PSUV)"
+    },
+    {
+      "name": "R\u0000f3mulo Betancourt",
+      "party": "Acci\u0000f3n Democr\u0000e1tica (AD)"
+    },
+    {
+      "name": "R\u0000f3mulo Gallegos",
+      "party": "Acci\u0000f3n Democr\u0000e1tica (AD)"
+    }
+  ],
+  "tokens": 896,
+  "time": 7.49652886390686
+}

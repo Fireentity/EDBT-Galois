@@ -1,0 +1,132 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Ohio"
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Lake Mead",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Arizona"
+    },
+    {
+      "lake_name": "Lake Powell",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Arizona"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake George",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Lake Winnipesaukee",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "New Hampshire"
+    },
+    {
+      "lake_name": "Lake Champlain",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Lake Oahe",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "North Dakota"
+    },
+    {
+      "lake_name": "Lake Sakakawea",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "North Dakota"
+    },
+    {
+      "lake_name": "Lake Pontchartrain",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Louisiana"
+    },
+    {
+      "lake_name": "Lake Havasu",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Arizona"
+    },
+    {
+      "lake_name": "Lake Mohave",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Arizona"
+    },
+    {
+      "lake_name": "Lake Chelan",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Washington"
+    },
+    {
+      "lake_name": "Lake Coeur d'Alene",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Idaho"
+    },
+    {
+      "lake_name": "Lake Texoma",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Texas"
+    },
+    {
+      "lake_name": "Lake Eufaula",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Alabama"
+    },
+    {
+      "lake_name": "Lake Seminole",
+      "area_squared_km": null,
+      "country_name": "United States",
+      "state_name": "Georgia"
+    }
+  ],
+  "tokens": 2192,
+  "time": 28.24905562400818
+}

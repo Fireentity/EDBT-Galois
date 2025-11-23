@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Artificial Intelligence: AI",
+      "startyear": 2001,
+      "genres": "Science Fiction",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Sci-Fi, Action, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography, Crime, Drama",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Terminal",
+      "startyear": 2004,
+      "genres": "Drama",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Munich",
+      "startyear": 2005,
+      "genres": "Drama, History, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "startyear": 2005,
+      "genres": "Sci-Fi, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Action, Adventure, Fantasy",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography, Drama, History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Drama, History, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Ready Player One",
+      "startyear": 2018,
+      "genres": "Adventure, Sci-Fi",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 1396,
+  "time": 7.559481382369995
+}

@@ -1,0 +1,51 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York City"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Philadelphia"
+    },
+    {
+      "city_name": "Miami"
+    },
+    {
+      "city_name": "Atlanta"
+    },
+    {
+      "city_name": "New Orleans"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Minneapolis-St. Paul"
+    },
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "San Francisco"
+    },
+    {
+      "city_name": "Seattle"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "Denver"
+    }
+  ],
+  "tokens": 1531,
+  "time": 6.0471274852752686
+}

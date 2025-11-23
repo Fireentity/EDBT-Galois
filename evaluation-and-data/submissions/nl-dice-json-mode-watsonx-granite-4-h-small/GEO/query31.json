@@ -1,0 +1,41 @@
+{
+  "result_set": [
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "population": 21538187
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "population": 10711908
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "population": 12812508
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "population": 9987842
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "population": 10439388
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "population": 11799448
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "population": 12807060
+    }
+  ],
+  "tokens": 1435,
+  "time": 9.13891887664795
+}

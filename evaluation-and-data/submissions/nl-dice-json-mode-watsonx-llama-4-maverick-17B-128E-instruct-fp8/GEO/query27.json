@@ -1,0 +1,56 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39538000,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Texas",
+      "population": 29743000,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Florida",
+      "population": 21767000,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "New York",
+      "population": 20201000,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12773000,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12671000,
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11799000,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10711000,
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10439000,
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077000,
+      "capital": "Lansing"
+    }
+  ],
+  "tokens": 1776,
+  "time": 8.40276551246643
+}

@@ -1,0 +1,108 @@
+{
+  "result_set": [
+    {
+      "state_name": "Minnesota"
+    },
+    {
+      "state_name": "Wisconsin"
+    },
+    {
+      "state_name": "Iowa"
+    },
+    {
+      "state_name": "Illinois"
+    },
+    {
+      "state_name": "Missouri"
+    },
+    {
+      "state_name": "Kentucky"
+    },
+    {
+      "state_name": "Tennessee"
+    },
+    {
+      "state_name": "Arkansas"
+    },
+    {
+      "state_name": "Mississippi"
+    },
+    {
+      "state_name": "Louisiana"
+    },
+    {
+      "state_name": "Montana"
+    },
+    {
+      "state_name": "North Dakota"
+    },
+    {
+      "state_name": "South Dakota"
+    },
+    {
+      "state_name": "Nebraska"
+    },
+    {
+      "state_name": "Kansas"
+    },
+    {
+      "state_name": "Pennsylvania"
+    },
+    {
+      "state_name": "West Virginia"
+    },
+    {
+      "state_name": "Ohio"
+    },
+    {
+      "state_name": "Indiana"
+    },
+    {
+      "state_name": "Colorado"
+    },
+    {
+      "state_name": "Utah"
+    },
+    {
+      "state_name": "Arizona"
+    },
+    {
+      "state_name": "Nevada"
+    },
+    {
+      "state_name": "California"
+    },
+    {
+      "state_name": "Washington"
+    },
+    {
+      "state_name": "Oregon"
+    },
+    {
+      "state_name": "New Mexico"
+    },
+    {
+      "state_name": "Texas"
+    },
+    {
+      "state_name": "New York"
+    },
+    {
+      "state_name": "Maryland"
+    },
+    {
+      "state_name": "Virginia"
+    },
+    {
+      "state_name": "Washington D.C."
+    },
+    {
+      "state_name": "Alabama"
+    },
+    {
+      "state_name": "Idaho"
+    }
+  ],
+  "tokens": 1630,
+  "time": 12.555932521820068
+}

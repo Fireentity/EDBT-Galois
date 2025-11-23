@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Clear Lake",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Salton Sea",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Shasta Lake",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Don Pedro Reservoir",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "New Melones Lake",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Folsom Lake",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Berryessa",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Oroville",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 1400,
+  "time": 4.669551372528076
+}

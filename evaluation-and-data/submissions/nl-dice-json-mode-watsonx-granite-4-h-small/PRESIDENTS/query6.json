@@ -1,0 +1,62 @@
+{
+  "result_set": [
+    {
+      "name": "Juan Pablo P\u00e9rez Alfonso",
+      "start_year": 1974,
+      "end_year": 1979,
+      "cardinal_number": "1st",
+      "party": "Democratic Action (Acci\u00f3n Democr\u00e1tica, AD)"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1974,
+      "end_year": 1979,
+      "cardinal_number": "2nd",
+      "party": "Democratic Action (AD)"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "start_year": 1984,
+      "end_year": 1989,
+      "cardinal_number": "1st",
+      "party": "Democratic Action (AD)"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1989,
+      "end_year": 1993,
+      "cardinal_number": "3rd",
+      "party": "Democratic Action (AD)"
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "1st",
+      "party": "National Convergence (Convergencia)"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999,
+      "end_year": 2002,
+      "cardinal_number": "1st",
+      "party": "Fifth Republic Movement (Movimiento V Rep\u00fablica, MVR)"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 2002,
+      "end_year": 2013,
+      "cardinal_number": "2nd",
+      "party": "United Socialist Party of Venezuela (Partido Socialista Unido de Venezuela, PSUV)"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013,
+      "end_year": null,
+      "cardinal_number": "1st",
+      "party": "United Socialist Party of Venezuela (PSUV)"
+    }
+  ],
+  "tokens": 1113,
+  "time": 14.673827648162842
+}

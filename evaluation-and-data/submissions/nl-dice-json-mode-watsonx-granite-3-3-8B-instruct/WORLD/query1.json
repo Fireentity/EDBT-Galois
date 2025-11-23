@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "government_form": "Presidential Republic"
+    },
+    {
+      "government_form": "Parliamentary Republic"
+    },
+    {
+      "government_form": "Unitary State with Parliamentary System"
+    },
+    {
+      "government_form": "Federal System"
+    },
+    {
+      "government_form": "One-Party State"
+    },
+    {
+      "government_form": "Military Junta"
+    },
+    {
+      "government_form": "Monarchy"
+    }
+  ],
+  "tokens": 1744,
+  "time": 3.1614339351654053
+}

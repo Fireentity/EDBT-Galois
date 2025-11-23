@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Great Bear Lake"
+    },
+    {
+      "lake_name": "Lake Athabasca"
+    },
+    {
+      "lake_name": "Winnipeg Lake"
+    },
+    {
+      "lake_name": "Leech Lake"
+    },
+    {
+      "lake_name": "Mendota Lake"
+    },
+    {
+      "lake_name": "Tahoe Lake"
+    }
+  ],
+  "tokens": 1392,
+  "time": 3.4263734817504883
+}

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Houghton Lake"
+    },
+    {
+      "lake_name": "Torch Lake"
+    },
+    {
+      "lake_name": "Higgins Lake"
+    },
+    {
+      "lake_name": "Big Star Lake"
+    }
+  ],
+  "tokens": 1277,
+  "time": 3.520740509033203
+}

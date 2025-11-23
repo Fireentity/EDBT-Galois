@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82100,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 57800,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25800,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": 19000,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 5400,
+      "country_name": "United States",
+      "state_name": "Utah"
+    },
+    {
+      "lake_name": "Crater Lake",
+      "area_squared_km": 530,
+      "country_name": "United States",
+      "state_name": "Oregon"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 500,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Okeechobee",
+      "area_squared_km": 1900,
+      "country_name": "United States",
+      "state_name": "Florida"
+    }
+  ],
+  "tokens": 1632,
+  "time": 12.525498867034912
+}

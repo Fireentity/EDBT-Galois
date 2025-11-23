@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Ivanhoe"
+    },
+    {
+      "primarytitle": "The Story of Ruth"
+    },
+    {
+      "primarytitle": "So Big!"
+    },
+    {
+      "primarytitle": "Three Bad Sisters"
+    },
+    {
+      "primarytitle": "The Eddy Duchin Story"
+    },
+    {
+      "primarytitle": "The Glass Alibi"
+    },
+    {
+      "primarytitle": "The Prowler"
+    },
+    {
+      "primarytitle": "A Kiss in the Dark"
+    },
+    {
+      "primarytitle": "The Thing from Another World"
+    },
+    {
+      "primarytitle": "The Student Prince"
+    }
+  ],
+  "tokens": 835,
+  "time": 3.9881491661071777
+}

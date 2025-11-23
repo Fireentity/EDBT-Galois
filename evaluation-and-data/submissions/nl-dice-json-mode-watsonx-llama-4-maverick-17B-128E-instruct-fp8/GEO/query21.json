@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "state_name": "Massachusetts",
+      "border": "New Hampshire to the north"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "Vermont to the northwest"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "New York to the west"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "Connecticut and Rhode Island to the south"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "The Atlantic Ocean to the east"
+    }
+  ],
+  "tokens": 1254,
+  "time": 3.2862584590911865
+}

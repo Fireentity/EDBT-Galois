@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party_name": "Democratic Action (Acci\u0000f3n Democr\u0000e1tica)",
+      "count": 4
+    },
+    {
+      "party_name": "COPEI (Comit\u0000e9 de Organizaci\u0000f3n Pol\u0000edtica Electoral Independiente)",
+      "count": 2
+    }
+  ],
+  "tokens": 690,
+  "time": 3.8734004497528076
+}

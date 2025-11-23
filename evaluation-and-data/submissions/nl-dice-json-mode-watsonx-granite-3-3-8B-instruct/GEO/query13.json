@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Saginaw Bay"
+    },
+    {
+      "lake_name": "Tobacco River State Game Area"
+    },
+    {
+      "lake_name": "Au Sable River"
+    },
+    {
+      "lake_name": "Manistee River"
+    },
+    {
+      "lake_name": "Pere Marquette River"
+    }
+  ],
+  "tokens": 1496,
+  "time": 3.80961012840271
+}

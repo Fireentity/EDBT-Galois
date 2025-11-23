@@ -1,0 +1,122 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York City",
+      "state_name": "New York"
+    },
+    {
+      "city_name": "Los Angeles",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Chicago",
+      "state_name": "Illinois"
+    },
+    {
+      "city_name": "Houston",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Phoenix",
+      "state_name": "Arizona"
+    },
+    {
+      "city_name": "Philadelphia",
+      "state_name": "Pennsylvania"
+    },
+    {
+      "city_name": "San Antonio",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "San Diego",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Dallas",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "San Jose",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Austin",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Jacksonville",
+      "state_name": "Florida"
+    },
+    {
+      "city_name": "Fort Worth",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Columbus",
+      "state_name": "Ohio"
+    },
+    {
+      "city_name": "San Francisco",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Charlotte",
+      "state_name": "North Carolina"
+    },
+    {
+      "city_name": "Indianapolis",
+      "state_name": "Indiana"
+    },
+    {
+      "city_name": "Seattle",
+      "state_name": "Washington"
+    },
+    {
+      "city_name": "Denver",
+      "state_name": "Colorado"
+    },
+    {
+      "city_name": "Washington",
+      "state_name": "D.C."
+    },
+    {
+      "city_name": "Boston",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "El Paso",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Nashville",
+      "state_name": "Tennessee"
+    },
+    {
+      "city_name": "Detroit",
+      "state_name": "Michigan"
+    },
+    {
+      "city_name": "Oklahoma City",
+      "state_name": "Oklahoma"
+    },
+    {
+      "city_name": "Portland",
+      "state_name": "Oregon"
+    },
+    {
+      "city_name": "Las Vegas",
+      "state_name": "Nevada"
+    },
+    {
+      "city_name": "Memphis",
+      "state_name": "Tennessee"
+    },
+    {
+      "city_name": "Louisville",
+      "state_name": "Kentucky"
+    }
+  ],
+  "tokens": 1956,
+  "time": 19.062100648880005
+}

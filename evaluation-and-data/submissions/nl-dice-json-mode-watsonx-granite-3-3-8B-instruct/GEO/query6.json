@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Clear Lake"
+    },
+    {
+      "lake_name": "Mono Lake"
+    },
+    {
+      "lake_name": "Honey Lake"
+    },
+    {
+      "lake_name": "Donner Lake"
+    },
+    {
+      "lake_name": "Shasta Lake"
+    },
+    {
+      "lake_name": "Berryessa Snow Mountain Reservoir"
+    },
+    {
+      "lake_name": "Castaic Lake"
+    },
+    {
+      "lake_name": "Silver Lake"
+    },
+    {
+      "lake_name": "Pyramid Lake"
+    }
+  ],
+  "tokens": 1646,
+  "time": 5.630456447601318
+}

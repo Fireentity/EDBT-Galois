@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "name": "Ronald Reagan",
+      "start_year": 1981,
+      "end_year": 1989,
+      "party": "Republican",
+      "country": "USA"
+    },
+    {
+      "name": "George H.W. Bush",
+      "start_year": 1989,
+      "end_year": 1993,
+      "party": "Republican",
+      "country": "USA"
+    },
+    {
+      "name": "George W. Bush",
+      "start_year": 2001,
+      "end_year": 2009,
+      "party": "Republican",
+      "country": "USA"
+    },
+    {
+      "name": "Donald Trump",
+      "start_year": 2017,
+      "end_year": 2021,
+      "party": "Republican",
+      "country": "USA"
+    }
+  ],
+  "tokens": 624,
+  "time": 5.087681531906128
+}

@@ -1,0 +1,33 @@
+{
+  "result_set": [
+    {
+      "state_name": "Illinois"
+    },
+    {
+      "state_name": "Massachusetts"
+    },
+    {
+      "state_name": "Arkansas"
+    },
+    {
+      "state_name": "Connecticut"
+    },
+    {
+      "state_name": "Georgia"
+    },
+    {
+      "state_name": "Missouri"
+    },
+    {
+      "state_name": "New Jersey"
+    },
+    {
+      "state_name": "Pennsylvania"
+    },
+    {
+      "state_name": "Texas"
+    }
+  ],
+  "tokens": 1309,
+  "time": 2.5539870262145996
+}

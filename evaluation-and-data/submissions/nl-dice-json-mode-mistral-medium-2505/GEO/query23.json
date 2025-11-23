@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "capital": "Washington D.C.",
+      "country": "United States"
+    },
+    {
+      "capital": "Ottawa",
+      "country": "Canada"
+    },
+    {
+      "capital": "Canberra",
+      "country": "Australia"
+    },
+    {
+      "capital": "Bras\u00edlia",
+      "country": "Brazil"
+    },
+    {
+      "capital": "Pretoria",
+      "country": "South Africa"
+    },
+    {
+      "capital": "New Delhi",
+      "country": "India"
+    },
+    {
+      "capital": "Abuja",
+      "country": "Nigeria"
+    },
+    {
+      "capital": "Islamabad",
+      "country": "Pakistan"
+    },
+    {
+      "capital": "Naypyidaw",
+      "country": "Myanmar"
+    },
+    {
+      "capital": "Dodoma",
+      "country": "Tanzania"
+    }
+  ],
+  "tokens": 1516,
+  "time": 9.333372354507446
+}
