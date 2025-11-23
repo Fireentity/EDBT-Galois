@@ -1,13 +1,14 @@
-from typing import List, Tuple, Any, Dict
+from typing import List, Tuple, Any, Optional
+
+from pydantic import BaseModel, Field
 
 from ..llm.json_mode_llm import JsonModeLLM
-from ..requests.query_request import QueryRequest
 from ..query_executors.query_executor import QueryExecutor
-from pydantic import BaseModel, create_model, Field, ConfigDict
+from ..requests.query_request import QueryRequest
 
 
 class ResponseModel(BaseModel):
-    results: List[Any] = Field(title="results")
+    results: List[Any] = Field(title="results",default=[])
 
 
 class JsonModeQueryExecutor(QueryExecutor):

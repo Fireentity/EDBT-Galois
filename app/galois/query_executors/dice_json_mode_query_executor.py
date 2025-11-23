@@ -1,5 +1,5 @@
 import json
-from typing import List, Tuple, Any
+from typing import List, Tuple, Any, Optional
 
 from pydantic import BaseModel, Field
 
@@ -9,7 +9,7 @@ from ..requests.query_request import QueryRequest
 
 
 class ResponseModel(BaseModel):
-    results: List[Any] = Field(title="results")
+    results: List[Any] = Field(title="results",default=[])
 
 
 class DICEJsonModeQueryExecutor(QueryExecutor):
