@@ -11,7 +11,9 @@ from ..llm.ibm_json_mode_llm_config import IBMJsonModeLLMConfig
 
 class JsonModeQueryExecutorConfig(QueryExecutorConfig):
     kind: Literal['json-mode']
+    system_prompt: str
+    user_prompt: str
     llm: Union[JsonModeLLMConfig, IBMJsonModeLLMConfig] = Field(discriminator='kind')
 
     def to_runtime(self) -> QueryExecutor:
-        return JsonModeQueryExecutor(self.llm.to_runtime())
+        return JsonModeQueryExecutor(self.system_prompt, self.user_prompt, self.llm.to_runtime())

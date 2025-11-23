@@ -11,7 +11,9 @@ from ...query_executors.structured_output_query_executor import StructuredOutput
 
 class StructuredOutputQueryExecutorConfig(QueryExecutorConfig):
     kind: Literal['structured-output']
+    system_prompt: str
+    user_prompt: str
     llm: Union[StructuredOutputLLMConfig, IBMStructuredOutputLLMConfig] = Field(discriminator='kind')
 
     def to_runtime(self) -> QueryExecutor:
-        return StructuredOutputQueryExecutor(self.llm.to_runtime())
+        return StructuredOutputQueryExecutor(self.user_prompt, self.system_prompt, self.llm.to_runtime())

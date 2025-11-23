@@ -1,0 +1,13 @@
+tables[1]:
+  - name: movie
+    keys[1]: primarytitle
+    columns[9]{name,dtype}:
+      primarytitle,string
+      originaltitle,string
+      startyear,integer
+      endyear,integer
+      runtimeminutes,integer
+      genres,string
+      director,string
+      birthyear,integer
+      deathyear,integer

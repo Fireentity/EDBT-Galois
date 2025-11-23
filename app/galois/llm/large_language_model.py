@@ -1,6 +1,23 @@
 from abc import ABC, abstractmethod
 from typing import Tuple, Type, List
 from pydantic import BaseModel, create_model
+from langchain_core.messages import SystemMessage, HumanMessage
+from langchain_core.callbacks import BaseCallbackHandler
+import logging
+
+logger = logging.getLogger(__name__)
+
+class _UsageCallback(BaseCallbackHandler):
+    """Capture total token usage from the underlying LLM run."""
+
+    def __init__(self) -> None:
+        self.total_tokens = 0
+
+    def on_llm_end(self, response, *, run_id, parent_run_id=None, **kwargs) -> None:
+        usage = {}
+        if hasattr(response, "llm_output") and response.llm_output:
+            usage = response.llm_output.get("token_usage") or response.llm_output.get("usage") or {}
+        self.total_tokens += int(usage.get("total_tokens", 0))
 
 class LargeLanguageModel(ABC):
     """
@@ -11,7 +28,7 @@ class LargeLanguageModel(ABC):
     """
 
     @abstractmethod
-    def send_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
+    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
         """
         Send a natural language query to the LLM and return its textual response.
 
@@ -28,3 +45,20 @@ class LargeLanguageModel(ABC):
             :param db_description:
         """
         pass
+
+    def send_raw_query(self, user_prompt: str, system_prompt: str) -> str:
+        lc_messages = [
+            SystemMessage(content=system_prompt),
+            HumanMessage(content=user_prompt),
+        ]
+
+        usage_cb = _UsageCallback()
+        llm_response = self._client.invoke(lc_messages, config={"callbacks": [usage_cb]})
+        response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
+
+        logger.info("\nLLM: %s\nUser prompt: %s\nResponse:\n%s",
+                    self.model.value,
+                    user_prompt,
+                    response_text)
+
+        return response_text

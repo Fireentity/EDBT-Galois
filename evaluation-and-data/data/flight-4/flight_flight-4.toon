@@ -1,0 +1,67 @@
+tables[6]:
+  - name: airlines
+    keys[1]: iata
+    columns[7]{name,dtype}:
+      alid,integer
+      name,string
+      iata,string
+      icao,string
+      callsign,string
+      country,string
+      active,string
+  - name: airports
+    keys[1]: iata
+    columns[9]{name,dtype}:
+      apid,integer
+      name,string
+      city,string
+      country,string
+      x,number
+      y,number
+      elevation_in_ft,integer
+      iata,string
+      icao,string
+  - name: routes
+    keys[1]: rid
+    columns[8]{name,dtype}:
+      rid,integer
+      dst_apid,integer
+      dst_ap,string
+      src_apid,integer
+      src_ap,string
+      alid,integer
+      airline,string
+      codeshare,string
+  - name: target_airlines
+    keys[1]: iata
+    columns[7]{name,dtype}:
+      alid,integer
+      name,string
+      iata,string
+      icao,string
+      callsign,string
+      country,string
+      active,string
+  - name: target_airports
+    keys[1]: iata
+    columns[9]{name,dtype}:
+      apid,integer
+      name,string
+      city,string
+      country,string
+      x,number
+      y,number
+      elevation_in_ft,integer
+      iata,string
+      icao,string
+  - name: target_routes
+    keys[1]: rid
+    columns[8]{name,dtype}:
+      rid,integer
+      dst_apid,integer
+      dst_ap,string
+      src_apid,integer
+      src_ap,string
+      alid,integer
+      airline,string
+      codeshare,string

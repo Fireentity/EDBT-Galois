@@ -1,0 +1,36 @@
+tables[1]:
+  - name: fortune1000_2024
+    keys[1]: Rank
+    columns[32]{name,dtype}:
+      Rank,integer
+      Company,string
+      Ticker,string
+      Sector,string
+      Industry,string
+      Profitable,boolean
+      Founder_is_CEO,boolean
+      FemaleCEO,boolean
+      Growth_in_Jobs,boolean
+      Change_in_Rank,integer
+      Gained_in_Rank,boolean
+      Dropped_in_Rank,boolean
+      Newcomer_to_the_Fortune500,boolean
+      Global500,boolean
+      Worlds_Most_Admired_Companies,boolean
+      Best_Companies_to_Work_For,boolean
+      Number_of_employees,integer
+      MarketCap_March28_M,number
+      Revenues_M,number
+      RevenuePercentChange,number
+      Profits_M,number
+      ProfitsPercentChange,number
+      Assets_M,number
+      CEO,string
+      Country,string
+      HeadquartersCity,string
+      HeadquartersState,string
+      Website,string
+      CompanyType,string
+      Footnote,string
+      MarketCap_Updated_M,integer
+      Updated,string

@@ -10,6 +10,8 @@ from langchain_openai import ChatOpenAI
 from langchain_core.messages import SystemMessage, HumanMessage
 from langchain_core.callbacks import BaseCallbackHandler
 
+from .large_language_model import LargeLanguageModel
+
 logger = logging.getLogger(__name__)
 
 
@@ -42,7 +44,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -53,7 +54,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -64,7 +64,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -75,7 +74,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -86,7 +84,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -98,7 +95,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -109,7 +105,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -121,7 +116,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -132,7 +126,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -143,7 +136,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -154,7 +146,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -165,7 +156,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -176,7 +166,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -187,7 +176,6 @@ MODEL_FACTORY = {
         temperature=temperature,
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -198,7 +186,6 @@ MODEL_FACTORY = {
         model="o3-mini",
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -208,7 +195,6 @@ MODEL_FACTORY = {
         model="o3-mini-2025-01-31",
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -218,7 +204,6 @@ MODEL_FACTORY = {
         model="o4-mini",
         max_tokens=max_tokens,
         model_kwargs={
-            "response_format": {"type": "json_object"},
             "min_tokens": min_tokens,
             "frequency_penalty": frequency_penalty,
         },
@@ -239,13 +224,11 @@ class _UsageCallback(BaseCallbackHandler):
         self.total_tokens += int(usage.get("total_tokens", 0))
 
 
-class JsonModeLLM:
+class JsonModeLLM(LargeLanguageModel):
     def __init__(
             self,
             api_key: str,
             temperature: float,
-            system_prompt: str,
-            user_prompt: str,
             model: JsonModeModel,
             max_tokens: Optional[int] = None,
             min_tokens: Optional[int] = None,
@@ -253,8 +236,6 @@ class JsonModeLLM:
     ):
         """Initialize the ChatGPT LLM wrapper to use JSON mode."""
         self.model = model
-        self.system_prompt = system_prompt
-        self.user_prompt = user_prompt
         self.max_tokens = max_tokens
         self.min_tokens = min_tokens
         self.frequency_penalty = frequency_penalty
@@ -267,23 +248,21 @@ class JsonModeLLM:
             frequency_penalty=frequency_penalty,
         )
 
-    def send_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
-        replacements = {
-            'SQL_QUERY': query,
-            'DB_DESCRIPTION': db_description
-        }
+    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
+
+        llm = self._client.bind(response_format={"type": "json_object"})
 
         lc_messages = [
-            SystemMessage(content=self.system_prompt.format(**replacements)),
-            HumanMessage(content=self.user_prompt.format(**replacements)),
+            SystemMessage(content=system_prompt),
+            HumanMessage(content=user_prompt),
         ]
 
         usage_cb = _UsageCallback()
-        llm_response = self._client.invoke(lc_messages, config={"callbacks": [usage_cb]})
+        llm_response = llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
         response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
-        logger.info("\n:LLM: %s\nQuery: %s\nStructured output schema: %s\nResponse:\n%s",
+        logger.info("\nLLM: %s\nUser prompt: %s\nStructured output schema: %s\nResponse:\n%s",
                     self.model.value,
-                    query,
+                    user_prompt,
                     json.dumps(result_model.model_json_schema(), indent=2),
                     response_text)
         adapter = TypeAdapter(result_model)

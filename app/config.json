@@ -3,12 +3,12 @@
     "nl-json-mode-watsonx-granite-3-3-8B-instruct": {
       "query_executor": {
         "kind": "json-mode",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-json-mode",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "GRANITE_3_3_8B_INSTRUCT",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -20,12 +20,12 @@
     "nl-json-mode-watsonx-granite-4-h-small": {
       "query_executor": {
         "kind": "json-mode",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-json-mode",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "GRANITE_4_H_SMALL",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -37,12 +37,12 @@
     "nl-json-mode-watsonx-llama-3-3-70B-instruct": {
       "query_executor": {
         "kind": "json-mode",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-json-mode",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "LLAMA_3_3_70B_INSTRUCT",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -54,12 +54,12 @@
     "nl-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
       "query_executor": {
         "kind": "json-mode",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-json-mode",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -71,12 +71,12 @@
     "nl-json-mode-mistral-medium-2505": {
       "query_executor": {
         "kind": "json-mode",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-json-mode",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using Natural Language.\n\n### Your Role:\nExecute Natural Language queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": \"value1\", \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this Natural Language query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "MISTRAL_MEDIUM_2505",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -88,12 +88,12 @@
     "sql-json-mode-watsonx-granite-3-3-8B-instruct": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "GRANITE_3_3_8B_INSTRUCT",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -105,12 +105,12 @@
     "sql-json-mode-watsonx-granite-4-h-small": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "GRANITE_4_H_SMALL",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -122,12 +122,12 @@
     "sql-json-mode-watsonx-llama-3-3-70B-instruct": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "LLAMA_3_3_70B_INSTRUCT",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -139,12 +139,12 @@
     "sql-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -156,12 +156,12 @@
     "sql-json-mode-mistral-medium-2505": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role:\nExecute SQL queries against facts stored in your parametric knowledge\n\n### Output Requirements:\nReturn a JSON object with this exact structure:\n{{\n  \"results\": [\n    {{\"column1\": value1, \"column2\": \"value2\" }}\n  ]\n}}\n\n### Data Type Rules:\n- Strings: use double quotes\n- Numbers: no quotes\n- Booleans: true/false (no quotes)\n- Unknown values: null (no quotes)\n- Dates: ISO 8601 format strings\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Maintain data type consistency with the schema",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "MISTRAL_MEDIUM_2505",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -173,12 +173,12 @@
     "sql-structured-output-watsonx-granite-3-3-8B-instruct": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "GRANITE_3_3_8B_INSTRUCT",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -190,12 +190,12 @@
     "sql-structured-output-watsonx-granite-4-h-small": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "GRANITE_4_H_SMALL",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -207,12 +207,12 @@
     "sql-structured-output-watsonx-llama-3-3-70B-instruct": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "LLAMA_3_3_70B_INSTRUCT",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -224,12 +224,12 @@
     "sql-structured-output-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
           "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
@@ -241,12 +241,107 @@
     "sql-structured-output-mistral-medium-2505": {
       "query_executor": {
         "kind": "structured-output",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
           "temperature": 0,
-          "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-          "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{SQL_QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+          "model": "MISTRAL_MEDIUM_2505",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    },
+    "nl-dice-json-mode-watsonx-granite-3-3-8B-instruct": {
+      "query_executor": {
+        "kind": "dice-json-mode",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using Natural Language",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+          "user_prompt": "Execute this Natural Language query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-json-mode",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "GRANITE_3_3_8B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.17
+        }
+      }
+    },
+    "nl-dice-json-mode-watsonx-granite-4-h-small": {
+      "query_executor": {
+        "kind": "dice-json-mode",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using Natural Language",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+          "user_prompt": "Execute this Natural Language query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-json-mode",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "GRANITE_4_H_SMALL",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    },
+    "nl-dice-json-mode-watsonx-llama-3-3-70B-instruct": {
+      "query_executor": {
+        "kind": "dice-json-mode",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using Natural Language",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+          "user_prompt": "Execute this Natural Language query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-json-mode",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "LLAMA_3_3_70B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    },
+    "nl-dice-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+      "query_executor": {
+        "kind": "dice-json-mode",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using Natural Language",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+          "user_prompt": "Execute this Natural Language query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-json-mode",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    },
+    "nl-dice-json-mode-mistral-medium-2505": {
+      "query_executor": {
+        "kind": "dice-json-mode",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using Natural Language",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+          "user_prompt": "Execute this Natural Language query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-json-mode",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
           "model": "MISTRAL_MEDIUM_2505",
           "url": "https://us-south.ml.cloud.ibm.com",
           "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",

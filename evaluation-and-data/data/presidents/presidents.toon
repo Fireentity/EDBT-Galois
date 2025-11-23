@@ -1,0 +1,10 @@
+tables[1]:
+  - name: world_presidents
+    keys[2]: name,country
+    columns[6]{name,dtype}:
+      name,string
+      start_year,integer
+      end_year,integer
+      cardinal_number,string
+      party,string
+      country,string

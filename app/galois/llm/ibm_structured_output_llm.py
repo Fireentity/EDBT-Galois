@@ -121,8 +121,6 @@ class StructuredOutputIBMLLM(StructuredOutputLLM):
             self,
             api_key: str,
             temperature: float,
-            system_prompt: str,
-            user_prompt: str,
             model: WatsonxModel,
             project_id: str,
             max_tokens: int,
@@ -136,8 +134,6 @@ class StructuredOutputIBMLLM(StructuredOutputLLM):
         Args:
             api_key: IBM Cloud API key
             temperature: Temperature for generation
-            system_prompt: System prompt template
-            user_prompt: User prompt template
             model: WatsonxModel enum value
             url: Watsonx API URL (default: US South)
             project_id: Watsonx project ID
@@ -146,8 +142,6 @@ class StructuredOutputIBMLLM(StructuredOutputLLM):
             repetition_penalty: Repetition penalty (default: 1.0)
         """
         self.model = model
-        self.system_prompt = system_prompt
-        self.user_prompt = user_prompt
         self.max_tokens = max_tokens
         self.min_tokens = min_tokens
         self.repetition_penalty = repetition_penalty
@@ -165,31 +159,25 @@ class StructuredOutputIBMLLM(StructuredOutputLLM):
             repetition_penalty=repetition_penalty,
         )
 
-    def send_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[
-        List[BaseModel], int]:
-        replacements = {
-            'SQL_QUERY': query,
-            'DB_DESCRIPTION': db_description,
-            'SCHEMA_INFO': json.dumps(result_model.model_json_schema())
-        }
+    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
 
-        lc_messages = [
-            SystemMessage(content=self.system_prompt.format(**replacements)),
-            HumanMessage(content=self.user_prompt.format(**replacements)),
-        ]
-
-        structured_llm = self._client.with_structured_output(
+        llm = self._client.with_structured_output(
             result_model.model_json_schema(),
             method="json_schema",
             strict=True,
         )
 
+        lc_messages = [
+            SystemMessage(content=system_prompt),
+            HumanMessage(content=user_prompt),
+        ]
+
         usage_cb = _UsageCallback()
-        llm_response = structured_llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
+        llm_response = llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
         response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
-        logger.info("\n:LLM: %s\nQuery: %s\nStructured output schema: %s\nResponse:\n%s",
+        logger.info("\n:LLM: %s\nUser prompt: %s\nStructured output schema: %s\nResponse:\n%s",
                     self.model.value,
-                    query,
+                    user_prompt,
                     json.dumps(result_model.model_json_schema(), indent=2),
                     response_text)
         adapter = TypeAdapter(result_model)

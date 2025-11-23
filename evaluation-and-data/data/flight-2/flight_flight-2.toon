@@ -1,0 +1,45 @@
+tables[6]:
+  - name: target_usa_airline_companies
+    keys[1]: uid
+    columns[4]{name,dtype}:
+      uid,integer
+      airline,string
+      call_sign,string
+      country,string
+  - name: target_usa_airports
+    keys[1]: city
+    columns[5]{name,dtype}:
+      city,string
+      airportcode,string
+      airportname,string
+      country,string
+      countryabbrev,string
+  - name: target_usa_flights
+    keys[1]: airline
+    columns[4]{name,dtype}:
+      airline,integer
+      flightno,integer
+      sourceairport,string
+      destairport,string
+  - name: usa_airline_companies
+    keys[1]: uid
+    columns[4]{name,dtype}:
+      uid,integer
+      " airline",string
+      " call_sign",string
+      " country",string
+  - name: usa_airports
+    keys[1]: "city "
+    columns[5]{name,dtype}:
+      "city ",string
+      "airportcode ",string
+      " airportname ",string
+      "country ",string
+      " countryabbrev  ",string
+  - name: usa_flights
+    keys[1]: airline
+    columns[4]{name,dtype}:
+      airline,integer
+      " flightno",integer
+      " sourceairport",string
+      " destairport",string

@@ -1,0 +1,26 @@
+tables[3]:
+  - name: premier_league_2024_2025_arsenal_matches
+    keys[1]: day_of_the_week
+    columns[5]{name,dtype}:
+      day_of_the_week,string
+      opponent_team,string
+      match_date_month,integer
+      match_date_year,integer
+      match_date_day,integer
+  - name: premier_league_2024_2025_key_events
+    keys[1]: player_name
+    columns[3]{name,dtype}:
+      player_name,string
+      team,string
+      goal_scored,integer
+  - name: premier_league_2024_2025_match_result
+    keys[1]: oid
+    columns[8]{name,dtype}:
+      oid,integer
+      date,string
+      home_team,string
+      away_team,string
+      home_goals,integer
+      away_goals,integer
+      player_of_the_match,string
+      player_of_the_match_team,string

@@ -7,8 +7,6 @@ class IBMJsonModeLLMConfig(BaseModel):
     kind: Literal['ibm-json-mode']
     api_key: str
     temperature: float
-    system_prompt: str
-    user_prompt: str
     model: WatsonxModel
     url: str = "https://us-south.ml.cloud.ibm.com"
     project_id: Optional[str] = None
@@ -20,8 +18,6 @@ class IBMJsonModeLLMConfig(BaseModel):
         return JsonModeIBMLLM(
             api_key=self.api_key,
             temperature=self.temperature,
-            system_prompt=self.system_prompt,
-            user_prompt=self.user_prompt,
             model=self.model,
             url=self.url,
             project_id=self.project_id,

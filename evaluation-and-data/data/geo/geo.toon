@@ -1,0 +1,51 @@
+tables[7]:
+  - name: usa_border_info
+    keys[1]: state_name
+    columns[2]{name,dtype}:
+      state_name,string
+      border,string
+  - name: usa_city
+    keys[2]: city_name,state_name
+    columns[4]{name,dtype}:
+      city_name,string
+      population,integer
+      country_name,string
+      state_name,string
+  - name: usa_highlow
+    keys[1]: state_name
+    columns[5]{name,dtype}:
+      state_name,string
+      highest_elevation_in_meters,integer
+      lowest_point,string
+      highest_point,string
+      lowest_elevation_in_meters,integer
+  - name: usa_lake
+    keys[1]: lake_name
+    columns[4]{name,dtype}:
+      lake_name,string
+      area_squared_km,integer
+      country_name,string
+      state_name,string
+  - name: usa_mountain
+    keys[1]: mountain_name
+    columns[4]{name,dtype}:
+      mountain_name,string
+      mountain_altitude_in_meters,integer
+      country_name,string
+      state_name,string
+  - name: usa_river
+    keys[1]: river_name
+    columns[4]{name,dtype}:
+      river_name,string
+      length_in_km,integer
+      country_name,string
+      usa_state_traversed,string
+  - name: usa_state
+    keys[1]: state_name
+    columns[6]{name,dtype}:
+      state_name,string
+      population,integer
+      area_squared_miles,integer
+      country_name,string
+      capital,string
+      density,number

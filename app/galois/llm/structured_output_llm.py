@@ -120,8 +120,6 @@ class StructuredOutputLLM:
             self,
             api_key: str,
             temperature: float,
-            system_prompt: str,
-            user_prompt: str,
             model: StructuredOutputModel,
             max_tokens: Optional[int] = None,
             min_tokens: Optional[int] = None,
@@ -129,8 +127,6 @@ class StructuredOutputLLM:
     ):
         """Initialize the ChatGPT LLM wrapper with structured outputs support."""
         self.model = model
-        self.system_prompt = system_prompt
-        self.user_prompt = user_prompt
         self.max_tokens = max_tokens
         self.min_tokens = min_tokens
         self.frequency_penalty = frequency_penalty
@@ -148,30 +144,25 @@ class StructuredOutputLLM:
             model, temperature, max_tokens, min_tokens, frequency_penalty
         )
 
-    def send_query(self, query: str, db_description: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
-        replacements = {
-            'SQL_QUERY': query,
-            'DB_DESCRIPTION': db_description,
-            'SCHEMA_INFO': json.dumps(result_model.model_json_schema())
-        }
-
-        lc_messages = [
-            SystemMessage(content=self.system_prompt.format(**replacements)),
-            HumanMessage(content=self.user_prompt.format(**replacements)),
-        ]
-
-        structured_llm = self._client.with_structured_output(
+    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel]) -> Tuple[
+        List[BaseModel], int]:
+        llm = self._client.with_structured_output(
             result_model,
             method="json_schema",
             strict=True,
         )
 
+        lc_messages = [
+            SystemMessage(content=system_prompt),
+            HumanMessage(content=user_prompt),
+        ]
+
         usage_cb = _UsageCallback()
-        llm_response = structured_llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
+        llm_response = llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
         response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
-        logger.info("\n:LLM: %s\nQuery: %s\nStructured output schema: %s\nResponse:\n%s",
+        logger.info("\n:LLM: %s\nUser prompt: %s\nStructured output schema: %s\nResponse:\n%s",
                     self.model.value,
-                    query,
+                    user_prompt,
                     json.dumps(result_model.model_json_schema(), indent=2),
                     response_text)
         adapter = TypeAdapter(result_model)

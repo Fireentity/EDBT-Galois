@@ -88,9 +88,6 @@ def _extract_schema_from_sql(query: str, creational_queries: str) -> Dict[str, t
 
 
 def _create_result_models(schema_dict: Dict[str, type]) -> Type[BaseModel]:
-    if not schema_dict:
-        raise ValueError("Schema dictionary cannot be empty")
-
     # Create field definitions with explicit titles matching field names exactly
     field_definitions = {
         field_name: (
@@ -109,12 +106,23 @@ def _create_result_models(schema_dict: Dict[str, type]) -> Type[BaseModel]:
 
 
 class StructuredOutputQueryExecutor(QueryExecutor):
-    def __init__(self, llm: StructuredOutputLLM):
+    def __init__(self, user_prompt: str, system_prompt: str, llm: StructuredOutputLLM):
         self.llm = llm
+        self.user_prompt = user_prompt
+        self.system_prompt = system_prompt
 
     def execute(self, query_request: QueryRequest) -> Tuple[List[BaseModel], int]:
+        result_model = _create_result_models(
+            _extract_schema_from_sql(query_request.query, query_request.creational_queries))
+
+        replacements = {
+            'QUERY': query_request.query,
+            'DB_DESCRIPTION': query_request.db_description,
+            'SCHEMA_INFO': json.dumps(result_model.model_json_schema())
+        }
+
         return self.llm.send_query(
-            query_request.query,
-            query_request.db_description,
-            _create_result_models(_extract_schema_from_sql(query_request.query, query_request.creational_queries))
+            self.user_prompt.format(**replacements),
+            self.system_prompt.format(**replacements),
+            result_model
         )

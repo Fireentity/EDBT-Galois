@@ -1,47 +1,17 @@
 {
-  "nl-json-mode-watsonx-granite-3-3-8B-instruct": {
+  "nl-dice-json-mode-watsonx-granite-3-3-8B-instruct": {
     "query_file": "queries_*.txt"
   },
-  "nl-json-mode-watsonx-granite-4-h-small": {
+  "nl-dice-json-mode-watsonx-granite-4-h-small": {
     "query_file": "queries_*.txt"
   },
-  "nl-json-mode-watsonx-llama-3-3-70B-instruct": {
+  "nl-dice-json-mode-watsonx-llama-3-3-70B-instruct": {
     "query_file": "queries_*.txt"
   },
-  "nl-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+  "nl-dice-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
     "query_file": "queries_*.txt"
   },
-  "nl-json-mode-mistral-medium-2505": {
+  "nl-dice-json-mode-mistral-medium-2505": {
     "query_file": "queries_*.txt"
-  },
-  "sql-json-mode-watsonx-granite-3-3-8B-instruct": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-json-mode-watsonx-granite-4-h-small": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-json-mode-watsonx-llama-3-3-70B-instruct": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-json-mode-mistral-medium-2505": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-watsonx-granite-3-3-8B-instruct": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-watsonx-granite-4-h-small": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-watsonx-llama-3-3-70B-instruct": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-mistral-medium-2505": {
-    "query_file": "queries_*.sql"
   }
 }
