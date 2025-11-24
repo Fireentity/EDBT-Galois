@@ -1,17 +1,8 @@
 {
-  "nl-dice-json-mode-watsonx-granite-3-3-8B-instruct": {
+  "nl-dice-json-mode-gpt-4o-mini": {
     "query_file": "queries_*.txt"
   },
-  "nl-dice-json-mode-watsonx-granite-4-h-small": {
-    "query_file": "queries_*.txt"
-  },
-  "nl-dice-json-mode-watsonx-llama-3-3-70B-instruct": {
-    "query_file": "queries_*.txt"
-  },
-  "nl-dice-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
-    "query_file": "queries_*.txt"
-  },
-  "nl-dice-json-mode-mistral-medium-2505": {
+  "nl-dice-json-mode-gpt-o3-mini-2025-01-31": {
     "query_file": "queries_*.txt"
   }
 }

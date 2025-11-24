@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "column1": "Ronald Reagan"
+    },
+    {
+      "column1": "George H. W. Bush"
+    },
+    {
+      "column1": "Donald Trump"
+    }
+  ],
+  "tokens": 787,
+  "time": 10.963881731033325
+}

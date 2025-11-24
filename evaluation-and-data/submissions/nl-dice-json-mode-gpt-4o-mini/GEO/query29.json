@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 156,
+      "population": 6900000
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 635,
+      "population": 6000000
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 183,
+      "population": 6700000
+    }
+  ],
+  "tokens": 1498,
+  "time": 11.967071771621704
+}

@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82100,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 57800,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59100,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25700,
+      "country_name": "United States",
+      "state_name": "Ohio"
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": 19300,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 4400,
+      "country_name": "United States",
+      "state_name": "Utah"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 495,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Okeechobee",
+      "area_squared_km": 1660,
+      "country_name": "United States",
+      "state_name": "Florida"
+    },
+    {
+      "lake_name": "Lake Pontchartrain",
+      "area_squared_km": 1610,
+      "country_name": "United States",
+      "state_name": "Louisiana"
+    },
+    {
+      "lake_name": "Crater Lake",
+      "area_squared_km": 53,
+      "country_name": "United States",
+      "state_name": "Oregon"
+    }
+  ],
+  "tokens": 1607,
+  "time": 14.570148706436157
+}

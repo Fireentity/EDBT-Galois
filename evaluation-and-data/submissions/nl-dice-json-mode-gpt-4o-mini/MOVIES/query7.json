@@ -1,0 +1,58 @@
+{
+  "result_set": [
+    {
+      "column1": 1977,
+      "column2": 1
+    },
+    {
+      "column1": 1981,
+      "column2": 1
+    },
+    {
+      "column1": 1982,
+      "column2": 1
+    },
+    {
+      "column1": 1985,
+      "column2": 1
+    },
+    {
+      "column1": 1987,
+      "column2": 1
+    },
+    {
+      "column1": 1993,
+      "column2": 2
+    },
+    {
+      "column1": 1997,
+      "column2": 1
+    },
+    {
+      "column1": 2001,
+      "column2": 1
+    },
+    {
+      "column1": 2002,
+      "column2": 1
+    },
+    {
+      "column1": 2005,
+      "column2": 1
+    },
+    {
+      "column1": 2011,
+      "column2": 1
+    },
+    {
+      "column1": 2015,
+      "column2": 1
+    },
+    {
+      "column1": 2021,
+      "column2": 1
+    }
+  ],
+  "tokens": 786,
+  "time": 7.9020092487335205
+}

@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "name": "Jos\u00e9 Mar\u00eda Vargas",
+      "start_year": 1858,
+      "end_year": 1859,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Rafael Le\u00f3nidas Trujillo",
+      "start_year": 1931,
+      "end_year": 1936,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "start_year": 1945,
+      "end_year": 1948,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "start_year": 1959,
+      "end_year": 1964,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "start_year": 1963,
+      "end_year": 1969,
+      "cardinal_number": null,
+      "party": "Liberal",
+      "country": "Venezuela"
+    }
+  ],
+  "tokens": 784,
+  "time": 11.376373767852783
+}

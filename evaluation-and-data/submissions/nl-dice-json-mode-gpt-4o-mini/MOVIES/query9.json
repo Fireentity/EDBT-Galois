@@ -1,0 +1,17 @@
+{
+  "result_set": [
+    {
+      "primarytitle": null,
+      "originaltitle": null,
+      "startyear": null,
+      "endyear": null,
+      "runtimeminutes": null,
+      "genres": null,
+      "director": "Manoel de Oliveira",
+      "birthyear": 1908,
+      "deathyear": 2015
+    }
+  ],
+  "tokens": 569,
+  "time": 4.4806740283966064
+}

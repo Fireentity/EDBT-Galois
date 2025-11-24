@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "name": "Newark Liberty International Airport"
+    },
+    {
+      "name": "San Francisco International Airport"
+    },
+    {
+      "name": "Los Angeles International Airport"
+    },
+    {
+      "name": "Miami International Airport"
+    },
+    {
+      "name": "Hartsfield-Jackson Atlanta International Airport"
+    }
+  ],
+  "tokens": 1474,
+  "time": 5.208477258682251
+}

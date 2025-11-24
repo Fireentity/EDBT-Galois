@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "column1": "Canberra"
+    },
+    {
+      "column1": "Bras\u00edlia"
+    },
+    {
+      "column1": "Ottawa"
+    },
+    {
+      "column1": "Ankara"
+    },
+    {
+      "column1": "Naypyidaw"
+    },
+    {
+      "column1": "Nur-Sultan"
+    },
+    {
+      "column1": "Islamabad"
+    },
+    {
+      "column1": "Belmopan"
+    },
+    {
+      "column1": "Valletta"
+    },
+    {
+      "column1": "Ngerulmud"
+    },
+    {
+      "column1": "Vaduz"
+    }
+  ],
+  "tokens": 2662,
+  "time": 38.84712529182434
+}

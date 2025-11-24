@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "population": 4700000,
+      "area_squared_miles": 56153
+    }
+  ],
+  "tokens": 1154,
+  "time": 3.752091646194458
+}

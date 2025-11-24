@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "name": "Franklin Pierce",
+      "party": "Democratic",
+      "start_year": 1853,
+      "end_year": 1857,
+      "cardinal_number": "14th president"
+    },
+    {
+      "name": "James Buchanan",
+      "party": "Democratic",
+      "start_year": 1857,
+      "end_year": 1861,
+      "cardinal_number": "15th president"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": "22nd president"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": "24th president"
+    }
+  ],
+  "tokens": 1458,
+  "time": 38.69533157348633
+}

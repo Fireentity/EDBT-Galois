@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "column1": "Democratic-Republican Party",
+      "column2": 5
+    },
+    {
+      "column1": "Democratic Party",
+      "column2": 5
+    },
+    {
+      "column1": "Whig Party",
+      "column2": 4
+    },
+    {
+      "column1": "Republican Party",
+      "column2": 2
+    },
+    {
+      "column1": "National Union Party",
+      "column2": 1
+    }
+  ],
+  "tokens": 807,
+  "time": 9.216722011566162
+}

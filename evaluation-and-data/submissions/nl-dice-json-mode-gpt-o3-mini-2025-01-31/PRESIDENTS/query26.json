@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "Republican Party",
+      "wins": 14
+    },
+    {
+      "party": "Democratic Party",
+      "wins": 12
+    }
+  ],
+  "tokens": 996,
+  "time": 28.615389823913574
+}

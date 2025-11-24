@@ -31,6 +31,8 @@ models=(
   "nl-dice-json-mode-watsonx-llama-3-3-70B-instruct"
   "nl-dice-json-mode-watsonx-llama-4-maverick-17B-128E-instruct-fp8"
   "nl-dice-json-mode-mistral-medium-2505"
+  "nl-dice-json-mode-gpt-o3-mini-2025-01-31"
+  "nl-dice-json-mode-gpt-4o-mini"
 )
 
 for model in "${models[@]}"; do

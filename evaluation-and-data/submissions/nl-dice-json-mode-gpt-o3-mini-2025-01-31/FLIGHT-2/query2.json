@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "column1": "Please clarify what you mean by 'flights': are you asking for the total number of scheduled commercial flights operating within the U.S. on a typical day, the total over a certain time period, or something else?"
+    }
+  ],
+  "tokens": 2046,
+  "time": 18.42484951019287
+}

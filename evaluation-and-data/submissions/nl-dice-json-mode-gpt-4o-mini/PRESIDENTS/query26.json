@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "column1": "Democratic Party",
+      "column2": 7
+    },
+    {
+      "column1": "Republican Party",
+      "column2": 8
+    },
+    {
+      "column1": "Progressive Party",
+      "column2": 1
+    }
+  ],
+  "tokens": 763,
+  "time": 8.139023065567017
+}

@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "city_name": "Springfield",
+      "state_name": "Illinois"
+    },
+    {
+      "city_name": "Springfield",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Springfield",
+      "state_name": "Missouri"
+    },
+    {
+      "city_name": "Springfield",
+      "state_name": "Ohio"
+    }
+  ],
+  "tokens": 1127,
+  "time": 4.634007692337036
+}

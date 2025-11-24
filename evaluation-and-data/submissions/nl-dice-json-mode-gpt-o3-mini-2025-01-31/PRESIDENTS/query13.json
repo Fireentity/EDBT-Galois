@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "party": "Acci\u00f3n Democr\u00e1tica",
+      "wins": 6
+    },
+    {
+      "party": "COPEI",
+      "wins": 2
+    },
+    {
+      "party": "Convergencia Nacional",
+      "wins": 1
+    },
+    {
+      "party": "Fifth Republic Movement",
+      "wins": 1
+    }
+  ],
+  "tokens": 1516,
+  "time": 53.37168788909912
+}

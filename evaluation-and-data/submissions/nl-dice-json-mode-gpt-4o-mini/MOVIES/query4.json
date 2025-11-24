@@ -1,0 +1,50 @@
+{
+  "result_set": [
+    {
+      "column1": "A.I. Artificial Intelligence",
+      "column2": 2001
+    },
+    {
+      "column1": "Minority Report",
+      "column2": 2002
+    },
+    {
+      "column1": "Catch Me If You Can",
+      "column2": 2002
+    },
+    {
+      "column1": "The Terminal",
+      "column2": 2004
+    },
+    {
+      "column1": "War of the Worlds",
+      "column2": 2005
+    },
+    {
+      "column1": "Munich",
+      "column2": 2005
+    },
+    {
+      "column1": "Bridge of Spies",
+      "column2": 2015
+    },
+    {
+      "column1": "The BFG",
+      "column2": 2016
+    },
+    {
+      "column1": "The Post",
+      "column2": 2017
+    },
+    {
+      "column1": "Ready Player One",
+      "column2": 2018
+    },
+    {
+      "column1": "West Side Story",
+      "column2": 2021
+    }
+  ],
+  "tokens": 780,
+  "time": 8.601428985595703
+}

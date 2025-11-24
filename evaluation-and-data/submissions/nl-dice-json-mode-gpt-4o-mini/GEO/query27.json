@@ -1,0 +1,106 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39500000,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Texas",
+      "population": 29100000,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Florida",
+      "population": 21800000,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "New York",
+      "population": 19800000,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12800000,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12600000,
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11800000,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10700000,
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10400000,
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10100000,
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 9300000,
+      "capital": "Trenton"
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8600000,
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "Washington",
+      "population": 7700000,
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7300000,
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 6900000,
+      "capital": "Boston"
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6900000,
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6800000,
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Missouri",
+      "population": 6200000,
+      "capital": "Jefferson City"
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6100000,
+      "capital": "Annapolis"
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5900000,
+      "capital": "Madison"
+    }
+  ],
+  "tokens": 1982,
+  "time": 19.47122883796692
+}

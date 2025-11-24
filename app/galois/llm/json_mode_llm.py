@@ -38,175 +38,122 @@ class JsonModeModel(str, Enum):
 
 # Factory for creating model instances
 MODEL_FACTORY = {
-    JsonModeModel.GPT_4O: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4O: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4O_2024_11_20: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4O_2024_11_20: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-2024-11-20",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4O_2024_08_06: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4O_2024_08_06: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-2024-08-06",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4O_2024_05_13: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4O_2024_05_13: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-2024-05-13",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4O_MINI: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4O_MINI: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-mini",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4O_MINI_2024_07_18: lambda key, temperature, max_tokens, min_tokens,
-                                                 frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4O_MINI_2024_07_18: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4o-mini-2024-07-18",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4_TURBO: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4_TURBO: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4-turbo",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4_TURBO_2024_04_09: lambda key, temperature, max_tokens, min_tokens,
-                                                 frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4_TURBO_2024_04_09: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4-turbo-2024-04-09",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4_TURBO_PREVIEW: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4_TURBO_PREVIEW: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4-turbo-preview",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4_0125_PREVIEW: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4_0125_PREVIEW: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4-0125-preview",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_4_1106_PREVIEW: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_4_1106_PREVIEW: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-4-1106-preview",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_35_TURBO: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_35_TURBO: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-3.5-turbo",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_35_TURBO_0125: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_35_TURBO_0125: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-3.5-turbo-0125",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.GPT_35_TURBO_1106: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.GPT_35_TURBO_1106: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="gpt-3.5-turbo-1106",
         temperature=temperature,
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
     # Reasoning models - no temperature parameter
-    JsonModeModel.O3_MINI: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.O3_MINI: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="o3-mini",
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.O3_MINI_2025_01_31: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.O3_MINI_2025_01_31: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="o3-mini-2025-01-31",
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
-    JsonModeModel.O4_MINI: lambda key, temperature, max_tokens, min_tokens, frequency_penalty: ChatOpenAI(
+    JsonModeModel.O4_MINI: lambda key, temperature, max_tokens, frequency_penalty: ChatOpenAI(
         api_key=key,
         model="o4-mini",
         max_tokens=max_tokens,
-        model_kwargs={
-            "min_tokens": min_tokens,
-            "frequency_penalty": frequency_penalty,
-        },
+        frequency_penalty=frequency_penalty
     ),
 }
 
@@ -231,25 +178,22 @@ class JsonModeLLM(LargeLanguageModel):
             temperature: float,
             model: JsonModeModel,
             max_tokens: Optional[int] = None,
-            min_tokens: Optional[int] = None,
             frequency_penalty: Optional[float] = None,
     ):
         """Initialize the ChatGPT LLM wrapper to use JSON mode."""
         self.model = model
         self.max_tokens = max_tokens
-        self.min_tokens = min_tokens
         self.frequency_penalty = frequency_penalty
         self.temperature = temperature
         self._client = MODEL_FACTORY[model](
             key=api_key,
             temperature=temperature,
             max_tokens=max_tokens,
-            min_tokens=min_tokens,
             frequency_penalty=frequency_penalty,
         )
 
-    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
-
+    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel]) -> Tuple[
+        List[BaseModel], int]:
         llm = self._client.bind(response_format={"type": "json_object"})
 
         lc_messages = [

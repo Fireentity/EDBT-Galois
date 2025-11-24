@@ -1,0 +1,11 @@
+{
+  "result_set": [
+    {
+      "city_name": "Seattle",
+      "population": 737000,
+      "state_name": "Washington"
+    }
+  ],
+  "tokens": 1871,
+  "time": 19.25343894958496
+}

@@ -1,0 +1,174 @@
+{
+  "result_set": [
+    {
+      "column1": "Libya",
+      "column2": 1951
+    },
+    {
+      "column1": "Sudan",
+      "column2": 1956
+    },
+    {
+      "column1": "Ghana",
+      "column2": 1957
+    },
+    {
+      "column1": "Guinea",
+      "column2": 1958
+    },
+    {
+      "column1": "Mali",
+      "column2": 1960
+    },
+    {
+      "column1": "Niger",
+      "column2": 1960
+    },
+    {
+      "column1": "Nigeria",
+      "column2": 1960
+    },
+    {
+      "column1": "Senegal",
+      "column2": 1960
+    },
+    {
+      "column1": "Mauritania",
+      "column2": 1960
+    },
+    {
+      "column1": "Somalia",
+      "column2": 1960
+    },
+    {
+      "column1": "Benin",
+      "column2": 1960
+    },
+    {
+      "column1": "Burkina Faso",
+      "column2": 1960
+    },
+    {
+      "column1": "C\u00f4te d'Ivoire",
+      "column2": 1960
+    },
+    {
+      "column1": "Chad",
+      "column2": 1960
+    },
+    {
+      "column1": "Central African Republic",
+      "column2": 1960
+    },
+    {
+      "column1": "Republic of the Congo",
+      "column2": 1960
+    },
+    {
+      "column1": "Gabon",
+      "column2": 1960
+    },
+    {
+      "column1": "Cameroon",
+      "column2": 1960
+    },
+    {
+      "column1": "Togo",
+      "column2": 1960
+    },
+    {
+      "column1": "Madagascar",
+      "column2": 1960
+    },
+    {
+      "column1": "Democratic Republic of the Congo",
+      "column2": 1960
+    },
+    {
+      "column1": "Cyprus",
+      "column2": 1960
+    },
+    {
+      "column1": "Jamaica",
+      "column2": 1962
+    },
+    {
+      "column1": "Trinidad and Tobago",
+      "column2": 1962
+    },
+    {
+      "column1": "Uganda",
+      "column2": 1962
+    },
+    {
+      "column1": "Kenya",
+      "column2": 1963
+    },
+    {
+      "column1": "Malawi",
+      "column2": 1964
+    },
+    {
+      "column1": "Zambia",
+      "column2": 1964
+    },
+    {
+      "column1": "Gambia",
+      "column2": 1965
+    },
+    {
+      "column1": "Botswana",
+      "column2": 1966
+    },
+    {
+      "column1": "Lesotho",
+      "column2": 1966
+    },
+    {
+      "column1": "Mauritius",
+      "column2": 1968
+    },
+    {
+      "column1": "Swaziland (Eswatini)",
+      "column2": 1968
+    },
+    {
+      "column1": "Equatorial Guinea",
+      "column2": 1968
+    },
+    {
+      "column1": "Belize",
+      "column2": 1981
+    },
+    {
+      "column1": "Antigua and Barbuda",
+      "column2": 1981
+    },
+    {
+      "column1": "Saint Kitts and Nevis",
+      "column2": 1983
+    },
+    {
+      "column1": "Brunei",
+      "column2": 1984
+    },
+    {
+      "column1": "Namibia",
+      "column2": 1990
+    },
+    {
+      "column1": "Eritrea",
+      "column2": 1993
+    },
+    {
+      "column1": "Timor-Leste",
+      "column2": 2002
+    },
+    {
+      "column1": "South Sudan",
+      "column2": 2011
+    }
+  ],
+  "tokens": 2527,
+  "time": 27.03719449043274
+}
