@@ -1,8 +1,8 @@
 {
-  "nl-dice-json-mode-gpt-4o-mini": {
-    "query_file": "queries_*.txt"
+  "sql-dice-structured-output-watsonx-granite-3-3-8B-instruct": {
+    "query_file": "queries_*.sql"
   },
-  "nl-dice-json-mode-gpt-o3-mini-2025-01-31": {
-    "query_file": "queries_*.txt"
+  "sql-dice-structured-output-watsonx-llama-3-3-70B-instruct": {
+    "query_file": "queries_*.sql"
   }
 }

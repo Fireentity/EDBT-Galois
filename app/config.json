@@ -381,6 +381,133 @@
           "max_tokens": 5000
         }
       }
+    },
+    "sql-dice-structured-output-watsonx-granite-3-3-8B-instruct": {
+      "query_executor": {
+        "kind": "dice-structured-output",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "GRANITE_3_3_8B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.17
+        }
+      }
+    },
+    "sql-dice-structured-output-watsonx-granite-4-h-small": {
+      "query_executor": {
+        "kind": "dice-structured-output",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "GRANITE_4_H_SMALL",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    },
+    "sql-dice-structured-output-watsonx-llama-3-3-70B-instruct": {
+      "query_executor": {
+        "kind": "dice-structured-output",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "LLAMA_3_3_70B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    },
+    "sql-dice-structured-output-watsonx-llama-4-maverick-17B-128E-instruct-fp8": {
+      "query_executor": {
+        "kind": "dice-structured-output",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    },
+    "sql-dice-structured-output-mistral-medium-2505": {
+      "query_executor": {
+        "kind": "dice-structured-output",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+          "temperature": 0,
+          "model": "MISTRAL_MEDIUM_2505",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+          "max_tokens": 5000,
+          "repetition_penalty": 1.05
+        }
+      }
+    },
+    "sql-dice-structured-output-gpt-4o-mini": {
+      "query_executor": {
+        "kind": "dice-structured-output",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "structured-output-generic",
+          "api_key": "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",
+          "temperature": 0,
+          "model": "GPT_4O_MINI",
+          "max_tokens": 5000
+        }
+      }
+    },
+    "sql-dice-structured-output-gpt-o3-mini-2025-01-31": {
+      "query_executor": {
+        "kind": "dice-structured-output",
+        "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
+        "knowledge_exploration_user_prompt": "{QUERY}",
+        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "llm": {
+          "kind": "structured-output-generic",
+          "api_key": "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",
+          "temperature": 0,
+          "model": "O3_MINI_2025_01_31",
+          "max_tokens": 5000
+        }
+      }
     }
   }
 }

@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "name": "Amsterdam Airport Schiphol (AMS)"
+    },
+    {
+      "name": "Rotterdam The Hague Airport (RTM)"
+    },
+    {
+      "name": "Groningen Airport Eelde (GRQ)"
+    },
+    {
+      "name": "Maastricht Aachen Airport (MST)"
+    }
+  ],
+  "tokens": 1406,
+  "time": 7.759248495101929
+}

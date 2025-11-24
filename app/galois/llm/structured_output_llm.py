@@ -10,6 +10,8 @@ from langchain_openai import ChatOpenAI
 from langchain_core.messages import SystemMessage, HumanMessage
 from langchain_core.callbacks import BaseCallbackHandler
 
+from .large_language_model import LargeLanguageModel
+
 logger = logging.getLogger(__name__)
 
 
@@ -115,7 +117,7 @@ class _UsageCallback(BaseCallbackHandler):
         self.total_tokens += int(usage.get("total_tokens", 0))
 
 
-class StructuredOutputLLM:
+class StructuredOutputLLM(LargeLanguageModel):
     def __init__(
             self,
             api_key: str,

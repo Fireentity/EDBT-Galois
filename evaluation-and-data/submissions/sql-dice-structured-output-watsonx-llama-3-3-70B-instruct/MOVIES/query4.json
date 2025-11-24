@@ -1,0 +1,58 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002
+    },
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002
+    },
+    {
+      "originaltitle": "The Terminal",
+      "startyear": 2004
+    },
+    {
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005
+    },
+    {
+      "originaltitle": "Indiana Jones 4",
+      "startyear": 2008
+    },
+    {
+      "originaltitle": "The Adventures of Tintin",
+      "startyear": 2011
+    },
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012
+    },
+    {
+      "originaltitle": "Bridge of Spies",
+      "startyear": 2015
+    },
+    {
+      "originaltitle": "The BFG",
+      "startyear": 2016
+    },
+    {
+      "originaltitle": "Ready Player One",
+      "startyear": 2018
+    },
+    {
+      "originaltitle": "West Side Story",
+      "startyear": 2021
+    }
+  ],
+  "tokens": 811,
+  "time": 13.740784883499146
+}

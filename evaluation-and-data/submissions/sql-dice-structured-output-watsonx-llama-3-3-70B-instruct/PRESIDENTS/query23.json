@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": null,
+      "cardinal_number": null
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": null
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": "22"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": "22"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": null
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": "24"
+    }
+  ],
+  "tokens": 698,
+  "time": 13.557146310806274
+}

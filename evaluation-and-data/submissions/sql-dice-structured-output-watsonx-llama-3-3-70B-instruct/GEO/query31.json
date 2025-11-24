@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "state_name": "Oregon",
+      "capital": null,
+      "population": null
+    },
+    {
+      "state_name": null,
+      "capital": "Salem",
+      "population": null
+    },
+    {
+      "state_name": null,
+      "capital": null,
+      "population": 4237251
+    },
+    {
+      "state_name": "Colorado",
+      "capital": null,
+      "population": null
+    },
+    {
+      "state_name": null,
+      "capital": "Denver",
+      "population": null
+    },
+    {
+      "state_name": null,
+      "capital": null,
+      "population": 5758741
+    },
+    {
+      "state_name": "Arizona",
+      "capital": null,
+      "population": null
+    },
+    {
+      "state_name": null,
+      "capital": "Phoenix",
+      "population": null
+    },
+    {
+      "state_name": null,
+      "capital": null,
+      "population": 7278717
+    },
+    {
+      "state_name": "Washington",
+      "capital": null,
+      "population": null
+    },
+    {
+      "state_name": null,
+      "capital": "Olympia",
+      "population": null
+    },
+    {
+      "state_name": null,
+      "capital": null,
+      "population": 7535591
+    }
+  ],
+  "tokens": 1449,
+  "time": 14.618109226226807
+}

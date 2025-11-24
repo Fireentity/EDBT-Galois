@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "name": "Barack Obama",
+      "party": "Democrat"
+    },
+    {
+      "name": "Donald Trump",
+      "party": "Republican"
+    },
+    {
+      "name": "Joe Biden",
+      "party": "Democrat"
+    }
+  ],
+  "tokens": 565,
+  "time": 2.8727829456329346
+}

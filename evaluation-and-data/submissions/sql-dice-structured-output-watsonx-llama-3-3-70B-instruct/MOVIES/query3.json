@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "The Adventures of Quentin Durward",
+      "startyear": 1955
+    },
+    {
+      "originaltitle": "Tip on a Dead Jockey",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "Jailhouse Rock",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The Thin Gray Line",
+      "startyear": 1958
+    },
+    {
+      "originaltitle": "The Last Challenge",
+      "startyear": 1967
+    }
+  ],
+  "tokens": 551,
+  "time": 7.889562606811523
+}

@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": null,
+      "cardinal_number": null
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": null,
+      "cardinal_number": null
+    }
+  ],
+  "tokens": 631,
+  "time": 3.1845688819885254
+}

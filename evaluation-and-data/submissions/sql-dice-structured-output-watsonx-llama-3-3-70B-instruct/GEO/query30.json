@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alaska\u201d, \u201ccapital\u201d: \u201cJuneau\u201d},",
+      "capital": null
+    },
+    {
+      "state_name": "California\u201d, \u201ccapital\u201d: \u201cSacramento\u201d},",
+      "capital": null
+    },
+    {
+      "state_name": "Texas\u201d, \u201ccapital\u201d: \u201cAustin\u201d}",
+      "capital": null
+    }
+  ],
+  "tokens": 1262,
+  "time": 7.90091347694397
+}

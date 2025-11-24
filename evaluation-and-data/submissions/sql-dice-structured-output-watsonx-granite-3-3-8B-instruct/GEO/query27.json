@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "state_name": "California', ",
+      "population": null,
+      "capital": null
+    },
+    {
+      "state_name": "Texas', ",
+      "population": 39512223,
+      "capital": null
+    },
+    {
+      "state_name": "Florida', ",
+      "population": 21477737,
+      "capital": null
+    },
+    {
+      "state_name": "New York', ",
+      "population": 19453561,
+      "capital": null
+    },
+    {
+      "state_name": "Pennsylvania' ",
+      "population": 12801989,
+      "capital": null
+    }
+  ],
+  "tokens": 1347,
+  "time": 3.9719197750091553
+}

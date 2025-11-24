@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Ivanhoe"
+    },
+    {
+      "originaltitle": "The Adventures of Quentin Durward"
+    },
+    {
+      "originaltitle": "Jailhouse Rock"
+    },
+    {
+      "originaltitle": "The Last Challenge"
+    },
+    {
+      "originaltitle": "The Thin Gray Line"
+    },
+    {
+      "originaltitle": "The Hessian Renegades"
+    },
+    {
+      "originaltitle": "The Sky Pilot"
+    },
+    {
+      "originaltitle": "Wild Horse Mesa"
+    },
+    {
+      "originaltitle": "The Medicine Man"
+    },
+    {
+      "originaltitle": "Vengeance Valley"
+    }
+  ],
+  "tokens": 608,
+  "time": 9.032539367675781
+}

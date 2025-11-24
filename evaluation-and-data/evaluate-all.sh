@@ -33,6 +33,8 @@ models=(
   "nl-dice-json-mode-mistral-medium-2505"
   "nl-dice-json-mode-gpt-o3-mini-2025-01-31"
   "nl-dice-json-mode-gpt-4o-mini"
+  "sql-dice-structured-output-watsonx-llama-3-3-70B-instruct"
+  "sql-dice-structured-output-watsonx-granite-3-3-8B-instruct"
 )
 
 for model in "${models[@]}"; do

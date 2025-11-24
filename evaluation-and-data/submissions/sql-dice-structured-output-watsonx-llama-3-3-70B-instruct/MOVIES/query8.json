@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "startyear": 2012,
+      "count": null
+    },
+    {
+      "startyear": null,
+      "count": 2
+    }
+  ],
+  "tokens": 736,
+  "time": 11.820803880691528
+}

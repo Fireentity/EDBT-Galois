@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can (2002)",
+      "startyear": 2002,
+      "genres": null,
+      "birthyear": null
+    },
+    {
+      "originaltitle": null,
+      "startyear": null,
+      "genres": "Biography, Comedy, Crime",
+      "birthyear": null
+    },
+    {
+      "originaltitle": null,
+      "startyear": null,
+      "genres": null,
+      "birthyear": 1965
+    }
+  ],
+  "tokens": 760,
+  "time": 3.8666579723358154
+}

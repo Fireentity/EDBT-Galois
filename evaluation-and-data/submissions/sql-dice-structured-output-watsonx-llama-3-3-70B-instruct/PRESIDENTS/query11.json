@@ -1,0 +1,62 @@
+{
+  "result_set": [
+    {
+      "name": "Antonio Guzm\u00e1n",
+      "party": "Conservative",
+      "start_year": 1851,
+      "end_year": null,
+      "cardinal_number": null
+    },
+    {
+      "name": "Antonio Guzm\u00e1n",
+      "party": "Conservative",
+      "start_year": 1851,
+      "end_year": 1855,
+      "cardinal_number": null
+    },
+    {
+      "name": "Antonio Guzm\u00e1n",
+      "party": "Conservative",
+      "start_year": 1851,
+      "end_year": 1855,
+      "cardinal_number": "11"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n",
+      "party": "Conservative",
+      "start_year": 1851,
+      "end_year": 1855,
+      "cardinal_number": "11"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n",
+      "party": "Conservative",
+      "start_year": 1851,
+      "end_year": 1855,
+      "cardinal_number": "11"
+    },
+    {
+      "name": "Juli\u00e1n Castro",
+      "party": "Conservative",
+      "start_year": 1858,
+      "end_year": null,
+      "cardinal_number": null
+    },
+    {
+      "name": "Juli\u00e1n Castro",
+      "party": "Conservative",
+      "start_year": 1858,
+      "end_year": 1859,
+      "cardinal_number": null
+    },
+    {
+      "name": "Juli\u00e1n Castro",
+      "party": "Conservative",
+      "start_year": 1858,
+      "end_year": 1859,
+      "cardinal_number": "13"
+    }
+  ],
+  "tokens": 944,
+  "time": 17.33837866783142
+}

@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "party": "Liberal\u201d, \u201cnum\u201d: 2}, {",
+      "num": null
+    },
+    {
+      "party": "Conservative\u201d, \u201cnum\u201d: 1}]} \u2192  {",
+      "num": null
+    },
+    {
+      "party": "Liberal\u201d, \u201cnum\u201d: 2}, {",
+      "num": null
+    },
+    {
+      "party": "Conservative\u201d, \u201cnum\u201d: 1} \u2192 {",
+      "num": null
+    }
+  ],
+  "tokens": 658,
+  "time": 11.205552101135254
+}
