@@ -1,56 +1,11 @@
 {
   "result_set": [
     {
-      "state_name": "California', ",
+      "state_name": "California, US - CA, US, United States of America, North America, Earth, Solar System, Milky Way Galaxy, Universe, Observable universe, Multiverse, Potential multiverse, Everything, Reality, Existence, Cosmos, All that is, Being, World, Dv\u0101para Yuga, Kali Yuga, Satya Yuga, Treta Yuga, Maha Pralaya, Manvantara, Kalpa, Day of Brahma, Night of Brahma, Life, Death, Afterlife, Hereafter, Other side, Here and now, Present, Now, Time, Eternity, Infinity, Alpha and Omega, Beginningless, Endless, Boundless, Limitless, Infinite, Immense, Vast, Extensive, Spacious, Roomy, Ample, Generous, Liberal, Bounteous, Plentiful, Copious, Profuse, Abundant, Rich, Wealthy, Prosperous, Thriving, Flourishing, Successful, Advantageous, Beneficial, Propitious, Fortunate, Lucky, Auspicious, Promising, Encouraging, Hopeful, Optimistic, Positive, Constructive, Progressive, Dynamic, Energetic, Active, Busy, Industrious, Hardworking, Laborious, Assiduous, Persevering, Persistent, Tenacious, Determined, Resolute, Steadfast, Constant, Faithful, Loyal, Devoted, Committed, Dedicated, Conscientious, Scrupulous, Meticulous, Careful, Cautious, Wary, Alert, Watchful, Observant, Attentive, Listening, Hearing, Sound, Clear, Distinct, Intelligible, Comprehensible, Understandable, Graspable, Fathomable, Meet, Fitting, Appropriate, Suitable, Right, Correct, Accurate, Precise, Exact, True, Real, Genuine, Authentic, Original, Actual, Current, Modern, Contemporary, Up-to-date, Latest, Newest, Recent, Modernized, Updated, Improved, Bettered, Advanced, Developed, Refined, Polished, Smooth, Even, Uniform, Consistent, Regular, Normal, Typical, Standard, Ordinary, Commonplace, Everyday, Usual, Routine, Customary, Traditional, Established, Settled, Fixed, Determined, Decided, Resolved, Agreed upon, Accepted, Admitted, Acknowledged, Confirmed, Verified, Certified, Attested, Sworn, Affirmed, Pledged, Promised, Guaranteed, Ensured, Secured, Safe, Protected, Shielded, Invulnerable, Impregnable, Fortified, Strengthened, Reinforced, Solid, Robust, Strong, Powerful, Mighty, Forceful, Effective, Potent, Efficacious, Operative, Functional, Working, Operating, Running, Going, Moving, Changing, Altering, Modifying, Adjusting, Regulating, Controlling, Directing, Guiding, Leading, Supervising, Overseeing, Monitoring, Checking, Verifying, Confirming, Validating, Authenticating, Authorizing, Sanctioning, Licensing, Legalizing, Legitimizing, Justifying, Rationalizing, Explaining, Interpreting, Translating, Rendering, Expressing, Representing, Depicting, Portraying, Illustrating, Describing, Narrating, Relating, Reporting, Announcing, Broadcasting, Disseminating, Distributing, Circulating, Publicizing, Promoting, Advertising, Marketing, Merchandising, Selling, Buying, Possessing, Owning, Holding, Keeping, Retaining, Maintaining, Preserving, Protecting, Defending, Supporting, Backing, Patronizing, Subsidizing, Financing, Funding, Granting, Donating, Contributing, Offering, Presenting, Giving, Bestowing, Endowing, Equipping, Arming, Weaponizing, Militarizing, Warlike, Hostile, Aggressive, Violent, Brutal, Cruel, Harsh, Severe, Rigorous, Stringent, Strict, Demanding, Insisting, Persisting, Continuing, Lasting, Enduring, Durable, Long-lasting, Permanent, Eternal, Undying, Ageless, Timeless, Changeless, Immutability, Constancy, Ste",
       "capital": null,
       "population": null
-    },
-    {
-      "state_name": "California' , ",
-      "capital": "Sacramento",
-      "population": 39250671
-    },
-    {
-      "state_name": "Texas', ",
-      "capital": null,
-      "population": null
-    },
-    {
-      "state_name": "Texas' , ",
-      "capital": "Austin",
-      "population": 29145505
-    },
-    {
-      "state_name": "Florida', ",
-      "capital": null,
-      "population": null
-    },
-    {
-      "state_name": "Florida' , ",
-      "capital": "Tallahassee",
-      "population": 21477737
-    },
-    {
-      "state_name": "New York', ",
-      "capital": null,
-      "population": null
-    },
-    {
-      "state_name": "New York' , ",
-      "capital": "Albany",
-      "population": 19453561
-    },
-    {
-      "state_name": "Pennsylvania', ",
-      "capital": null,
-      "population": null
-    },
-    {
-      "state_name": "Pennsylvania' , ",
-      "capital": "Harrisburg",
-      "population": 12801989
     }
   ],
-  "tokens": 1621,
-  "time": 5.720876455307007
+  "tokens": 2357,
+  "time": 12.311008214950562
 }

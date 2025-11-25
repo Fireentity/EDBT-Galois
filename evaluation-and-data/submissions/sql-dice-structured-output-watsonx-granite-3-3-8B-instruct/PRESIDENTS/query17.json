@@ -1,5 +1,9 @@
 {
-  "result_set": [],
-  "tokens": 424,
-  "time": 1.8009397983551025
+  "result_set": [
+    {
+      "name": "null"
+    }
+  ],
+  "tokens": 435,
+  "time": 18.27981400489807
 }

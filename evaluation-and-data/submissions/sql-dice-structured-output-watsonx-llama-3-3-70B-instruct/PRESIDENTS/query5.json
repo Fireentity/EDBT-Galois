@@ -1,12 +1,15 @@
 {
   "result_set": [
     {
-      "name": "Antonio Guzm\u00e1n"
+      "name": "Antonio Guzm\u00e1n Blanco"
     },
     {
-      "name": "R\u00f3mulo Gallegos"
+      "name": "Raimundo Andueza Palacio"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\u00fal"
     }
   ],
-  "tokens": 570,
-  "time": 9.286837100982666
+  "tokens": 378,
+  "time": 4.389358758926392
 }

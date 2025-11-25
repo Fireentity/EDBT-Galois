@@ -1,67 +1,7 @@
 {
   "result_set": [
     {
-      "name": "Abraham Lincoln",
-      "party": "Republican"
-    },
-    {
-      "name": "Ulysses S. Grant",
-      "party": "Republican"
-    },
-    {
-      "name": "Rutherford B. Hayes",
-      "party": "Republican"
-    },
-    {
-      "name": "James A. Garfield",
-      "party": "Republican"
-    },
-    {
-      "name": "Benjamin Harrison",
-      "party": "Republican"
-    },
-    {
-      "name": "William McKinley",
-      "party": "Republican"
-    },
-    {
-      "name": "Theodore Roosevelt",
-      "party": "Republican"
-    },
-    {
-      "name": "William Howard Taft",
-      "party": "Republican"
-    },
-    {
-      "name": "Warren G. Harding",
-      "party": "Republican"
-    },
-    {
-      "name": "Calvin Coolidge",
-      "party": "Republican"
-    },
-    {
-      "name": "Herbert Hoover",
-      "party": "Republican"
-    },
-    {
-      "name": "Dwight D. Eisenhower",
-      "party": "Republican"
-    },
-    {
-      "name": "Richard Nixon",
-      "party": "Republican"
-    },
-    {
-      "name": "Gerald R. Ford",
-      "party": "Republican"
-    },
-    {
-      "name": "Ronald Reagan",
-      "party": "Republican"
-    },
-    {
-      "name": "George H.W. Bush",
+      "name": "Donald Trump",
       "party": "Republican"
     },
     {
@@ -69,10 +9,38 @@
       "party": "Republican"
     },
     {
-      "name": "Donald J. Trump",
+      "name": "George H.W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "Ronald Reagan",
+      "party": "Republican"
+    },
+    {
+      "name": "Richard Nixon",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "Herbert Hoover",
+      "party": "Republican"
+    },
+    {
+      "name": "Calvin Coolidge",
+      "party": "Republican"
+    },
+    {
+      "name": "Warren G. Harding",
+      "party": "Republican"
+    },
+    {
+      "name": "William McKinley",
       "party": "Republican"
     }
   ],
-  "tokens": 908,
-  "time": 21.44958758354187
+  "tokens": 541,
+  "time": 10.91169261932373
 }

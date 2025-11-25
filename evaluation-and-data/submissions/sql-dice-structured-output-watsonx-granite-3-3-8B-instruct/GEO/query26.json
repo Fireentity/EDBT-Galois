@@ -1,21 +1,16 @@
 {
   "result_set": [
     {
-      "state_name": "Kentucky",
+      "state_name": "Kentucky\u201d, ",
       "population": null,
       "area_squared_miles": null
     },
     {
-      "state_name": "Kentucky",
-      "population": 4467673,
+      "state_name": "Kentucky\u201d , \u201carea_squared_miles\u201d : 40409.167840375494, ",
+      "population": 4503289,
       "area_squared_miles": null
-    },
-    {
-      "state_name": "Kentucky",
-      "population": null,
-      "area_squared_miles": 40409.0
     }
   ],
-  "tokens": 1179,
-  "time": 2.384455442428589
+  "tokens": 1182,
+  "time": 2.5009469985961914
 }

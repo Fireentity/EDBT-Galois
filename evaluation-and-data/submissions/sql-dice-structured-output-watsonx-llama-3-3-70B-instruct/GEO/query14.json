@@ -4,13 +4,10 @@
       "lake_name": "Lake Superior"
     },
     {
-      "lake_name": "Lake Huron"
-    },
-    {
       "lake_name": "Lake Michigan"
     },
     {
-      "lake_name": "Lake Erie"
+      "lake_name": "Lake Huron"
     },
     {
       "lake_name": "Great Salt Lake"
@@ -19,18 +16,9 @@
       "lake_name": "Lake Ontario"
     },
     {
-      "lake_name": "Lake Mead"
-    },
-    {
-      "lake_name": "Lake Powell"
-    },
-    {
-      "lake_name": "Lake Sakakawea"
-    },
-    {
-      "lake_name": "Lake Oahe"
+      "lake_name": "Lake Erie"
     }
   ],
-  "tokens": 1249,
-  "time": 10.067073106765747
+  "tokens": 1002,
+  "time": 3.3797874450683594
 }

@@ -4,6 +4,6 @@
       "count(DISTINCT usa_state_traversed)": 12
     }
   ],
-  "tokens": 1130,
-  "time": 1.9029459953308105
+  "tokens": 1131,
+  "time": 2.694282054901123
 }

@@ -2,31 +2,31 @@
   "result_set": [
     {
       "name": "George Washington",
-      "party": "No Party"
+      "party": "null"
     },
     {
       "name": "John Adams",
-      "party": "Federalist"
+      "party": "null"
     },
     {
       "name": "Thomas Jefferson",
-      "party": "Democratic-Republican"
+      "party": "null"
     },
     {
       "name": "James Madison",
-      "party": "Democratic-Republican"
+      "party": "null"
     },
     {
       "name": "James Monroe",
-      "party": "Democratic-Republican"
+      "party": "null"
     },
     {
       "name": "John Quincy Adams",
-      "party": "Democratic-Republican"
+      "party": "null"
     },
     {
       "name": "Andrew Jackson",
-      "party": "Democrat"
+      "party": "Democratic-Republican"
     },
     {
       "name": "Martin Van Buren",
@@ -167,20 +167,8 @@
     {
       "name": "Bill Clinton",
       "party": "Democrat"
-    },
-    {
-      "name": "George W. Bush",
-      "party": "Republican"
-    },
-    {
-      "name": "Barack Obama",
-      "party": "Democrat"
-    },
-    {
-      "name": "Donald Trump",
-      "party": "Republican"
     }
   ],
-  "tokens": 1502,
-  "time": 10.48986005783081
+  "tokens": 1648,
+  "time": 13.462845802307129
 }

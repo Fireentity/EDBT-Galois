@@ -1,15 +1,5 @@
 {
-  "result_set": [
-    {
-      "state_name": "Illinois"
-    },
-    {
-      "state_name": "Massachusetts"
-    },
-    {
-      "state_name": "Missouri"
-    }
-  ],
-  "tokens": 1125,
-  "time": 5.640334367752075
+  "result_set": [],
+  "tokens": 953,
+  "time": 1.883094310760498
 }

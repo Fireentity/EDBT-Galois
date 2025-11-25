@@ -1,46 +1,21 @@
 {
   "result_set": [
     {
-      "state_name": "Alabama (AL) - ALABAMA (US-AL) - Alabama (USA) - State of Alabama (United States of America) - The Heart of Dixie (US-AL) - Cotton State (US-AL) - Yellowhammer State (US-AL) - Birthplace of Helen Keller (US-AL) - First Permanent European Settlement in the US (US-AL) - Capital: Montgomery (US-AL) - Area Squared Miles: 52419 (US-AL) - Population: 4903185 (US-AL) - Density: 93.6 (US-AL)",
+      "state_name": "Alabama",
       "capital": null,
       "area_squared_miles": null
     },
     {
-      "state_name": "Alaska (AK) - Alaska (US-AK) - Last Frontier (US-AK) - Land of the Midnight Sun (US-AK) - The Last Great Frontier (US-AK) - The Final Frontier (US-AK) - The Big Wild (US-AK) - The Last Frontier (US-AK) - Capital: Juneau (US-AK) - Area Squared Miles: 663268 (US-AK) - Population: 731545 (US-AK) - Density: 1.1 (US-AK)",
+      "state_name": "Alaska",
       "capital": null,
       "area_squared_miles": null
     },
     {
-      "state_name": "Arizona (AZ) - Arizona (US-AZ) - Grand Canyon State (US-AZ) - Copper State (US-AZ) - Aztlan (US-AZ) - The Grand Canyon State (US-AZ) - The Valley of the Sun (US-AZ) - The Copper State (US-AZ) - Capital: Phoenix (US-AZ) - Area Squared Miles: 113998 (US-AZ) - Population: 7151502 (US-AZ) - Density: 63.1 (US-AZ)",
-      "capital": null,
-      "area_squared_miles": null
-    },
-    {
-      "state_name": "Arkansas (AR) - Arkansas (US-AR) - Natural State (US-AR) - Ozark Empire (US-AR) - The Natural State (US-AR) - Land of Opportunity (US-AR) - Capital: Little Rock (US-AR) - Area Squared Miles: 53965 (US-AR) - Population: 3017804 (US-AR) - Density: 56.1 (US-AR)",
-      "capital": null,
-      "area_squared_miles": null
-    },
-    {
-      "state_name": "California (CA) - California (US-CA) - Golden State (US-CA) - Eureka (US-CA) - Pacific State (US-CA) - The Golden State (US-CA) - The Land of Milk and Honey (US-CA) - The Golden West (US-CA) - Capital: Sacramento (US-CA) - Area Squared Miles: 163696 (US-CA) - Population: 39538223 (US-CA) - Density: 242.1 (US-CA)",
-      "capital": null,
-      "area_squared_miles": null
-    },
-    {
-      "state_name": "Colorado (CO) - Colorado (US-CO) - Centennial State (US-CO) - Switzerland of America (US-CO) - The Centennial State (US-CO) - The Mountain State (US-CO) - Capital: Denver (US-CO) - Area Squared Miles: 104094 (US-CO) - Population: 5773714 (US-CO) - Density: 55.4 (US-CO)",
-      "capital": null,
-      "area_squared_miles": null
-    },
-    {
-      "state_name": "Connecticut (CT) - Connecticut (US-CT) - Nutmeg State (US-CT) - Constitution State (US-CT) - The Nutmeg State (US-CT) - The Land of Steady Habits (US-CT) - Capital: Hartford (US-CT) - Area Squared Miles: 5544 (US-CT) - Population: 3565287 (US-CT) - Density: 643.1 (US-CT)",
-      "capital": null,
-      "area_squared_miles": null
-    },
-    {
-      "state_name": "Delaware (DE",
+      "state_name": "Arizona",
       "capital": null,
       "area_squared_miles": null
     }
   ],
-  "tokens": 2188,
-  "time": 10.53427243232727
+  "tokens": 1198,
+  "time": 2.8673222064971924
 }

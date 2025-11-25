@@ -1,9 +1,9 @@
 {
   "result_set": [
     {
-      "capital": "Phoenix"
+      "capital": "null"
     }
   ],
-  "tokens": 1336,
-  "time": 3.428908109664917
+  "tokens": 1332,
+  "time": 5.061527729034424
 }

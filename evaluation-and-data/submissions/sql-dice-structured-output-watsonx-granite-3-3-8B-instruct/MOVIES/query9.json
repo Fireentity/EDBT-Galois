@@ -1,5 +1,10 @@
 {
-  "result_set": [],
-  "tokens": 516,
-  "time": 1.8463962078094482
+  "result_set": [
+    {
+      "director": "Christopher Nolan",
+      "director_age": 50
+    }
+  ],
+  "tokens": 541,
+  "time": 3.321190595626831
 }

@@ -8,13 +8,27 @@
       "party": null
     },
     {
+      "name": null,
+      "start_year": 1999,
+      "end_year": 2013,
+      "cardinal_number": null,
+      "party": "United Socialist Party of Venezuela (PSUV)"
+    },
+    {
       "name": "Nicol\u00e1s Maduro",
       "start_year": 2013,
       "end_year": null,
       "cardinal_number": null,
       "party": null
+    },
+    {
+      "name": null,
+      "start_year": 2013,
+      "end_year": 2021,
+      "cardinal_number": null,
+      "party": "PSUV"
     }
   ],
-  "tokens": 572,
-  "time": 2.9244773387908936
+  "tokens": 657,
+  "time": 5.541765928268433
 }

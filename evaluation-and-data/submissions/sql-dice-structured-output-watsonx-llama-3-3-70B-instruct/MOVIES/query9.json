@@ -1,10 +1,10 @@
 {
   "result_set": [
     {
-      "director": "Clint Eastwood",
-      "director_age": 78
+      "director": "Victor Schertzinger",
+      "director_age": 64
     }
   ],
-  "tokens": 630,
-  "time": 12.957663297653198
+  "tokens": 390,
+  "time": 2.647226095199585
 }

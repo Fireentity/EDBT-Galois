@@ -1,14 +1,26 @@
 {
   "result_set": [
     {
-      "state_name": "Texas, United States of America (USA)",
+      "state_name": "Texas",
       "capital": null
     },
     {
-      "state_name": "California, USA",
+      "state_name": null,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "California",
       "capital": null
+    },
+    {
+      "state_name": null,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": null,
+      "capital": "Los Angeles"
     }
   ],
-  "tokens": 1222,
-  "time": 2.578364610671997
+  "tokens": 1260,
+  "time": 3.253885269165039
 }

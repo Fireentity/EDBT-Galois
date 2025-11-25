@@ -195,8 +195,22 @@
       "end_year": null,
       "cardinal_number": null,
       "party": null
+    },
+    {
+      "name": "Warren G. Harding",
+      "start_year": 1921,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Calvin Coolidge",
+      "start_year": 1923,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
     }
   ],
-  "tokens": 1957,
-  "time": 14.556631803512573
+  "tokens": 2119,
+  "time": 54.321645975112915
 }

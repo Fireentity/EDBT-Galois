@@ -1,62 +1,6 @@
 {
   "result_set": [
     {
-      "name": "Hugo Ch\u00e1vez",
-      "start_year": 1999,
-      "end_year": null,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Hugo Ch\u00e1vez",
-      "start_year": 1999,
-      "end_year": 2013,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Hugo Ch\u00e1vez",
-      "start_year": 1999,
-      "end_year": 2013,
-      "cardinal_number": "64th",
-      "party": null
-    },
-    {
-      "name": "Hugo Ch\u00e1vez",
-      "start_year": 1999,
-      "end_year": 2013,
-      "cardinal_number": "64th",
-      "party": "Fifth Republic Movement (MVR), later United Socialist Party of Venezuela (PSUV)"
-    },
-    {
-      "name": "Nicol\u00e1s Maduro",
-      "start_year": 2013,
-      "end_year": null,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Nicol\u00e1s Maduro",
-      "start_year": 2013,
-      "end_year": 2023,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Nicol\u00e1s Maduro",
-      "start_year": 2013,
-      "end_year": 2023,
-      "cardinal_number": "65th",
-      "party": null
-    },
-    {
-      "name": "Nicol\u00e1s Maduro",
-      "start_year": 2013,
-      "end_year": 2023,
-      "cardinal_number": "65th",
-      "party": "United Socialist Party of Venezuela (PSUV)"
-    },
-    {
       "name": "Carlos Andr\u00e9s P\u00e9rez",
       "start_year": 1974,
       "end_year": null,
@@ -65,108 +9,10 @@
     },
     {
       "name": "Carlos Andr\u00e9s P\u00e9rez",
-      "start_year": 1974,
-      "end_year": 1979,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Carlos Andr\u00e9s P\u00e9rez",
-      "start_year": 1974,
-      "end_year": 1979,
-      "cardinal_number": "55th",
-      "party": null
-    },
-    {
-      "name": "Carlos Andr\u00e9s P\u00e9rez",
-      "start_year": 1974,
-      "end_year": 1979,
-      "cardinal_number": "55th",
-      "party": "Acci\u00f3n Democr\u00e1tica (AD)"
-    },
-    {
-      "name": "Carlos Andr\u00e9s P\u00e9rez",
       "start_year": 1989,
       "end_year": null,
       "cardinal_number": null,
       "party": null
-    },
-    {
-      "name": "Carlos Andr\u00e9s P\u00e9rez",
-      "start_year": 1989,
-      "end_year": 1993,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Carlos Andr\u00e9s P\u00e9rez",
-      "start_year": 1989,
-      "end_year": 1993,
-      "cardinal_number": "58th",
-      "party": null
-    },
-    {
-      "name": "Carlos Andr\u00e9s P\u00e9rez",
-      "start_year": 1989,
-      "end_year": 1993,
-      "cardinal_number": "58th",
-      "party": "Acci\u00f3n Democr\u00e1tica (AD)"
-    },
-    {
-      "name": "Rafael Caldera",
-      "start_year": 1969,
-      "end_year": null,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Rafael Caldera",
-      "start_year": 1969,
-      "end_year": 1974,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Rafael Caldera",
-      "start_year": 1969,
-      "end_year": 1974,
-      "cardinal_number": "54th",
-      "party": null
-    },
-    {
-      "name": "Rafael Caldera",
-      "start_year": 1969,
-      "end_year": 1974,
-      "cardinal_number": "54th",
-      "party": "COPEI"
-    },
-    {
-      "name": "Rafael Caldera",
-      "start_year": 1994,
-      "end_year": null,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Rafael Caldera",
-      "start_year": 1994,
-      "end_year": 1999,
-      "cardinal_number": null,
-      "party": null
-    },
-    {
-      "name": "Rafael Caldera",
-      "start_year": 1994,
-      "end_year": 1999,
-      "cardinal_number": "63rd",
-      "party": null
-    },
-    {
-      "name": "Rafael Caldera",
-      "start_year": 1994,
-      "end_year": 1999,
-      "cardinal_number": "63rd",
-      "party": "Convergence"
     },
     {
       "name": "Jaime Lusinchi",
@@ -176,20 +22,41 @@
       "party": null
     },
     {
-      "name": "Jaime Lusinchi",
-      "start_year": 1984,
-      "end_year": 1989,
+      "name": "Luis Herrera Campins",
+      "start_year": 1979,
+      "end_year": null,
       "cardinal_number": null,
       "party": null
     },
     {
-      "name": "Jaime Lusinchi",
-      "start_year": 1984,
-      "end_year": 1989,
-      "cardinal_number": "57th",
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1969,
+      "end_year": null,
+      "cardinal_number": null,
+      "party": null
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": null,
+      "cardinal_number": null,
       "party": null
     }
   ],
-  "tokens": 1988,
-  "time": 53.90564274787903
+  "tokens": 731,
+  "time": 10.755041122436523
 }

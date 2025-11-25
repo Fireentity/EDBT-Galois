@@ -1,14 +1,10 @@
 {
   "result_set": [
     {
-      "startyear": 2012,
+      "startyear": 1999,
       "count": null
-    },
-    {
-      "startyear": null,
-      "count": 2
     }
   ],
-  "tokens": 736,
-  "time": 11.820803880691528
+  "tokens": 379,
+  "time": 2.740658760070801
 }

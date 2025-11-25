@@ -1,14 +1,14 @@
 {
   "result_set": [
     {
-      "party": "Republican Party",
+      "party": "Republican Party, 4 terms (36% of total terms): Eisenhower, Nixon, Reagan, Bush Sr., Bush Jr.) - Total years served: ~58 years (~72% of total years)",
       "num": null
     },
     {
-      "party": "Democratic Party",
+      "party": "Democratic Party, 6 terms (54% of total terms): Wilson, Roosevelt, Truman, Kennedy, Johnson, Carter - Total years served: ~42 years (~52% of total years)",
       "num": null
     }
   ],
-  "tokens": 611,
-  "time": 3.015855312347412
+  "tokens": 716,
+  "time": 4.251178979873657
 }

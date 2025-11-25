@@ -1,14 +1,14 @@
 {
   "result_set": [
     {
-      "party": "Democratic-Republican Party",
+      "party": "Democratic Party or Democracy Party (various spellings over time); National Union Party (briefly merged with Republicans during Reconstruction); Whig Party (before Democrats gained majority); Federalist Party (first major opposition to Democrats); others (e.g., Free Soil Party, Populist Party, etc.) depending on historical context and specific years considered.",
       "num": null
     },
     {
-      "party": "Federalist Party",
-      "num": null
+      "party": null,
+      "num": 23
     }
   ],
-  "tokens": 703,
-  "time": 3.745678424835205
+  "tokens": 780,
+  "time": 4.899735450744629
 }

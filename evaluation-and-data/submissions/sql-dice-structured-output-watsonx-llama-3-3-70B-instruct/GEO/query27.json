@@ -1,11 +1,11 @@
 {
   "result_set": [
     {
-      "state_name": "California\u201d, ",
+      "state_name": "California\u201d,",
       "population": null,
       "capital": null
     }
   ],
-  "tokens": 2180,
-  "time": 31.66310429573059
+  "tokens": 1078,
+  "time": 4.729255676269531
 }

@@ -1,5 +1,10 @@
 {
-  "result_set": [],
-  "tokens": 733,
-  "time": 3.910435676574707
+  "result_set": [
+    {
+      "party": "Democratic Action Party (AD) / National Electoral Council (CNE) / United Socialist Party of Venezuela (PSUV) / Justice First (PJ) / Movement Toward Socialism (MAS) / Homeland for All (PPT) / Popular Will (VP) / A New Era (UNE) / We Can (CP) / Copei / Christian Democracy (DC) / Liberal Constitutionalist Movement (MLC) / Our Land is Not For Sale (MPJ) / Progressive Wave (VP) / Patria Para Todos (PPT) / Avanzada Progresista (AP) / Vanguardia Ciudadana (VC) / Venezuelan People's Accord (AV) / Venezuela Project (PV) / Venezuela Unit Front (FUV) / Venezuela Says No (VSN) / Venezuela in Transition (VT) / Venezuela in Change (VPC) / Venezuela in White (VIP) / Venezuela in Blue (VIB) / Venezuela in Red (VIR) / Venezuela in Purple (VIPU) / Venezuela in Green (VIG) / Venezuela in Yellow (VIY) / Venezuela in Black (VIBL) / Venezuela in Gray (VIGR) / Venezuela in Orange (VIO) / Venezuela in Pink (VIPK) / Venezuela in Brown (VIBRN) / Venezuela in Turquoise (VITQ) / Venezuela in Silver (VISLV) / Venezuela in Gold (VIGLD) / Venezuela in Platinum (VIPLT) / Venezuela in Copper (VICPR) / Venezuela in Iron (VIDR) / Venezuela in Steel (VISTR) / Venezuela in Aluminum (VIALUM) / Venezuela in Titanium (VITNM) / Venezuela in Zinc (VIZNC) / Venezuela in Lead (VILD) / Venezuela in Mercury (VIMRY) / Venezuela in Uranium (VIURA) / Venezuela in Plutonium (VIPLM) / Venezuela in Thorium (VITHRM) / Venezuela in Radium (VIRDM) / Venezuela in Polonium (VIPOL) / Venezuela in Americium (VIAMA) / Venezuela in Curium (VICRM) / Venezuela in Berkelium (VIBKL) / Venezuela in Californium (VICFM) / Venezuela in Einsteinium (VICEI) / Venezuela in Fermium (VIFMR) / Venezuela in Mendelevium (VIMDL) / Venezuela in Nobelium (VINBL) / Venezuela in Lawrencium (VILWM) / Venezuela in Rutherfordium (VIRDF) / Venezuela in Dubnium (VIDBM) / Venezuela in Seaborgium (VISGB) / Venezuela in Bohrium (VIBHR) / Venezuela in Hassium (VICHSM) / Venezuela in Meitnerium (VIMET) / Venezuela in Darmstadtium (VIDST) / Venezuela in Roentgenium (VIRGT) / Venezuela in Copernicium (VICOH) / Venezuela in Nihonium (VINHM) / Venezuela in Flerovium (VIFRV) / Venezuela in Moscovium (VIMCV) / Venezuela in Livermorium (VILVM) / Venezuela in Tennessine (VITNS) / Venezuela in Oganesson (VIOGN)",
+      "num": null
+    }
+  ],
+  "tokens": 1716,
+  "time": 13.778153896331787
 }

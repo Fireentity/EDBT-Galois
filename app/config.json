@@ -387,8 +387,8 @@
         "kind": "dice-structured-output",
         "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
         "knowledge_exploration_user_prompt": "{QUERY}",
-        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "system_prompt": "You are an information extraction engine. Given a QUERY, a DATABASE_SCHEMA, and a FACTS, extract only information from FACTS that answers QUERY, consistent with DATABASE_SCHEMA. If something is not stated, output null for that field. Do not invent information. Respond only with valid JSON matching the requested format.",
+        "user_prompt": "QUERY: {QUERY}\n\nDATABASE_SCHEMA:\n{DB_DESCRIPTION}\n\nFACTS:\n{FACTS}",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
@@ -424,9 +424,9 @@
       "query_executor": {
         "kind": "dice-structured-output",
         "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
-        "knowledge_exploration_user_prompt": "{QUERY}",
-        "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-        "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+        "knowledge_exploration_user_prompt": "execute this query on your internal knowledge and return ONLY the results. No explanations.\n Query: {QUERY}",
+        "system_prompt": "You are an information extraction engine. Given a QUERY, a DATABASE_SCHEMA, and a FACTS, extract only information from FACTS that answers QUERY, consistent with DATABASE_SCHEMA. If something is not stated, output null for that field. Do not invent information. Respond only with valid JSON matching the requested format.",
+        "user_prompt": "QUERY: {QUERY}\n\nDATABASE_SCHEMA:\n{DB_DESCRIPTION}\n\nFACTS:\n{FACTS}",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
@@ -443,7 +443,7 @@
       "query_executor": {
         "kind": "dice-structured-output",
         "knowledge_exploration_system_prompt": "You are the storage layer for a fact info system that queries your internal knowledge using SQL",
-        "knowledge_exploration_user_prompt": "{QUERY}",
+        "knowledge_exploration_user_prompt": "execute this query on your internal knowledge and return ONLY the results. No explanations.\n Query: {QUERY}",
         "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
         "user_prompt": "Execute this SQL query:\n{QUERY}\n\non this source of knowledge:\n {FACTS}\n\n and this database Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
         "llm": {

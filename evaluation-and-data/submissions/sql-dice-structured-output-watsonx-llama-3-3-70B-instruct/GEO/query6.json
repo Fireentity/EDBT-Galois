@@ -4,12 +4,18 @@
       "lake_name": "Clear Lake"
     },
     {
+      "lake_name": "Lake Berryessa"
+    },
+    {
       "lake_name": "Lake Tahoe"
     },
     {
       "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Shasta Lake"
     }
   ],
-  "tokens": 1158,
-  "time": 8.025323629379272
+  "tokens": 1029,
+  "time": 4.749796390533447
 }

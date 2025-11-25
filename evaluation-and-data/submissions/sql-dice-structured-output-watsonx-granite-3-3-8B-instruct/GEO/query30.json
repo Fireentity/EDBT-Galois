@@ -1,5 +1,14 @@
 {
-  "result_set": [],
-  "tokens": 2175,
-  "time": 10.900538921356201
+  "result_set": [
+    {
+      "state_name": "California (CA) - USA (United States of America): Population = 39276418, Area = 423967 km\u00b2 (163694 sq mi), Capital = Sacramento (SAC); Density = 92.8/sq mi (35.8/km\u00b2). Highest Elevation = Mount Whitney (4421 m / 14504 ft), Lowest Point = Death Valley (-86 m / -282 ft). Major Lakes = Lake Tahoe (492 sq mi / 1274 km\u00b2), Shasta Lake (195 sq mi / 505 km\u00b2). Major Rivers = Sacramento River (644 km / 400 mi), San Joaquin River (814 km / 506 mi). Notable Cities = Los Angeles (LA) (pop. ~4000000), San Diego (SD) (~1400000), San Jose (SJ) (~1000000).",
+      "capital": null
+    },
+    {
+      "state_name": "Texas (TX) - USA (United States of America): Population = 29145505, Area = 695662 km\u00b2 (268596 sq mi), Capital = Austin (AUS); Density = 42.0/sq mi (16.2/km\u00b2). Highest Elevation = Guadalupe Peak (2667 m / 8750 ft), Lowest Point = Gulf of Mexico (-38 m / -125 ft). Major Lakes = Caddo Lake (25 km\u00b2 / 9.7 sq mi), Sam Rayburn Reservoir (219 km\u00b2 / 84.6 sq mi). Major Rivers = Rio Grande (3769 km / 2342 mi), Red River (915 km / 570 mi). Notable Cities = Houston (HOU) (~7000000), Dallas (DFW) (~1300000), San Antonio (SAT) (~1500000)",
+      "capital": null
+    }
+  ],
+  "tokens": 1685,
+  "time": 6.9968695640563965
 }

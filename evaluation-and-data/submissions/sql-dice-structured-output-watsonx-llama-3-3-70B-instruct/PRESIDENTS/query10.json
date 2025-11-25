@@ -8,11 +8,32 @@
       "cardinal_number": null
     },
     {
-      "name": "Ra\u00fal Leoni",
+      "name": "R\u00f3mulo Betancourt",
       "party": "Democratic Action",
-      "start_year": 1964,
-      "end_year": null,
+      "start_year": 1959,
+      "end_year": 1964,
       "cardinal_number": null
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action",
+      "start_year": 1959,
+      "end_year": null,
+      "cardinal_number": "47"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action",
+      "start_year": 1959,
+      "end_year": 1964,
+      "cardinal_number": "47"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action",
+      "start_year": 1959,
+      "end_year": 1964,
+      "cardinal_number": "47"
     },
     {
       "name": "Carlos Andr\u00e9s P\u00e9rez",
@@ -20,8 +41,36 @@
       "start_year": 1974,
       "end_year": null,
       "cardinal_number": null
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action",
+      "start_year": 1974,
+      "end_year": 1979,
+      "cardinal_number": null
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action",
+      "start_year": 1974,
+      "end_year": null,
+      "cardinal_number": "48"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action",
+      "start_year": 1974,
+      "end_year": 1979,
+      "cardinal_number": "48"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action",
+      "start_year": 1974,
+      "end_year": 1979,
+      "cardinal_number": "48"
     }
   ],
-  "tokens": 666,
-  "time": 11.757920980453491
+  "tokens": 849,
+  "time": 18.47953963279724
 }

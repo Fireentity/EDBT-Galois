@@ -1,14 +1,22 @@
 {
   "result_set": [
     {
-      "name": "Antonio Guzm\u00e1n",
+      "name": "R\u00f3mulo Gallegos",
       "party": "Liberal"
     },
     {
-      "name": "R\u00f3mulo Gallegos",
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Liberal"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Liberal"
+    },
+    {
+      "name": "Rafael Caldera",
       "party": "Liberal"
     }
   ],
-  "tokens": 477,
-  "time": 6.259986162185669
+  "tokens": 425,
+  "time": 5.07834267616272
 }

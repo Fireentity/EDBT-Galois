@@ -1,9 +1,12 @@
 {
   "result_set": [
     {
-      "name": "Antonio Guzm\u00e1n Blanco"
+      "name": "R\u00f3mulo Gallegos"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt"
     }
   ],
-  "tokens": 552,
-  "time": 7.470815658569336
+  "tokens": 340,
+  "time": 3.2191202640533447
 }

@@ -1,5 +1,10 @@
 {
-  "result_set": [],
-  "tokens": 462,
-  "time": 1.8139445781707764
+  "result_set": [
+    {
+      "party": "United Socialist Party of Venezuela (PSUV)",
+      "num": null
+    }
+  ],
+  "tokens": 485,
+  "time": 4.254666090011597
 }

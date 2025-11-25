@@ -115,7 +115,10 @@
       "name": "Comoros"
     },
     {
-      "name": "Congo"
+      "name": "Congo, Democratic Republic of the"
+    },
+    {
+      "name": "Congo, Republic of the"
     },
     {
       "name": "Costa Rica"
@@ -146,9 +149,6 @@
     },
     {
       "name": "Dominican Republic"
-    },
-    {
-      "name": "East Timor"
     },
     {
       "name": "Ecuador"
@@ -208,7 +208,7 @@
       "name": "Guinea"
     },
     {
-      "name": "Guinea-bissau"
+      "name": "Guinea-Bissau"
     },
     {
       "name": "Guyana"
@@ -227,11 +227,8 @@
     },
     {
       "name": "India"
-    },
-    {
-      "name": "Indonesia"
     }
   ],
-  "tokens": 2546,
-  "time": 10.942878723144531
+  "tokens": 2536,
+  "time": 11.873732328414917
 }

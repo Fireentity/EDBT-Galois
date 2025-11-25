@@ -1,78 +1,12 @@
 {
   "result_set": [
     {
-      "name": "John F Kennedy Airport,",
+      "name": "JFK\u201d, ",
       "city": null,
       "country": null,
       "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": "New York",
-      "country": null,
-      "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": null,
-      "country": "USA",
-      "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": null,
-      "country": null,
-      "elevation_in_ft": 13
-    },
-    {
-      "name": "LaGuardia Airport",
-      "city": null,
-      "country": null,
-      "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": "New York",
-      "country": null,
-      "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": null,
-      "country": "USA",
-      "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": null,
-      "country": null,
-      "elevation_in_ft": 21
-    },
-    {
-      "name": "Newark Liberty Airport",
-      "city": null,
-      "country": null,
-      "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": "New York",
-      "country": null,
-      "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": null,
-      "country": "USA",
-      "elevation_in_ft": null
-    },
-    {
-      "name": null,
-      "city": null,
-      "country": null,
-      "elevation_in_ft": 18
     }
   ],
-  "tokens": 1619,
-  "time": 13.467427015304565
+  "tokens": 2378,
+  "time": 40.086955547332764
 }

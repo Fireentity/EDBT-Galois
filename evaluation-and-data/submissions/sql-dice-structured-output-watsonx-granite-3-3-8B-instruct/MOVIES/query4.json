@@ -3,20 +3,8 @@
     {
       "originaltitle": "Munich",
       "startyear": 2005
-    },
-    {
-      "originaltitle": "Catch Me If You Can",
-      "startyear": 2002
-    },
-    {
-      "originaltitle": "Minority Report",
-      "startyear": 2002
-    },
-    {
-      "originaltitle": "A.I. Artificial Intelligence",
-      "startyear": 2001
     }
   ],
-  "tokens": 707,
-  "time": 3.4812426567077637
+  "tokens": 643,
+  "time": 3.074172258377075
 }

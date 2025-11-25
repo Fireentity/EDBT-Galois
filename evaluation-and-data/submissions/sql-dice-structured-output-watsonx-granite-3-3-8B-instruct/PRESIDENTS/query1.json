@@ -2,29 +2,29 @@
   "result_set": [
     {
       "name": "Cipriano Castro",
-      "party": ""
+      "party": "null"
     },
     {
       "name": "Juan Vicente G\u00f3mez",
-      "party": ""
+      "party": "null"
     },
     {
       "name": "R\u00f3mulo Betancourt",
-      "party": ""
+      "party": "null"
     },
     {
       "name": "Carlos Andr\u00e9s P\u00e9rez",
-      "party": ""
+      "party": "null"
     },
     {
       "name": "Hugo Ch\u00e1vez",
-      "party": ""
+      "party": "Fifth Republic Movement"
     },
     {
       "name": "Nicol\u00e1s Maduro",
-      "party": ""
+      "party": "United Socialist Party of Venezuela"
     }
   ],
-  "tokens": 609,
-  "time": 3.2625858783721924
+  "tokens": 660,
+  "time": 4.903386116027832
 }
