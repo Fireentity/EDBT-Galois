@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    },
+    {
+      "originaltitle": "Amistad",
+      "startyear": 1997,
+      "genres": null,
+      "birthyear": null,
+      "deathyear": null,
+      "runtimeminutes": null
+    }
+  ],
+  "tokens": 742,
+  "time": 4.52297568321228
+}

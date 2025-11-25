@@ -1,0 +1,246 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama\u201d, ",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alabama",
+      "population": 4903186,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alabama",
+      "population": null,
+      "area_squared_miles": 52420.0
+    },
+    {
+      "state_name": "Alaska",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alaska",
+      "population": 739795,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alaska",
+      "population": null,
+      "area_squared_miles": 663268.0
+    },
+    {
+      "state_name": "Arizona",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7278717,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arizona",
+      "population": null,
+      "area_squared_miles": 113990.0
+    },
+    {
+      "state_name": "Arkansas",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 2916529,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Arkansas",
+      "population": null,
+      "area_squared_miles": 53182.0
+    },
+    {
+      "state_name": "California",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "California",
+      "population": 39512223,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "California",
+      "population": null,
+      "area_squared_miles": 163696.0
+    },
+    {
+      "state_name": "Colorado",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5758741,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Colorado",
+      "population": null,
+      "area_squared_miles": 104094.0
+    },
+    {
+      "state_name": "Connecticut",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 3571520,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Connecticut",
+      "population": null,
+      "area_squared_miles": 5544.0
+    },
+    {
+      "state_name": "Delaware",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Delaware",
+      "population": 984307,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Delaware",
+      "population": null,
+      "area_squared_miles": 2489.0
+    },
+    {
+      "state_name": "Florida",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Florida",
+      "population": 21244317,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Florida",
+      "population": null,
+      "area_squared_miles": 170312.0
+    },
+    {
+      "state_name": "Georgia",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10687623,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Georgia",
+      "population": null,
+      "area_squared_miles": 59425.0
+    },
+    {
+      "state_name": "Hawaii",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Hawaii",
+      "population": 1420593,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Hawaii",
+      "population": null,
+      "area_squared_miles": 10932.0
+    },
+    {
+      "state_name": "Idaho",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Idaho",
+      "population": 1787545,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Idaho",
+      "population": null,
+      "area_squared_miles": 83574.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12886155,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Illinois",
+      "population": null,
+      "area_squared_miles": 59918.0
+    },
+    {
+      "state_name": "Indiana",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6732219,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Indiana",
+      "population": null,
+      "area_squared_miles": 36420.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Iowa",
+      "population": 3155070,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Iowa",
+      "population": null,
+      "area_squared_miles": 58557.0
+    },
+    {
+      "state_name": "Kansas",
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kansas",
+      "population": 2899588,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Kansas",
+      "population": null,
+      "area_squared_miles": 82277.0
+    }
+  ],
+  "tokens": 2812,
+  "time": 61.793954610824585
+}

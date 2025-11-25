@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "name": "John F. Kennedy International Airport"
+    },
+    {
+      "name": "London Heathrow Airport"
+    },
+    {
+      "name": "Amsterdam Airport Schiphol"
+    },
+    {
+      "name": "Hong Kong International Airport"
+    },
+    {
+      "name": "Singapore Changi Airport"
+    },
+    {
+      "name": "Sydney Airport"
+    },
+    {
+      "name": "Vancouver International Airport"
+    },
+    {
+      "name": "Tokyo Haneda Airport"
+    },
+    {
+      "name": "Dublin Airport"
+    },
+    {
+      "name": "Copenhagen Airport"
+    }
+  ],
+  "tokens": 1648,
+  "time": 4.903827428817749
+}

@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jaws"
+    },
+    {
+      "originaltitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "originaltitle": "Indiana Jones and the Raiders of the Lost Ark"
+    },
+    {
+      "originaltitle": "Jurassic Park"
+    },
+    {
+      "originaltitle": "Saving Private Ryan"
+    },
+    {
+      "originaltitle": "Catch Me If You Can"
+    },
+    {
+      "originaltitle": "War Horse"
+    },
+    {
+      "originaltitle": "Lincoln"
+    },
+    {
+      "originaltitle": "Bridge of Spies"
+    },
+    {
+      "originaltitle": "Ready Player One"
+    }
+  ],
+  "tokens": 621,
+  "time": 12.387654781341553
+}

@@ -1,0 +1,106 @@
+ Container eval  Stopping
+ Container eval  Stopped
+ Container eval  Removing
+ Container eval  Removed
+ Container galois  Stopping
+ Container galois  Stopped
+ Container galois  Removing
+ Container galois  Removed
+ Network klotski-web  Removing
+ Network klotski-web  Removed
+ Network klotski-web  Creating
+ Network klotski-web  Created
+ Container galois  Creating
+ Container galois  Created
+ Container eval  Creating
+ Container eval  Created
+Attaching to eval, galois
+galois  | 2025-11-25 11:48:52 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:48:54 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:48:54 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | /usr/local/lib/python3.11/site-packages/ibm_watsonx_ai/foundation_models/utils/utils.py:427: LifecycleWarning: Model 'ibm/granite-3-3-8b-instruct' is in deprecated state from 2025-11-24 until 2026-02-22. IDs of alternative models: ibm/granite-4-h-small. Further details: https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx&audience=wdp
+galois  |   warn(model_state_warning, category=LifecycleWarning)
+galois  | 2025-11-25 11:48:54 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:48:55 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:48:56 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:48:57 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:48:57 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:48:58 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:48:59 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:00 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:01 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:01 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:03 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:03 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:04 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:06 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:06 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | /usr/local/lib/python3.11/site-packages/ibm_watsonx_ai/foundation_models/utils/utils.py:427: LifecycleWarning: Model 'ibm/granite-3-8b-instruct' is in deprecated state from 2025-11-24 until 2026-02-22. IDs of alternative models: ibm/granite-4-h-small. Further details: https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx&audience=wdp
+galois  |   warn(model_state_warning, category=LifecycleWarning)
+galois  | 2025-11-25 11:49:08 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:10 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:10 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:11 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:13 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:13 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:15 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:16 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:16 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:17 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:19 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:19 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:20 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:21 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:21 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | /usr/local/lib/python3.11/site-packages/ibm_watsonx_ai/foundation_models/utils/utils.py:427: LifecycleWarning: Model 'ibm/granite-3-8b-instruct' is in deprecated state from 2025-11-24 until 2026-02-22. IDs of alternative models: ibm/granite-4-h-small. Further details: https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx&audience=wdp
+galois  |   warn(model_state_warning, category=LifecycleWarning)
+galois  | 2025-11-25 11:49:22 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:24 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:24 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:25 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:27 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:27 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:28 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:30 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:30 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:31 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:33 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:33 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:34 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:35 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:35 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | /usr/local/lib/python3.11/site-packages/ibm_watsonx_ai/foundation_models/utils/utils.py:427: LifecycleWarning: Model 'ibm/granite-3-3-8b-instruct' is in deprecated state from 2025-11-24 until 2026-02-22. IDs of alternative models: ibm/granite-4-h-small. Further details: https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx&audience=wdp
+galois  |   warn(model_state_warning, category=LifecycleWarning)
+galois  | 2025-11-25 11:49:37 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:38 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:38 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:39 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:41 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:41 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:42 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:43 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:43 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:44 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:46 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:46 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:49:48 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:52 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:52 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | /usr/local/lib/python3.11/site-packages/ibm_watsonx_ai/foundation_models/utils/utils.py:427: LifecycleWarning: Model 'ibm/granite-3-8b-instruct' is in deprecated state from 2025-11-24 until 2026-02-22. IDs of alternative models: ibm/granite-4-h-small. Further details: https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx&audience=wdp
+galois  |   warn(model_state_warning, category=LifecycleWarning)
+galois  | 2025-11-25 11:49:54 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+galois  | 2025-11-25 11:49:57 - httpx - INFO - HTTP Request: GET https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200 "HTTP/1.1 200 OK"
+galois  | 2025-11-25 11:49:57 - ibm_watsonx_ai.wml_resource - INFO - Successfully finished Get available foundation models for url: 'https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2025-10-29&project_id=47700638-3903-4684-a57a-7f4a878fca8e&filters=%21lifecycle_withdrawn&limit=200'
+galois  | 2025-11-25 11:50:00 - ibm_watsonx_ai.client - INFO - Client successfully initialized
+Gracefully stopping... (press Ctrl+C again to force)
+dependency failed to start: container galois is unhealthy
+ Container eval  Stopping
+ Container eval  Stopped
+ Container eval  Removing
+ Container eval  Removed
+ Container galois  Stopping
+ Container galois  Stopped
+ Container galois  Removing
+ Container galois  Removed
+ Network klotski-web  Removing
+ Network klotski-web  Removed

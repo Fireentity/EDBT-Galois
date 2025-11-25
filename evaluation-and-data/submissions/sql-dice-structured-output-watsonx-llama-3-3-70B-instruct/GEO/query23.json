@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Montgomery"
+    }
+  ],
+  "tokens": 1340,
+  "time": 14.326220512390137
+}
