@@ -1,9 +1,0 @@
-{
-  "result_set": [
-    {
-      "count(DISTINCT usa_state_traversed)": 12
-    }
-  ],
-  "tokens": 953,
-  "time": 2.268512010574341
-}
