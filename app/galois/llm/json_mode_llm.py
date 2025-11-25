@@ -204,7 +204,7 @@ class JsonModeLLM(LargeLanguageModel):
         usage_cb = _UsageCallback()
         llm_response = llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
         response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
-        logger.info("\nLLM: %s\nUser prompt: %s\nStructured output schema: %s\nResponse:\n%s",
+        logger.info("\nLLM: %s\nUser prompt: %s\nJSON mode schema: %s\nResponse:\n%s",
                     self.model.value,
                     user_prompt,
                     json.dumps(result_model.model_json_schema(), indent=2),

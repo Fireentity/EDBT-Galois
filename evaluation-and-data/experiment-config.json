@@ -1,8 +1,5 @@
 {
-  "sql-dice-structured-output-watsonx-granite-3-3-8B-instruct": {
-    "query_file": "queries_*.sql"
-  },
-  "sql-dice-structured-output-watsonx-llama-3-3-70B-instruct": {
+  "sql-no-pushdown-json-mode-watsonx-granite-3-3-8B-instruct": {
     "query_file": "queries_*.sql"
   }
 }
