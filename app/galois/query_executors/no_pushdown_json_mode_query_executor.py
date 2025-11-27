@@ -1,5 +1,5 @@
 from typing import List, Tuple, Any, Optional, Dict
-from sqlglot import parse_one, exp
+from sqlglot import exp
 from pydantic import BaseModel, Field
 
 from ..parser.sql_parser import extract_base_query
@@ -8,6 +8,7 @@ from ..query_executors.query_executor import QueryExecutor
 from ..requests.query_request import QueryRequest
 import duckdb
 import logging
+import sqlglot
 
 logger = logging.getLogger(__name__)
 
@@ -29,125 +30,76 @@ class NoPushdownJsonModeQueryExecutor(QueryExecutor):
         self.user_prompt = user_prompt
         self.system_prompt = system_prompt
 
+    def _extract_tables_and_columns(self, sql_statement):
+        """Extract tables and their used columns from a SQL query."""
+        parsed = sqlglot.parse_one(sql_statement)
+        table_columns = {}
 
-
-    def _infer_schema_from_results(self, results: List[Dict[str, Any]]) -> Dict[str, str]:
-        """
-        Infer column types from the first result row.
-
-        Args:
-            results: List of result dictionaries
-
-        Returns:
-            Dictionary mapping column names to DuckDB types
-        """
-        if not results:
-            return {}
-
-        schema = {}
-        first_row = results[0]
-
-        for col_name, value in first_row.items():
-            if value is None:
-                schema[col_name] = "VARCHAR"
-            elif isinstance(value, bool):
-                schema[col_name] = "BOOLEAN"
-            elif isinstance(value, int):
-                schema[col_name] = "INTEGER"
-            elif isinstance(value, float):
-                schema[col_name] = "DOUBLE"
-            else:
-                schema[col_name] = "VARCHAR"
-
-        return schema
-
-    def _create_temp_table(self, conn: duckdb.DuckDBPyConnection, schema: Dict[str, str]) -> None:
-        """
-        Create temporary table in DuckDB for storing LLM results.
-
-        Args:
-            conn: DuckDB connection
-            schema: Dictionary mapping column names to types
-        """
-        if not schema:
-            return
-
-        columns = [f"{col_name} {col_type}" for col_name, col_type in schema.items()]
-        create_sql = f"CREATE TABLE llm_results ({', '.join(columns)})"
-        conn.execute(create_sql)
-
-    def _insert_results_to_duckdb(
-            self,
-            conn: duckdb.DuckDBPyConnection,
-            results: List[Dict[str, Any]],
-            schema: Dict[str, str]
-    ) -> None:
-        """
-        Insert LLM results into DuckDB table.
-
-        Args:
-            conn: DuckDB connection
-            results: List of result dictionaries from LLM
-            schema: Schema dictionary for column types
-        """
-        if not results or not schema:
-            return
-
-        columns = list(schema.keys())
-        placeholders = ", ".join(["?" for _ in columns])
-        insert_sql = f"INSERT INTO llm_results ({', '.join(columns)}) VALUES ({placeholders})"
-
-        # Insert each row
-        for row in results:
-            values = [row.get(col) for col in columns]
-            conn.execute(insert_sql, values)
-
-    def _apply_filters(
-            self,
-            conn: duckdb.DuckDBPyConnection,
-            original_sql: str
-    ) -> List[Dict[str, Any]]:
-        """
-        Apply WHERE, ORDER BY, LIMIT clauses from original query on DuckDB.
-
-        Args:
-            conn: DuckDB connection with llm_results table populated
-            original_sql: Original SQL query with all clauses
-
-        Returns:
-            Final filtered and sorted results
-        """
-        # Parse original query
-        parsed = parse_one(original_sql)
-
-        # Replace the FROM clause with llm_results (no alias)
-        from_clause = exp.From(
-            this=exp.Table(this=exp.Identifier(this="llm_results"))
-        )
-        parsed.set("from", from_clause)
-
-        # Remove DISTINCT since we already applied it in base query
-        parsed.set("distinct", None)
-
-        # Remove table qualifiers from all column references
-        # Transform m.column to just column
         for column in parsed.find_all(exp.Column):
-            if column.table:
-                # Remove the table/alias prefix
-                column.set("table", None)
+            table_ref = column.table
+            column_name = column.name
 
-        final_sql = parsed.sql()
-        logger.debug(f"Final SQL with filters: {final_sql}")
+            if not table_ref:
+                continue
 
-        # Execute on DuckDB
-        result = conn.execute(final_sql).fetchall()
+            if table_ref not in table_columns:
+                table_columns[table_ref] = []
 
-        # Get column names
-        description = conn.description
-        columns = [desc[0] for desc in description]
+            if column_name not in table_columns[table_ref]:
+                table_columns[table_ref].append(column_name)
 
-        # Convert to list of dictionaries
-        return [dict(zip(columns, row)) for row in result]
+        return table_columns
+
+    def _extract_table_aliases(self, sql_statement):
+        """Extract table names and their aliases."""
+        parsed = sqlglot.parse_one(sql_statement)
+        alias_to_table = {}
+
+        for table in parsed.find_all(exp.Table):
+            table_name = table.name
+            alias = table.alias_or_name
+            alias_to_table[alias] = table_name
+
+        return alias_to_table
+
+    def _generate_query_with_pk_and_fields(self, table_name, primary_key, fields):
+        """Generate SELECT query with primary key and specific fields."""
+        all_fields = [primary_key]
+
+        for field in fields:
+            if field != primary_key:
+                all_fields.append(field)
+
+        fields_str = ", ".join(all_fields)
+        return f"SELECT {fields_str} FROM {table_name}"
+
+    def _process_sql_with_joins(self, sql_statement, primary_keys):
+        """
+        Extract tables from SQL with JOINs and generate queries with PKs and used fields.
+        Never nesting approach: early validation, flat structure.
+
+        Args:
+            sql_statement: The SQL query to process
+            primary_keys: Dict mapping table names to their primary key column names
+        """
+
+        alias_to_table = self._extract_table_aliases(sql_statement)
+        table_columns = self._extract_tables_and_columns(sql_statement)
+
+        queries = {}
+
+        for idx, (alias, columns) in enumerate(table_columns.items(), 1):
+            table_name = alias_to_table.get(alias, alias)
+
+            pk = primary_keys.get(table_name)
+            if not pk:
+                print(f"WARNING: No primary key defined for table '{table_name}'")
+                continue
+
+            query = self._generate_query_with_pk_and_fields(table_name, pk, columns)
+            queries[table_name] = query
+
+        return queries
 
     def execute(self, query_request: QueryRequest) -> Tuple[List[BaseModel], int]:
 
@@ -176,29 +128,16 @@ class NoPushdownJsonModeQueryExecutor(QueryExecutor):
         if not results_list:
             return [], tokens
 
-        # Step 3: Create in-memory DuckDB, create the results table, and insert LLM results
 
-        # Step 4: Apply filters using original query structure
-
-         # Step 3: Create in-memory DuckDB and load results
         conn = duckdb.connect(":memory:")
 
 
         try:
-            # Infer schema from results
-            schema = self._infer_schema_from_results(results_list)
-            logger.info(f"Inferred schema: {schema}")
-
-             # Create table
             self._create_temp_table(conn, schema)
-            logger.debug("Created DuckDB temp table")
 
-            # Insert LLM results
             self._insert_results_to_duckdb(conn, results_list, schema)
 
-            # Step 4: Apply filters using original query structure
             filtered_results = self._apply_filters(conn, original_sql)
-            logger.info(f"After applying filters: {len(filtered_results)} results")
 
             return filtered_results, tokens
 
