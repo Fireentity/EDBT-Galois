@@ -8,7 +8,7 @@ from ...query_executors.query_executor import QueryExecutor
 from ..llm.json_mode_llm_config import JsonModeLLMConfig
 from ..llm.ibm_json_mode_llm_config import IBMJsonModeLLMConfig
 
-from ...query_executors.no_pushdown_json_mode_query_executor import NoPushdownJsonModeQueryExecutor
+from ...query_executors.no_pushdown_structured_output_query_executor import NoPushdownStructuredOutputQueryExecutor
 
 
 
@@ -19,4 +19,4 @@ class NoPushdownJsonModeQueryExecutorConfig(QueryExecutorConfig):
     llm: Union[JsonModeLLMConfig, IBMJsonModeLLMConfig] = Field(discriminator='kind')
 
     def to_runtime(self) -> QueryExecutor:
-        return NoPushdownJsonModeQueryExecutor(self.user_prompt, self.system_prompt, self.llm.to_runtime())
+        return NoPushdownStructuredOutputQueryExecutor(self.user_prompt, self.system_prompt, self.llm.to_runtime())

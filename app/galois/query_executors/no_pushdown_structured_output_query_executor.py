@@ -1,14 +1,15 @@
-from typing import List, Tuple, Any, Optional, Dict
-from sqlglot import exp
-from pydantic import BaseModel, Field
+import logging
+from typing import List, Tuple, Any
 
-from ..parser.sql_parser import extract_base_query
+import duckdb
+import sqlglot
+from pydantic import BaseModel, Field
+from sqlglot import exp
+
+from .sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from ..llm.json_mode_llm import JsonModeLLM
 from ..query_executors.query_executor import QueryExecutor
 from ..requests.query_request import QueryRequest
-import duckdb
-import logging
-import sqlglot
 
 logger = logging.getLogger(__name__)
 
@@ -17,7 +18,7 @@ class ResponseModel(BaseModel):
     results: List[Any] = Field(title="results",default=[])
 
 
-class NoPushdownJsonModeQueryExecutor(QueryExecutor):
+class NoPushdownStructuredOutputQueryExecutor(QueryExecutor, SQLToJSONSchemaMixin):
     """
     Query executor that separates knowledge retrieval from filtering:
     1. Extracts base query (SELECT columns FROM table) without WHERE/LIMIT/ORDER BY
@@ -104,43 +105,37 @@ class NoPushdownJsonModeQueryExecutor(QueryExecutor):
     def execute(self, query_request: QueryRequest) -> Tuple[List[BaseModel], int]:
 
         original_sql = query_request.query
-        logger.info(f"Original SQL query: {original_sql}")
+        queries = self._process_sql_with_joins(original_sql, query_request.primary_keys)
+        total_tokens = 0
+        conn = duckdb.connect(database=':memory:')
+        self.initialize_queries(conn,query_request.creational_queries)
 
-        # Step 1: Extract base query (no filters)
-        base_query = extract_base_query(original_sql)
+        for table_name, base_query in queries.items():
+            logger.info(f"Processing table '{table_name}' with query: {base_query}")
 
-        # Step 2: Send base query to LLM
-        replacements = {
-            'QUERY': base_query,
-            'DB_DESCRIPTION': query_request.db_description
-        }
+            replacements = {
+                'QUERY': base_query,
+                'DB_DESCRIPTION': query_request.db_description
+            }
 
-        llm_results, tokens = self.llm.send_query(
-            self.user_prompt.format(**replacements),
-            self.system_prompt.format(**replacements),
-            ResponseModel
-        )
+            llm_results, tokens = self.llm.send_query(
+                self.user_prompt.format(**replacements),
+                self.system_prompt.format(**replacements),
+                ResponseModel
+            )
 
-        # extract results
-        results_list = llm_results
+            total_tokens += tokens
 
-        # If no results from LLM, return empty
-        if not results_list:
-            return [], tokens
+            results_list = llm_results.results if hasattr(llm_results, 'results') else llm_results
 
+            #TODO insert here
 
-        conn = duckdb.connect(":memory:")
+        result = conn.execute(original_sql).fetchall()
 
+        columns = [desc[0] for desc in conn.description]
+        result_dicts = [dict(zip(columns, row)) for row in result]
 
-        try:
-            self._create_temp_table(conn, schema)
+        conn.close()
 
-            self._insert_results_to_duckdb(conn, results_list, schema)
-
-            filtered_results = self._apply_filters(conn, original_sql)
-
-            return filtered_results, tokens
-
-        finally:
-            conn.close()
+        return result_dicts, total_tokens
 

@@ -75,11 +75,14 @@ class SQLToJSONSchemaMixin:
 
         return schema_dict
 
+    def initialize_queries(self,connection, creational_queries: str):
+        for stmt in (s.strip() for s in creational_queries.split(';') if s.strip()):
+            if stmt.upper().startswith('CREATE'):
+                connection.execute(stmt)
+
     def extract_schema_from_sql(self, query: str, creational_queries: str) -> Dict[str, type]:
         with duckdb.connect(':memory:') as conn:
-            for stmt in (s.strip() for s in creational_queries.split(';') if s.strip()):
-                if stmt.upper().startswith('CREATE'):
-                    conn.execute(stmt)
+            self.initialize_queries(conn, creational_queries)
             result = conn.execute(f"DESCRIBE {query}").fetchall()
             return SQLToJSONSchemaMixin._process_describe_result(result)
 
