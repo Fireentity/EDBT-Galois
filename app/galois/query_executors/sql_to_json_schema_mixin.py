@@ -1,5 +1,5 @@
 import re
-from typing import Dict, Type, List, Final
+from typing import Dict, Type, List, Final, Optional
 
 import duckdb
 from pydantic import BaseModel, Field, create_model
@@ -75,14 +75,15 @@ class SQLToJSONSchemaMixin:
 
         return schema_dict
 
-    def initialize_queries(self,connection, creational_queries: str):
+    def create_tables(self, connection, creational_queries: str):
         for stmt in (s.strip() for s in creational_queries.split(';') if s.strip()):
             if stmt.upper().startswith('CREATE'):
                 connection.execute(stmt)
+        connection.execute("SET schema='target'")
 
     def extract_schema_from_sql(self, query: str, creational_queries: str) -> Dict[str, type]:
         with duckdb.connect(':memory:') as conn:
-            self.initialize_queries(conn, creational_queries)
+            self.create_tables(conn, creational_queries)
             result = conn.execute(f"DESCRIBE {query}").fetchall()
             return SQLToJSONSchemaMixin._process_describe_result(result)
 
@@ -91,7 +92,24 @@ class SQLToJSONSchemaMixin:
         field_definitions = {
             field_name: (
                 field_type,
-                Field(default=None, title=field_name)  # Set title to exact field name
+                Field(title=field_name)  # Set title to exact field name
+            )
+            for field_name, field_type in schema_dict.items()
+        }
+
+        single_result_model = create_model('DynamicResultSet', **field_definitions)
+
+        return create_model(
+            'ResultSetWrapper',
+            results=(List[single_result_model], ...)
+        )
+
+    def create_shallow_result_model(self, schema_dict: Dict[str, type]) -> Type[BaseModel]:
+        # Create field definitions with explicit titles matching field names exactly
+        field_definitions = {
+            field_name: (
+                Optional[field_type],
+                Field(default=None,title=field_name)  # Set title to exact field name
             )
             for field_name, field_type in schema_dict.items()
         }

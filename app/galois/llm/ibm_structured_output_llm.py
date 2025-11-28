@@ -159,7 +159,7 @@ class StructuredOutputIBMLLM(StructuredOutputLLM):
             repetition_penalty=repetition_penalty,
         )
 
-    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
+    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel], validation_result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
 
         llm = self._client.with_structured_output(
             result_model.model_json_schema(),
@@ -180,6 +180,6 @@ class StructuredOutputIBMLLM(StructuredOutputLLM):
                     user_prompt,
                     json.dumps(result_model.model_json_schema(), indent=2),
                     response_text)
-        adapter = TypeAdapter(result_model)
+        adapter = TypeAdapter(validation_result_model)
         response_data = adapter.validate_json(repair_json(response_text))
         return getattr(result_model.model_validate(response_data), 'results', []), usage_cb.total_tokens

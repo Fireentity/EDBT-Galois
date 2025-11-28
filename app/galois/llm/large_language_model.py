@@ -28,7 +28,7 @@ class LargeLanguageModel(ABC):
     """
 
     @abstractmethod
-    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
+    def send_query(self, user_prompt: str, system_prompt: str, result_model: Type[BaseModel], validation_result_model: Type[BaseModel]) -> Tuple[List[BaseModel], int]:
         """
         Send a natural language query to the LLM and return its textual response.
 

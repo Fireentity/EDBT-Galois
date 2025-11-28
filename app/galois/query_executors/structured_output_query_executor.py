@@ -16,18 +16,18 @@ class StructuredOutputQueryExecutor(QueryExecutor, SQLToJSONSchemaMixin):
         self.system_prompt = system_prompt
 
     def execute(self, query_request: QueryRequest) -> Tuple[List[BaseModel], int]:
-        result_model = self.create_result_model(
-            self.extract_schema_from_sql(query_request.query, query_request.creational_queries)
-        )
-
         replacements = {
             'QUERY': query_request.query,
-            'DB_DESCRIPTION': query_request.db_description,
-            'SCHEMA_INFO': json.dumps(result_model.model_json_schema())
+            'DB_DESCRIPTION': query_request.db_description
         }
 
         return self.llm.send_query(
             self.user_prompt.format(**replacements),
             self.system_prompt.format(**replacements),
-            result_model
+            result_model=self.create_result_model(
+                self.extract_schema_from_sql(query_request.query, query_request.creational_queries)
+            ),
+            validation_result_model=self.create_result_model(
+                self.extract_schema_from_sql(query_request.query, query_request.creational_queries)
+            )
         )

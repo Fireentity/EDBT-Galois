@@ -57,6 +57,7 @@ def send_query(endpoint, query, experiment, db_description, creational_queries):
 def save_response(output_dir, query_num, response, response_time):
     os.makedirs(output_dir, exist_ok=True)
     output_file = os.path.join(output_dir, f"query{query_num}.json")
+    print(response)
     with open(output_file, 'w') as f:
         json.dump({ "result_set": response["rows"], "tokens": response["tokens"], "time": response_time}, f, indent=2)
 
@@ -92,7 +93,7 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
     for query_num, query_text in queries.items():
         # Modified: Pass creational_queries
         start_time = time.time()
-        response = send_query(endpoint, query_text, experiment, db_description, creational_queries)
+        response = send_query(endpoint, query_text, experiment, json.loads(db_description), creational_queries)
         end_time = time.time()
         save_response(output_dir, query_num, response, end_time - start_time)
 
