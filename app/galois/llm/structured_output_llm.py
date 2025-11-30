@@ -169,4 +169,4 @@ class StructuredOutputLLM(LargeLanguageModel):
                     response_text)
         adapter = TypeAdapter(validation_result_model)
         response_data = adapter.validate_json(repair_json(response_text))
-        return getattr(result_model.model_validate(response_data), 'results', []), usage_cb.total_tokens
+        return getattr(response_data, 'results', []), usage_cb.total_tokens

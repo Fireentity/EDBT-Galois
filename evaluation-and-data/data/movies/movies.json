@@ -1,7 +1,7 @@
 {
   "tables": [
     {
-      "name": "movie",
+      "name": "movies",
       "keys": [
         "primarytitle"
       ],

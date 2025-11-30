@@ -175,11 +175,11 @@ class StructuredOutputIBMLLM(StructuredOutputLLM):
         usage_cb = _UsageCallback()
         llm_response = llm.invoke(lc_messages, config={"callbacks": [usage_cb]})
         response_text = llm_response.content if hasattr(llm_response, 'content') else str(llm_response)
-        logger.info("\n:LLM: %s\nUser prompt: %s\nStructured output schema: %s\nResponse:\n%s",
+        logger.info("%s\n\nUser prompt: %s\n\nStructured output schema: %s\n\nResponse: %s\n",
                     self.model.value,
                     user_prompt,
                     json.dumps(result_model.model_json_schema(), indent=2),
                     response_text)
         adapter = TypeAdapter(validation_result_model)
         response_data = adapter.validate_json(repair_json(response_text))
-        return getattr(result_model.model_validate(response_data), 'results', []), usage_cb.total_tokens
+        return getattr(response_data, 'results', []), usage_cb.total_tokens

@@ -9,7 +9,10 @@ from galois.requests.query_request import QueryRequest
 from galois.config.profile_system_config import ProfileSystemConfig
 
 
-# Configure logging
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("httpcore").setLevel(logging.WARNING)
+logging.getLogger("ibm_watsonx_ai").setLevel(logging.WARNING)
+logging.getLogger("ibm_watson_machine_learning").setLevel(logging.WARNING)
 logging.basicConfig(
     level=logging.INFO,
     format='%(message)s',
@@ -55,7 +58,7 @@ class GaloisServer:
 
     def start(self, host: str = "0.0.0.0", port: int = 8000):
         logger.info("Starting GALOIS server on http://0.0.0.0:8000")
-        uvicorn.run(self.app, host=host, port=port)
+        uvicorn.run(self.app, host=host, port=port, access_log = False)
 
     async def health_check(self) -> HealthCheck:
         """
