@@ -1,10 +1,11 @@
 from typing import Optional, Literal
 
-from app.galois.config.llm.json_mode_llm_config import JsonModeLLMConfig
-from app.galois.query_executors.operators.physical.json_mode_operator import JsonModeOperator
+from galois.config.llm.json_mode_llm_config import JsonModeLLMConfig
+from galois.operators.physical.json_mode_operator import JsonModeOperator
+from pydantic import BaseModel
 
 
-class JsonModeOperatorConfig:
+class JsonModeOperatorConfig(BaseModel):
     kind: Literal['json-mode']
     system_prompt: Optional[str]
     user_prompt: Optional[str]

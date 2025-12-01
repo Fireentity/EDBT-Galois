@@ -2,9 +2,9 @@ from typing import Tuple, List, Any, Optional
 
 from pydantic import BaseModel, Field
 
-from app.galois.llm.structured_output_llm import StructuredOutputLLM
-from app.galois.query_executors.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
-from app.galois.requests.query_request import QueryRequest
+from galois.llm.structured_output_llm import StructuredOutputLLM
+from galois.requests.query_request import QueryRequest
+from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 
 
 class ResponseModel(BaseModel):
@@ -17,15 +17,20 @@ class StructuredOutputOperator(SQLToJSONSchemaMixin):
         self.user_prompt = user_prompt
         self.llm = llm
 
-    def execute(self, query_request: QueryRequest, user_prompt: Optional[str], system_prompt: Optional[str]) -> Tuple[List[BaseModel], int]:
+    def execute(self,
+                connection,
+                query_request: QueryRequest,
+                user_prompt: Optional[str] = None,
+                system_prompt: Optional[str] = None
+                ) -> Tuple[List[BaseModel], int]:
         replacements = {
             'QUERY': query_request.query,
             'DB_DESCRIPTION': query_request.db_description
         }
 
         return self.llm.send_query(
-            self.user_prompt.format(**replacements) if not user_prompt else user_prompt,
-            self.system_prompt.format(**replacements) if not system_prompt else system_prompt,
+            self.user_prompt.format(**replacements) if not user_prompt else user_prompt.format(**replacements),
+            self.system_prompt.format(**replacements) if not system_prompt else system_prompt.format(**replacements),
             result_model=self.create_result_model(
                 self.extract_schema_from_sql(query_request.query, query_request.creational_queries)
             ),

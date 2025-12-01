@@ -5,12 +5,13 @@ from sqlglot import parse_one, exp
 import sqlglot
 from sqlglot.optimizer.qualify import qualify
 
-from app.galois.query_executors.operators.physical.dice_query_operator import DiceOperator
-from app.galois.query_executors.operators.physical.json_mode_operator import JsonModeOperator
-from app.galois.query_executors.operators.physical.structured_output_operator import StructuredOutputOperator
-from app.galois.query_executors.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
-from app.galois.query_executors.operators.operator import Operator
-from app.galois.requests.query_request import QueryRequest
+from galois.requests.query_request import QueryRequest
+
+from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
+from galois.operators.operator import Operator
+from galois.operators.physical.dice_operator import DiceOperator
+from galois.operators.physical.json_mode_operator import JsonModeOperator
+from galois.operators.physical.structured_output_operator import StructuredOutputOperator
 
 logger = logging.getLogger(__name__)
 
@@ -33,7 +34,7 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
                  tuple_operator: Union[DiceOperator, JsonModeOperator, StructuredOutputOperator],
                  tuple_system_prompt: str,
                  tuple_user_prompt: str):
-        self.child_operator = key_operator
+        self.key_operator = key_operator
         self.tuple_operator = tuple_operator
         self.tuple_system_prompt = tuple_system_prompt
         self.tuple_user_prompt = tuple_user_prompt
@@ -61,10 +62,15 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
         parsed = parse_one(sql_statement)
 
         parsed.set("expressions", [])
-        for pk_col in pk_columns:
-            parsed.select(exp.column(pk_col), append=True, copy=False)
-
-        parsed.set("distinct", True)
+        for pkcol in pk_columns:
+            # Split "alias.column" into parts
+            table, col = pkcol.split(".", 1)
+            parsed.select(
+                exp.column(col, table=table),
+                append=True,
+                copy=False,
+            )
+        parsed.set("distinct", exp.Distinct())
 
         return parsed.sql()
 
@@ -115,6 +121,7 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
 
     def execute(
             self,
+            connection,
             query_request: QueryRequest,
             user_prompt: Optional[str] = None,
             system_prompt: Optional[str] = None
@@ -124,7 +131,8 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
 
         key_query = self.create_key_only_query(original_sql, primary_keys)
         key_request = query_request.model_copy(update={"query": key_query})
-        key_results, key_tokens = self.child_operator.execute(
+        key_results, key_tokens = self.key_operator.execute(
+            connection,
             key_request,
             user_prompt=user_prompt,
             system_prompt=system_prompt
@@ -148,6 +156,7 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
 
             tuple_request = query_request.model_copy(update={"query": tuple_query})
             tuple_results, tuple_tokens = self.tuple_operator.execute(
+                connection,
                 tuple_request,
                 user_prompt=self.tuple_user_prompt,
                 system_prompt=self.tuple_system_prompt

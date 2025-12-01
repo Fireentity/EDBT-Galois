@@ -1,14 +1,24 @@
+from typing import Tuple, List, Optional
+
 import sqlglot
-from rapidfuzz import fuzz
+from pydantic import BaseModel
 from sqlglot import exp
-import logging
+from rapidfuzz import fuzz
 
-logger = logging.getLogger(__name__)
+from galois.operators.operator import Operator
+from galois.requests.query_request import QueryRequest
 
 
-class FuzzyMatcherMixin:
+class FuzzyMatcherOperator(Operator):
 
-    def _register_fuzzy_functions(self, conn):
+    def __init__(self, user_prompt: str, system_prompt: str, child_operator: Operator,
+                 fuzzy_threshold: float = 80.0):
+        self.child_operator = child_operator
+        self.user_prompt = user_prompt
+        self.system_prompt = system_prompt
+        self.fuzzy_threshold = fuzzy_threshold
+
+    def register_fuzzy_functions(self, conn):
         """Register fuzzy matching UDFs in DuckDB."""
 
         def fuzzy_token_set_ratio(s1: str, s2: str) -> float:
@@ -24,7 +34,7 @@ class FuzzyMatcherMixin:
             null_handling="special"
         )
 
-    def _transform_condition(self, node):
+    def transform_condition(self, node):
         """
         Recursively transform EQ nodes comparing columns to string literals.
         """
@@ -60,6 +70,17 @@ class FuzzyMatcherMixin:
         if not where_clause:
             return sql_statement
 
-        parsed = parsed.transform(self._transform_condition)
+        parsed = parsed.transform(self.transform_condition)
 
         return parsed.sql()
+
+    def execute(self,
+                connection,
+                query_request: QueryRequest,
+                user_prompt: Optional[str] = None,
+                system_prompt: Optional[str] = None
+                ) -> Tuple[List[BaseModel], int]:
+        original_sql = query_request.query
+        self.register_fuzzy_functions(connection)
+        final_sql = self.transform_query_to_fuzzy(original_sql)
+        return self.child_operator.execute(connection, final_sql)

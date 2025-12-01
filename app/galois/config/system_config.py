@@ -1,20 +1,32 @@
+# galois/config/system_config.py
+
 from typing import Union
 
-from pydantic import BaseModel
-from pydantic import Field
+from pydantic import BaseModel, Field
 
-from .query_executor.dice_json_mode_query_executor_config import DICEJsonModeQueryExecutorConfig
-from .query_executor.dice_structured_output_query_executor_config import DICEStructuredOutputQueryExecutorConfig
-from .query_executor.json_mode_query_executor_config import JsonModeQueryExecutorConfig
-from .query_executor.structured_output_query_executor_config import StructuredOutputQueryExecutorConfig
-from .query_executor.no_pushdown_structured_output_query_executor_config import NoPushdownStructuredOutputQueryExecutorConfig
+from .operator.physical.json_mode_operator_config import JsonModeOperatorConfig
+from .operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
+from .operator.physical.plain_query_operator_config import PlainOperatorConfig
+from .operator.physical.dice_operator_config import DiceOperatorConfig
+from .operator.physical.key_scan_operator_config import KeyScanOperatorConfig
+from .operator.logical.no_pushdown_operator_config import NoPushdownOperatorConfig
+from .operator.logical.join_breaker_operator_config import JoinBreakerOperatorConfig
 
 
 class SystemConfig(BaseModel):
-    query_executor: Union[
-        StructuredOutputQueryExecutorConfig,
-        JsonModeQueryExecutorConfig,
-        DICEJsonModeQueryExecutorConfig,
-        DICEStructuredOutputQueryExecutorConfig,
-        NoPushdownStructuredOutputQueryExecutorConfig,
-    ] = Field(discriminator='kind')
+    """
+    Top-level system configuration.
+
+    `query_executor` is a discriminated union on `kind` over all root operator
+    configurations. Each variant must implement `to_runtime()`, which returns
+    the concrete runtime pipeline/operator used by the server.
+    """
+    operator: Union[
+        JsonModeOperatorConfig,
+        StructuredOutputOperatorConfig,
+        PlainOperatorConfig,
+        DiceOperatorConfig,
+        KeyScanOperatorConfig,
+        NoPushdownOperatorConfig,
+        JoinBreakerOperatorConfig,
+    ] = Field(discriminator="kind")

@@ -1,3 +1,4 @@
+import duckdb
 from fastapi import FastAPI
 from pydantic import BaseModel
 from typing import List, Dict, Any
@@ -54,7 +55,7 @@ class GaloisServer:
             tags=["healthcheck"],
         )
 
-        self.pipelines = {name: p.query_executor.to_runtime() for name, p in config.profiles.items()}
+        self.pipelines = {name: p.operator.to_runtime() for name, p in config.profiles.items()}
 
     def start(self, host: str = "0.0.0.0", port: int = 8000):
         logger.info("Starting GALOIS server on http://0.0.0.0:8000")
@@ -72,7 +73,8 @@ class GaloisServer:
         """
 
         try:
-            rows, tokens = (self.pipelines[request.experiment].execute(request))
+            con = duckdb.connect(":memory:")
+            rows, tokens = (self.pipelines[request.experiment].execute(con, request))
             logger.info(f"Query completed: {len(rows)} rows, {tokens} tokens")
             dict_rows = [r.dict() if hasattr(r, "dict") else dict(r) if hasattr(r, "__dict__") else r for r in rows]
             return QueryResponse(tokens=tokens, rows=dict_rows, error="")

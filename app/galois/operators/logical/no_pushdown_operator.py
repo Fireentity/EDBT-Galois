@@ -1,14 +1,14 @@
 import uuid
-from typing import Set, Tuple, List
+from typing import Set, Tuple, List, Optional
 
 import duckdb
 import sqlglot
 from pydantic import BaseModel
 
-from app.galois.query_executors.mixin.sql_manipulator_mixin import SQLManipulatorMixin
-from app.galois.query_executors.operators.operator import Operator
-from app.galois.query_executors.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
-from app.galois.requests.query_request import QueryRequest
+from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
+from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
+from galois.operators.operator import Operator
+from galois.requests.query_request import QueryRequest
 from sqlglot import exp, parse_one
 
 
@@ -143,15 +143,19 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         where_node = parse_one(sql, dialect=dialect).find(exp.Where)
         return parsed.sql(dialect=dialect), where_node.sql(dialect=dialect) if where_node else ""
 
-    def execute(self, query_request: QueryRequest, dialect="duckdb") -> Tuple[List[BaseModel], int]:
+    def execute(self,
+                connection,
+                query_request: QueryRequest,
+                user_prompt: Optional[str] = None,
+                system_prompt: Optional[str] = None
+                ) -> Tuple[List[BaseModel], int]:
         original_sql = query_request.query
-        conn = duckdb.connect(database=':memory:')
 
-        self.create_tables(conn, query_request.creational_queries)
-        purged_sql, where_condition = self.add_where_columns_to_select(original_sql, dialect=dialect)
-        llm_results, tokens = self.child_operator.execute(query_request.model_copy(update={'query': purged_sql}))
+        self.create_tables(connection, query_request.creational_queries)
+        purged_sql, where_condition = self.add_where_columns_to_select(original_sql, dialect="duckdb")
+        llm_results, tokens = self.child_operator.execute(connection, query_request.model_copy(update={'query': purged_sql}))
         result_table = str(uuid.uuid4())
-        conn.execute(f"CREATE TEMP TABLE {result_table} AS {purged_sql} LIMIT 0")
+        connection.execute(f"CREATE TEMP TABLE {result_table} AS {purged_sql} LIMIT 0")
 
         parsed = sqlglot.parse_one(purged_sql)
         columns = [e.alias_or_name for e in parsed.expressions] if isinstance(parsed, exp.Select) else []
@@ -160,12 +164,12 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         insert_query = f"INSERT INTO {result_table} ({column_names}) VALUES ({placeholders})"
 
         for result in llm_results:
-            conn.execute(insert_query, [getattr(result, col, None) for col in columns])
+            connection.execute(insert_query, [getattr(result, col, None) for col in columns])
 
-        result = conn.execute(f"SELECT * FROM {result_table} {where_condition}").fetchall()
-        columns = [desc[0] for desc in conn.description]
+        result = connection.execute(f"SELECT * FROM {result_table} {where_condition}").fetchall()
+        columns = [desc[0] for desc in connection.description]
         result_dicts = [dict(zip(columns, row)) for row in result]
-        conn.close()
+        connection.close()
         result_model = self.create_shallow_result_model(
             self.extract_schema_from_sql(original_sql, query_request.creational_queries)
         )

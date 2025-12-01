@@ -2,17 +2,19 @@ from typing import Tuple, List, Any, Optional, Union
 
 from pydantic import BaseModel, Field
 
-from app.galois.query_executors.operators.physical.json_mode_operator import JsonModeOperator
-from app.galois.query_executors.operators.physical.structured_output_operator import StructuredOutputOperator
-from app.galois.query_executors.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
-from app.galois.requests.query_request import QueryRequest
+from galois.requests.query_request import QueryRequest
+
+from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
+from galois.operators.operator import Operator
+from galois.operators.physical.json_mode_operator import JsonModeOperator
+from galois.operators.physical.structured_output_operator import StructuredOutputOperator
 
 
 class ResponseModel(BaseModel):
     results: List[Any] = Field(title="results", default=[])
 
 
-class DiceOperator(SQLToJSONSchemaMixin):
+class DiceOperator(Operator, SQLToJSONSchemaMixin):
 
     def __init__(self,
                  knowledge_exploration_user_prompt: str,
@@ -28,8 +30,12 @@ class DiceOperator(SQLToJSONSchemaMixin):
         self.knowledge_exploration_operator = knowledge_exploration_operator
         self.child_operator = child_operator
 
-    def execute(self, query_request: QueryRequest, user_prompt: Optional[str], system_prompt: Optional[str]) -> Tuple[
-        List[BaseModel], int]:
+    def execute(self,
+                connection,
+                query_request: QueryRequest,
+                user_prompt: Optional[str] = None,
+                system_prompt: Optional[str] = None
+                ) -> Tuple[List[BaseModel], int]:
         facts = self.knowledge_exploration_operator.execute(
             query_request,
             self.knowledge_exploration_user_prompt.format(**{

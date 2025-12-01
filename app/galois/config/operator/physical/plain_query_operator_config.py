@@ -1,10 +1,11 @@
 from typing import Optional, Literal
 
-from app.galois.config.llm.json_mode_llm_config import JsonModeLLMConfig
-from app.galois.query_executors.operators.physical.plain_query_operator import PlainOperator
+from galois.config.llm.json_mode_llm_config import JsonModeLLMConfig
+from galois.operators.physical.plain_query_operator import PlainOperator
+from pydantic import BaseModel
 
 
-class PlainOperatorConfig:
+class PlainOperatorConfig(BaseModel):
     kind: Literal['plain']
     system_prompt: Optional[str]
     user_prompt: Optional[str]

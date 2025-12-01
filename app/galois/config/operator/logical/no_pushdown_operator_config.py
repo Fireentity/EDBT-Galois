@@ -1,13 +1,26 @@
-from typing import Union
+# galois/config/operator/logical/no_pushdown_operator_config.py
 
-from app.galois.config.operator.physical.json_mode_operator import JsonModeOperatorConfig
-from app.galois.config.operator.physical.plain_query_operator import PlainOperatorConfig
-from app.galois.config.operator.physical.structured_output_operator import StructuredOutputOperatorConfig
-from app.galois.query_executors.operators.logical.no_pushdown_operator import NoPushdownOperator
+from typing import Union, Literal
+
+from galois.config.operator.logical.join_breaker_operator_config import JoinBreakerOperatorConfig
+from galois.config.operator.physical.key_scan_operator_config import KeyScanOperatorConfig
+from galois.config.operator.physical.json_mode_operator_config import JsonModeOperatorConfig
+from galois.config.operator.physical.plain_query_operator_config import PlainOperatorConfig
+from galois.config.operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
+from galois.operators.logical.no_pushdown_operator import NoPushdownOperator
+from pydantic import BaseModel, Field
 
 
-class NoPushdownOperatorConfig:
-    child_operator: Union[JsonModeOperatorConfig, StructuredOutputOperatorConfig, PlainOperatorConfig]
+class NoPushdownOperatorConfig(BaseModel):
+    kind: Literal["no-pushdown"]
+    child_operator: Union[
+        JoinBreakerOperatorConfig,
+        KeyScanOperatorConfig,
+        JsonModeOperatorConfig,
+        StructuredOutputOperatorConfig,
+        PlainOperatorConfig,
+    ] = Field(discriminator='kind')
 
     def to_runtime(self):
-        return NoPushdownOperator(self.child_operator)
+        # Wrap the *runtime* child operator
+        return NoPushdownOperator(self.child_operator.to_runtime())
