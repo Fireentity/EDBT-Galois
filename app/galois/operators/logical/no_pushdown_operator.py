@@ -4,12 +4,15 @@ from typing import Set, Tuple, List, Optional
 import duckdb
 import sqlglot
 from pydantic import BaseModel
+import logging
 
 from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
 from sqlglot import exp, parse_one
+
+logger = logging.getLogger(__name__)
 
 
 class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
@@ -151,11 +154,12 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
                 ) -> Tuple[List[BaseModel], int]:
         original_sql = query_request.query
 
-        self.create_tables(connection, query_request.creational_queries)
+        logger.info("original query: %s", original_sql)
+
         purged_sql, where_condition = self.add_where_columns_to_select(original_sql, dialect="duckdb")
         llm_results, tokens = self.child_operator.execute(connection, query_request.model_copy(update={'query': purged_sql}))
-        result_table = str(uuid.uuid4())
-        connection.execute(f"CREATE TEMP TABLE {result_table} AS {purged_sql} LIMIT 0")
+        result_table = str(uuid.uuid4()).replace('-', '_')
+        connection.execute(f"CREATE TABLE {result_table} AS {purged_sql} LIMIT 0")
 
         parsed = sqlglot.parse_one(purged_sql)
         columns = [e.alias_or_name for e in parsed.expressions] if isinstance(parsed, exp.Select) else []

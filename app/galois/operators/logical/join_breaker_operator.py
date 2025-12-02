@@ -195,9 +195,6 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         # All referenced columns per table alias (SELECT, JOIN, WHERE, etc.)
         table_columns = self.extract_tables_and_columns(original_sql)
 
-        conn = duckdb.connect(database=":memory:")
-        self.create_tables(conn, query_request.creational_queries)
-
         total_tokens = 0
         temp_tables: Dict[str, str] = {}
 
@@ -231,8 +228,8 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
             )
             columns = list(schema_dict.keys())
 
-            conn.execute(
-                f"CREATE TEMP TABLE {temp_table_name} AS {table_query} LIMIT 0"
+            connection.execute(
+                f"CREATE TABLE {temp_table_name} AS {table_query} LIMIT 0"
             )
 
             results_list = llm_results if isinstance(llm_results, list) else [llm_results]
@@ -248,15 +245,15 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
             for result in results_list:
                 values = [getattr(result, col, None) for col in columns]
-                conn.execute(insert_sql, values)
+                connection.execute(insert_sql, values)
 
         final_sql = self.rebuild_join_query(original_sql, temp_tables)
 
-        rows = conn.execute(final_sql).fetchall()
-        out_columns = [desc[0] for desc in conn.description]
+        rows = connection.execute(final_sql).fetchall()
+        out_columns = [desc[0] for desc in connection.description]
         result_dicts = [dict(zip(out_columns, row)) for row in rows]
 
-        conn.close()
+        #connection.close()
 
         result_model = self.create_shallow_result_model(
             self.extract_schema_from_sql(original_sql, query_request.creational_queries)

@@ -8,6 +8,7 @@ import json
 
 from galois.requests.query_request import QueryRequest
 from galois.config.profile_system_config import ProfileSystemConfig
+from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 
 
 logging.getLogger("httpx").setLevel(logging.WARNING)
@@ -31,7 +32,7 @@ class HealthCheck(BaseModel):
     status: str = "ok"
 
 
-class GaloisServer:
+class GaloisServer(SQLToJSONSchemaMixin):
 
     def __init__(self, config: ProfileSystemConfig):
         self.app = FastAPI()
@@ -73,8 +74,11 @@ class GaloisServer:
         """
 
         try:
-            con = duckdb.connect(":memory:")
-            rows, tokens = (self.pipelines[request.experiment].execute(con, request))
+            connection = duckdb.connect(":memory:")
+            connection.execute("CREATE SCHEMA IF NOT EXISTS target")
+            connection.execute("SET schema=target")
+            self.create_tables(connection, request.creational_queries)
+            rows, tokens = (self.pipelines[request.experiment].execute(connection, request))
             logger.info(f"Query completed: {len(rows)} rows, {tokens} tokens")
             dict_rows = [r.dict() if hasattr(r, "dict") else dict(r) if hasattr(r, "__dict__") else r for r in rows]
             return QueryResponse(tokens=tokens, rows=dict_rows, error="")

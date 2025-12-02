@@ -79,10 +79,11 @@ class SQLToJSONSchemaMixin:
         for stmt in (s.strip() for s in creational_queries.split(';') if s.strip()):
             if stmt.upper().startswith('CREATE'):
                 connection.execute(stmt)
-        connection.execute("SET schema='target'")
 
     def extract_schema_from_sql(self, query: str, creational_queries: str) -> Dict[str, type]:
         with duckdb.connect(':memory:') as conn:
+            conn.execute("CREATE SCHEMA IF NOT EXISTS target")
+            conn.execute("SET schema='target'")
             self.create_tables(conn, creational_queries)
             result = conn.execute(f"DESCRIBE {query}").fetchall()
             return SQLToJSONSchemaMixin._process_describe_result(result)
