@@ -3,6 +3,7 @@ from typing import Tuple, List, Optional, Dict, Any
 
 import duckdb
 import sqlglot
+import logging
 from pydantic import BaseModel
 from sqlglot import exp, parse_one
 from sqlglot.optimizer.qualify import qualify
@@ -11,6 +12,8 @@ from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
+
+logger = logging.getLogger(__name__)
 
 
 class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
@@ -211,6 +214,9 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
             )
 
             table_request = query_request.model_copy(update={"query": table_query})
+
+            logger.info("\njoin-broken query: %s\n", table_request)
+
             llm_results, tokens = self.child_operator.execute(
                 connection,
                 table_request,

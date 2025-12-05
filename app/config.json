@@ -6,39 +6,19 @@
         "child_operator": {
           "kind": "join-breaker",
           "child_operator": {
-            "kind": "key-scan",
-            "key_operator": {
-              "kind": "structured-output",
-              "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-              "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-              "llm": {
-                "kind": "ibm-structured-output",
-                "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-                "temperature": 0,
-                "model": "LLAMA_3_3_70B_INSTRUCT",
-                "url": "https://us-south.ml.cloud.ibm.com",
-                "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-                "max_tokens": 5000,
-                "repetition_penalty": 1.0
-              }
-            },
-            "tuple_operator": {
-              "kind": "structured-output",
-              "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-              "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
-              "llm": {
-                "kind": "ibm-structured-output",
-                "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
-                "temperature": 0,
-                "model": "LLAMA_3_3_70B_INSTRUCT",
-                "url": "https://us-south.ml.cloud.ibm.com",
-                "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
-                "max_tokens": 5000,
-                "repetition_penalty": 1.0
-              }
-            },
-            "tuple_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-            "tuple_user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations."
+            "kind": "structured-output",
+            "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
+            "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+            "llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+              "temperature": 0,
+              "model": "LLAMA_3_3_70B_INSTRUCT",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+              "max_tokens": 5000,
+              "repetition_penalty": 1.0
+            }
           }
         }
       }

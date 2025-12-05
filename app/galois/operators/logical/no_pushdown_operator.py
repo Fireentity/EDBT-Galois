@@ -19,19 +19,64 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
     def __init__(self, child_operator):
         self.child_operator = child_operator
 
+    def remove_aliases(self, sql_query: str) -> str:
+        """
+        Removes table aliases and column qualifiers from a SQL query.
+        e.g. 'SELECT t1.col FROM table AS t1' -> 'SELECT col FROM table'
+        """
+        expression = sqlglot.parse_one(sql_query)
+
+        # Remove 'AS alias' from tables
+        for table in expression.find_all(exp.Table):
+            table.set("alias", None)
+
+        # Remove 'table.' prefix from columns
+        for col in expression.find_all(exp.Column):
+            col.set("table", None)
+
+        return expression.sql()
+
+    def replace_aliases(self, sql_query: str) -> str:
+        """
+        Replaces table aliases with actual table names in the query.
+        e.g. 'SELECT t1.col FROM table AS t1' -> 'SELECT table.col FROM table'
+        """
+        expression = sqlglot.parse_one(sql_query)
+        alias_map = {}
+
+        # 1. Map aliases to table names and strip aliases from FROM/JOINs
+        for table in expression.find_all(exp.Table):
+            if table.alias:
+                alias_map[table.alias] = table.name
+                table.set("alias", None)
+
+        # 2. Replace aliases in columns with actual table names
+        for col in expression.find_all(exp.Column):
+            if col.table in alias_map:
+                col.set("table", alias_map[col.table])
+
+        return expression.sql()
+
     def get_where_columns_qualified(self, sql: str, dialect: str = "duckdb") -> Set[str]:
         where = parse_one(sql, dialect=dialect).find(exp.Where)
         return set(f"{col.table or ''}.{col.name}" for col in where.find_all(exp.Column))
 
-    def get_existing_select_columns(self, sql: str, dialect: str = "duckdb") -> Set[str]:
+    def get_existing_select_columns_qualified(self, sql: str, dialect: str = "duckdb") -> Set[str]:
         select = parse_one(sql, dialect=dialect).find(exp.Select)
-        return set(f"{col.table or ''}.{col.name}" for col in select.find_all(exp.Column))
+
+        if not select:
+            return set()
+
+        return set(
+            f"{col.table}.{col.name}" if col.table else col.name
+            for expression in select.expressions
+            for col in expression.find_all(exp.Column))
 
     def add_columns_to_select(self, parsed: exp.Expression, new_columns: Set[str]) -> None:
         if not new_columns:
             return
 
-        parsed.select(*new_columns)
+        parsed.select(*[exp.to_column(c) for c in new_columns], append=True, copy=False)
 
     def remove_where_clause(self, parsed: exp.Expression) -> exp.Expression:
         return parsed.transform(lambda node: None if isinstance(node, exp.Where) else node)
@@ -46,7 +91,7 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         parsed = parse_one(sql, dialect=dialect)
 
         where_columns = self.get_where_columns_qualified(sql, dialect)
-        existing_columns = self.get_existing_select_columns(sql, dialect)
+        existing_columns = self.get_existing_select_columns_qualified(sql, dialect)
         self.add_columns_to_select(parsed, where_columns - existing_columns)
         parsed = self.remove_where_clause(parsed)
         where_node = parse_one(sql, dialect=dialect).find(exp.Where)
@@ -61,10 +106,15 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         original_sql = query_request.query
 
         logger.info("original query: %s", original_sql)
+        original_sql = self.replace_aliases(original_sql)
+        logger.info("original query without aliases: %s", original_sql)
 
         purged_sql, where_condition = self.add_where_columns_to_select(original_sql, dialect="duckdb")
+
+        logger.info("purged sql: %s\n\n where conditions: %s", purged_sql, where_condition)
+
         llm_results, tokens = self.child_operator.execute(connection, query_request.model_copy(update={'query': purged_sql}))
-        result_table = str(uuid.uuid4()).replace('-', '_')
+        result_table = f"temp_{str(uuid.uuid4()).replace('-', '_')}"
         connection.execute(f"CREATE TABLE {result_table} AS {purged_sql} LIMIT 0")
 
         parsed = sqlglot.parse_one(purged_sql)
