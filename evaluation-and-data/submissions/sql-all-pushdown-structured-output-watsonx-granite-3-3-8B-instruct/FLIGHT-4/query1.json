@@ -1,0 +1,81 @@
+{
+  "result_set": [
+    {
+      "name": "Kugaaruk"
+    },
+    {
+      "name": "Reid River"
+    },
+    {
+      "name": "Taloyoak"
+    },
+    {
+      "name": "Gjoa Haven"
+    },
+    {
+      "name": "Clyde River"
+    },
+    {
+      "name": "Pond Inlet"
+    },
+    {
+      "name": "Igloolik"
+    },
+    {
+      "name": "Hall Beach"
+    },
+    {
+      "name": "Resolute"
+    },
+    {
+      "name": "Eureka"
+    },
+    {
+      "name": "Grise Fiord"
+    },
+    {
+      "name": "Svalbard"
+    },
+    {
+      "name": "Longyearbyen"
+    },
+    {
+      "name": "Ny-Alesund"
+    },
+    {
+      "name": "Bear Island"
+    },
+    {
+      "name": "Honolulu International"
+    },
+    {
+      "name": "Kahului"
+    },
+    {
+      "name": "Lihue"
+    },
+    {
+      "name": "Kona International"
+    },
+    {
+      "name": "Hilo"
+    },
+    {
+      "name": "Molokai"
+    },
+    {
+      "name": "Lanai"
+    },
+    {
+      "name": "Kapalua"
+    },
+    {
+      "name": "Narita International"
+    },
+    {
+      "name": "Tokyo International"
+    }
+  ],
+  "tokens": 971,
+  "time": 21.95267081260681
+}

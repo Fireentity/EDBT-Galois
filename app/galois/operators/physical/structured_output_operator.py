@@ -1,6 +1,7 @@
 from typing import Tuple, List, Any, Optional
 
 from pydantic import BaseModel, Field
+import json
 
 from galois.llm.structured_output_llm import StructuredOutputLLM
 from galois.requests.query_request import QueryRequest
@@ -25,16 +26,16 @@ class StructuredOutputOperator(SQLToJSONSchemaMixin):
                 ) -> Tuple[List[BaseModel], int]:
         replacements = {
             'QUERY': query_request.query,
-            'DB_DESCRIPTION': query_request.db_description
+            'DB_DESCRIPTION': query_request.db_description.model_dump_json()
         }
 
         return self.llm.send_query(
             self.user_prompt.format(**replacements) if not user_prompt else user_prompt.format(**replacements),
             self.system_prompt.format(**replacements) if not system_prompt else system_prompt.format(**replacements),
             result_model=self.create_result_model(
-                self.extract_schema_from_sql(query_request.query, query_request.creational_queries)
+                self.extract_schema_from_sql(connection, query_request.query, query_request.creational_queries)
             ),
             validation_result_model=self.create_shallow_result_model(
-                self.extract_schema_from_sql(query_request.query, query_request.creational_queries)
+                self.extract_schema_from_sql(connection, query_request.query, query_request.creational_queries)
             )
         )

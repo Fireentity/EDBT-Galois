@@ -21,45 +21,6 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         self.child_operator = child_operator
 
 
-
-    def remove_aliases(self, sql_query: str) -> str:
-        """
-        Removes table aliases and column qualifiers from a SQL query.
-        e.g. 'SELECT t1.col FROM table AS t1' -> 'SELECT col FROM table'
-        """
-        expression = sqlglot.parse_one(sql_query)
-
-        # Remove 'AS alias' from tables
-        for table in expression.find_all(exp.Table):
-            table.set("alias", None)
-
-        # Remove 'table.' prefix from columns
-        for col in expression.find_all(exp.Column):
-            col.set("table", None)
-
-        return expression.sql()
-
-    def replace_aliases(self, sql_query: str) -> str:
-        """
-        Replaces table aliases with actual table names in the query.
-        e.g. 'SELECT t1.col FROM table AS t1' -> 'SELECT table.col FROM table'
-        """
-        expression = sqlglot.parse_one(sql_query)
-        alias_map = {}
-
-        # 1. Map aliases to table names and strip aliases from FROM/JOINs
-        for table in expression.find_all(exp.Table):
-            if table.alias:
-                alias_map[table.alias] = table.name
-                table.set("alias", None)
-
-        # 2. Replace aliases in columns with actual table names
-        for col in expression.find_all(exp.Column):
-            if col.table in alias_map:
-                col.set("table", alias_map[col.table])
-
-        return expression.sql()
-
     def get_where_columns_qualified(self, sql: str, dialect: str = "duckdb") -> Set[str]:
         where = parse_one(sql, dialect=dialect).find(exp.Where)
         return set(f"{col.table or ''}.{col.name}" for col in where.find_all(exp.Column))
@@ -138,7 +99,7 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         result = connection.execute(original_sql).fetchall()
         columns = [desc[0] for desc in connection.description]
         result_dicts = [dict(zip(columns, row)) for row in result]
-        connection.close()
+
         result_model = self.create_shallow_result_model(
             self.extract_schema_from_sql(original_sql, query_request.creational_queries)
         )

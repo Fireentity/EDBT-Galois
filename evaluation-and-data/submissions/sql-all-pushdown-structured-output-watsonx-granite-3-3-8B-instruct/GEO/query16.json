@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "count(DISTINCT state_name)": 3
+    }
+  ],
+  "tokens": 578,
+  "time": 2.842745542526245
+}

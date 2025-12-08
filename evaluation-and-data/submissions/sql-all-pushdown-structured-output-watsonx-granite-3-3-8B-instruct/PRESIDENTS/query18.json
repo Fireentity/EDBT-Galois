@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "name": "George H.W. Bush"
+    },
+    {
+      "name": "George W. Bush"
+    },
+    {
+      "name": "Donald Trump"
+    }
+  ],
+  "tokens": 309,
+  "time": 3.5819523334503174
+}
