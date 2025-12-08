@@ -21,7 +21,7 @@ class PlainOperator(SQLToJSONSchemaMixin):
                 ) -> str:
         replacements = {
             'QUERY': query_request.query,
-            'DB_DESCRIPTION': query_request.db_description
+            'DB_DESCRIPTION': query_request.db_description.model_dump_json()
         }
 
         return self.llm.send_raw_query(

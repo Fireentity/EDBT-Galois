@@ -1,3 +1,4 @@
+import logging
 import re
 from typing import Dict, Type, List, Final, Optional
 
@@ -85,6 +86,7 @@ class SQLToJSONSchemaMixin:
         conn.execute("SET schema='target'")
         #self.create_tables(conn, creational_queries)
         result = conn.execute(f"DESCRIBE {query}").fetchall()
+        logging.info(f"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA{result}")
         return SQLToJSONSchemaMixin._process_describe_result(result)
 
     def create_result_model(self, schema_dict: Dict[str, type]) -> Type[BaseModel]:

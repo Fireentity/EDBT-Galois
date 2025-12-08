@@ -25,17 +25,6 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         where = parse_one(sql, dialect=dialect).find(exp.Where)
         return set(f"{col.table or ''}.{col.name}" for col in where.find_all(exp.Column))
 
-    def get_existing_select_columns_qualified(self, sql: str, dialect: str = "duckdb") -> Set[str]:
-        select = parse_one(sql, dialect=dialect).find(exp.Select)
-
-        if not select:
-            return set()
-
-        return set(
-            f"{col.table}.{col.name}" if col.table else col.name
-            for expression in select.expressions
-            for col in expression.find_all(exp.Column))
-
     def add_columns_to_select(self, parsed: exp.Expression, new_columns: Set[str]) -> None:
         if not new_columns:
             return
@@ -81,21 +70,6 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
         llm_results, tokens = self.child_operator.execute(connection, query_request.model_copy(update={'query': purged_sql}))
 
-        # useless. result table is not needed.
-        # result_table = f"temp_{str(uuid.uuid4()).replace('-', '_')}"
-        # connection.execute(f"CREATE TABLE {result_table} AS {purged_sql} LIMIT 0")
-        #
-        # parsed = sqlglot.parse_one(purged_sql)
-        # columns = [e.alias_or_name for e in parsed.expressions] if isinstance(parsed, exp.Select) else []
-        # placeholders = ', '.join(['?' for _ in columns])
-        # column_names = ', '.join(columns)
-        # insert_query = f"INSERT INTO {result_table} ({column_names}) VALUES ({placeholders})"
-        #
-        # for result in llm_results:
-        #     connection.execute(insert_query, [getattr(result, col, None) for col in columns])
-
-        #result = connection.execute(f"SELECT * FROM {result_table} {where_condition}").fetchall()
-        #original sql query, with the where condition, is run on the result of the previous step.
         result = connection.execute(original_sql).fetchall()
         columns = [desc[0] for desc in connection.description]
         result_dicts = [dict(zip(columns, row)) for row in result]

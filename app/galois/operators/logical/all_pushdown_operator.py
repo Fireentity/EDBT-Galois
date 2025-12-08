@@ -25,17 +25,6 @@ class AllPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         where = parse_one(sql, dialect=dialect).find(exp.Where)
         return set(f"{col.table or ''}.{col.name}" for col in where.find_all(exp.Column))
 
-    def get_existing_select_columns_qualified(self, sql: str, dialect: str = "duckdb") -> Set[str]:
-        select = parse_one(sql, dialect=dialect).find(exp.Select)
-
-        if not select:
-            return set()
-
-        return set(
-            f"{col.table}.{col.name}" if col.table else col.name
-            for expression in select.expressions
-            for col in expression.find_all(exp.Column))
-
     def add_columns_to_select(self, parsed: exp.Expression, new_columns: Set[str]) -> None:
         if not new_columns:
             return
@@ -71,27 +60,9 @@ class AllPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
         logger.info("original query: %s", original_sql)
         original_sql = self.replace_aliases(original_sql)
-        # original_sql = qualify_sql_columns(original_sql)
-        # original_sql = self.remove_aliases(original_sql)
-
-        #original_sql = self.transform_query_to_fuzzy(connection, original_sql)
 
         logger.info("original query without aliases: %s", original_sql)
-
-        #purged_sql, where_condition = self.add_where_columns_to_select(original_sql, dialect="duckdb")
-
-        #logger.info("purged sql: %s\n\n where conditions: %s", purged_sql, where_condition)
 
         llm_results, tokens = self.child_operator.execute(connection, query_request.model_copy(update={'query': original_sql}))
 
         return llm_results, tokens
-
-        # result = connection.execute(original_sql).fetchall()
-        # columns = [desc[0] for desc in connection.description]
-        # result_dicts = [dict(zip(columns, row)) for row in result]
-        #
-        # result_model = self.create_shallow_result_model(
-        #     self.extract_schema_from_sql(connection, original_sql, query_request.creational_queries)
-        # )
-        # return result_model(results=result_dicts).results, tokens
-

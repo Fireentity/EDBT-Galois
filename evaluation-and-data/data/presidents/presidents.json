@@ -1,37 +1,16 @@
 {
-  "tables": [
-    {
-      "name": "world_presidents",
-      "keys": [
-        "name",
-        "country"
-      ],
-      "columns": [
-        {
-          "name": "name",
-          "dtype": "string"
-        },
-        {
-          "name": "start_year",
-          "dtype": "integer"
-        },
-        {
-          "name": "end_year",
-          "dtype": "integer"
-        },
-        {
-          "name": "cardinal_number",
-          "dtype": "string"
-        },
-        {
-          "name": "party",
-          "dtype": "string"
-        },
-        {
-          "name": "country",
-          "dtype": "string"
-        }
-      ]
+  "world_presidents": {
+    "keys": [
+      "name",
+      "country"
+    ],
+    "columns": {
+      "name": "STRING",
+      "start_year": "INTEGER",
+      "end_year": "INTEGER",
+      "cardinal_number": "STRING",
+      "party": "STRING",
+      "country": "STRING"
     }
-  ]
+  }
 }
