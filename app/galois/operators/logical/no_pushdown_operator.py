@@ -6,6 +6,7 @@ import sqlglot
 from pydantic import BaseModel
 import logging
 
+from galois.parser.sql_parser import qualify_sql_columns
 from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
@@ -18,6 +19,8 @@ logger = logging.getLogger(__name__)
 class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
     def __init__(self, child_operator):
         self.child_operator = child_operator
+
+
 
     def remove_aliases(self, sql_query: str) -> str:
         """
@@ -107,6 +110,8 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
         logger.info("original query: %s", original_sql)
         original_sql = self.replace_aliases(original_sql)
+        original_sql = qualify_sql_columns(original_sql)
+        original_sql = self.remove_aliases(original_sql)
         logger.info("original query without aliases: %s", original_sql)
 
         purged_sql, where_condition = self.add_where_columns_to_select(original_sql, dialect="duckdb")
@@ -114,19 +119,23 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         logger.info("purged sql: %s\n\n where conditions: %s", purged_sql, where_condition)
 
         llm_results, tokens = self.child_operator.execute(connection, query_request.model_copy(update={'query': purged_sql}))
-        result_table = f"temp_{str(uuid.uuid4()).replace('-', '_')}"
-        connection.execute(f"CREATE TABLE {result_table} AS {purged_sql} LIMIT 0")
 
-        parsed = sqlglot.parse_one(purged_sql)
-        columns = [e.alias_or_name for e in parsed.expressions] if isinstance(parsed, exp.Select) else []
-        placeholders = ', '.join(['?' for _ in columns])
-        column_names = ', '.join(columns)
-        insert_query = f"INSERT INTO {result_table} ({column_names}) VALUES ({placeholders})"
+        # useless. result table is not needed.
+        # result_table = f"temp_{str(uuid.uuid4()).replace('-', '_')}"
+        # connection.execute(f"CREATE TABLE {result_table} AS {purged_sql} LIMIT 0")
+        #
+        # parsed = sqlglot.parse_one(purged_sql)
+        # columns = [e.alias_or_name for e in parsed.expressions] if isinstance(parsed, exp.Select) else []
+        # placeholders = ', '.join(['?' for _ in columns])
+        # column_names = ', '.join(columns)
+        # insert_query = f"INSERT INTO {result_table} ({column_names}) VALUES ({placeholders})"
+        #
+        # for result in llm_results:
+        #     connection.execute(insert_query, [getattr(result, col, None) for col in columns])
 
-        for result in llm_results:
-            connection.execute(insert_query, [getattr(result, col, None) for col in columns])
-
-        result = connection.execute(f"SELECT * FROM {result_table} {where_condition}").fetchall()
+        #result = connection.execute(f"SELECT * FROM {result_table} {where_condition}").fetchall()
+        #original sql query, with the where condition, is run on the result of the previous step.
+        result = connection.execute(original_sql).fetchall()
         columns = [desc[0] for desc in connection.description]
         result_dicts = [dict(zip(columns, row)) for row in result]
         connection.close()

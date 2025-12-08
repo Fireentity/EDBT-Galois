@@ -11,11 +11,11 @@
             "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
             "llm": {
               "kind": "ibm-structured-output",
-              "api_key": "TfnpzPjfkNQHW3_RhmftaNfft75cZfXuUN8JKKGx6ZMi",
+              "api_key": "32dskTe2DICYLIrDAbN9vtVqvYsyqNf-Fs69MmCZwFtL",
               "temperature": 0,
               "model": "LLAMA_3_3_70B_INSTRUCT",
               "url": "https://us-south.ml.cloud.ibm.com",
-              "project_id": "47700638-3903-4684-a57a-7f4a878fca8e",
+              "project_id": "4124cee0-2b0f-4fe8-ac83-dedf8acb4de8",
               "max_tokens": 5000,
               "repetition_penalty": 1.0
             }

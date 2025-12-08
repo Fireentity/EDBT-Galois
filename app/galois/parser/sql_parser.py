@@ -2,6 +2,30 @@ import sqlglot
 import sqlglot.expressions as exp
 
 
+def qualify_sql_columns(sql_query: str, schema: dict = None) -> str:
+    """
+    Parses a SQL query and qualifies all column names with their table names.
+
+    Args:
+        sql_query (str): The raw SQL query.
+        schema (dict): Optional schema definition to help resolve ambiguities
+                       (required if using JOINs).
+
+    Returns:
+        str: The SQL query with fully qualified column names.
+    """
+    # 1. Parse the raw string into a generic SQLGlot expression
+    expression = sqlglot.parse_one(sql_query)
+
+    # 2. Run the optimizer rule to qualify columns
+    # If no schema is provided, sqlglot infers the table if only one exists.
+    qualified_expression = qualify_columns(expression, schema=schema)
+
+    # 3. Convert the expression back to a SQL string
+    return qualified_expression.sql()
+
+
+
 def get_all_columns(sql_query: str) -> set:
     """
     Extract all column names referenced in a SQL query.

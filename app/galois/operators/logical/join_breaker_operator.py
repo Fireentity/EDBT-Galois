@@ -215,7 +215,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
             table_request = query_request.model_copy(update={"query": table_query})
 
-            logger.info("\njoin-broken query: %s\n", table_request)
+            logger.info("\njoin-broken query: %s\n", table_query)
 
             llm_results, tokens = self.child_operator.execute(
                 connection,
@@ -225,8 +225,10 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
             )
             total_tokens += tokens
 
-            temp_table_name = f"temp_{alias}_{str(uuid.uuid4()).replace('-', '_')}"
-            temp_tables[alias] = temp_table_name
+            #temp_table_name = f"temp_{alias}_{str(uuid.uuid4()).replace('-', '_')}"
+            parsed = sqlglot.parse_one(table_query)
+            temp_table_name = parsed.find(exp.Table)
+            temp_tables[alias] = temp_table_name.name
 
             schema_dict = self.extract_schema_from_sql(
                 table_query,
@@ -234,8 +236,10 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
             )
             columns = list(schema_dict.keys())
 
+            logger.info(f"\nnow executing: CREATE OR REPLACE TABLE {temp_table_name} AS {table_query} LIMIT 0")
+
             connection.execute(
-                f"CREATE TABLE {temp_table_name} AS {table_query} LIMIT 0"
+                f"CREATE OR REPLACE TABLE {temp_table_name} AS {table_query} LIMIT 0"
             )
 
             results_list = llm_results if isinstance(llm_results, list) else [llm_results]
