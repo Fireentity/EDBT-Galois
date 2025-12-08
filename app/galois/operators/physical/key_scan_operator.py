@@ -127,7 +127,7 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
             system_prompt: Optional[str] = None
     ) -> Tuple[List[BaseModel], int]:
         original_sql = query_request.query
-        primary_keys = query_request.db_description.get_table_keys()
+        primary_keys = query_request.db_description.root
 
         key_query = self.create_key_only_query(original_sql, primary_keys)
         key_request = query_request.model_copy(update={"query": key_query})

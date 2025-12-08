@@ -1,5 +1,4 @@
-from pydantic import BaseModel
-
+from pydantic import BaseModel, RootModel
 
 from pydantic import BaseModel
 from typing import List, Dict
@@ -11,27 +10,24 @@ class Column(BaseModel):
 
 
 class Table(BaseModel):
-    name: str
     keys: List[str]
-    columns: List[Column]
+    columns: Dict[str, str]
 
-
-class DatabaseDescription(BaseModel):
-    tables: List[Table]
-
-    def get_table_keys(self) -> Dict[str, List[str]]:
-        """
-        Build a dictionary mapping table names to their primary keys.
-
-        Returns:
-            Dict[str, List[str]]: A dictionary where keys are table names
-                                  and values are lists of primary key column names.
-        """
-        return {table.name: table.keys for table in self.tables}
-
+class DBDescriptionWrapper(RootModel):
+    root: Dict[str, Table]
 
 class QueryRequest(BaseModel):
     query: str
     experiment: str
-    db_description: DatabaseDescription
+    db_description: DBDescriptionWrapper
     creational_queries: str
+
+    def get_sqlglot_schema(self) -> Dict[str, Dict[str, str]]:
+        return {
+            table_name: table_desc.columns
+            for table_name, table_desc in self.db_description.root.items()
+        }
+
+    def get_table_keys(self) -> Dict[str, List[str]]:
+        return {name: table.keys for (name, table) in self.tables.items()}
+

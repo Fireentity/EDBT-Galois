@@ -1,29 +1,65 @@
+from typing import Set
+
 import sqlglot
 import sqlglot.expressions as exp
+from sqlglot.optimizer.qualify import qualify
 
 
-def qualify_sql_columns(sql_query: str, schema: dict = None) -> str:
+def add_columns_to_select(parsed: exp.Expression, new_columns: Set[str]) -> None:
+    if not new_columns:
+        return
+
+    parsed.select(*[exp.to_column(c) for c in new_columns], append=True, copy=False)
+
+
+def remove_where_clause(parsed: exp.Expression) -> exp.Expression:
+    return parsed.transform(lambda node: None if isinstance(node, exp.Where) else node)
+
+
+def remove_aliases(sql_query: str) -> str:
     """
-    Parses a SQL query and qualifies all column names with their table names.
-
-    Args:
-        sql_query (str): The raw SQL query.
-        schema (dict): Optional schema definition to help resolve ambiguities
-                       (required if using JOINs).
-
-    Returns:
-        str: The SQL query with fully qualified column names.
+    Replaces table aliases with actual table names in the query.
+    e.g. 'SELECT t1.col FROM table AS t1' -> 'SELECT table.col FROM table'
     """
-    # 1. Parse the raw string into a generic SQLGlot expression
     expression = sqlglot.parse_one(sql_query)
+    alias_map = {}
 
-    # 2. Run the optimizer rule to qualify columns
-    # If no schema is provided, sqlglot infers the table if only one exists.
-    qualified_expression = qualify_columns(expression, schema=schema)
+    # 1. Map aliases to table names and strip aliases from FROM/JOINs
+    for table in expression.find_all(exp.Table):
+        if table.alias:
+            alias_map[table.alias] = table.name
+            table.set("alias", None)
 
-    # 3. Convert the expression back to a SQL string
-    return qualified_expression.sql()
+    # 2. Replace aliases in columns with actual table names
+    for col in expression.find_all(exp.Column):
+        if col.table in alias_map:
+            col.set("table", alias_map[col.table])
 
+    expression = expression.transform(
+        lambda node: node.this if isinstance(node, exp.Alias) else node
+    )
+
+    return expression.sql()
+
+
+def get_where_columns_qualified(sql: str, dialect: str = "duckdb") -> Set[str]:
+    where = sqlglot.parse_one(sql, dialect=dialect).find(exp.Where)
+    return set(f"{col.table or ''}.{col.name}" for col in where.find_all(exp.Column))
+
+def get_existing_select_columns_qualified(sql: str, dialect: str = "duckdb") -> Set[str]:
+    select = sqlglot.parse_one(sql, dialect=dialect).find(exp.Select)
+
+    if not select:
+        return set()
+
+    return set(
+        f"{col.table}.{col.name}" if col.table else col.name
+        for expression in select.expressions
+        for col in expression.find_all(exp.Column))
+
+
+def qualify_sql_columns(sql_query: str, schema: dict) -> str:
+    return qualify(sqlglot.parse_one(sql_query), schema=schema).sql()
 
 
 def get_all_columns(sql_query: str) -> set:

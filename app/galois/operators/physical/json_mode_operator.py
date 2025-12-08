@@ -26,7 +26,7 @@ class JsonModeOperator:
                 ) -> Tuple[List[BaseModel], int]:
         replacements = {
             'QUERY': query_request.query,
-            'DB_DESCRIPTION': query_request.db_description
+            'DB_DESCRIPTION': query_request.db_description.model_dump_json()
         }
 
         user_prompt = user_prompt if user_prompt else self.user_prompt

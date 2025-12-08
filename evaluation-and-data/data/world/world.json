@@ -1,124 +1,47 @@
 {
-  "tables": [
-    {
-      "name": "city",
-      "keys": [
-        "id"
-      ],
-      "columns": [
-        {
-          "name": "id",
-          "dtype": "integer"
-        },
-        {
-          "name": "name",
-          "dtype": "string"
-        },
-        {
-          "name": "country_code_3_letters",
-          "dtype": "string"
-        },
-        {
-          "name": "district",
-          "dtype": "string"
-        },
-        {
-          "name": "population",
-          "dtype": "integer"
-        }
-      ]
-    },
-    {
-      "name": "country",
-      "keys": [
-        "code_3_letters"
-      ],
-      "columns": [
-        {
-          "name": "code_3_letters",
-          "dtype": "string"
-        },
-        {
-          "name": "name",
-          "dtype": "string"
-        },
-        {
-          "name": "continent",
-          "dtype": "string"
-        },
-        {
-          "name": "region",
-          "dtype": "string"
-        },
-        {
-          "name": "surface_area_in_km2",
-          "dtype": "number"
-        },
-        {
-          "name": "independence_year",
-          "dtype": "integer"
-        },
-        {
-          "name": "population",
-          "dtype": "integer"
-        },
-        {
-          "name": "life_expectancy",
-          "dtype": "number"
-        },
-        {
-          "name": "gnp",
-          "dtype": "number"
-        },
-        {
-          "name": "gnp_old",
-          "dtype": "integer"
-        },
-        {
-          "name": "local_name",
-          "dtype": "string"
-        },
-        {
-          "name": "government_form",
-          "dtype": "string"
-        },
-        {
-          "name": "head_of_state",
-          "dtype": "string"
-        },
-        {
-          "name": "capital",
-          "dtype": "integer"
-        },
-        {
-          "name": "code_2_letters",
-          "dtype": "string"
-        }
-      ]
-    },
-    {
-      "name": "country_language",
-      "keys": [
-        "country_code_3_letters"
-      ],
-      "columns": [
-        {
-          "name": "country_code_3_letters",
-          "dtype": "string"
-        },
-        {
-          "name": "language",
-          "dtype": "string"
-        },
-        {
-          "name": "is_official",
-          "dtype": "string"
-        },
-        {
-          "name": "percentage",
-          "dtype": "number"
-        }
-      ]
+  "city": {
+    "keys": [
+      "id"
+    ],
+    "columns": {
+      "id": "INTEGER",
+      "name": "STRING",
+      "country_code_3_letters": "STRING",
+      "district": "STRING",
+      "population": "INTEGER"
     }
-  ]
+  },
+  "country": {
+    "keys": [
+      "code_3_letters"
+    ],
+    "columns": {
+      "code_3_letters": "STRING",
+      "name": "STRING",
+      "continent": "STRING",
+      "region": "STRING",
+      "surface_area_in_km2": "NUMBER",
+      "independence_year": "INTEGER",
+      "population": "INTEGER",
+      "life_expectancy": "NUMBER",
+      "gnp": "NUMBER",
+      "gnp_old": "INTEGER",
+      "local_name": "STRING",
+      "government_form": "STRING",
+      "head_of_state": "STRING",
+      "capital": "INTEGER",
+      "code_2_letters": "STRING"
+    }
+  },
+  "country_language": {
+    "keys": [
+      "country_code_3_letters"
+    ],
+    "columns": {
+      "country_code_3_letters": "STRING",
+      "language": "STRING",
+      "is_official": "STRING",
+      "percentage": "NUMBER"
+    }
+  }
 }

@@ -1,80 +1,31 @@
 {
-  "tables": [
-    {
-      "name": "usa_airline_companies",
-      "keys": [
-        "uid"
-      ],
-      "columns": [
-        {
-          "name": "uid",
-          "dtype": "integer"
-        },
-        {
-          "name": " airline",
-          "dtype": "string"
-        },
-        {
-          "name": " call_sign",
-          "dtype": "string"
-        },
-        {
-          "name": " country",
-          "dtype": "string"
-        }
-      ]
-    },
-    {
-      "name": "usa_airports",
-      "keys": [
-        "city "
-      ],
-      "columns": [
-        {
-          "name": "city ",
-          "dtype": "string"
-        },
-        {
-          "name": "airportcode ",
-          "dtype": "string"
-        },
-        {
-          "name": " airportname ",
-          "dtype": "string"
-        },
-        {
-          "name": "country ",
-          "dtype": "string"
-        },
-        {
-          "name": " countryabbrev  ",
-          "dtype": "string"
-        }
-      ]
-    },
-    {
-      "name": "usa_flights",
-      "keys": [
-        "airline"
-      ],
-      "columns": [
-        {
-          "name": "airline",
-          "dtype": "integer"
-        },
-        {
-          "name": " flightno",
-          "dtype": "integer"
-        },
-        {
-          "name": " sourceairport",
-          "dtype": "string"
-        },
-        {
-          "name": " destairport",
-          "dtype": "string"
-        }
-      ]
+  "usa_airline_companies": {
+        "keys": ["uid"],
+    "columns": {
+      "uid": "INTEGER",
+      "airline": "STRING",
+      "call_sign": "STRING",
+      "country": "STRING"
     }
-  ]
+  },
+  "usa_airports": {
+    "keys": ["city"],
+
+    "columns": {
+      "city": "STRING",
+      "airportcode": "STRING",
+      "airportname": "STRING",
+      "country": "STRING",
+      "countryabbrev": "STRING"
+    }
+  },
+  "usa_flights": {
+    "keys": ["airline"],
+    "columns": {
+      "airline": "INTEGER",
+      "flightno": "INTEGER",
+      "sourceairport": "STRING",
+      "destairport": "STRING"
+    }
+  }
 }
