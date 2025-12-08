@@ -1,8 +1,8 @@
 {
   "profiles": {
-    "sql-no-pushdown-structured-output-watsonx-granite-3-3-8B-instruct": {
+    "sql-all-pushdown-structured-output-watsonx-granite-3-3-8B-instruct": {
       "operator": {
-        "kind": "no-pushdown",
+        "kind": "all-pushdown",
         "child_operator": {
           "kind": "join-breaker",
           "child_operator": {

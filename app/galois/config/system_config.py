@@ -4,6 +4,7 @@ from typing import Union
 
 from pydantic import BaseModel, Field
 
+from .operator.logical.all_pushdown_operator_config import AllPushdownOperatorConfig
 from .operator.physical.json_mode_operator_config import JsonModeOperatorConfig
 from .operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 from .operator.physical.plain_query_operator_config import PlainOperatorConfig
@@ -28,5 +29,6 @@ class SystemConfig(BaseModel):
         DiceOperatorConfig,
         KeyScanOperatorConfig,
         NoPushdownOperatorConfig,
+        AllPushdownOperatorConfig,
         JoinBreakerOperatorConfig,
     ] = Field(discriminator="kind")

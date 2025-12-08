@@ -38,7 +38,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         - parsed: original parsed expression
         """
         parsed = parse_one(sql, dialect="duckdb")
-        qualified = qualify(parsed, infer_schema=True, validate_qualify_columns=False)
+        qualified = qualify(parsed, infer_schema=True, validate_qualify_columns=False, quote_identifiers=False)
 
         tables: List[Dict[str, str]] = []
         for table in qualified.find_all(exp.Table):
@@ -225,12 +225,12 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
             )
             total_tokens += tokens
 
-            #temp_table_name = f"temp_{alias}_{str(uuid.uuid4()).replace('-', '_')}"
             parsed = sqlglot.parse_one(table_query)
             temp_table_name = parsed.find(exp.Table)
             temp_tables[alias] = temp_table_name.name
 
             schema_dict = self.extract_schema_from_sql(
+                connection,
                 table_query,
                 query_request.creational_queries,
             )
@@ -242,9 +242,12 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
                 f"CREATE OR REPLACE TABLE {temp_table_name} AS {table_query} LIMIT 0"
             )
 
+
             results_list = llm_results if isinstance(llm_results, list) else [llm_results]
             if not columns:
                 continue
+
+            logger.info(f"Inserting {len(results_list)} rows into {temp_table_name}")
 
             placeholders = ", ".join("?" for _ in columns)
             column_names = ", ".join(columns)
@@ -257,16 +260,27 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
                 values = [getattr(result, col, None) for col in columns]
                 connection.execute(insert_sql, values)
 
+            # Verify data was inserted
+            verify_sql = f"SELECT COUNT(*) as cnt FROM {temp_table_name}"
+            count_result = connection.execute(verify_sql).fetchone()
+            logger.info(f"Verification: {temp_table_name} now has {count_result[0]} rows")
+
+
         final_sql = self.rebuild_join_query(original_sql, temp_tables)
+
+        final_sql = self.transform_query_to_fuzzy(connection, final_sql)
+
+
+        logger.info("\n joining the individual tables with sql: %s\n", final_sql)
 
         rows = connection.execute(final_sql).fetchall()
         out_columns = [desc[0] for desc in connection.description]
         result_dicts = [dict(zip(out_columns, row)) for row in rows]
 
-        #connection.close()
+        logger.info(f"Final result after join: {len(rows)} rows")
 
         result_model = self.create_shallow_result_model(
-            self.extract_schema_from_sql(original_sql, query_request.creational_queries)
+            self.extract_schema_from_sql(connection, original_sql, query_request.creational_queries)
         )
 
         return result_model(results=result_dicts).results, total_tokens

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Ivanhoe",
+      "startyear": 1952
+    },
+    {
+      "originaltitle": "Knights of the Round Table",
+      "startyear": 1953
+    },
+    {
+      "originaltitle": "All the Brothers Were Valiant",
+      "startyear": 1953
+    },
+    {
+      "originaltitle": "The Student Prince",
+      "startyear": 1954
+    },
+    {
+      "originaltitle": "Athena",
+      "startyear": 1954
+    },
+    {
+      "originaltitle": "The Adventures of Quentin Durward",
+      "startyear": 1955
+    }
+  ],
+  "tokens": 393,
+  "time": 5.904140472412109
+}
