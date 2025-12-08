@@ -13,7 +13,7 @@ class SQLManipulatorMixin:
         def fuzzy_token_set_ratio(s1: str, s2: str) -> float:
             if s1 is None or s2 is None:
                 return 0.0
-            return fuzz.token_set_ratio(s1, s2)
+            return fuzz.token_set_ratio(s1.lower(), s2.lower())
 
         conn.create_function(
             "fuzzy_token_set_ratio",
@@ -65,7 +65,33 @@ class SQLManipulatorMixin:
 
     def transform_query_to_fuzzy(self, connection, original_sql) -> str:
         self._register_fuzzy_functions(connection)
+        original_sql = self.transform_numeric_equality_to_range(original_sql, delta=0.1)
         return self._replace_equality_to_fuzzy(original_sql)
+
+
+    def transform_numeric_equality_to_range(self, sql: str, delta: float = 0.1) -> str:
+        """
+        Transform numeric equality comparisons in WHERE clause to range comparisons.
+        e.g. 'column = 100' becomes 'column BETWEEN 90 AND 110' for delta=0.1 (10%).
+        """
+        parsed = sqlglot.parse_one(sql)
+
+        for node in parsed.find_all(exp.EQ):
+            left, right = node.left, node.right
+            column, literal = (left, right) if isinstance(right, exp.Literal) else (right, left)
+
+            # Only process if we have a column, literal, and it's numeric [web:11]
+            if isinstance(column, exp.Column) and isinstance(literal, exp.Literal) and literal.is_number:
+                value = float(literal.this)
+                threshold = abs(value * delta)
+
+                node.replace(exp.Between(
+                    this=column.copy(),
+                    low=exp.Literal.number(value - threshold),
+                    high=exp.Literal.number(value + threshold)
+                ))
+
+        return parsed.sql()
 
 
     def extract_tables_and_columns(self, sql_statement):
