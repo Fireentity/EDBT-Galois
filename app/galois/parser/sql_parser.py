@@ -1,4 +1,4 @@
-from typing import Set
+from typing import Set, List, Tuple, Optional
 
 import sqlglot
 import sqlglot.expressions as exp
@@ -118,3 +118,82 @@ def extract_base_query(sql_query: str) -> str:
 
     return parsed.sql()
 
+
+def extract_and_conditions(sql_query: str, dialect: Optional[str] = "duckdb") -> List[exp.Expression]:
+    """
+    Extract individual condition atoms from WHERE clause separated by ANDs.
+
+    Args:
+        sql_query: SQL query string
+        dialect: SQL dialect
+
+    Returns:
+        list of condition expressions
+    """
+    # Parse the SQL query
+    ast = sqlglot.parse_one(sql_query, dialect=dialect)
+
+    # Find the WHERE clause
+    where = ast.find(exp.Where)
+
+    if not where:
+        return ast, []
+
+    # Get the condition expression (the root of WHERE)
+    condition = where.this
+
+    # Recursively extract AND-separated conditions
+    def flatten_ands(node: exp.Expression) -> List[exp.Expression]:
+        """Recursively flatten AND nodes to get atomic conditions."""
+        if isinstance(node, exp.And):
+            # If it's an AND, recursively flatten both sides
+            left_conditions = flatten_ands(node.left)
+            right_conditions = flatten_ands(node.right)
+            return left_conditions + right_conditions
+        else:
+            # It's an atomic condition (not an AND)
+            return [node]
+
+    conditions = flatten_ands(condition)
+
+    return conditions
+
+
+def rebuild_query_with_conditions(sql_query: str, selected_conditions: List[exp.Expression],
+                                  dialect: Optional[str] = "duckdb") -> str:
+    """
+    Remove all WHERE conditions and add back only selected ones.
+
+    Args:
+        sql_query:
+        selected_conditions: List of condition nodes to add back
+        dialect
+
+    Returns:
+        Modified SQL query string
+    """
+    # Remove the WHERE clause entirely
+    ast = sqlglot.parse_one(sql_query, dialect=dialect)
+    where_clause = ast.find(exp.Where)
+    if where_clause:
+        # Remove WHERE from the query
+        ast.set("where", None)
+
+    # If no conditions selected, return query without WHERE
+    if not selected_conditions:
+        return ast.sql()
+
+    # Rebuild WHERE clause with selected conditions
+    # Combine conditions with AND
+    if len(selected_conditions) == 1:
+        new_condition = selected_conditions[0].copy()
+    else:
+        # Chain multiple conditions with AND
+        new_condition = selected_conditions[0].copy()
+        for cond in selected_conditions[1:]:
+            new_condition = exp.And(this=new_condition, expression=cond.copy())
+
+    # Add the new WHERE clause
+    ast.set("where", exp.Where(this=new_condition))
+
+    return ast.sql()

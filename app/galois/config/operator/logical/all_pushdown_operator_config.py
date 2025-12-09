@@ -1,4 +1,4 @@
-# galois/config/operator/logical/no_pushdown_operator_config.py
+# galois/config/operator/logical/all_pushdown_operator_config.py
 
 from typing import Union, Literal
 
