@@ -1,14 +1,29 @@
 {
   "profiles": {
-    "sql-all-pushdown-structured-output-watsonx-granite-3-3-8B-instruct": {
+    "sql-physical-router-watsonx-granite": {
       "operator": {
-        "kind": "all-pushdown",
-        "child_operator": {
-          "kind": "join-breaker",
-          "child_operator": {
+        "kind": "physical-router",
+        "threshold": 0.6,
+        "system_prompt": "You are a database optimizer. Estimate the confidence (score is an integer number between 0 and 100) that you can retrieve ALL primary keys for this query without hallucinations.",
+        "user_prompt": "Query: {QUERY}\nSchema: {DB_DESCRIPTION}\nProvide the confidence score.",
+        "routing_llm": {
+          "kind": "ibm-structured-output",
+          "api_key": "T6Ti4ppliostUY6IrcFw20IWl4pngFow0xMI7fkYQJN-",
+          "temperature": 0,
+          "model": "LLAMA_3_3_70B_INSTRUCT",
+          "url": "https://us-south.ml.cloud.ibm.com",
+          "project_id": "9892d86d-bb02-44a3-9f02-b97297debc36",
+          "max_tokens": 100,
+          "repetition_penalty": 1.0
+        },
+        "high_confidence_operator": {
+          "kind": "key-scan",
+          "tuple_system_prompt": "You are a database system. Retrieve full tuple details.",
+          "tuple_user_prompt": "Get details for {QUERY}",
+          "key_operator": {
             "kind": "structured-output",
-            "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions",
-            "user_prompt": "Execute this SQL query using your internal knowledge:\n\n{QUERY}\n\nDatabase Schema:\n{DB_DESCRIPTION}\n\nReturn only the JSON results object. No explanations.",
+            "system_prompt": "Extract primary keys only.",
+            "user_prompt": "Extract keys for: {QUERY}\nSchema: {DB_DESCRIPTION}",
             "llm": {
               "kind": "ibm-structured-output",
               "api_key": "T6Ti4ppliostUY6IrcFw20IWl4pngFow0xMI7fkYQJN-",
@@ -16,9 +31,37 @@
               "model": "LLAMA_3_3_70B_INSTRUCT",
               "url": "https://us-south.ml.cloud.ibm.com",
               "project_id": "9892d86d-bb02-44a3-9f02-b97297debc36",
-              "max_tokens": 5000,
-              "repetition_penalty": 1.0
+              "max_tokens": 2000
             }
+          },
+          "tuple_operator": {
+            "kind": "structured-output",
+            "system_prompt": "Fill in the remaining columns for this key.",
+            "user_prompt": "Fill details for: {QUERY}\nSchema: {DB_DESCRIPTION}",
+            "llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "T6Ti4ppliostUY6IrcFw20IWl4pngFow0xMI7fkYQJN-",
+              "temperature": 0,
+              "model": "LLAMA_3_3_70B_INSTRUCT",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "9892d86d-bb02-44a3-9f02-b97297debc36",
+              "max_tokens": 2000
+            }
+          }
+        },
+        "low_confidence_operator": {
+          "kind": "structured-output",
+          "system_prompt": "You are the storage layer. Retrieve all tuples matching conditions.",
+          "user_prompt": "Execute this SQL query: {QUERY}\nSchema: {DB_DESCRIPTION}",
+          "llm": {
+            "kind": "ibm-structured-output",
+            "api_key": "T6Ti4ppliostUY6IrcFw20IWl4pngFow0xMI7fkYQJN-",
+            "temperature": 0,
+            "model": "LLAMA_3_3_70B_INSTRUCT",
+            "url": "https://us-south.ml.cloud.ibm.com",
+            "project_id": "9892d86d-bb02-44a3-9f02-b97297debc36",
+            "max_tokens": 5000,
+            "repetition_penalty": 1.0
           }
         }
       }

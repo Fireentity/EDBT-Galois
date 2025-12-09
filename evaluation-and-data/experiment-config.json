@@ -1,5 +1,5 @@
 {
-  "sql-all-pushdown-structured-output-watsonx-granite-3-3-8B-instruct": {
+  "sql-physical-router-watsonx-granite": {
     "query_file": "queries_*.sql"
   }
 }
