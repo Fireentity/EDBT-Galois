@@ -174,7 +174,7 @@ class JoinBreakerOperator(Operator, SQLToJSONSchemaMixin):
         query_request: QueryRequest,
         user_prompt: Optional[str] = None,
         system_prompt: Optional[str] = None,
-    ) -> Tuple[List[BaseModel], int]:
+    ) -> Tuple[List[Dict], int]:
         """
         1. Parse original SQL for tables and WHERE.
         2. Split WHERE into pushable per-table predicates (if no OR).
@@ -281,8 +281,5 @@ class JoinBreakerOperator(Operator, SQLToJSONSchemaMixin):
 
         logger.info(f"Final result after join: {len(rows)} rows")
 
-        result_model = self.create_shallow_result_model(
-            self.extract_schema_from_sql(connection, original_sql)
-        )
 
-        return result_model(results=result_dicts).results, total_tokens
+        return result_dicts, total_tokens

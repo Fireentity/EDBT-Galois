@@ -1,5 +1,5 @@
 import logging
-from typing import Tuple, List, Optional
+from typing import Tuple, List, Optional, Dict
 
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
@@ -10,7 +10,6 @@ from galois.parser.sql_parser import qualify_sql_columns
 from galois.parser.sql_parser import remove_where_clause
 from galois.parser.sql_parser import transform_query_to_fuzzy
 from galois.requests.query_request import QueryRequest
-from pydantic import BaseModel
 from sqlglot import exp, parse_one
 
 logger = logging.getLogger(__name__)
@@ -56,7 +55,7 @@ class NoPushdownOperator(Operator, SQLToJSONSchemaMixin):
                 query_request: QueryRequest,
                 user_prompt: Optional[str] = None,
                 system_prompt: Optional[str] = None
-                ) -> Tuple[List[BaseModel], int]:
+                ) -> Tuple[List[Dict], int]:
         original_sql = query_request.query
         purged_sql, where_condition = self.add_where_columns_to_select(original_sql, dialect="duckdb")
         logger.info("purged sql: %s\n\n where conditions: %s", purged_sql, where_condition)
@@ -66,7 +65,4 @@ class NoPushdownOperator(Operator, SQLToJSONSchemaMixin):
         result = connection.execute(transform_query_to_fuzzy(original_sql)).fetchall()
         columns = [desc[0] for desc in connection.description]
         result_dicts = [dict(zip(columns, row)) for row in result]
-
-        result_model = self.create_shallow_result_model(self.extract_schema_from_sql(connection, original_sql))
-        logging.info(f"AAAAAAAAAAAAAAAAAAAAAAA{result_dicts}")
-        return result_model(results=result_dicts).results, tokens
+        return result_dicts, tokens

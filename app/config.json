@@ -1,6 +1,6 @@
 {
   "profiles": {
-    "test": {
+    "galois-wo": {
       "operator": {
         "kind": "no-pushdown",
         "child_operator": {
