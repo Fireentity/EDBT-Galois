@@ -81,12 +81,10 @@ class SQLToJSONSchemaMixin:
             if stmt.upper().startswith('CREATE'):
                 connection.execute(stmt)
 
-    def extract_schema_from_sql(self, conn, query: str, creational_queries: str) -> Dict[str, type]:
+    def extract_schema_from_sql(self, conn, query: str) -> Dict[str, type]:
         conn.execute("CREATE SCHEMA IF NOT EXISTS target")
         conn.execute("SET schema='target'")
-        #self.create_tables(conn, creational_queries)
         result = conn.execute(f"DESCRIBE {query}").fetchall()
-        logging.info(f"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA{result}")
         return SQLToJSONSchemaMixin._process_describe_result(result)
 
     def create_result_model(self, schema_dict: Dict[str, type]) -> Type[BaseModel]:
