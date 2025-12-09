@@ -231,8 +231,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
             schema_dict = self.extract_schema_from_sql(
                 connection,
-                table_query,
-                query_request.creational_queries,
+                table_query
             )
             columns = list(schema_dict.keys())
 
@@ -280,7 +279,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         logger.info(f"Final result after join: {len(rows)} rows")
 
         result_model = self.create_shallow_result_model(
-            self.extract_schema_from_sql(connection, original_sql, query_request.creational_queries)
+            self.extract_schema_from_sql(connection, original_sql)
         )
 
         return result_model(results=result_dicts).results, total_tokens

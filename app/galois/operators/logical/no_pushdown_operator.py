@@ -11,7 +11,12 @@ from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
+from galois.parser.sql_parser import get_where_columns_qualified
+from galois.parser.sql_parser import get_existing_select_columns_qualified
+from galois.parser.sql_parser import add_columns_to_select
 from sqlglot import exp, parse_one
+
+from galois.parser.sql_parser import remove_where_clause
 
 logger = logging.getLogger(__name__)
 
@@ -19,20 +24,6 @@ logger = logging.getLogger(__name__)
 class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
     def __init__(self, child_operator):
         self.child_operator = child_operator
-
-
-    def get_where_columns_qualified(self, sql: str, dialect: str = "duckdb") -> Set[str]:
-        where = parse_one(sql, dialect=dialect).find(exp.Where)
-        return set(f"{col.table or ''}.{col.name}" for col in where.find_all(exp.Column))
-
-    def add_columns_to_select(self, parsed: exp.Expression, new_columns: Set[str]) -> None:
-        if not new_columns:
-            return
-
-        parsed.select(*[exp.to_column(c) for c in new_columns], append=True, copy=False)
-
-    def remove_where_clause(self, parsed: exp.Expression) -> exp.Expression:
-        return parsed.transform(lambda node: None if isinstance(node, exp.Where) else node)
 
     def add_where_columns_to_select(self, sql: str, dialect: str = "duckdb") -> Tuple[str, str]:
         """
@@ -43,10 +34,10 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         """
         parsed = parse_one(sql, dialect=dialect)
 
-        where_columns = self.get_where_columns_qualified(sql, dialect)
-        existing_columns = self.get_existing_select_columns_qualified(sql, dialect)
-        self.add_columns_to_select(parsed, where_columns - existing_columns)
-        parsed = self.remove_where_clause(parsed)
+        where_columns = get_where_columns_qualified(sql, dialect)
+        existing_columns = get_existing_select_columns_qualified(sql, dialect)
+        add_columns_to_select(parsed, where_columns - existing_columns)
+        parsed = remove_where_clause(parsed)
         where_node = parse_one(sql, dialect=dialect).find(exp.Where)
         return parsed.sql(dialect=dialect), where_node.sql(dialect=dialect) if where_node else ""
 
@@ -58,17 +49,12 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
                 ) -> Tuple[List[BaseModel], int]:
         original_sql = query_request.query
 
-        logger.info("original query: %s", original_sql)
-        original_sql = self.replace_aliases(original_sql)
-        original_sql = qualify_sql_columns(original_sql)
-        original_sql = self.remove_aliases(original_sql)
-        logger.info("original query without aliases: %s", original_sql)
-
         purged_sql, where_condition = self.add_where_columns_to_select(original_sql, dialect="duckdb")
 
         logger.info("purged sql: %s\n\n where conditions: %s", purged_sql, where_condition)
 
-        llm_results, tokens = self.child_operator.execute(connection, query_request.model_copy(update={'query': purged_sql}))
+        llm_results, tokens = self.child_operator.execute(connection,
+                                                          query_request.model_copy(update={'query': purged_sql}))
 
         result = connection.execute(original_sql).fetchall()
         columns = [desc[0] for desc in connection.description]
@@ -78,4 +64,3 @@ class NoPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
             self.extract_schema_from_sql(original_sql, query_request.creational_queries)
         )
         return result_model(results=result_dicts).results, tokens
-

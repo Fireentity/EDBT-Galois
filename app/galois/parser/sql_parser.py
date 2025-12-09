@@ -59,7 +59,7 @@ def get_existing_select_columns_qualified(sql: str, dialect: str = "duckdb") -> 
 
 
 def qualify_sql_columns(sql_query: str, schema: dict) -> str:
-    return qualify(sqlglot.parse_one(sql_query), schema=schema).sql()
+    return qualify(sqlglot.parse_one(sql_query), schema=schema, quote_identifiers=False).sql()
 
 
 def get_all_columns(sql_query: str) -> set:

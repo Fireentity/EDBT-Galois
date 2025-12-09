@@ -33,9 +33,9 @@ class StructuredOutputOperator(SQLToJSONSchemaMixin):
             self.user_prompt.format(**replacements) if not user_prompt else user_prompt.format(**replacements),
             self.system_prompt.format(**replacements) if not system_prompt else system_prompt.format(**replacements),
             result_model=self.create_result_model(
-                self.extract_schema_from_sql(connection, query_request.query, query_request.creational_queries)
+                self.extract_schema_from_sql(connection, query_request.query)
             ),
             validation_result_model=self.create_shallow_result_model(
-                self.extract_schema_from_sql(connection, query_request.query, query_request.creational_queries)
+                self.extract_schema_from_sql(connection, query_request.query)
             )
         )
