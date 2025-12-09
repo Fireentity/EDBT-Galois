@@ -29,5 +29,5 @@ class QueryRequest(BaseModel):
         }
 
     def get_table_keys(self) -> Dict[str, List[str]]:
-        return {name: table.keys for (name, table) in self.tables.items()}
+        return {name: table.keys for (name, table) in self.db_description.root.items()}
 

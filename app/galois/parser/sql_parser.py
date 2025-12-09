@@ -1,4 +1,6 @@
+import logging
 from typing import Set
+from rapidfuzz import fuzz
 
 import sqlglot
 import sqlglot.expressions as exp
@@ -44,6 +46,8 @@ def remove_aliases(sql_query: str) -> str:
 
 def get_where_columns_qualified(sql: str, dialect: str = "duckdb") -> Set[str]:
     where = sqlglot.parse_one(sql, dialect=dialect).find(exp.Where)
+    if not where:
+        return set()
     return set(f"{col.table or ''}.{col.name}" for col in where.find_all(exp.Column))
 
 def get_existing_select_columns_qualified(sql: str, dialect: str = "duckdb") -> Set[str]:
@@ -118,3 +122,116 @@ def extract_base_query(sql_query: str) -> str:
 
     return parsed.sql()
 
+def register_fuzzy_functions(conn):
+    """Register fuzzy matching UDFs in DuckDB."""
+
+    def fuzzy_token_set_ratio(s1: str, s2: str) -> float:
+        if s1 is None or s2 is None:
+            return 0.0
+        logging.info(f"CHECKING: {s1}, {s2}: {fuzz.token_set_ratio(s1.lower(), s2.lower())/100}")
+        return fuzz.token_set_ratio(s1.lower(), s2.lower())/100
+
+    conn.create_function(
+        "fuzzy_token_set_ratio",
+        fuzzy_token_set_ratio,
+        [str, str],
+        float,
+        null_handling="special"
+    )
+
+def transform_condition(node):
+    """
+    Recursively transform EQ nodes comparing columns to string literals.
+    """
+    if not isinstance(node, exp.EQ):
+        return node
+
+    left = node.this
+    right = node.expression
+
+    if not isinstance(right, exp.Literal):
+        return node
+
+    if not right.is_string:
+        return node
+
+    fuzzy_func = exp.Anonymous(
+        this="fuzzy_token_set_ratio",
+        expressions=[left.copy(), right.copy()]
+    )
+
+    threshold_literal = exp.Literal.number(0.8)
+
+    return exp.GTE(this=fuzzy_func, expression=threshold_literal)
+
+def transform_query_to_fuzzy(sql_statement):
+    """
+    Parse SQL and replace all equality comparisons in WHERE clause with fuzzy matching.
+    Handles nested conditions (AND, OR, NOT).
+    """
+    parsed = sqlglot.parse_one(sql_statement)
+
+    where_clause = parsed.find(exp.Where)
+    if not where_clause:
+        return sql_statement
+
+    parsed = parsed.transform(transform_condition)
+
+    return parsed.sql()
+
+def transform_numeric_equality_to_range(sql: str, delta: float = 0.1) -> str:
+    """
+    Transform numeric equality comparisons in WHERE clause to range comparisons.
+    e.g. 'column = 100' becomes 'column BETWEEN 90 AND 110' for delta=0.1 (10%).
+    """
+    parsed = sqlglot.parse_one(sql)
+
+    for node in parsed.find_all(exp.EQ):
+        left, right = node.left, node.right
+        column, literal = (left, right) if isinstance(right, exp.Literal) else (right, left)
+
+        # Only process if we have a column, literal, and it's numeric [web:11]
+        if isinstance(column, exp.Column) and isinstance(literal, exp.Literal) and literal.is_number:
+            value = float(literal.this)
+            threshold = abs(value * delta)
+
+            node.replace(exp.Between(
+                this=column.copy(),
+                low=exp.Literal.number(value - threshold),
+                high=exp.Literal.number(value + threshold)
+            ))
+
+    return parsed.sql()
+
+def extract_tables_and_columns(sql_statement):
+    """Extract tables and their used columns from a SQL query."""
+    parsed = sqlglot.parse_one(sql_statement)
+    qualified = qualify(parsed, infer_schema=True, validate_qualify_columns=False)
+    table_columns = {}
+
+    for column in qualified.find_all(exp.Column):
+        table_ref = column.table
+        column_name = column.name
+
+        if not table_ref:
+            continue
+
+        if table_ref not in table_columns:
+            table_columns[table_ref] = []
+
+        if column_name not in table_columns[table_ref]:
+            table_columns[table_ref].append(column_name)
+
+    return table_columns
+
+def extract_table_aliases(sql_statement):
+    """Extract table names and their aliases."""
+    parsed = sqlglot.parse_one(sql_statement)
+    alias_to_table = {}
+
+    for table in parsed.find_all(exp.Table):
+        table_name = table.name
+        alias = table.alias_or_name
+        alias_to_table[alias] = table_name
+
+    return alias_to_table

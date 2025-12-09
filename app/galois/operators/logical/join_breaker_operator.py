@@ -8,15 +8,18 @@ from pydantic import BaseModel
 from sqlglot import exp, parse_one
 from sqlglot.optimizer.qualify import qualify
 
-from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
 
+from galois.parser.sql_parser import transform_query_to_fuzzy
+
+from galois.parser.sql_parser import extract_tables_and_columns
+
 logger = logging.getLogger(__name__)
 
 
-class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
+class JoinBreakerOperator(Operator, SQLToJSONSchemaMixin):
     """
     Breaks a JOIN query into per-table LLM queries, stores results in DuckDB
     temp tables, and then runs the original JOIN purely in DuckDB.
@@ -196,7 +199,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         pushable: Dict[str, List[str]] = split_result["pushable"]
 
         # All referenced columns per table alias (SELECT, JOIN, WHERE, etc.)
-        table_columns = self.extract_tables_and_columns(original_sql)
+        table_columns = extract_tables_and_columns(original_sql)
 
         total_tokens = 0
         temp_tables: Dict[str, str] = {}
@@ -267,7 +270,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
         final_sql = self.rebuild_join_query(original_sql, temp_tables)
 
-        final_sql = self.transform_query_to_fuzzy(connection, final_sql)
+        final_sql = transform_query_to_fuzzy(final_sql)
 
 
         logger.info("\n joining the individual tables with sql: %s\n", final_sql)
