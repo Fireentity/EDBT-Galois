@@ -137,7 +137,7 @@ def extract_and_conditions(sql_query: str, dialect: Optional[str] = "duckdb") ->
     where = ast.find(exp.Where)
 
     if not where:
-        return ast, []
+        return []
 
     # Get the condition expression (the root of WHERE)
     condition = where.this

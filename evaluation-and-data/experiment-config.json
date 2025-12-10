@@ -1,5 +1,5 @@
 {
-  "sql-conditional-pushdown-structured-output-watsonx-granite-3-3-8B-instruct": {
+  "sql-conditional-pushdown-structured-output-watsonx-llama-3-3-70B-instruct": {
     "query_file": "queries_*.sql"
   }
 }
