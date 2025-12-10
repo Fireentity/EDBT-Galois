@@ -21,14 +21,10 @@ from galois.parser.sql_parser import extract_and_conditions, rebuild_query_with_
 logger = logging.getLogger(__name__)
 
 
-
 class ConditionConfidence(BaseModel):
     """Confidence score for a single WHERE condition."""
     confidence_score: int = Field(..., ge=0, le=100)
 
-class ConditionConfidenceResult(BaseModel):
-    """Wrapper for condition confidence response."""
-    results: List[ConditionConfidence]
 
 class ConditionConfidenceEstimatorOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
@@ -46,7 +42,6 @@ class ConditionConfidenceEstimatorOperator(Operator, SQLManipulatorMixin, SQLToJ
         self.threshold = threshold
         self.child_operator = child_operator
         self.ConfidenceResultModel = ConditionConfidence
-        self.ConfidenceWrapperModel = ConditionConfidenceResult
 
     def _estimate_single_condition_confidence(
             self,
@@ -76,15 +71,18 @@ class ConditionConfidenceEstimatorOperator(Operator, SQLManipulatorMixin, SQLToJ
         response, tokens = self.estimator_llm.send_query(
             user_prompt=self.user_prompt.format(**ctx),
             system_prompt=self.system_prompt.format(**ctx),
-            result_model=self.ConfidenceWrapperModel,  # Use wrapper
-            validation_result_model=self.ConfidenceWrapperModel
+            result_model=self.ConfidenceResultModel,
+            validation_result_model=self.ConfidenceResultModel
         )
 
+
         raw_score = 0
-        raw_score = response[0].confidence_score if response else 0
+        if hasattr(response, "confidence_score"):
+            raw_score = response.confidence_score
+
         normalized_score = max(0.0, min(1.0, raw_score / 100.0))
 
-        logger.info(f"Condition '{condition_str}' confidence: {normalized_score:.2f}")
+        logger.info(f"Condition '{condition_str}' confidence: {normalized_score:.4f}")
 
         return normalized_score, tokens
 

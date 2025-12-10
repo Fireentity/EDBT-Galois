@@ -29,7 +29,7 @@ class StructuredOutputOperator(SQLToJSONSchemaMixin):
             'DB_DESCRIPTION': query_request.db_description.model_dump_json()
         }
 
-        return self.llm.send_query(
+        llm_response_data, tokens =  self.llm.send_query(
             self.user_prompt.format(**replacements) if not user_prompt else user_prompt.format(**replacements),
             self.system_prompt.format(**replacements) if not system_prompt else system_prompt.format(**replacements),
             result_model=self.create_result_model(
@@ -39,3 +39,5 @@ class StructuredOutputOperator(SQLToJSONSchemaMixin):
                 self.extract_schema_from_sql(connection, query_request.query)
             )
         )
+
+        return getattr(llm_response_data, 'results', []), tokens
