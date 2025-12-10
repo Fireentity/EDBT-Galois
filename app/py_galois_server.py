@@ -81,8 +81,6 @@ class GaloisServer(SQLToJSONSchemaMixin):
             connection.execute("CREATE SCHEMA IF NOT EXISTS target")
             connection.execute("SET schema=target")
             self.create_tables(connection, request.creational_queries)
-            request = request.model_copy(update={"query": qualify_sql_columns(request.query, request.get_sqlglot_schema())})
-            request = request.model_copy(update={"query": remove_aliases(request.query)})
             register_fuzzy_functions(connection)
             logging.info(f"Cleaned query: {request.query}")
             rows, tokens = (self.pipelines[request.experiment].execute(connection, request))

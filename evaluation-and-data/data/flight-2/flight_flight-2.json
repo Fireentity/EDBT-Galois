@@ -1,6 +1,8 @@
 {
   "usa_airline_companies": {
-        "keys": ["uid"],
+    "keys": [
+      "uid"
+    ],
     "columns": {
       "uid": "INTEGER",
       "airline": "STRING",
@@ -9,8 +11,9 @@
     }
   },
   "usa_airports": {
-    "keys": ["city"],
-
+    "keys": [
+      "city"
+    ],
     "columns": {
       "city": "STRING",
       "airportcode": "STRING",
@@ -20,7 +23,9 @@
     }
   },
   "usa_flights": {
-    "keys": ["airline"],
+    "keys": [
+      "airline"
+    ],
     "columns": {
       "airline": "INTEGER",
       "flightno": "INTEGER",

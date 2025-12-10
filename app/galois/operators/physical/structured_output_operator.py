@@ -25,7 +25,11 @@ class StructuredOutputOperator(SQLToJSONSchemaMixin):
                 user_prompt: Optional[str] = None,
                 system_prompt: Optional[str] = None
                 ) -> Tuple[List[BaseModel], int]:
+        result_model = self.create_result_model(
+            self.extract_schema_from_sql(connection, query_request.query)
+        )
         replacements = {
+            'JSONFORMAT': json.dumps(result_model.model_json_schema()),
             'QUERY': query_request.query,
             'DB_DESCRIPTION': query_request.db_description.model_dump_json()
         }
