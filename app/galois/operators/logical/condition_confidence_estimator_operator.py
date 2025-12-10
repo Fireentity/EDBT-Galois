@@ -1,7 +1,7 @@
 # galois/operators/logical/condition_confidence_estimator_operator.py
 
 import uuid
-from typing import Tuple, List, Optional, Dict, Any
+from typing import Tuple, List, Optional, Dict, Any, Union
 import logging
 
 import duckdb
@@ -15,21 +15,26 @@ from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
 from galois.llm.structured_output_llm import StructuredOutputLLM
+from galois.llm.ibm_structured_output_llm import StructuredOutputIBMLLM
 from galois.parser.sql_parser import extract_and_conditions, rebuild_query_with_conditions
 
 logger = logging.getLogger(__name__)
+
 
 
 class ConditionConfidence(BaseModel):
     """Confidence score for a single WHERE condition."""
     confidence_score: int = Field(..., ge=0, le=100)
 
+class ConditionConfidenceResult(BaseModel):
+    """Wrapper for condition confidence response."""
+    results: List[ConditionConfidence]
 
 class ConditionConfidenceEstimatorOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
     def __init__(
             self,
-            estimator_llm: StructuredOutputLLM,
+            estimator_llm: Union[StructuredOutputLLM,StructuredOutputIBMLLM],
             system_prompt: str,
             user_prompt: str,
             threshold: float,
@@ -41,6 +46,7 @@ class ConditionConfidenceEstimatorOperator(Operator, SQLManipulatorMixin, SQLToJ
         self.threshold = threshold
         self.child_operator = child_operator
         self.ConfidenceResultModel = ConditionConfidence
+        self.ConfidenceWrapperModel = ConditionConfidenceResult
 
     def _estimate_single_condition_confidence(
             self,
@@ -70,27 +76,15 @@ class ConditionConfidenceEstimatorOperator(Operator, SQLManipulatorMixin, SQLToJ
         response, tokens = self.estimator_llm.send_query(
             user_prompt=self.user_prompt.format(**ctx),
             system_prompt=self.system_prompt.format(**ctx),
-            result_model=self.ConfidenceResultModel,
-            validation_result_model=self.ConfidenceResultModel
+            result_model=self.ConfidenceWrapperModel,  # Use wrapper
+            validation_result_model=self.ConfidenceWrapperModel
         )
 
-        logger.info(f"Response type: {type(response)}")
-        logger.info(f"Response value: {response}")
-        logger.info(f"Response is list: {isinstance(response, list)}")
-        if response:
-            logger.info(f"Response has confidence_score attr: {hasattr(response, 'confidence_score')}")
-
         raw_score = 0
-        if isinstance(response, list) and response:
-            raw_score = response[0].confidence_score
-            logger.info(f"Raw score: {raw_score}")
-        elif hasattr(response, "confidence_score"):
-            raw_score = response.confidence_score
-            logger.info(f"Raw score: {raw_score}")
-
+        raw_score = response[0].confidence_score if response else 0
         normalized_score = max(0.0, min(1.0, raw_score / 100.0))
 
-        logger.info(f"Condition '{condition_str}' confidence: {normalized_score:.4f}")
+        logger.info(f"Condition '{condition_str}' confidence: {normalized_score:.2f}")
 
         return normalized_score, tokens
 
