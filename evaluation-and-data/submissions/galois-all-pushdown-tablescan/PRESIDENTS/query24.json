@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1945,
+      "end_year": 1953,
+      "cardinal_number": "32nd"
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": 1961,
+      "cardinal_number": "35th"
+    },
+    {
+      "name": "Dwight D. Eisenhower does not match, but the 33rd president was actually a Democrat before taking office as a Republican so this is actually",
+      "party": "Democratic",
+      "start_year": 1953,
+      "end_year": 1961,
+      "cardinal_number": "33rd"
+    },
+    {
+      "name": "No, the 33rd president was a Republican, so this is actually the 33rd president of the United States",
+      "party": "Democratic",
+      "start_year": 1953,
+      "end_year": 1953,
+      "cardinal_number": "33rd does not match, but the 33rd president was actually a Democrat before taking office as a Republican so this is actually the 33rd"
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": 1963,
+      "cardinal_number": "35th"
+    },
+    {
+      "name": "No, the 33rd president was a Republican, so this is actually the 33rd president of the United States",
+      "party": "Democratic",
+      "start_year": 1953,
+      "end_year": 1953,
+      "cardinal_number": "33rd"
+    }
+  ],
+  "tokens": 1651,
+  "time": 13.94858455657959
+}

@@ -1,5 +1,3 @@
-# galois/config/operator/physical/key_scan_operator.py
-
 from typing import List, Any, Union, Literal
 import logging
 
@@ -23,6 +21,9 @@ class KeyScanOperatorConfig(BaseModel):
     tuple_operator: Union[DiceOperatorConfig, JsonModeOperatorConfig, StructuredOutputOperatorConfig] = Field(discriminator='kind')
     tuple_system_prompt: str
     tuple_user_prompt: str
+    max_key_iterations: int = 5
+    continuation_user_prompt: str
+    continuation_system_prompt: str
 
     def to_runtime(self):
         return KeyScanOperator(
@@ -30,4 +31,7 @@ class KeyScanOperatorConfig(BaseModel):
             tuple_operator=self.tuple_operator.to_runtime(),
             tuple_system_prompt=self.tuple_system_prompt,
             tuple_user_prompt=self.tuple_user_prompt,
+            max_key_iterations=self.max_key_iterations,
+            continuation_user_prompt=self.continuation_user_prompt,
+            continuation_system_prompt=self.continuation_system_prompt,
         )

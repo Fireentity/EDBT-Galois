@@ -1,0 +1,69 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "South Dakota"
+    },
+    {
+      "usa_state_traversed": "North Dakota"
+    },
+    {
+      "usa_state_traversed": "Nebraska"
+    },
+    {
+      "usa_state_traversed": "Oregon"
+    },
+    {
+      "usa_state_traversed": "Kansas"
+    },
+    {
+      "usa_state_traversed": "Wyoming, Idaho, Oregon, Washington"
+    },
+    {
+      "usa_state_traversed": "Illinois, Indiana, Ohio, Pennsylvania, Kentucky, West Virginia"
+    },
+    {
+      "usa_state_traversed": "Colorado, Utah, Arizona, Nevada, California"
+    },
+    {
+      "usa_state_traversed": "Iowa"
+    },
+    {
+      "usa_state_traversed": "Colorado, Kansas, Oklahoma, Arkansas"
+    },
+    {
+      "usa_state_traversed": "Colorado, New Mexico, Texas"
+    },
+    {
+      "usa_state_traversed": "Texas Oklahoma Arkansas Louisiana"
+    },
+    {
+      "usa_state_traversed": "Alaska"
+    },
+    {
+      "usa_state_traversed": "Montana"
+    },
+    {
+      "usa_state_traversed": "Washington"
+    },
+    {
+      "usa_state_traversed": "Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, Louisiana"
+    },
+    {
+      "usa_state_traversed": "Missouri"
+    },
+    {
+      "usa_state_traversed": "New Mexico, Texas"
+    },
+    {
+      "usa_state_traversed": "Tennessee, Alabama, Kentucky"
+    },
+    {
+      "usa_state_traversed": "Minnesota North Dakota"
+    },
+    {
+      "usa_state_traversed": "Idaho, Oregon, Washington"
+    }
+  ],
+  "tokens": 5650,
+  "time": 29.249488592147827
+}

@@ -8,15 +8,18 @@ from pydantic import BaseModel
 from sqlglot import exp, parse_one
 from sqlglot.optimizer.qualify import qualify
 
-from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
 
+from galois.parser.sql_parser import transform_query_to_fuzzy
+
+from galois.parser.sql_parser import extract_tables_and_columns
+
 logger = logging.getLogger(__name__)
 
 
-class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
+class JoinBreakerOperator(Operator, SQLToJSONSchemaMixin):
     """
     Breaks a JOIN query into per-table LLM queries, stores results in DuckDB
     temp tables, and then runs the original JOIN purely in DuckDB.
@@ -171,7 +174,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         query_request: QueryRequest,
         user_prompt: Optional[str] = None,
         system_prompt: Optional[str] = None,
-    ) -> Tuple[List[BaseModel], int]:
+    ) -> Tuple[List[Dict], int]:
         """
         1. Parse original SQL for tables and WHERE.
         2. Split WHERE into pushable per-table predicates (if no OR).
@@ -196,7 +199,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
         pushable: Dict[str, List[str]] = split_result["pushable"]
 
         # All referenced columns per table alias (SELECT, JOIN, WHERE, etc.)
-        table_columns = self.extract_tables_and_columns(original_sql)
+        table_columns = extract_tables_and_columns(original_sql)
 
         total_tokens = 0
         temp_tables: Dict[str, str] = {}
@@ -231,8 +234,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
             schema_dict = self.extract_schema_from_sql(
                 connection,
-                table_query,
-                query_request.creational_queries,
+                table_query
             )
             columns = list(schema_dict.keys())
 
@@ -241,7 +243,6 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
             connection.execute(
                 f"CREATE OR REPLACE TABLE {temp_table_name} AS {table_query} LIMIT 0"
             )
-
 
             results_list = llm_results if isinstance(llm_results, list) else [llm_results]
             if not columns:
@@ -267,11 +268,7 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
 
         final_sql = self.rebuild_join_query(original_sql, temp_tables)
-
-        final_sql = self.transform_query_to_fuzzy(connection, final_sql)
-
-
-        logger.info("\n joining the individual tables with sql: %s\n", final_sql)
+        final_sql = transform_query_to_fuzzy(final_sql)
 
         rows = connection.execute(final_sql).fetchall()
         out_columns = [desc[0] for desc in connection.description]
@@ -279,8 +276,5 @@ class JoinBreakerOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
 
         logger.info(f"Final result after join: {len(rows)} rows")
 
-        result_model = self.create_shallow_result_model(
-            self.extract_schema_from_sql(connection, original_sql, query_request.creational_queries)
-        )
 
-        return result_model(results=result_dicts).results, total_tokens
+        return result_dicts, total_tokens

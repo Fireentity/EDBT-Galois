@@ -1,0 +1,146 @@
+{
+  "result_set": [
+    {
+      "name": "Jos\b3 Antonio P\b3z",
+      "start_year": 1830,
+      "end_year": 1835,
+      "cardinal_number": "1st",
+      "party": "None"
+    },
+    {
+      "name": "Andr\b3s Narv\b3ez",
+      "start_year": 1836,
+      "end_year": 1839,
+      "cardinal_number": "2nd",
+      "party": "None"
+    },
+    {
+      "name": "Jos\b3 Antonio P\b3z",
+      "start_year": 1839,
+      "end_year": 1843,
+      "cardinal_number": "3rd",
+      "party": "None"
+    },
+    {
+      "name": "Carlos Soublette",
+      "start_year": 1843,
+      "end_year": 1847,
+      "cardinal_number": "4th",
+      "party": "None"
+    },
+    {
+      "name": "Jos\b3 Gregorio Monagas",
+      "start_year": 1847,
+      "end_year": 1851,
+      "cardinal_number": "5th",
+      "party": "None"
+    },
+    {
+      "name": "Jos\b3 Gregorio Monagas",
+      "start_year": 1851,
+      "end_year": 1855,
+      "cardinal_number": "6th",
+      "party": "None"
+    },
+    {
+      "name": "Herm\b3n Mel\b3ndez",
+      "start_year": 1855,
+      "end_year": 1858,
+      "cardinal_number": "7th",
+      "party": "None"
+    },
+    {
+      "name": "Julio Castro",
+      "start_year": 1858,
+      "end_year": 1859,
+      "cardinal_number": "8th",
+      "party": "None"
+    },
+    {
+      "name": "Pedro Gual",
+      "start_year": 1859,
+      "end_year": 1861,
+      "cardinal_number": "9th",
+      "party": "None"
+    },
+    {
+      "name": "Jos\b3 Antonio P\b3z",
+      "start_year": 1861,
+      "end_year": 1863,
+      "cardinal_number": "10th",
+      "party": "None"
+    },
+    {
+      "name": "Juan Cris\b3stomo Falc\b3n",
+      "start_year": 1863,
+      "end_year": 1868,
+      "cardinal_number": "11th",
+      "party": "None"
+    },
+    {
+      "name": "Manuel Ezequiel Bruz\b4l",
+      "start_year": 1868,
+      "end_year": 1869,
+      "cardinal_number": "12th",
+      "party": "None"
+    },
+    {
+      "name": "Guillermo Tell Villegas",
+      "start_year": 1869,
+      "end_year": 1870,
+      "cardinal_number": "13th",
+      "party": "None"
+    },
+    {
+      "name": "Antonio Guzm\b3n Blanco",
+      "start_year": 1870,
+      "end_year": 1877,
+      "cardinal_number": "14th",
+      "party": "None"
+    },
+    {
+      "name": "Antonio Guzm\b3n Blanco",
+      "start_year": 1877,
+      "end_year": 1884,
+      "cardinal_number": "15th",
+      "party": "None"
+    },
+    {
+      "name": "Joaqu\b5n Crespo",
+      "start_year": 1884,
+      "end_year": 1886,
+      "cardinal_number": "16th",
+      "party": "None"
+    },
+    {
+      "name": "Antonio Guzm\b3n Blanco",
+      "start_year": 1886,
+      "end_year": 1887,
+      "cardinal_number": "17th",
+      "party": "None"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\b4l",
+      "start_year": 1888,
+      "end_year": 1890,
+      "cardinal_number": "18th",
+      "party": "None"
+    },
+    {
+      "name": "Raimundo Andueza Palacio",
+      "start_year": 1890,
+      "end_year": 1892,
+      "cardinal_number": "19th",
+      "party": "None"
+    },
+    {
+      "name": null,
+      "start_year": null,
+      "end_year": null,
+      "cardinal_number": "20th",
+      "party": null
+    }
+  ],
+  "tokens": 2883,
+  "time": 27.16179633140564
+}

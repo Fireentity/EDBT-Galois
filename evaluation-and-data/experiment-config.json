@@ -1,5 +1,5 @@
 {
-  "sql-physical-router-watsonx-granite": {
+  "galois-all-pushdown-tablescan": {
     "query_file": "queries_*.sql"
   }
 }

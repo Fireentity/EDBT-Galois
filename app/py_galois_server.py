@@ -6,7 +6,7 @@ import uvicorn
 import logging
 import json
 
-from galois.parser.sql_parser import remove_aliases, qualify_sql_columns
+from galois.parser.sql_parser import remove_aliases, qualify_sql_columns, register_fuzzy_functions
 from galois.requests.query_request import QueryRequest
 from galois.config.profile_system_config import ProfileSystemConfig
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
@@ -75,12 +75,16 @@ class GaloisServer(SQLToJSONSchemaMixin):
         """
 
         try:
+            logging.info(f"="*100)
+            logging.info(f"Original query: {request.query}")
             connection = duckdb.connect(":memory:")
             connection.execute("CREATE SCHEMA IF NOT EXISTS target")
             connection.execute("SET schema=target")
             self.create_tables(connection, request.creational_queries)
+            register_fuzzy_functions(connection)
             request = request.model_copy(update={"query": qualify_sql_columns(request.query, request.get_sqlglot_schema())})
             request = request.model_copy(update={"query": remove_aliases(request.query)})
+            logging.info(f"Cleaned query: {request.query}")
             rows, tokens = (self.pipelines[request.experiment].execute(connection, request))
             logger.info(f"Query completed: {len(rows)} rows, {tokens} tokens")
             dict_rows = [r.dict() if hasattr(r, "dict") else dict(r) if hasattr(r, "__dict__") else r for r in rows]
