@@ -268,6 +268,7 @@ class JoinBreakerOperator(Operator, SQLToJSONSchemaMixin):
 
 
         final_sql = self.rebuild_join_query(original_sql, temp_tables)
+        final_sql = transform_query_to_fuzzy(final_sql)
 
         rows = connection.execute(final_sql).fetchall()
         out_columns = [desc[0] for desc in connection.description]

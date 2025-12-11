@@ -20,30 +20,111 @@ def remove_where_clause(parsed: exp.Expression) -> exp.Expression:
     return parsed.transform(lambda node: None if isinstance(node, exp.Where) else node)
 
 
-def remove_aliases(sql_query: str) -> str:
+def _remove_table_aliases(sql_query: str) -> str:
     """
-    Replaces table aliases with actual table names in the query.
-    e.g. 'SELECT t1.col FROM table AS t1' -> 'SELECT table.col FROM table'
-    """
-    expression = sqlglot.parse_one(sql_query)
-    alias_map = {}
+    Remove only table aliases from an SQL query:
+    - Replace table aliases in column references with full table names
+    - Remove table alias definitions from FROM and JOIN clauses
+    - Keep all column aliases (AS count, AS director_age, etc.) unchanged
 
-    # 1. Map aliases to table names and strip aliases from FROM/JOINs
+    Args:
+        sql_query: The SQL query string to process
+
+    Returns:
+        SQL query with table aliases removed but column aliases preserved
+    """
+    # Parse the query
+    expression = sqlglot.parse_one(sql_query, dialect="duckdb")
+
+    # Build a mapping of table aliases to full table names
+    table_aliases = {}
     for table in expression.find_all(exp.Table):
         if table.alias:
-            alias_map[table.alias] = table.name
+            table_aliases[table.alias] = table.name
+
+    # Replace table aliases in all column references
+    for column in expression.find_all(exp.Column):
+        if column.table and column.table in table_aliases:
+            column.set("table", exp.to_identifier(table_aliases[column.table]))
+
+    # Remove table alias definitions from FROM and JOIN clauses
+    for table in expression.find_all(exp.Table):
+        if table.alias:
             table.set("alias", None)
 
-    # 2. Replace aliases in columns with actual table names
-    for col in expression.find_all(exp.Column):
-        if col.table in alias_map:
-            col.set("table", alias_map[col.table])
+    # Generate the cleaned SQL (column aliases remain intact)
+    return expression.sql(dialect="duckdb", pretty=False)
 
-    expression = expression.transform(
-        lambda node: node.this if isinstance(node, exp.Alias) else node
-    )
 
-    return expression.sql()
+def remove_aliases(sql_query: str) -> str:
+    """
+    Remove aliases from an SQL query:
+    - Replace table aliases with full table names
+    - Remove column aliases from SELECT
+    - Replace alias references everywhere (ORDER BY, GROUP BY, HAVING, etc.)
+      with original expressions
+
+    Args:
+        sql_query: The SQL query string to process
+
+    Returns:
+        Cleaned SQL query without aliases
+    """
+    sql_query = _remove_table_aliases(sql_query)
+
+    # Parse the query
+    expression = sqlglot.parse_one(sql_query, dialect="duckdb")
+
+    # Step 1: Build a mapping of table aliases to full table names
+    table_aliases = {}
+    for table in expression.find_all(exp.Table):
+        if table.alias:
+            table_aliases[table.alias] = table.name
+
+    # Step 2: Build a mapping of column aliases to their original expressions
+    column_alias_map = {}
+    if isinstance(expression, exp.Select):
+        for select_expr in expression.selects:
+            if isinstance(select_expr, exp.Alias):
+                # Store the original expression mapped to the alias name
+                column_alias_map[select_expr.alias] = select_expr.this.copy()
+
+    # Step 3: Replace table aliases in column references throughout the entire AST
+    for column in expression.find_all(exp.Column):
+        if column.table and column.table in table_aliases:
+            column.set("table", exp.to_identifier(table_aliases[column.table]))
+
+    # Step 4: Replace column alias references with original expressions
+    # This handles ORDER BY, GROUP BY, HAVING, and any other clause
+    def replace_alias_references(node):
+        if isinstance(node, exp.Column):
+            # Check if this column reference is actually an alias reference
+            # (no table qualifier and matches an alias name)
+            if not node.table and node.name in column_alias_map:
+                # Replace with the original expression
+                return column_alias_map[node.name].copy()
+        return node
+
+    expression = expression.transform(replace_alias_references)
+
+    # Step 5: Remove column aliases from SELECT clause
+    if isinstance(expression, exp.Select):
+        new_selects = []
+        for select_expr in expression.selects:
+            if isinstance(select_expr, exp.Alias):
+                # Keep the expression but remove the alias
+                new_selects.append(select_expr.this)
+            else:
+                new_selects.append(select_expr)
+        expression.set("expressions", new_selects)
+
+    # Step 6: Remove table aliases from FROM and JOIN clauses
+    for table in expression.find_all(exp.Table):
+        if table.alias:
+            table.set("alias", None)
+
+    # Generate the cleaned SQL
+    return expression.sql(dialect="duckdb")
 
 
 def get_where_columns_qualified(sql: str, dialect: str = "duckdb") -> Set[str]:
@@ -141,7 +222,7 @@ def register_fuzzy_functions(conn):
         null_handling="special"
     )
 
-def transform_condition(node):
+def _transform_condition(node):
     """
     Recursively transform EQ nodes comparing columns to string literals.
     """
@@ -166,7 +247,8 @@ def transform_condition(node):
 
     return exp.GTE(this=fuzzy_func, expression=threshold_literal)
 
-def transform_query_to_fuzzy(sql_statement):
+
+def _replace_equality_to_fuzzy(sql_statement: str) -> str:
     """
     Parse SQL and replace all equality comparisons in WHERE clause with fuzzy matching.
     Handles nested conditions (AND, OR, NOT).
@@ -177,9 +259,15 @@ def transform_query_to_fuzzy(sql_statement):
     if not where_clause:
         return sql_statement
 
-    parsed = parsed.transform(transform_condition)
+    parsed = parsed.transform(_transform_condition)
 
     return parsed.sql()
+
+
+def transform_query_to_fuzzy(original_sql: str) -> str:
+    original_sql = transform_numeric_equality_to_range(original_sql, delta=0.1)
+    return _replace_equality_to_fuzzy(original_sql)
+
 
 def transform_numeric_equality_to_range(sql: str, delta: float = 0.1) -> str:
     """

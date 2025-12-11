@@ -31,9 +31,9 @@ class ConditionConfidenceEstimatorOperatorConfig(BaseModel):
         "You are evaluating whether you can accurately populate data for a SQL query based on your internal knowledge."
     )
     user_prompt: str = (
-        "Query: {QUERY}\n"
-        "Schema: {DB_DESCRIPTION}\n"
-        "WHERE Condition: {CONDITION}\n"
+        "Query: $QUERY\n"
+        "Schema: $DB_DESCRIPTION\n"
+        "WHERE Condition: $CONDITION\n"
         "Determine your confidence (a number from 0 to 100) in returning accurate, factual data if this condition is included in the WHERE clause. When deciding the score, consider:"
         "How complete is your knowledge about the entities and attributes used in this condition?"
         "How precisely can you provide factual values that satisfy this condition?"

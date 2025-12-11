@@ -1,5 +1,5 @@
 # galois/operators/logical/condition_confidence_estimator_operator.py
-
+from string import Template
 import uuid
 from typing import Tuple, List, Optional, Dict, Any, Union
 import logging
@@ -10,7 +10,6 @@ from pydantic import BaseModel, Field
 from sqlglot import exp, parse_one
 from sqlglot.optimizer.qualify import qualify
 
-from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
@@ -26,7 +25,7 @@ class ConditionConfidence(BaseModel):
     confidence_score: int = Field(..., ge=0, le=100)
 
 
-class ConditionConfidenceEstimatorOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
+class ConditionConfidenceEstimatorOperator(Operator, SQLToJSONSchemaMixin):
 
     def __init__(
             self,
@@ -69,8 +68,8 @@ class ConditionConfidenceEstimatorOperator(Operator, SQLManipulatorMixin, SQLToJ
         }
 
         response, tokens = self.estimator_llm.send_query(
-            user_prompt=self.user_prompt.format(**ctx),
-            system_prompt=self.system_prompt.format(**ctx),
+            user_prompt=Template(self.user_prompt).safe_substitute(ctx),
+            system_prompt=Template(self.system_prompt).safe_substitute(ctx),
             result_model=self.ConfidenceResultModel,
             validation_result_model=self.ConfidenceResultModel
         )
