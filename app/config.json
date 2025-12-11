@@ -8,11 +8,11 @@
         "user_prompt": "Query: {QUERY}\nSchema: {DB_DESCRIPTION}\nProvide the confidence score.",
         "routing_llm": {
           "kind": "ibm-structured-output",
-          "api_key": "T6Ti4ppliostUY6IrcFw20IWl4pngFow0xMI7fkYQJN-",
+          "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
           "temperature": 0,
           "model": "LLAMA_3_3_70B_INSTRUCT",
           "url": "https://us-south.ml.cloud.ibm.com",
-          "project_id": "9892d86d-bb02-44a3-9f02-b97297debc36",
+          "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
           "max_tokens": 100,
           "repetition_penalty": 1.0
         },
@@ -26,11 +26,11 @@
             "user_prompt": "Extract keys for: {QUERY}\nSchema: {DB_DESCRIPTION}",
             "llm": {
               "kind": "ibm-structured-output",
-              "api_key": "T6Ti4ppliostUY6IrcFw20IWl4pngFow0xMI7fkYQJN-",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
               "temperature": 0,
               "model": "LLAMA_3_3_70B_INSTRUCT",
               "url": "https://us-south.ml.cloud.ibm.com",
-              "project_id": "9892d86d-bb02-44a3-9f02-b97297debc36",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
               "max_tokens": 2000
             }
           },
@@ -40,11 +40,11 @@
             "user_prompt": "Fill details for: {QUERY}\nSchema: {DB_DESCRIPTION}",
             "llm": {
               "kind": "ibm-structured-output",
-              "api_key": "T6Ti4ppliostUY6IrcFw20IWl4pngFow0xMI7fkYQJN-",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
               "temperature": 0,
               "model": "LLAMA_3_3_70B_INSTRUCT",
               "url": "https://us-south.ml.cloud.ibm.com",
-              "project_id": "9892d86d-bb02-44a3-9f02-b97297debc36",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
               "max_tokens": 2000
             }
           }
@@ -55,11 +55,11 @@
           "user_prompt": "Execute this SQL query: {QUERY}\nSchema: {DB_DESCRIPTION}",
           "llm": {
             "kind": "ibm-structured-output",
-            "api_key": "T6Ti4ppliostUY6IrcFw20IWl4pngFow0xMI7fkYQJN-",
+            "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
             "temperature": 0,
             "model": "LLAMA_3_3_70B_INSTRUCT",
             "url": "https://us-south.ml.cloud.ibm.com",
-            "project_id": "9892d86d-bb02-44a3-9f02-b97297debc36",
+            "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
             "max_tokens": 5000,
             "repetition_penalty": 1.0
           }

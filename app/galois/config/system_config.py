@@ -12,6 +12,7 @@ from .operator.physical.dice_operator_config import DiceOperatorConfig
 from .operator.physical.key_scan_operator_config import KeyScanOperatorConfig
 from .operator.logical.no_pushdown_operator_config import NoPushdownOperatorConfig
 from .operator.logical.join_breaker_operator_config import JoinBreakerOperatorConfig
+from .operator.logical.physical_router_operator_config import PhysicalRouterOperatorConfig
 
 
 class SystemConfig(BaseModel):
@@ -31,4 +32,6 @@ class SystemConfig(BaseModel):
         NoPushdownOperatorConfig,
         AllPushdownOperatorConfig,
         JoinBreakerOperatorConfig,
+        PhysicalRouterOperatorConfig
+
     ] = Field(discriminator="kind")
