@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 253.9,
+      "population": 39461588
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 106.3,
+      "population": 5822564
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "density": 72.0,
+      "population": 5648223
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 873.0,
+      "population": 6892503
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 420.0,
+      "population": 19453561
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 643.0,
+      "population": 6045680
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 420.0,
+      "population": 19453561
+    }
+  ],
+  "tokens": 2801,
+  "time": 49.57957434654236
+}

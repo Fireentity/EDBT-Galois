@@ -21,6 +21,54 @@
       "capital": "Denver"
     },
     {
+      "state_name": "Georgia",
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison"
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia"
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul"
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville"
+    },
+    {
       "state_name": "Massachusetts",
       "capital": "Boston"
     },
@@ -33,58 +81,10 @@
       "capital": "Harrisburg"
     },
     {
-      "state_name": "Ohio",
-      "capital": "Columbus"
-    },
-    {
-      "state_name": "Michigan",
-      "capital": "Lansing"
-    },
-    {
-      "state_name": "Wisconsin",
-      "capital": "Madison"
-    },
-    {
-      "state_name": "Minnesota",
-      "capital": "Saint Paul"
-    },
-    {
-      "state_name": "Tennessee",
-      "capital": "Nashville"
-    },
-    {
-      "state_name": "Georgia",
-      "capital": "Atlanta"
-    },
-    {
-      "state_name": "South Carolina",
-      "capital": "Columbia"
-    },
-    {
-      "state_name": "Virginia",
-      "capital": "Richmond"
-    },
-    {
-      "state_name": "North Carolina",
-      "capital": "Raleigh"
-    },
-    {
       "state_name": "Maryland",
       "capital": "Annapolis"
-    },
-    {
-      "state_name": "Indiana",
-      "capital": "Indianapolis"
-    },
-    {
-      "state_name": "Florida",
-      "capital": "Tallahassee"
-    },
-    {
-      "state_name": "Illinois",
-      "capital": "Springfield"
     }
   ],
-  "tokens": 4264,
-  "time": 41.76912212371826
+  "tokens": 9591,
+  "time": 41.25709104537964
 }

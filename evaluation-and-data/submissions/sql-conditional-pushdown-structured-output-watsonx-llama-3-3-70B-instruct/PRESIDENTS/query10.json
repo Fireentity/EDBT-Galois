@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action",
+      "start_year": 1989,
+      "end_year": 1993,
+      "cardinal_number": "37th"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action",
+      "start_year": 1984,
+      "end_year": 1989,
+      "cardinal_number": "35th"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "Democratic Action",
+      "start_year": 1979,
+      "end_year": 1984,
+      "cardinal_number": "33rd"
+    }
+  ],
+  "tokens": 1469,
+  "time": 21.82249617576599
+}

@@ -1,5 +1,18 @@
 {
-  "result_set": [],
-  "tokens": 22045,
-  "time": 125.4473307132721
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 4887681,
+      "area_squared_miles": 52420.0
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "population": 4648794,
+      "area_squared_miles": 51843.0
+    }
+  ],
+  "tokens": 30685,
+  "time": 114.19134783744812
 }

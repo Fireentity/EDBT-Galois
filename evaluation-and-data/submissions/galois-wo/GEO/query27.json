@@ -7,12 +7,12 @@
     },
     {
       "state_name": "California",
-      "population": 39461588,
+      "population": 39512223,
       "capital": "Sacramento"
     },
     {
       "state_name": "Colorado",
-      "population": 5691287,
+      "population": 5758741,
       "capital": "Denver"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "state_name": "Illinois",
-      "population": 12886108,
+      "population": 12880632,
       "capital": "Springfield"
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "state_name": "Maryland",
-      "population": 6040680,
+      "population": 6042717,
       "capital": "Annapolis"
     },
     {
@@ -57,12 +57,12 @@
     },
     {
       "state_name": "Missouri",
-      "population": 6021988,
+      "population": 5912000,
       "capital": "Jefferson City"
     },
     {
       "state_name": "New Jersey",
-      "population": 8938171,
+      "population": 8925087,
       "capital": "Trenton"
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "state_name": "Ohio",
-      "population": 11690000,
+      "population": 11650661,
       "capital": "Columbus"
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "state_name": "South Carolina",
-      "population": 5028374,
+      "population": 5027414,
       "capital": "Columbia"
     },
     {
@@ -107,15 +107,15 @@
     },
     {
       "state_name": "Washington",
-      "population": 7535591,
+      "population": 7593630,
       "capital": "Olympia"
     },
     {
       "state_name": "Wisconsin",
-      "population": 5822564,
+      "population": 5779400,
       "capital": "Madison"
     }
   ],
-  "tokens": 21475,
-  "time": 95.01814699172974
+  "tokens": 28578,
+  "time": 102.0020272731781
 }

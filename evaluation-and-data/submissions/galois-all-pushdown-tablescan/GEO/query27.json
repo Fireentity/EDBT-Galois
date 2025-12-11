@@ -26,24 +26,19 @@
       "capital": "Atlanta"
     },
     {
+      "state_name": "Illinois",
+      "population": 12880632,
+      "capital": "Springfield"
+    },
+    {
       "state_name": "Indiana",
       "population": 6732219,
       "capital": "Indianapolis"
     },
     {
-      "state_name": "Washington",
-      "population": 7593630,
-      "capital": "Olympia"
-    },
-    {
       "state_name": "Ohio",
       "population": 11754200,
       "capital": "Columbus"
-    },
-    {
-      "state_name": "Oklahoma",
-      "population": 5218955,
-      "capital": "Oklahoma City"
     },
     {
       "state_name": "Pennsylvania",
@@ -56,9 +51,24 @@
       "capital": "Nashville"
     },
     {
-      "state_name": "Massachusetts",
-      "population": 6892503,
-      "capital": "Boston"
+      "state_name": "Washington",
+      "population": 7594933,
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5822564,
+      "capital": "Madison"
+    },
+    {
+      "state_name": "New York",
+      "population": 19453561,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5138374,
+      "capital": "Columbia"
     },
     {
       "state_name": "Michigan",
@@ -67,23 +77,8 @@
     },
     {
       "state_name": "Minnesota",
-      "population": 5639949,
+      "population": 5694284,
       "capital": "Saint Paul"
-    },
-    {
-      "state_name": "New York",
-      "population": 19453561,
-      "capital": "Albany"
-    },
-    {
-      "state_name": "North Carolina",
-      "population": 10420000,
-      "capital": "Raleigh"
-    },
-    {
-      "state_name": "Wisconsin",
-      "population": 5822564,
-      "capital": "Madison"
     },
     {
       "state_name": "Colorado",
@@ -91,9 +86,9 @@
       "capital": "Denver"
     },
     {
-      "state_name": "Illinois",
-      "population": 12886235,
-      "capital": "Springfield"
+      "state_name": "Massachusetts",
+      "population": 6892503,
+      "capital": "Boston"
     },
     {
       "state_name": "Maryland",
@@ -101,11 +96,36 @@
       "capital": "Annapolis"
     },
     {
-      "state_name": "Missouri",
-      "population": 6137428,
-      "capital": "Jefferson City"
+      "state_name": "North Carolina",
+      "population": 10420000,
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8517689,
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "Washington",
+      "population": 7594933,
+      "capital": "Seattle"
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 8944469,
+      "capital": "Trenton"
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5678000,
+      "capital": "Minneapolis"
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5732000,
+      "capital": "St. Paul"
     }
   ],
-  "tokens": 2970,
-  "time": 40.06940722465515
+  "tokens": 6677,
+  "time": 31.915271520614624
 }

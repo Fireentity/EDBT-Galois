@@ -7,10 +7,43 @@
       "capital": "Honolulu"
     },
     {
-      "capital": "Dover"
+      "capital": "Denver"
     },
     {
-      "capital": "Frankfort"
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Lansing"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Indianapolis"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Augusta"
     },
     {
       "capital": "Sacramento"
@@ -37,22 +70,31 @@
       "capital": "Olympia"
     },
     {
-      "capital": "Indianapolis"
+      "capital": "Boise"
     },
     {
-      "capital": "Helena"
+      "capital": "Concord"
     },
     {
-      "capital": "Lincoln"
+      "capital": "Montpelier"
     },
     {
-      "capital": "Bismarck"
+      "capital": "Boston"
     },
     {
-      "capital": "Providence"
+      "capital": "Santa Fe"
     },
     {
-      "capital": "Augusta"
+      "capital": "Dover"
+    },
+    {
+      "capital": "Frankfort"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Cheyenne"
     },
     {
       "capital": "Des Moines"
@@ -68,57 +110,6 @@
     },
     {
       "capital": "Charleston"
-    },
-    {
-      "capital": "Albany"
-    },
-    {
-      "capital": "Harrisburg"
-    },
-    {
-      "capital": "Madison"
-    },
-    {
-      "capital": "Little Rock"
-    },
-    {
-      "capital": "Carson City"
-    },
-    {
-      "capital": "Richmond"
-    },
-    {
-      "capital": "Boston"
-    },
-    {
-      "capital": "Santa Fe"
-    },
-    {
-      "capital": "Hartford"
-    },
-    {
-      "capital": "Cheyenne"
-    },
-    {
-      "capital": "Boise"
-    },
-    {
-      "capital": "Concord"
-    },
-    {
-      "capital": "Montpelier"
-    },
-    {
-      "capital": "Denver"
-    },
-    {
-      "capital": "Tallahassee"
-    },
-    {
-      "capital": "Lansing"
-    },
-    {
-      "capital": "Columbia"
     },
     {
       "capital": "Montgomery"
@@ -139,6 +130,15 @@
       "capital": "Pierre"
     },
     {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Richmond"
+    },
+    {
       "capital": "Annapolis"
     },
     {
@@ -151,6 +151,6 @@
       "capital": "Salt Lake City"
     }
   ],
-  "tokens": 20133,
-  "time": 95.40238690376282
+  "tokens": 25591,
+  "time": 106.48970437049866
 }

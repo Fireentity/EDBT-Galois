@@ -4,6 +4,6 @@
       "count(DISTINCT country.government_form)": 3
     }
   ],
-  "tokens": 1605,
-  "time": 20.958487033843994
+  "tokens": 1691,
+  "time": 21.22935676574707
 }

@@ -4,63 +4,81 @@
       "state_name": "California",
       "capital": "Sacramento",
       "density": 253.9,
-      "population": 39512223
-    },
-    {
-      "state_name": "North Carolina",
-      "capital": "Raleigh",
-      "density": 218.1,
-      "population": 10420000
-    },
-    {
-      "state_name": "South Carolina",
-      "capital": "Columbia",
-      "density": 157.8,
-      "population": 5138374
-    },
-    {
-      "state_name": "Virginia",
-      "capital": "Richmond",
-      "density": 214.0,
-      "population": 8532107
-    },
-    {
-      "state_name": "Florida",
-      "capital": "Tallahassee",
-      "density": 394.0,
-      "population": 21244317
-    },
-    {
-      "state_name": "Maryland",
-      "capital": "Annapolis",
-      "density": 634.0,
-      "population": 6049949
+      "population": 39461588
     },
     {
       "state_name": "Massachusetts",
       "capital": "Boston",
-      "density": 871.0,
+      "density": 871.1,
       "population": 6892503
     },
     {
       "state_name": "Washington",
       "capital": "Olympia",
-      "density": 116.0,
-      "population": 7533861
+      "density": 116.8,
+      "population": 7535591
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 106.3,
+      "population": 5822564
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "density": 63.7,
+      "population": 7278717
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "density": 214.8,
+      "population": 10511131
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 174.8,
+      "population": 6829174
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.3,
+      "population": 8517685
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 286.4,
+      "population": 11689100
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 184.2,
+      "population": 6732219
     },
     {
       "state_name": "Pennsylvania",
       "capital": "Harrisburg",
-      "density": 284.0,
+      "density": 284.9,
       "population": 12802023
     },
     {
-      "state_name": "Washington",
-      "capital": "Olympia",
-      "density": 116.0,
-      "population": 7533861
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 174.9,
+      "population": 10077331
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 157.3,
+      "population": 5138374
     }
   ],
-  "tokens": 6329,
-  "time": 73.09127378463745
+  "tokens": 3370,
+  "time": 32.032877922058105
 }

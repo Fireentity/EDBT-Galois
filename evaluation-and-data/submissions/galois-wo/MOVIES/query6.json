@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Biography, Drama, History",
+      "birthyear": 1947,
+      "deathyear": 2015,
+      "runtimeminutes": 195
+    },
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Action,Drama,War",
+      "birthyear": 1946,
+      "deathyear": 2018,
+      "runtimeminutes": 169
+    }
+  ],
+  "tokens": 50993,
+  "time": 430.2632472515106
+}

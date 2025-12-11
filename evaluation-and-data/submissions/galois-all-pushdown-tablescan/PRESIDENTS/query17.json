@@ -7,7 +7,7 @@
       "name": "George W. Bush"
     },
     {
-      "name": "George H. W. Bush"
+      "name": "George H.W. Bush"
     },
     {
       "name": "Ronald Reagan"
@@ -40,6 +40,6 @@
       "name": "Abraham Lincoln"
     }
   ],
-  "tokens": 1269,
-  "time": 9.648003816604614
+  "tokens": 1267,
+  "time": 9.33550477027893
 }

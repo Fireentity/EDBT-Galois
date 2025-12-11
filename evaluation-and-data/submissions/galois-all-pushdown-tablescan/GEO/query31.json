@@ -6,11 +6,6 @@
       "population": 3155070
     },
     {
-      "state_name": "Nevada",
-      "capital": "Carson City",
-      "population": 3253472
-    },
-    {
       "state_name": "Utah",
       "capital": "Salt Lake City",
       "population": 3255954
@@ -18,22 +13,22 @@
     {
       "state_name": "Oklahoma",
       "capital": "Oklahoma City",
-      "population": 3930718
+      "population": 3920861
     },
     {
-      "state_name": "Oregon",
-      "capital": "Salem",
-      "population": 4237251
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 4903186
     },
     {
       "state_name": "South Carolina",
       "capital": "Columbia",
-      "population": 5148714
+      "population": 5138374
     },
     {
       "state_name": "Colorado",
       "capital": "Denver",
-      "population": 5758741
+      "population": 5691287
     },
     {
       "state_name": "Wisconsin",
@@ -41,9 +36,9 @@
       "population": 5822564
     },
     {
-      "state_name": "Indiana",
-      "capital": "Indianapolis",
-      "population": 6732219
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6829174
     },
     {
       "state_name": "Tennessee",
@@ -51,9 +46,9 @@
       "population": 6829174
     },
     {
-      "state_name": "Idaho",
-      "capital": "Boise",
-      "population": 6830752
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "population": 6892503
     },
     {
       "state_name": "Arizona",
@@ -63,14 +58,14 @@
     {
       "state_name": "Washington",
       "capital": "Olympia",
-      "population": 7594934
+      "population": 7594939
     },
     {
       "state_name": "Washington",
       "capital": "Olympia",
-      "population": 7594934
+      "population": 7594939
     }
   ],
-  "tokens": 7320,
-  "time": 47.1234929561615
+  "tokens": 7018,
+  "time": 43.01605176925659
 }

@@ -49,6 +49,10 @@
       "capital": "Jefferson City"
     },
     {
+      "state_name": "New Jersey",
+      "capital": "Trenton"
+    },
+    {
       "state_name": "New York",
       "capital": "Albany"
     },
@@ -89,6 +93,6 @@
       "capital": "Madison"
     }
   ],
-  "tokens": 21843,
-  "time": 108.01693153381348
+  "tokens": 29961,
+  "time": 130.8218331336975
 }

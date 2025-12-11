@@ -1,18 +1,15 @@
 {
   "result_set": [
     {
+      "lake_name": "Lake Superior"
+    },
+    {
       "lake_name": "Lake Michigan"
     },
     {
       "lake_name": "Lake Huron"
-    },
-    {
-      "lake_name": "Lake Erie"
-    },
-    {
-      "lake_name": "Lake Superior"
     }
   ],
-  "tokens": 1370,
-  "time": 6.432967901229858
+  "tokens": 1318,
+  "time": 6.152534484863281
 }

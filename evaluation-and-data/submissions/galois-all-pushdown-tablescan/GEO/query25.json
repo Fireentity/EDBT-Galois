@@ -158,7 +158,7 @@
     {
       "state_name": "New York",
       "capital": "Albany",
-      "area_squared_miles": 54475.0
+      "area_squared_miles": 54776.0
     },
     {
       "state_name": "North Carolina",
@@ -208,27 +208,27 @@
     {
       "state_name": "Wyoming",
       "capital": "Cheyenne",
-      "area_squared_miles": 57000.0
+      "area_squared_miles": 26293.0
     },
     {
-      "state_name": "Utah",
-      "capital": "Salt Lake City",
-      "area_squared_miles": 24177.0
-    },
-    {
-      "state_name": "South Dakota",
-      "capital": "Pierre",
-      "area_squared_miles": 77116.0
+      "state_name": "West Virginia",
+      "capital": "Charleston",
+      "area_squared_miles": 24170.0
     },
     {
       "state_name": "Wisconsin",
       "capital": "Madison",
-      "area_squared_miles": 24214.0
+      "area_squared_miles": 57013.0
+    },
+    {
+      "state_name": "South Dakota",
+      "capital": "Pierre",
+      "area_squared_miles": 97976.0
     },
     {
       "state_name": "Tennessee",
       "capital": "Nashville",
-      "area_squared_miles": 48635.0
+      "area_squared_miles": 42411.0
     },
     {
       "state_name": "Texas",
@@ -236,26 +236,31 @@
       "area_squared_miles": 268597.0
     },
     {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "area_squared_miles": 84997.0
+    },
+    {
+      "state_name": "Vermont",
+      "capital": "Montpelier",
+      "area_squared_miles": 9615.0
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "area_squared_miles": 42775.0
+    },
+    {
       "state_name": "Washington",
       "capital": "Olympia",
-      "area_squared_miles": 109247.0
+      "area_squared_miles": 71298.0
     },
     {
       "state_name": "West Virginia",
       "capital": "Charleston",
       "area_squared_miles": 24230.0
-    },
-    {
-      "state_name": "Virginia",
-      "capital": "Richmond",
-      "area_squared_miles": 55844.0
-    },
-    {
-      "state_name": "Vermont",
-      "capital": "Montpelier",
-      "area_squared_miles": 24105.0
     }
   ],
-  "tokens": 5465,
-  "time": 34.309807538986206
+  "tokens": 5471,
+  "time": 40.556596755981445
 }

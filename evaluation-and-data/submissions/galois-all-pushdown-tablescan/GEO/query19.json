@@ -1,28 +1,16 @@
 {
   "result_set": [
     {
-      "capital": "Phoenix"
-    },
-    {
       "capital": "Denver"
     },
     {
       "capital": "Tallahassee"
     },
     {
-      "capital": "Honolulu"
-    },
-    {
       "capital": "Lansing"
     },
     {
       "capital": "Columbia"
-    },
-    {
-      "capital": "Boston"
-    },
-    {
-      "capital": "Santa Fe"
     },
     {
       "capital": "Albany"
@@ -34,10 +22,13 @@
       "capital": "Madison"
     },
     {
-      "capital": "Little Rock"
+      "capital": "Boston"
     },
     {
-      "capital": "Augusta"
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Little Rock"
     },
     {
       "capital": "Carson City"
@@ -46,58 +37,7 @@
       "capital": "Richmond"
     },
     {
-      "capital": "Sacramento"
-    },
-    {
-      "capital": "Atlanta"
-    },
-    {
-      "capital": "Boise"
-    },
-    {
-      "capital": "Topeka"
-    },
-    {
-      "capital": "Saint Paul"
-    },
-    {
-      "capital": "Concord"
-    },
-    {
-      "capital": "Salem"
-    },
-    {
-      "capital": "Nashville"
-    },
-    {
-      "capital": "Austin"
-    },
-    {
-      "capital": "Montpelier"
-    },
-    {
-      "capital": "Olympia"
-    },
-    {
-      "capital": "Hartford"
-    },
-    {
-      "capital": "Dover"
-    },
-    {
-      "capital": "Frankfort"
-    },
-    {
-      "capital": "Cheyenne"
-    },
-    {
-      "capital": "Juneau"
-    },
-    {
       "capital": "Indianapolis"
-    },
-    {
-      "capital": "Jackson"
     },
     {
       "capital": "Helena"
@@ -112,7 +52,37 @@
       "capital": "Providence"
     },
     {
-      "capital": "Pierre"
+      "capital": "Sacramento"
+    },
+    {
+      "capital": "Atlanta"
+    },
+    {
+      "capital": "Topeka"
+    },
+    {
+      "capital": "Saint Paul"
+    },
+    {
+      "capital": "Salem"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Austin"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Montpelier"
     },
     {
       "capital": "Des Moines"
@@ -130,16 +100,22 @@
       "capital": "Charleston"
     },
     {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Cheyenne"
+    },
+    {
       "capital": "Montgomery"
     },
     {
       "capital": "Springfield"
     },
     {
-      "capital": "Annapolis"
+      "capital": "Jefferson City"
     },
     {
-      "capital": "Jefferson City"
+      "capital": "Annapolis"
     },
     {
       "capital": "Columbus"
@@ -149,8 +125,32 @@
     },
     {
       "capital": "Salt Lake City"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Phoenix"
+    },
+    {
+      "capital": "Honolulu"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Frankfort"
     }
   ],
   "tokens": 1731,
-  "time": 11.119916677474976
+  "time": 11.868289470672607
 }

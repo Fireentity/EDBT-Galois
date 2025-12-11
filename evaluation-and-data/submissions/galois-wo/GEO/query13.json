@@ -1,5 +1,15 @@
 {
-  "result_set": [],
-  "tokens": 366,
-  "time": 1.1612436771392822
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    }
+  ],
+  "tokens": 7030,
+  "time": 39.260958194732666
 }

@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Ridley Scott",
+      "(movies.startyear - movies.birthyear)": 61
+    }
+  ],
+  "tokens": 25736,
+  "time": 154.68848252296448
+}
