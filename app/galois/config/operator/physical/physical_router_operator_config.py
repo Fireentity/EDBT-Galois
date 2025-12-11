@@ -8,7 +8,8 @@ from galois.config.operator.physical.key_scan_operator_config import KeyScanOper
 from galois.config.operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 from galois.config.operator.physical.json_mode_operator_config import JsonModeOperatorConfig
 from galois.config.operator.physical.dice_operator_config import DiceOperatorConfig
-from galois.config.operator.logical.join_breaker_operator_config import JoinBreakerOperatorConfig
+
+from galois.config.operator.physical.table_scan_operator_config import TableScanOperatorConfig
 
 
 class PhysicalRouterOperatorConfig(BaseModel):
@@ -35,24 +36,18 @@ class PhysicalRouterOperatorConfig(BaseModel):
 
     # Operator used when confidence is above threshold
     high_confidence_operator: Union[
+        TableScanOperatorConfig,
         KeyScanOperatorConfig,
-        StructuredOutputOperatorConfig,
-        JsonModeOperatorConfig,
-        DiceOperatorConfig,
-        JoinBreakerOperatorConfig
     ] = Field(discriminator='kind')
 
     # Operator used when confidence is below threshold
     low_confidence_operator: Union[
+        TableScanOperatorConfig,
         KeyScanOperatorConfig,
-        StructuredOutputOperatorConfig,
-        JsonModeOperatorConfig,
-        DiceOperatorConfig,
-        JoinBreakerOperatorConfig
     ] = Field(discriminator='kind')
 
     def to_runtime(self):
-        from galois.operators.logical.physical_router_operator import PhysicalRouterOperator
+        from galois.operators.physical.physical_router_operator import PhysicalRouterOperator
 
         return PhysicalRouterOperator(
             routing_llm=self.routing_llm.to_runtime(),

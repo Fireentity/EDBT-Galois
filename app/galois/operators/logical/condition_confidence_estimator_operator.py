@@ -1,4 +1,3 @@
-# galois/operators/logical/condition_confidence_estimator_operator.py
 from string import Template
 import uuid
 from typing import Tuple, List, Optional, Dict, Any, Union

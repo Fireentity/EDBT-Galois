@@ -1,6 +1,6 @@
+from string import Template
+from typing import Tuple, List, Optional, Union
 import logging
-import math
-from typing import Tuple, List, Optional
 
 from pydantic import BaseModel, Field
 from sqlglot import parse_one, exp
@@ -8,6 +8,7 @@ from sqlglot import parse_one, exp
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
 from galois.llm.structured_output_llm import StructuredOutputLLM
+from galois.llm.ibm_structured_output_llm import StructuredOutputIBMLLM
 
 logger = logging.getLogger(__name__)
 
@@ -16,14 +17,10 @@ class ConfidenceItem(BaseModel):
     confidence_score: int = Field(..., ge=0, le=100)
 
 
-class ConfidenceResultWrapper(BaseModel):
-    results: List[ConfidenceItem]
-
-
 class PhysicalRouterOperator(Operator):
     def __init__(
             self,
-            routing_llm: StructuredOutputLLM,
+            routing_llm: Union[StructuredOutputLLM, StructuredOutputIBMLLM],
             system_prompt: str,
             user_prompt: str,
             threshold: float,
@@ -36,43 +33,33 @@ class PhysicalRouterOperator(Operator):
         self.threshold = threshold
         self.high_confidence_op = high_confidence_operator
         self.low_confidence_op = low_confidence_operator
-        self.ResultModel = ConfidenceResultWrapper
+        self.ResultModel = ConfidenceItem
 
-    def _calculate_confidence(self, query: str, db_desc: str) -> float:
+    def _calculate_confidence(self, query: str, db_desc: str) -> Tuple[float, int]:
         try:
             ctx = {"QUERY": query, "DB_DESCRIPTION": db_desc}
 
-            response_list, _ = self.routing_llm.send_query(
-                user_prompt=self.user_prompt.format(**ctx),
-                system_prompt=self.system_prompt.format(**ctx),
+            response, tokens = self.routing_llm.send_query(
+                user_prompt=Template(self.user_prompt).safe_substitute(ctx),
+                system_prompt=Template(self.system_prompt).safe_substitute(ctx),
                 result_model=self.ResultModel,
                 validation_result_model=self.ResultModel
             )
 
             raw = 0
-            if response_list and isinstance(response_list, list):
-                item = response_list[0]
-                if isinstance(item, dict):
-                    raw = item.get("confidence_score", 0)
-                elif hasattr(item, "confidence_score"):
-                    raw = item.confidence_score
+            if hasattr(response, "confidence_score"):
+                raw = response.confidence_score
 
+            # Normalize 0-100 to 0.0-1.0
             score = max(0.0, min(1.0, raw / 100.0))
 
-            parsed = parse_one(query)
-            select = parsed.find(exp.Select)
-            n = len(select.expressions) if select else 1
-            final_score = score ** max(n, 1)
+            logger.info(f"Physical Confidence: raw={raw}, final={score:.4f}")
 
-            logger.info(
-                f"ConfidenceCalc: raw={raw}, norm={score:.2f}, n={n}, final={final_score:.4f}"
-            )
+            return score, tokens
 
-            return final_score
-
-        except Exception:
-            logger.warning("Confidence estimation error. Defaulting to 0.0")
-            return 0.0
+        except Exception as e:
+            logger.warning(f"Confidence estimation error: {e}. Defaulting to 0.0")
+            return 0.0, 0
 
     def execute(
             self,
@@ -81,20 +68,27 @@ class PhysicalRouterOperator(Operator):
             user_prompt: Optional[str] = None,
             system_prompt: Optional[str] = None
     ) -> Tuple[List[BaseModel], int]:
+        total_tokens = 0
 
-        score = self._calculate_confidence(
+        score, calc_tokens = self._calculate_confidence(
             query_request.query,
             query_request.db_description.model_dump_json()
         )
+        total_tokens += calc_tokens
 
         if score > self.threshold:
+            logger.info(f"Routing to High Confidence Operator (Score: {score:.2f} > {self.threshold})")
             op = self.high_confidence_op
         else:
+            logger.info(f"Routing to Low Confidence Operator (Score: {score:.2f} <= {self.threshold})")
             op = self.low_confidence_op
 
-        return op.execute(
+        llm_results, op_tokens = op.execute(
             connection,
             query_request,
             user_prompt,
             system_prompt
         )
+        total_tokens += op_tokens
+
+        return llm_results, total_tokens

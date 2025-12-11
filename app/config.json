@@ -1,30 +1,91 @@
 {
   "profiles": {
-    "galois-all-pushdown-tablescan": {
+    "galois-adaptive-router": {
       "operator": {
-        "kind": "all-pushdown",
+        "kind": "join-breaker",
         "child_operator": {
-          "kind": "join-breaker",
+          "kind": "condition-confidence-estimator",
+          "threshold": 0.8,
+          "estimator_llm": {
+            "kind": "ibm-structured-output",
+            "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+            "temperature": 0,
+            "model": "LLAMA_3_3_70B_INSTRUCT",
+            "url": "https://us-south.ml.cloud.ibm.com",
+            "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+            "max_tokens": 1000
+          },
           "child_operator": {
-            "kind": "table-scan",
-            "max_iterations": 5,
-            "tuple_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions.\n\nReturn JSON only",
-            "tuple_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
-            "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- You have already retrieved some tuples in previous iterations\n- Return ONLY NEW tuples that are NOT in the already-seen set\n- Retrieve ALL remaining tuples that match the query conditions.\n\nReturn JSON only",
-            "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Tuples (DO NOT return these again):\n$SEEN_TUPLES\n\n### Instructions:\n- Return ONLY tuples that are NOT in the already-seen set above\n- If no new tuples exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
-            "tuple_operator": {
-              "kind": "structured-output",
-              "system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: Retrieve ALL tuples matching the query conditions.\n\nReturn JSON only",
-              "user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
-              "llm": {
-                "kind": "ibm-structured-output",
-                "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
-                "temperature": 0,
-                "model": "LLAMA_3_3_70B_INSTRUCT",
-                "url": "https://us-south.ml.cloud.ibm.com",
-                "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
-                "max_tokens": 5000,
-                "repetition_penalty": 1.0
+            "kind": "physical-router",
+            "threshold": 0.6,
+            "routing_llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "LLAMA_3_3_70B_INSTRUCT",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 1000
+            },
+            "high_confidence_operator": {
+              "kind": "key-scan",
+              "max_key_iterations": 5,
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system. Return ONLY NEW primary keys that are NOT in the already-seen set. Return JSON only.",
+              "tuple_system_prompt": "You are the storage layer for a database system. Retrieve full tuple details for the provided keys. Return JSON only.",
+              "tuple_user_prompt": "Retrieve full details for these keys based on this query:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "key_operator": {
+                "kind": "structured-output",
+                "system_prompt": "You are the storage layer for a database system. Retrieve all primary keys matching the query conditions. Return JSON only.",
+                "user_prompt": "Execute this SQL query to retrieve Keys:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "LLAMA_3_3_70B_INSTRUCT",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              },
+              "tuple_operator": {
+                "kind": "structured-output",
+                "system_prompt": "You are the storage layer for a database system. Retrieve full tuple details. Return JSON only.",
+                "user_prompt": "Execute this SQL query:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "LLAMA_3_3_70B_INSTRUCT",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            },
+            "low_confidence_operator": {
+              "kind": "table-scan",
+              "max_iterations": 5,
+              "tuple_system_prompt": "You are the storage layer for a database system. Retrieve ALL tuples matching the query conditions. Return JSON only.",
+              "tuple_user_prompt": "Execute this SQL query:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system. Return ONLY NEW tuples that are NOT in the already-seen set. Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Tuples (DO NOT return these again):\n$SEEN_TUPLES\n\n### Instructions:\n- Return ONLY tuples that are NOT in the already-seen set above\n- If no new tuples exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_operator": {
+                "kind": "structured-output",
+                "system_prompt": "You are the storage layer for a database system. Retrieve ALL tuples matching the query conditions. Return JSON only.",
+                "user_prompt": "Execute this SQL query:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "LLAMA_3_3_70B_INSTRUCT",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
               }
             }
           }
