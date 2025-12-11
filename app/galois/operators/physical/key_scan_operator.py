@@ -1,10 +1,11 @@
+import json
 import logging
-from typing import Tuple, List, Any, Optional, Union
+from typing import Tuple, List, Any, Optional, Union, Set
 from pydantic import BaseModel, Field
 from sqlglot import parse_one, exp
 import sqlglot
 from sqlglot.optimizer.qualify import qualify
-
+from string import Template
 from galois.requests.query_request import QueryRequest
 
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
@@ -23,7 +24,7 @@ class ResponseModel(BaseModel):
 class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
     """
     KeyScan operator that implements two-phase data retrieval:
-    1. Retrieves primary keys from LLM using modified query
+    1. Retrieves primary keys from LLM using modified query (with multi-round support)
     2. Retrieves complete tuples using keys from step 1
 
     This operator works with joins without splitting them.
@@ -33,11 +34,28 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
                  key_operator: Union[DiceOperator, JsonModeOperator, StructuredOutputOperator],
                  tuple_operator: Union[DiceOperator, JsonModeOperator, StructuredOutputOperator],
                  tuple_system_prompt: str,
-                 tuple_user_prompt: str):
+                 tuple_user_prompt: str,
+                 max_key_iterations: int,
+                 continuation_user_prompt: str,
+                 continuation_system_prompt: str):
+        """
+        Args:
+            key_operator: Operator for extracting keys
+            tuple_operator: Operator for extracting full tuples
+            tuple_system_prompt: System prompt for tuple extraction
+            tuple_user_prompt: User prompt for tuple extraction
+            max_key_iterations: Maximum number of times to query for more keys
+            continuation_user_prompt: User prompt template for subsequent key requests.
+                                     Should contain {SEEN_KEYS} placeholder for already-seen keys.
+            continuation_system_prompt: System prompt template for subsequent key requests
+        """
         self.key_operator = key_operator
         self.tuple_operator = tuple_operator
         self.tuple_system_prompt = tuple_system_prompt
         self.tuple_user_prompt = tuple_user_prompt
+        self.max_key_iterations = max_key_iterations
+        self.continuation_user_prompt = continuation_user_prompt
+        self.continuation_system_prompt = continuation_system_prompt
 
     def extract_primary_keys_from_tables(self, sql_statement: str, primary_keys: dict) -> List[str]:
         parsed = qualify(sqlglot.parse_one(sql_statement), infer_schema=True, validate_qualify_columns=False)
@@ -119,6 +137,22 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
 
         return key_dict
 
+    def extract_key_tuple(self, key_result: BaseModel, key_columns: List[str]) -> tuple:
+        """Extract a hashable tuple of key values from a key result."""
+        return tuple(getattr(key_result, key_col, None) for key_col in key_columns)
+
+    def format_seen_keys(self, seen_keys: Set[tuple], key_columns: List[str]) -> str:
+        """Format seen keys as a human-readable string for the continuation prompt."""
+        if not seen_keys:
+            return "None"
+
+        formatted_keys = []
+        for key_tuple in seen_keys:
+            key_dict = dict(zip(key_columns, key_tuple))
+            formatted_keys.append(str(key_dict))
+
+        return "\n".join(formatted_keys)
+
     def execute(
             self,
             connection,
@@ -127,23 +161,76 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
             system_prompt: Optional[str] = None
     ) -> Tuple[List[BaseModel], int]:
         original_sql = query_request.query
-        primary_keys = query_request.db_description.root
+        primary_keys = query_request.get_table_keys()
 
         key_query = self.create_key_only_query(original_sql, primary_keys)
         key_request = query_request.model_copy(update={"query": key_query})
-        key_results, key_tokens = self.key_operator.execute(
-            connection,
-            key_request,
-            user_prompt=user_prompt,
-            system_prompt=system_prompt
-        )
-
         key_columns = self.extract_key_columns_from_query(original_sql, primary_keys)
 
-        all_tuples = []
-        total_tokens = key_tokens
+        # Multi-round key extraction
+        all_key_results = []
+        seen_keys: Set[tuple] = set()
+        total_tokens = 0
 
-        for key_result in key_results:
+        logger.info(f"Starting multi-round key extraction (max {self.max_key_iterations} iterations)")
+
+        for iteration in range(self.max_key_iterations):
+            # Determine which prompts to use
+            if iteration == 0:
+                current_user_prompt = None
+                current_system_prompt = None
+                logger.info(f"Iteration {iteration + 1}: Initial key extraction")
+            else:
+                seen_keys_formatted = self.format_seen_keys(seen_keys, key_columns)
+                replacements = {
+                    'SEEN_KEYS': seen_keys_formatted,
+                    'QUERY': query_request.query,
+                    'DB_DESCRIPTION': query_request.db_description.model_dump_json()
+                }
+
+                current_user_prompt = Template(self.continuation_user_prompt).safe_substitute(replacements)
+                current_system_prompt = Template(self.continuation_system_prompt).safe_substitute(replacements)
+                logger.info(
+                    f"Iteration {iteration + 1}: Requesting keys not in seen set ({len(seen_keys)} keys already found)")
+
+            # Execute key extraction
+            key_results, key_tokens = self.key_operator.execute(
+                connection,
+                key_request,
+                user_prompt=current_user_prompt,
+                system_prompt=current_system_prompt
+            )
+            total_tokens += key_tokens
+
+            # Check if we got any new results
+            if not key_results:
+                logger.info(f"Iteration {iteration + 1}: Empty response, stopping")
+                break
+
+            # Track new keys
+            new_keys_count = 0
+            for key_result in key_results:
+                key_tuple = self.extract_key_tuple(key_result, key_columns)
+
+                if key_tuple not in seen_keys:
+                    seen_keys.add(key_tuple)
+                    all_key_results.append(key_result)
+                    new_keys_count += 1
+
+            logger.info(f"Iteration {iteration + 1}: Found {new_keys_count} new keys ({len(all_key_results)} total)")
+
+            # Stop if no new keys were found
+            if new_keys_count == 0:
+                logger.info(f"Iteration {iteration + 1}: No new keys found, stopping")
+                break
+
+        logger.info(
+            f"Key extraction complete: {len(all_key_results)} unique keys found after {iteration + 1} iterations")
+
+        # Now retrieve complete tuples for all collected keys
+        all_tuples = []
+
+        for key_result in all_key_results:
             key_dict = {}
             for key_col in key_columns:
                 value = getattr(key_result, key_col, None)
@@ -165,4 +252,5 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
             total_tokens += tuple_tokens
             all_tuples.extend(tuple_results)
 
+        logger.info(f"Tuple extraction complete: {len(all_tuples)} tuples retrieved")
         return all_tuples, total_tokens

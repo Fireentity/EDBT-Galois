@@ -1,3 +1,4 @@
+from string import Template
 from typing import Tuple, List, Any, Optional
 
 from pydantic import BaseModel, Field
@@ -24,14 +25,18 @@ class StructuredOutputOperator(SQLToJSONSchemaMixin):
                 user_prompt: Optional[str] = None,
                 system_prompt: Optional[str] = None
                 ) -> Tuple[List[BaseModel], int]:
+        result_model = self.create_result_model(
+            self.extract_schema_from_sql(connection, query_request.query)
+        )
         replacements = {
+            'JSONFORMAT': json.dumps(result_model.model_json_schema()),
             'QUERY': query_request.query,
             'DB_DESCRIPTION': query_request.db_description.model_dump_json()
         }
 
         llm_response_data, tokens =  self.llm.send_query(
-            self.user_prompt.format(**replacements) if not user_prompt else user_prompt.format(**replacements),
-            self.system_prompt.format(**replacements) if not system_prompt else system_prompt.format(**replacements),
+            Template(self.user_prompt if not user_prompt else user_prompt).safe_substitute(replacements),
+            Template(self.system_prompt if not system_prompt else system_prompt).safe_substitute(replacements),
             result_model=self.create_result_model(
                 self.extract_schema_from_sql(connection, query_request.query)
             ),

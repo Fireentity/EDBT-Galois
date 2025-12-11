@@ -1,19 +1,18 @@
 # galois/config/system_config.py
 
+from pydantic import BaseModel, Field
 from typing import Union
 
-from pydantic import BaseModel, Field
-
 from .operator.logical.all_pushdown_operator_config import AllPushdownOperatorConfig
-from .operator.logical.conditional_pushdown_operator_config import ConditionalPushdownOperatorConfig
-from .operator.physical.json_mode_operator_config import JsonModeOperatorConfig
-from .operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
-from .operator.physical.plain_query_operator_config import PlainOperatorConfig
-from .operator.physical.dice_operator_config import DiceOperatorConfig
-from .operator.physical.key_scan_operator_config import KeyScanOperatorConfig
-from .operator.logical.no_pushdown_operator_config import NoPushdownOperatorConfig
-from .operator.logical.join_breaker_operator_config import JoinBreakerOperatorConfig
 from .operator.logical.condition_confidence_estimator_operator_config import ConditionConfidenceEstimatorOperatorConfig
+from .operator.logical.conditional_pushdown_operator_config import ConditionalPushdownOperatorConfig
+from .operator.logical.join_breaker_operator_config import JoinBreakerOperatorConfig
+from .operator.logical.no_pushdown_operator_config import NoPushdownOperatorConfig
+from .operator.physical.dice_operator_config import DiceOperatorConfig
+from .operator.physical.json_mode_operator_config import JsonModeOperatorConfig
+from .operator.physical.key_scan_operator_config import KeyScanOperatorConfig
+from .operator.physical.plain_query_operator_config import PlainOperatorConfig
+from .operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 
 
 class SystemConfig(BaseModel):

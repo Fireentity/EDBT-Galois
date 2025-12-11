@@ -1,5 +1,5 @@
 {
-  "sql-conditional-pushdown-structured-output-watsonx-llama-3-3-70B-instruct": {
+  "galois-wo": {
     "query_file": "queries_*.sql"
   }
 }

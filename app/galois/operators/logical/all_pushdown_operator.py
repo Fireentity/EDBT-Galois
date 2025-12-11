@@ -7,7 +7,6 @@ from pydantic import BaseModel
 import logging
 
 from galois.parser.sql_parser import qualify_sql_columns
-from galois.operators.mixin.sql_manipulator_mixin import SQLManipulatorMixin
 from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
@@ -16,7 +15,7 @@ from sqlglot import exp, parse_one
 logger = logging.getLogger(__name__)
 
 
-class AllPushdownOperator(Operator, SQLManipulatorMixin, SQLToJSONSchemaMixin):
+class AllPushdownOperator(Operator, SQLToJSONSchemaMixin):
     def __init__(self, child_operator):
         self.child_operator = child_operator
 
