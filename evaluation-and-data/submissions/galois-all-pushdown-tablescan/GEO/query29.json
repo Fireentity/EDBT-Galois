@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 253.9,
+      "population": 39512223
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 218.1,
+      "population": 10420000
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 157.8,
+      "population": 5138374
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.0,
+      "population": 8532107
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "density": 394.0,
+      "population": 21244317
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 634.0,
+      "population": 6049949
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 871.0,
+      "population": 6892503
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "density": 116.0,
+      "population": 7533861
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 284.0,
+      "population": 12802023
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "density": 116.0,
+      "population": 7533861
+    }
+  ],
+  "tokens": 6329,
+  "time": 73.09127378463745
+}

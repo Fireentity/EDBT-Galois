@@ -1,0 +1,76 @@
+{
+  "result_set": [
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "population": 3155070
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "population": 3253472
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "population": 3255954
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3930718
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "population": 4237251
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "population": 5148714
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5758741
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 5822564
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 6732219
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6829174
+    },
+    {
+      "state_name": "Idaho",
+      "capital": "Boise",
+      "population": 6830752
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7158024
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7594934
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7594934
+    }
+  ],
+  "tokens": 7320,
+  "time": 47.1234929561615
+}

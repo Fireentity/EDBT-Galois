@@ -9,7 +9,9 @@ from galois.config.operator.physical.plain_query_operator_config import PlainOpe
 from galois.config.operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 from galois.operators.logical.conditional_pushdown_operator import ConditionalPushdownOperator
 from galois.config.operator.logical.condition_confidence_estimator_operator_config import ConditionConfidenceEstimatorOperatorConfig
+from galois.config.operator.physical.table_scan_operator_config import TableScanOperatorConfig
 from pydantic import BaseModel, Field
+
 
 
 class ConditionalPushdownOperatorConfig(BaseModel):
@@ -21,6 +23,7 @@ class ConditionalPushdownOperatorConfig(BaseModel):
         StructuredOutputOperatorConfig,
         PlainOperatorConfig,
         ConditionConfidenceEstimatorOperatorConfig,
+        TableScanOperatorConfig
     ] = Field(discriminator='kind')
 
     def to_runtime(self):

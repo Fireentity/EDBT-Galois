@@ -1,0 +1,45 @@
+{
+  "result_set": [
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Boston"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Raleigh"
+    },
+    {
+      "capital": "Columbus"
+    },
+    {
+      "capital": "Oklahoma City"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Austin"
+    },
+    {
+      "capital": "Salt Lake City"
+    },
+    {
+      "capital": "Charleston"
+    }
+  ],
+  "tokens": 4066,
+  "time": 40.03002429008484
+}

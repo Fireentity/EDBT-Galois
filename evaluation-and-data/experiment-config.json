@@ -1,5 +1,5 @@
 {
-  "galois-wo": {
+  "galois-all-pushdown-tablescan": {
     "query_file": "queries_*.sql"
   }
 }

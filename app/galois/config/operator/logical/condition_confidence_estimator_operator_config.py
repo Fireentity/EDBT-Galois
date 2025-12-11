@@ -8,8 +8,10 @@ from galois.config.operator.physical.json_mode_operator_config import JsonModeOp
 from galois.config.operator.physical.plain_query_operator_config import PlainOperatorConfig
 from galois.config.operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 from galois.operators.logical.condition_confidence_estimator_operator import ConditionConfidenceEstimatorOperator
+from galois.config.operator.physical.table_scan_operator_config import TableScanOperatorConfig
 
 from pydantic import BaseModel, Field
+
 
 
 class ConditionConfidenceEstimatorOperatorConfig(BaseModel):
@@ -25,6 +27,7 @@ class ConditionConfidenceEstimatorOperatorConfig(BaseModel):
         JsonModeOperatorConfig,
         StructuredOutputOperatorConfig,
         PlainOperatorConfig,
+        TableScanOperatorConfig
     ] = Field(discriminator='kind')
 
     system_prompt: str = (

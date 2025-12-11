@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "region": "Europe"
+    },
+    {
+      "region": "Oceania"
+    },
+    {
+      "region": "Africa"
+    },
+    {
+      "region": "North America"
+    }
+  ],
+  "tokens": 5514,
+  "time": 77.15002179145813
+}

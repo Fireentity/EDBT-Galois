@@ -11,6 +11,7 @@ from .operator.logical.no_pushdown_operator_config import NoPushdownOperatorConf
 from .operator.physical.dice_operator_config import DiceOperatorConfig
 from .operator.physical.json_mode_operator_config import JsonModeOperatorConfig
 from .operator.physical.key_scan_operator_config import KeyScanOperatorConfig
+from .operator.physical.table_scan_operator_config import TableScanOperatorConfig
 from .operator.physical.plain_query_operator_config import PlainOperatorConfig
 from .operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 
@@ -34,4 +35,5 @@ class SystemConfig(BaseModel):
         JoinBreakerOperatorConfig,
         ConditionalPushdownOperatorConfig,
         ConditionConfidenceEstimatorOperatorConfig,
+        TableScanOperatorConfig
     ] = Field(discriminator="kind")
