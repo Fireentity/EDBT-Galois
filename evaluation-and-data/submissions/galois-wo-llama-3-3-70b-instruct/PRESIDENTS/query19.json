@@ -1,0 +1,13 @@
+{
+  "result_set": [
+    {
+      "name": "Joe Biden",
+      "start_year": 2021,
+      "end_year": 2025,
+      "cardinal_number": "46th",
+      "party": "Democratic"
+    }
+  ],
+  "tokens": 2112,
+  "time": 23.356106758117676
+}

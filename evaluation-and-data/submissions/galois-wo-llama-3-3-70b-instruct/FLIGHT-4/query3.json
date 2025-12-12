@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "name": "John F Kennedy International",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    }
+  ],
+  "tokens": 41844,
+  "time": 139.59946131706238
+}
