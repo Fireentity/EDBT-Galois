@@ -18,16 +18,8 @@ class ConditionalScannerOperatorConfig(BaseModel):
     ] = Field(discriminator='kind')
 
     # Prompts used to compute the confidence score
-    scan_confidence_system_prompt: str = (
-        "You are a database optimizer. Estimate the confidence (score between 0 and 100) "
-        "that you can retrieve ALL primary keys for this query without hallucinations."
-    )
-    scan_confidence_user_prompt: str = (
-        "Query: {QUERY}\n"
-        "Schema: {DB_DESCRIPTION}\n\n"
-        "Provide the confidence score."
-    )
-
+    scan_confidence_system_prompt: str
+    scan_confidence_user_prompt: str
     threshold: float = 0.6
 
     # Operator used when confidence is above threshold

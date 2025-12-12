@@ -30,19 +30,8 @@ class ConditionalPushdownOperatorConfig(BaseModel):
         ConditionalScannerOperatorConfig
     ] = Field(discriminator='kind')
 
-    filter_confidence_system_prompt: str = (
-        "You are the storage layer for a database system that queries your internal knowledge using SQL. You are evaluating whether you can accurately populate data for a given SQL query."
-    )
-    filter_confidence_user_prompt: str = (
-        "Query: $QUERY\n"
-        "Schema: $DB_DESCRIPTION\n"
-        "WHERE Condition: $CONDITION\n"
-        "Determine your confidence (a number from 0 to 100) in returning accurate, factual data if this condition is included in the WHERE clause. When deciding the score, consider:"
-        "How complete is your knowledge about the entities and attributes used in this condition?"
-        "How precisely can you provide factual values that satisfy this condition?"
-        "How likely is it that you can return all and only the correct rows that match this condition?"
-    )
-
+    filter_confidence_system_prompt: str
+    filter_confidence_user_prompt: str
     threshold: float = 0.6
 
     def to_runtime(self):
