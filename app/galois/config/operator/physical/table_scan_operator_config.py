@@ -19,8 +19,8 @@ class TableScanOperatorConfig(BaseModel):
         JsonModeOperatorConfig,
         StructuredOutputOperatorConfig
     ] = Field(discriminator='kind')
-    tuple_system_prompt: str
-    tuple_user_prompt: str
+    initial_system_prompt: str
+    initial_user_prompt: str
     max_iterations: int = 5
     continuation_user_prompt: str
     continuation_system_prompt: str
@@ -28,8 +28,8 @@ class TableScanOperatorConfig(BaseModel):
     def to_runtime(self):
         return TableScanOperator(
             tuple_operator=self.tuple_operator.to_runtime(),
-            tuple_system_prompt=self.tuple_system_prompt,
-            tuple_user_prompt=self.tuple_user_prompt,
+            initial_system_prompt=self.initial_system_prompt,
+            initial_user_prompt=self.initial_user_prompt,
             max_iterations=self.max_iterations,
             continuation_user_prompt=self.continuation_user_prompt,
             continuation_system_prompt=self.continuation_system_prompt,

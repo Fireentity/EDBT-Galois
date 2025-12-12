@@ -35,6 +35,8 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
                  tuple_operator: Union[DiceOperator, JsonModeOperator, StructuredOutputOperator],
                  tuple_system_prompt: str,
                  tuple_user_prompt: str,
+                 initial_system_prompt: str,
+                 initial_user_prompt: str,
                  max_key_iterations: int,
                  continuation_user_prompt: str,
                  continuation_system_prompt: str):
@@ -52,7 +54,9 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
         self.key_operator = key_operator
         self.tuple_operator = tuple_operator
         self.tuple_system_prompt = tuple_system_prompt
-        self.tuple_user_prompt = tuple_user_prompt
+        self.tuple_user_prompt = initial_user_prompt
+        self.initial_system_prompt = tuple_system_prompt
+        self.initial_user_prompt = initial_user_prompt
         self.max_key_iterations = max_key_iterations
         self.continuation_user_prompt = continuation_user_prompt
         self.continuation_system_prompt = continuation_system_prompt
@@ -92,16 +96,7 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
 
         return parsed.sql()
 
-    def extract_original_select_columns(self, sql_statement: str) -> List[str]:
-        parsed = parse_one(sql_statement)
-        columns = []
-
-        for expr in parsed.expressions:
-            column_name = expr.alias_or_name
-            columns.append(column_name)
-
-        return columns
-
+    #TODO fix here
     def create_tuple_query_with_keys(self, sql_statement: str, key_values: dict) -> str:
         parsed = parse_one(sql_statement)
 
@@ -122,20 +117,14 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
         parsed.args.pop("limit", None)
         parsed.args.pop("offset", None)
 
+
+
         return parsed.sql()
 
     def extract_key_columns_from_query(self, sql_statement: str, primary_keys: dict) -> List[str]:
         pk_columns = self.extract_primary_keys_from_tables(sql_statement, primary_keys)
         key_names = [col.split(".")[-1] if "." in col else col for col in pk_columns]
         return key_names
-
-    def build_key_value_dict(self, key_result: dict, key_columns: List[str]) -> dict:
-        key_dict = {}
-        for key_col in key_columns:
-            value = key_result.get(key_col)
-            key_dict[key_col] = value
-
-        return key_dict
 
     def extract_key_tuple(self, key_result: BaseModel, key_columns: List[str]) -> tuple:
         """Extract a hashable tuple of key values from a key result."""
@@ -177,8 +166,12 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
         for iteration in range(self.max_key_iterations):
             # Determine which prompts to use
             if iteration == 0:
-                current_user_prompt = None
-                current_system_prompt = None
+                replacements = {
+                    'QUERY': query_request.query,
+                    'DB_DESCRIPTION': query_request.db_description.model_dump_json()
+                }
+                current_user_prompt = Template(self.initial_user_prompt).safe_substitute(replacements)
+                current_system_prompt = Template(self.initial_system_prompt).safe_substitute(replacements)
                 logger.info(f"Iteration {iteration + 1}: Initial key extraction")
             else:
                 seen_keys_formatted = self.format_seen_keys(seen_keys, key_columns)

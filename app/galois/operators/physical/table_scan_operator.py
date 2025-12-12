@@ -34,24 +34,24 @@ class TableScanOperator(Operator, SQLToJSONSchemaMixin):
 
     def __init__(self,
                  tuple_operator: Union[DiceOperator, JsonModeOperator, StructuredOutputOperator],
-                 tuple_system_prompt: str,
-                 tuple_user_prompt: str,
+                 initial_system_prompt: str,
+                 initial_user_prompt: str,
                  max_iterations: int,
                  continuation_user_prompt: str,
                  continuation_system_prompt: str):
         """
         Args:
             tuple_operator: Operator for extracting full tuples
-            tuple_system_prompt: System prompt for initial tuple extraction
-            tuple_user_prompt: User prompt for initial tuple extraction
+            initial_system_prompt: System prompt for initial tuple extraction
+            initial_user_prompt: User prompt for initial tuple extraction
             max_iterations: Maximum number of iterations for tuple retrieval
             continuation_user_prompt: User prompt template for subsequent tuple requests.
                                      Should contain {SEEN_TUPLES} placeholder for already-retrieved tuples.
             continuation_system_prompt: System prompt template for subsequent tuple requests
         """
         self.tuple_operator = tuple_operator
-        self.tuple_system_prompt = tuple_system_prompt
-        self.tuple_user_prompt = tuple_user_prompt
+        self.initial_system_prompt = initial_system_prompt
+        self.initial_user_prompt = initial_user_prompt
         self.max_iterations = max_iterations
         self.continuation_user_prompt = continuation_user_prompt
         self.continuation_system_prompt = continuation_system_prompt
@@ -139,9 +139,13 @@ class TableScanOperator(Operator, SQLToJSONSchemaMixin):
         for iteration in range(self.max_iterations):
             # Determine which prompts to use
             if iteration == 0:
+                replacements = {
+                    'QUERY': query_request.query,
+                    'DB_DESCRIPTION': query_request.db_description.model_dump_json()
+                }
                 # First iteration: use default prompts
-                current_user_prompt = None
-                current_system_prompt = None
+                current_user_prompt = Template(self.initial_user_prompt).safe_substitute(replacements)
+                current_system_prompt = Template(self.initial_system_prompt).safe_substitute(replacements)
                 logger.info(f"Iteration {iteration + 1}: Initial tuple extraction")
             else:
                 # Subsequent iterations: use continuation prompts with seen tuples

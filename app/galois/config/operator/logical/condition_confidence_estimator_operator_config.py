@@ -1,5 +1,3 @@
-# galois/config/operator/logical/conditional_pushdown_operator_config.py
-
 from typing import Union, Literal
 from galois.config.llm.structured_output_llm_config import StructuredOutputLLMConfig
 from galois.config.llm.ibm_structured_output_llm_config import IBMStructuredOutputLLMConfig
