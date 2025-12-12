@@ -14,11 +14,15 @@ class GaloisSQueryExecutor:
                  initial_system_prompt: str,
                  max_iterations: int,
                  continuation_user_prompt: str,
-                 continuation_system_prompt: str):
+                 continuation_system_prompt: str,
+                 logical_confidence_user_prompt: str,
+                 logical_confidence_system_prompt: str):
         self.root_operator = JoinBreakerOperator(
             ConditionalPushdownOperator(
                 estimator_llm = estimator_llm,
                 threshold = threshold,
+                user_prompt = logical_confidence_user_prompt,
+                system_prompt = logical_confidence_system_prompt,
                 child_operator = TableScanOperator(
                     tuple_operator=StructuredOutputOperator(
                         llm.to_runtime()
