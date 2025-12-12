@@ -24,7 +24,7 @@
     },
     "galois-f-llama-3-3-70b-instruct": {
       "pipeline": {
-        "kind": "join-breaker",
+        "kind": "galois-f",
         "max_scan_iterations": 5,
         "threshold": 0.8,
         "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
@@ -49,8 +49,8 @@
       }
     },
     "galois-s-llama-3-3-70b-instruct": {
-      "operator": {
-        "kind": "join-breaker",
+      "pipeline": {
+        "kind": "galois-s",
         "llm": {
           "kind": "ibm-structured-output",
           "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",

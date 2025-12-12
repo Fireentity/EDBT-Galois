@@ -1,5 +1,14 @@
 {
-  "galois-adaptive-router": {
+  "galois-wo-llama-3-3-70b-instruct": {
+    "query_file": "queries_*.sql"
+  },
+  "galois-a-llama-3-3-70b-instruct": {
+    "query_file": "queries_*.sql"
+  },
+  "galois-s-llama-3-3-70b-instruct": {
+    "query_file": "queries_*.sql"
+  },
+  "galois-f-llama-3-3-70b-instruct": {
     "query_file": "queries_*.sql"
   }
 }

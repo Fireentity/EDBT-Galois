@@ -1,7 +1,8 @@
-from typing import Union
+from typing import Union, Optional, Dict, List, Tuple
 
 from galois.llm import StructuredOutputLLM, StructuredOutputIBMLLM
 from galois.operators import JoinBreakerOperator, KeyScanOperator, StructuredOutputOperator, NoPushdownOperator
+from galois.requests import QueryRequest
 
 
 class GaloisWOQueryExecutor:
