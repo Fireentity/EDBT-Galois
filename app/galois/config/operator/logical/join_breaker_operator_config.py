@@ -7,7 +7,7 @@ from galois.config.operator.physical.json_mode_operator_config import JsonModeOp
 from galois.config.operator.physical.plain_query_operator_config import PlainOperatorConfig
 from galois.config.operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 from galois.operators.logical.join_breaker_operator import JoinBreakerOperator
-from galois.config.operator.logical.condition_confidence_estimator_operator_config import ConditionConfidenceEstimatorOperatorConfig
+from galois.config.operator.logical.conditional_pushdown_operator_config import ConditionalPushdownOperatorConfig
 from galois.config.operator.physical.table_scan_operator_config import TableScanOperatorConfig
 from pydantic import BaseModel, Field
 
@@ -20,7 +20,7 @@ class JoinBreakerOperatorConfig(BaseModel):
         JsonModeOperatorConfig,
         StructuredOutputOperatorConfig,
         PlainOperatorConfig,
-        ConditionConfidenceEstimatorOperatorConfig,
+        ConditionalPushdownOperatorConfig,
         TableScanOperatorConfig
     ] = Field(discriminator='kind')
 

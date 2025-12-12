@@ -1,4 +1,3 @@
-# galois/operators/logical/condition_confidence_estimator_operator.py
 from string import Template
 import uuid
 from typing import Tuple, List, Optional, Dict, Any, Union
@@ -10,12 +9,14 @@ from pydantic import BaseModel, Field
 from sqlglot import exp, parse_one
 from sqlglot.optimizer.qualify import qualify
 
-from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
+from galois.operators.mixin import (
+    SQLToJSONSchemaMixin,
+    SQLExtractMixin,
+)
 from galois.operators.operator import Operator
 from galois.requests.query_request import QueryRequest
 from galois.llm.structured_output_llm import StructuredOutputLLM
 from galois.llm.ibm_structured_output_llm import StructuredOutputIBMLLM
-from galois.parser.sql_parser import extract_and_conditions, rebuild_query_with_conditions
 
 logger = logging.getLogger(__name__)
 
@@ -25,7 +26,7 @@ class ConditionConfidence(BaseModel):
     confidence_score: int = Field(..., ge=0, le=100)
 
 
-class ConditionConfidenceEstimatorOperator(Operator, SQLToJSONSchemaMixin):
+class ConditionConfidenceEstimatorOperator(Operator, SQLToJSONSchemaMixin, SQLExtractMixin):
 
     def __init__(
             self,
@@ -154,7 +155,7 @@ class ConditionConfidenceEstimatorOperator(Operator, SQLToJSONSchemaMixin):
         original_sql = query_request.query
         total_tokens = 0
 
-        conditions = extract_and_conditions(original_sql, dialect="duckdb")
+        conditions = self.extract_and_conditions(original_sql, dialect="duckdb")
 
         if not conditions:
             logger.info("No WHERE conditions to evaluate. Passing query through.")
@@ -177,7 +178,7 @@ class ConditionConfidenceEstimatorOperator(Operator, SQLToJSONSchemaMixin):
             confidence_map
         )
 
-        modified_sql = rebuild_query_with_conditions(
+        modified_sql = self.rebuild_query_with_conditions(
             original_sql,
             high_confidence_conditions,
             dialect="duckdb"

@@ -5,15 +5,15 @@ from galois.config.operator.physical.key_scan_operator_config import KeyScanOper
 from galois.config.operator.physical.json_mode_operator_config import JsonModeOperatorConfig
 from galois.config.operator.physical.plain_query_operator_config import PlainOperatorConfig
 from galois.config.operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
-from galois.operators.logical.condition_confidence_estimator_operator import ConditionConfidenceEstimatorOperator
+from galois.operators.logical.conditional_pushdown_operator import ConditionConfidenceEstimatorOperator
 from galois.config.operator.physical.table_scan_operator_config import TableScanOperatorConfig
 
 from pydantic import BaseModel, Field
 
 
 
-class ConditionConfidenceEstimatorOperatorConfig(BaseModel):
-    kind: Literal["condition-confidence-estimator"]
+class ConditionalPushdownOperatorConfig(BaseModel):
+    kind: Literal["conditional-pushdown"]
 
     estimator_llm: Union[
         StructuredOutputLLMConfig,

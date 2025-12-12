@@ -3,7 +3,7 @@
 from pydantic import BaseModel, Field
 from typing import Union
 
-from .operator.logical.condition_confidence_estimator_operator_config import ConditionConfidenceEstimatorOperatorConfig
+from .operator.logical.conditional_pushdown_operator_config import ConditionalPushdownOperatorConfig
 from .operator.logical.join_breaker_operator_config import JoinBreakerOperatorConfig
 from .operator.logical.no_pushdown_operator_config import NoPushdownOperatorConfig
 from .operator.physical.dice_operator_config import DiceOperatorConfig
@@ -30,6 +30,6 @@ class SystemConfig(BaseModel):
         KeyScanOperatorConfig,
         NoPushdownOperatorConfig,
         JoinBreakerOperatorConfig,
-        ConditionConfidenceEstimatorOperatorConfig,
+        ConditionalPushdownOperatorConfig,
         TableScanOperatorConfig
     ] = Field(discriminator="kind")

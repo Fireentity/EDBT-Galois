@@ -1,12 +1,9 @@
-import json
+import logging
 from enum import Enum
 from typing import Optional
-import logging
 
-from langchain_ibm import WatsonxLLM
-from ibm_watsonx_ai.metanames import GenTextParamsMetaNames as GenParams
-from langchain_ibm import ChatWatsonx
 from langchain_core.callbacks import BaseCallbackHandler
+from langchain_ibm import ChatWatsonx
 
 from ..llm.json_mode_llm import JsonModeLLM
 

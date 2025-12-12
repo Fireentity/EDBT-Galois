@@ -1,5 +1,3 @@
-# galois/config/operator/physical/table_scan_operator_config.py
-
 from typing import Union, Literal
 import logging
 from pydantic import BaseModel, Field

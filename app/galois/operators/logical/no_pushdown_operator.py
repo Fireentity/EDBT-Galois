@@ -1,21 +1,19 @@
 import logging
 from typing import Tuple, List, Optional, Dict
 
-from galois.operators.mixin.sql_to_json_schema_mixin import SQLToJSONSchemaMixin
+from galois.operators.mixin import (
+    SQLToJSONSchemaMixin,
+    SQLSelectionMixin,
+    SQLFuzzyMixin,
+)
 from galois.operators.operator import Operator
-from galois.parser.sql_parser import add_columns_to_select
-from galois.parser.sql_parser import get_existing_select_columns_qualified
-from galois.parser.sql_parser import get_where_columns_qualified
-from galois.parser.sql_parser import qualify_sql_columns
-from galois.parser.sql_parser import remove_where_clause
-from galois.parser.sql_parser import transform_query_to_fuzzy
 from galois.requests.query_request import QueryRequest
 from sqlglot import exp, parse_one
 
 logger = logging.getLogger(__name__)
 
 
-class NoPushdownOperator(Operator, SQLToJSONSchemaMixin):
+class NoPushdownOperator(Operator, SQLToJSONSchemaMixin, SQLSelectionMixin, SQLFuzzyMixin):
     def __init__(self, child_operator):
         self.child_operator = child_operator
 
@@ -23,12 +21,12 @@ class NoPushdownOperator(Operator, SQLToJSONSchemaMixin):
         parsed = parse_one(sql, dialect=dialect)
         where_node = parsed.find(exp.Where)
 
-        where_columns = get_where_columns_qualified(sql, dialect)
-        existing_columns = get_existing_select_columns_qualified(sql, dialect)
+        where_columns = self.get_where_columns_qualified(sql, dialect)
+        existing_columns = self.get_existing_select_columns_qualified(sql, dialect)
         columns_to_add = where_columns - existing_columns
 
-        add_columns_to_select(parsed, columns_to_add)
-        parsed = remove_where_clause(parsed)
+        self.add_columns_to_select(parsed, columns_to_add)
+        parsed = self.remove_where_clause(parsed)
 
         # Add GROUP BY if we have aggregates and added columns
         if not columns_to_add:
@@ -61,8 +59,8 @@ class NoPushdownOperator(Operator, SQLToJSONSchemaMixin):
         logger.info("purged sql: %s\n\n where conditions: %s", purged_sql, where_condition)
         llm_results, tokens = self.child_operator.execute(connection,
                                                           query_request.model_copy(update={'query': purged_sql}))
-        logging.info(f"fuzzy query: {transform_query_to_fuzzy(original_sql)}")
-        result = connection.execute(transform_query_to_fuzzy(original_sql)).fetchall()
+        logging.info(f"fuzzy query: {self.transform_query_to_fuzzy(original_sql)}")
+        result = connection.execute(self.transform_query_to_fuzzy(original_sql)).fetchall()
         columns = [desc[0] for desc in connection.description]
         result_dicts = [dict(zip(columns, row)) for row in result]
         return result_dicts, tokens
