@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Action, Adventure, Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005,
+      "genres": "Action, Adventure, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Adventure, Drama",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Adventure, Drama, War",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography, Drama, History",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Drama",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "The BFG",
+      "startyear": 2016,
+      "genres": "Adventure, Drama, Fantasy",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "The Post",
+      "startyear": 2017,
+      "genres": "Drama, History, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Ready Player One",
+      "startyear": 2018,
+      "genres": "Action, Adventure, Sci-Fi",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 1216,
+  "time": 9.827436208724976
+}

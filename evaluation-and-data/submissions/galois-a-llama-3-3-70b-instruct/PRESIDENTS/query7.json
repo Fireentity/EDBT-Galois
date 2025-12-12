@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "A New Era",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 695,
+  "time": 3.5231893062591553
+}

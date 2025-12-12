@@ -1,0 +1,33 @@
+{
+  "result_set": [
+    {
+      "capital": "Des Moines"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Oklahoma City"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Springfield"
+    }
+  ],
+  "tokens": 3222,
+  "time": 28.872371673583984
+}

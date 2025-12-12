@@ -1,0 +1,45 @@
+{
+  "result_set": [
+    {
+      "name": "Donald Trump"
+    },
+    {
+      "name": "George W. Bush"
+    },
+    {
+      "name": "George H.W. Bush"
+    },
+    {
+      "name": "Ronald Reagan"
+    },
+    {
+      "name": "Gerald Ford"
+    },
+    {
+      "name": "Richard Nixon"
+    },
+    {
+      "name": "Dwight D. Eisenhower"
+    },
+    {
+      "name": "Herbert Hoover"
+    },
+    {
+      "name": "Calvin Coolidge"
+    },
+    {
+      "name": "Warren G. Harding"
+    },
+    {
+      "name": "William Howard Taft"
+    },
+    {
+      "name": "Theodore Roosevelt"
+    },
+    {
+      "name": "Abraham Lincoln"
+    }
+  ],
+  "tokens": 985,
+  "time": 7.798021554946899
+}

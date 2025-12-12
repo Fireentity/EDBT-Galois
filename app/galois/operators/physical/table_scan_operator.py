@@ -167,8 +167,8 @@ class TableScanOperator(Operator, SQLToJSONSchemaMixin):
             tuple_results, tuple_tokens = self.tuple_operator.execute(
                 connection,
                 query_request,
-                user_prompt=current_user_prompt if iteration > 0 else user_prompt,
-                system_prompt=current_system_prompt if iteration > 0 else system_prompt
+                user_prompt=current_user_prompt,
+                system_prompt=current_system_prompt
             )
             total_tokens += tuple_tokens
 

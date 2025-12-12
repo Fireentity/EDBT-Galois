@@ -1,0 +1,56 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "population": 3009733
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3920862
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 4903186
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "population": 5138374
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5691287
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 5822564
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 6732219
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6829174
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7158024
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7594933
+    }
+  ],
+  "tokens": 2226,
+  "time": 24.666584491729736
+}
