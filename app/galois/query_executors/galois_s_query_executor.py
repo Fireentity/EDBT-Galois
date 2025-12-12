@@ -17,13 +17,13 @@ class GaloisSQueryExecutor:
                  continuation_user_prompt: str,
                  continuation_system_prompt: str,
                  filter_confidence_user_prompt: str,
-                 condition_confidence_system_prompt: str):
+                 filter_confidence_system_prompt: str):
         self.root_operator = JoinBreakerOperator(
             ConditionalPushdownOperator(
                 estimator_llm = llm,
                 threshold = threshold,
                 filter_confidence_user_prompt = filter_confidence_user_prompt,
-                filter_confidence_system_prompt = condition_confidence_system_prompt,
+                filter_confidence_system_prompt = filter_confidence_system_prompt,
                 child_operator = TableScanOperator(
                     tuple_operator=StructuredOutputOperator(
                         llm

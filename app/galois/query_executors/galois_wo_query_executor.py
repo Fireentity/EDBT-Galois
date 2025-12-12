@@ -33,5 +33,12 @@ class GaloisWOQueryExecutor:
             )
         )
 
-    def execute(self, query):
-        pass
+    def execute(
+        self,
+        connection,
+        query_request: QueryRequest,
+        user_prompt: Optional[str] = None,
+        system_prompt: Optional[str] = None,
+    ) -> Tuple[List[Dict], int]:
+        return self.root_operator.execute(connection, query_request, user_prompt, system_prompt)
+

@@ -16,8 +16,8 @@ class GaloisSQueryExecutorConfig(BaseModel):
     max_iterations: int
     continuation_user_prompt: str
     continuation_system_prompt: str
-    logical_confidence_user_prompt: str
-    condition_confidence_system_prompt: str
+    filter_confidence_system_prompt: str
+    filter_confidence_user_prompt: str
 
     def to_runtime(self) -> GaloisSQueryExecutor:
         return GaloisSQueryExecutor(
@@ -28,6 +28,6 @@ class GaloisSQueryExecutorConfig(BaseModel):
             max_iterations=self.max_iterations,
             continuation_user_prompt=self.continuation_user_prompt,
             continuation_system_prompt=self.continuation_system_prompt,
-            filter_confidence_user_prompt=self.logical_confidence_user_prompt,
-            condition_confidence_system_prompt=self.condition_confidence_system_prompt
+            filter_confidence_user_prompt=self.filter_confidence_user_prompt,
+            filter_confidence_system_prompt=self.filter_confidence_system_prompt
         )
