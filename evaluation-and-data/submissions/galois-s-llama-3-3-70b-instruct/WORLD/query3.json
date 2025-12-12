@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "avg(country.gnp)": null,
+      "sum(country.population)": null
+    }
+  ],
+  "tokens": 814,
+  "time": 2.3598904609680176
+}

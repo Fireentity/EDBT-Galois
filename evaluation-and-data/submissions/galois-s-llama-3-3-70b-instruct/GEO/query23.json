@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Dover"
+    }
+  ],
+  "tokens": 4267,
+  "time": 42.05673265457153
+}
