@@ -9,8 +9,8 @@ from galois.config.llm.ibm_structured_output_llm_config import IBMStructuredOutp
 
 class StructuredOutputOperatorConfig(BaseModel):
     kind: Literal['structured-output']
-    system_prompt: Optional[str]
-    user_prompt: Optional[str]
+    system_prompt: Optional[str] = None
+    user_prompt: Optional[str] = None
     llm: Union[
         StructuredOutputLLMConfig,
         IBMStructuredOutputLLMConfig,

@@ -1,14 +1,10 @@
 from typing import Literal, Union
+
 from pydantic import BaseModel, Field
 
-from galois.config.llm.structured_output_llm_config import StructuredOutputLLMConfig
 from galois.config.llm.ibm_structured_output_llm_config import IBMStructuredOutputLLMConfig
-
+from galois.config.llm.structured_output_llm_config import StructuredOutputLLMConfig
 from galois.config.operator.physical.key_scan_operator_config import KeyScanOperatorConfig
-from galois.config.operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
-from galois.config.operator.physical.json_mode_operator_config import JsonModeOperatorConfig
-from galois.config.operator.physical.dice_operator_config import DiceOperatorConfig
-
 from galois.config.operator.physical.table_scan_operator_config import TableScanOperatorConfig
 
 

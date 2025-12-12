@@ -26,7 +26,7 @@ class ConditionConfidence(BaseModel):
     confidence_score: int = Field(..., ge=0, le=100)
 
 
-class ConditionConfidenceEstimatorOperator(Operator, SQLToJSONSchemaMixin, SQLExtractMixin):
+class ConditionalPushdownOperator(Operator, SQLToJSONSchemaMixin, SQLExtractMixin):
 
     def __init__(
             self,

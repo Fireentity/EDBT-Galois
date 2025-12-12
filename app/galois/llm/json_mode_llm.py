@@ -1,14 +1,13 @@
 import json
+import logging
 from enum import Enum
 from typing import Optional, Type, Tuple, List
-import logging
 
-from pydantic import BaseModel, ValidationError, TypeAdapter
 from json_repair import repair_json
-
-from langchain_openai import ChatOpenAI
-from langchain_core.messages import SystemMessage, HumanMessage
 from langchain_core.callbacks import BaseCallbackHandler
+from langchain_core.messages import SystemMessage, HumanMessage
+from langchain_openai import ChatOpenAI
+from pydantic import BaseModel, TypeAdapter
 
 from .large_language_model import LargeLanguageModel
 

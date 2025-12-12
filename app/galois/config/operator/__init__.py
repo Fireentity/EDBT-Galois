@@ -13,11 +13,9 @@ from .physical import (
 )
 
 __all__ = [
-    # Logical operator configs
     "JoinBreakerOperatorConfig",
     "NoPushdownOperatorConfig",
     "ConditionalPushdownOperatorConfig",
-    # Physical operator configs
     "JsonModeOperatorConfig",
     "StructuredOutputOperatorConfig",
     "KeyScanOperatorConfig",

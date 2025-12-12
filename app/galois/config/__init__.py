@@ -18,13 +18,11 @@ from .operator import (
 )
 
 __all__ = [
-    # LLM configs
     "LargeLanguageModelConfig",
     "JsonModeLLMConfig",
     "StructuredOutputLLMConfig",
     "IBMJsonModeLLMConfig",
     "IBMStructuredOutputLLMConfig",
-    # Operator configs
     "JoinBreakerOperatorConfig",
     "NoPushdownOperatorConfig",
     "ConditionalPushdownOperatorConfig",

@@ -14,7 +14,7 @@ class ResponseModel(BaseModel):
 
 class StructuredOutputOperator(SQLToJSONSchemaMixin):
 
-    def __init__(self, llm: StructuredOutputLLM, system_prompt: str, user_prompt: str):
+    def __init__(self, llm: StructuredOutputLLM, system_prompt: str = None, user_prompt: str = None):
         self.system_prompt = system_prompt
         self.user_prompt = user_prompt
         self.llm = llm

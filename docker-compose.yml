@@ -10,7 +10,7 @@ services:
         - "${APP_IMAGE_NAME}"
     image: "${APP_IMAGE_NAME}"
     pull_policy: missing
-    container_name: galois
+    container_name: ${APP_CONTAINER_NAME:-galois}
     working_dir: /app
     environment:
       - PYTHONPATH=/app
@@ -31,7 +31,7 @@ services:
       start_period: 30s
     networks:
       galois:
-        ipv4_address: 172.200.0.10
+        ipv4_address: ${APP_IP:-172.200.0.10}
 
   eval:
     build:
@@ -47,7 +47,7 @@ services:
         - "${EVALUATION_IMAGE_NAME}"
     image: "${EVALUATION_IMAGE_NAME}"
     pull_policy: missing
-    container_name: eval
+    container_name: ${EVAL_CONTAINER_NAME:-eval}
     working_dir: /evaluation-and-data
     volumes:
       - ./evaluation-and-data:/evaluation-and-data
@@ -56,7 +56,7 @@ services:
       - -lc
       - |
         python run_batch_export.py \
-          --api_url http://172.200.0.10:${PORT}/query \
+          --api_url http://${APP_IP:-172.200.0.10}:${PORT}/query \
           --ground ./ground \
           --data_root ./data
     depends_on:
@@ -64,13 +64,13 @@ services:
         condition: service_healthy
     networks:
       galois:
-        ipv4_address: 172.200.0.11
+        ipv4_address: ${EVAL_IP:-172.200.0.11}
 
 networks:
   galois:
-    name: klotski-web
+    name: ${PROJECT_NAME}
     driver: bridge
     ipam:
       driver: default
       config:
-        - subnet: 172.200.0.0/24
+        - subnet: ${NETWORK_SUBNET:-172.200.0.0/24}

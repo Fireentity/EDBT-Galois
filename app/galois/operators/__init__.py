@@ -3,7 +3,7 @@ from .operator import Operator
 from .logical import (
     NoPushdownOperator,
     JoinBreakerOperator,
-    ConditionConfidenceEstimatorOperator,
+    ConditionalPushdownOperator,
     ConditionConfidence,
 )
 from .physical import (
@@ -23,21 +23,17 @@ from .mixin import (
 )
 
 __all__ = [
-    # Base
     "Operator",
-    # Logical operators
     "NoPushdownOperator",
     "JoinBreakerOperator",
-    "ConditionConfidenceEstimatorOperator",
+    "ConditionalPushdownOperator",
     "ConditionConfidence",
-    # Physical operators
     "JsonModeOperator",
     "StructuredOutputOperator",
     "KeyScanOperator",
     "TableScanOperator",
     "PlainOperator",
     "DiceOperator",
-    # Mixins
     "SQLToJSONSchemaMixin",
     "SQLAliasMixin",
     "SQLSelectionMixin",

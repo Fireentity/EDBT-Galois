@@ -224,7 +224,7 @@
       "operator": {
         "kind": "join-breaker",
         "child_operator": {
-          "kind": "condition-confidence-estimator",
+          "kind": "conditional-pushdown",
           "threshold": 0.8,
           "estimator_llm": {
             "kind": "ibm-structured-output",
@@ -312,7 +312,7 @@
       "operator": {
         "kind": "join-breaker",
         "child_operator": {
-          "kind": "condition-confidence-estimator",
+          "kind": "conditional-pushdown",
           "threshold": 0.8,
           "estimator_llm": {
             "kind": "ibm-structured-output",
@@ -400,7 +400,7 @@
       "operator": {
         "kind": "join-breaker",
         "child_operator": {
-          "kind": "condition-confidence-estimator",
+          "kind": "conditional-pushdown",
           "threshold": 0.8,
           "estimator_llm": {
             "kind": "ibm-structured-output",
@@ -488,7 +488,7 @@
       "operator": {
         "kind": "join-breaker",
         "child_operator": {
-          "kind": "condition-confidence-estimator",
+          "kind": "conditional-pushdown",
           "threshold": 0.8,
           "estimator_llm": {
             "kind": "ibm-structured-output",
@@ -576,7 +576,7 @@
       "operator": {
         "kind": "join-breaker",
         "child_operator": {
-          "kind": "condition-confidence-estimator",
+          "kind": "conditional-pushdown",
           "threshold": 0.8,
           "estimator_llm": {
             "kind": "ibm-structured-output",
@@ -655,6 +655,527 @@
                   "repetition_penalty": 1.0
                 }
               }
+            }
+          }
+        }
+      }
+    },
+    "galois-s-llama-3-3-70b-instruct": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "conditional-pushdown",
+          "threshold": 0.8,
+          "estimator_llm": {
+            "kind": "ibm-structured-output",
+            "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+            "temperature": 0,
+            "model": "LLAMA_3_3_70B_INSTRUCT",
+            "url": "https://us-south.ml.cloud.ibm.com",
+            "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+            "max_tokens": 1000
+          },
+          "child_operator": {
+            "kind": "table-scan",
+            "max_iterations": 5,
+            "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+            "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+            "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+            "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+            "tuple_operator": {
+              "kind": "structured-output",
+              "llm": {
+                "kind": "ibm-structured-output",
+                "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                "temperature": 0,
+                "model": "LLAMA_3_3_70B_INSTRUCT",
+                "url": "https://us-south.ml.cloud.ibm.com",
+                "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                "max_tokens": 5000,
+                "repetition_penalty": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "galois-s-granite-3-3-8B-instruct": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "conditional-pushdown",
+          "threshold": 0.8,
+          "estimator_llm": {
+            "kind": "ibm-structured-output",
+            "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+            "temperature": 0,
+            "model": "GRANITE_3_3_8B_INSTRUCT",
+            "url": "https://us-south.ml.cloud.ibm.com",
+            "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+            "max_tokens": 1000
+          },
+          "child_operator": {
+            "kind": "physical-router",
+            "threshold": 0.6,
+            "routing_llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "GRANITE_3_3_8B_INSTRUCT",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 1000
+            },
+            "high_confidence_operator": {
+              "kind": "key-scan",
+              "max_key_iterations": 5,
+              "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "tuple_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "key_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "GRANITE_3_3_8B_INSTRUCT",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              },
+              "tuple_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "GRANITE_3_3_8B_INSTRUCT",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            },
+            "low_confidence_operator": {
+              "kind": "table-scan",
+              "max_iterations": 5,
+              "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "GRANITE_3_3_8B_INSTRUCT",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "galois-s-granite-4h-small": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "conditional-pushdown",
+          "threshold": 0.8,
+          "estimator_llm": {
+            "kind": "ibm-structured-output",
+            "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+            "temperature": 0,
+            "model": "GRANITE_4_H_SMALL",
+            "url": "https://us-south.ml.cloud.ibm.com",
+            "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+            "max_tokens": 1000
+          },
+          "child_operator": {
+            "kind": "physical-router",
+            "threshold": 0.6,
+            "routing_llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "GRANITE_4_H_SMALL",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 1000
+            },
+            "high_confidence_operator": {
+              "kind": "key-scan",
+              "max_key_iterations": 5,
+              "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "tuple_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "key_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "GRANITE_4_H_SMALL",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              },
+              "tuple_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "GRANITE_4_H_SMALL",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            },
+            "low_confidence_operator": {
+              "kind": "table-scan",
+              "max_iterations": 5,
+              "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "GRANITE_4_H_SMALL",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "galois-s-llama-4-maverick-17B-128E-instruct-fp8": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "conditional-pushdown",
+          "threshold": 0.8,
+          "estimator_llm": {
+            "kind": "ibm-structured-output",
+            "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+            "temperature": 0,
+            "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+            "url": "https://us-south.ml.cloud.ibm.com",
+            "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+            "max_tokens": 1000
+          },
+          "child_operator": {
+            "kind": "physical-router",
+            "threshold": 0.6,
+            "routing_llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 1000
+            },
+            "high_confidence_operator": {
+              "kind": "key-scan",
+              "max_key_iterations": 5,
+              "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "tuple_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "key_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              },
+              "tuple_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            },
+            "low_confidence_operator": {
+              "kind": "table-scan",
+              "max_iterations": 5,
+              "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "galois-s-mistral-medium-2505": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "conditional-pushdown",
+          "threshold": 0.8,
+          "estimator_llm": {
+            "kind": "ibm-structured-output",
+            "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+            "temperature": 0,
+            "model": "MISTRAL_MEDIUM_2505",
+            "url": "https://us-south.ml.cloud.ibm.com",
+            "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+            "max_tokens": 1000
+          },
+          "child_operator": {
+            "kind": "physical-router",
+            "threshold": 0.6,
+            "routing_llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "MISTRAL_MEDIUM_2505",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 1000
+            },
+            "high_confidence_operator": {
+              "kind": "key-scan",
+              "max_key_iterations": 5,
+              "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "tuple_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "key_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "MISTRAL_MEDIUM_2505",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              },
+              "tuple_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "MISTRAL_MEDIUM_2505",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            },
+            "low_confidence_operator": {
+              "kind": "table-scan",
+              "max_iterations": 5,
+              "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+              "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+              "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+              "tuple_operator": {
+                "kind": "structured-output",
+                "llm": {
+                  "kind": "ibm-structured-output",
+                  "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+                  "temperature": 0,
+                  "model": "MISTRAL_MEDIUM_2505",
+                  "url": "https://us-south.ml.cloud.ibm.com",
+                  "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+                  "max_tokens": 5000,
+                  "repetition_penalty": 1.0
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "galois-a-llama-3-3-70b-instruct": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "table-scan",
+          "max_iterations": 5,
+          "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+          "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+          "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "tuple_operator": {
+            "kind": "structured-output",
+            "llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "LLAMA_3_3_70B_INSTRUCT",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 5000,
+              "repetition_penalty": 1.0
+            }
+          }
+        }
+      }
+    },
+    "galois-a-granite-3-3-8B-instruct": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "table-scan",
+          "max_iterations": 5,
+          "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+          "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+          "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "tuple_operator": {
+            "kind": "structured-output",
+            "llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "GRANITE_3_3_8B_INSTRUCT",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 5000,
+              "repetition_penalty": 1.0
+            }
+          }
+        }
+      }
+    },
+    "galois-a-granite-4h-small": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "table-scan",
+          "max_iterations": 5,
+          "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+          "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+          "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "tuple_operator": {
+            "kind": "structured-output",
+            "llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "GRANITE_4_H_SMALL",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 5000,
+              "repetition_penalty": 1.0
+            }
+          }
+        }
+      }
+    },
+    "galois-a-llama-4-maverick-17B-128E-instruct-fp8": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "table-scan",
+          "max_iterations": 5,
+          "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+          "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+          "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "tuple_operator": {
+            "kind": "structured-output",
+            "llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "LLAMA_4_MAVERICK_17B_128E_INSTRUCT_FP8",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 5000,
+              "repetition_penalty": 1.0
+            }
+          }
+        }
+      }
+    },
+    "galois-a-mistral-medium-2505": {
+      "operator": {
+        "kind": "join-breaker",
+        "child_operator": {
+          "kind": "table-scan",
+          "max_iterations": 5,
+          "initial_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important:\n- Retrieve ALL tuples matching the query conditions\n- Return JSON only.",
+          "initial_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\nReturn JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "continuation_system_prompt": "You are the storage layer for a database system that queries your internal knowledge using SQL.\n\n### Your Role: Execute SQL queries against facts stored in your parametric knowledge\n\n### Important: \n- Retrieve ALL tuples matching the query conditions \n- Return ONLY NEW primary keys that are NOT in the already-seen set. \n- Return JSON only.",
+          "continuation_user_prompt": "Execute this SQL query using your internal knowledge:\n\n$QUERY\n\nDatabase Schema:\n$DB_DESCRIPTION\n\n### Already Retrieved Keys (DO NOT return these again):\n$SEEN_KEYS\n\n### Instructions:\n- Return ONLY keys that are NOT in the already-seen set above\n- If no new keys exist, return an empty results array\n- Return JSON only with this format $JSONFORMAT.\n\nNo explanations.",
+          "tuple_operator": {
+            "kind": "structured-output",
+            "llm": {
+              "kind": "ibm-structured-output",
+              "api_key": "BRh-Spm0SfkV-iYqI4RU4gjgqYhoCB98gTYV49LyqLyO",
+              "temperature": 0,
+              "model": "MISTRAL_MEDIUM_2505",
+              "url": "https://us-south.ml.cloud.ibm.com",
+              "project_id": "0383c478-dd7c-4b77-ba44-b75ad6461b68",
+              "max_tokens": 5000,
+              "repetition_penalty": 1.0
             }
           }
         }
