@@ -14,15 +14,17 @@ services:
     working_dir: /app
     environment:
       - PYTHONPATH=/app
+      - PORT=${PORT}
+      - HOST=${HOST}
     volumes:
       - ./app:/app:ro
       - ./evaluation-and-data:/evaluation-and-data:ro
     ports:
-      - "8000:8000"
+      - "${PORT}:${PORT}"
     command: >
-      sh -c "python -m py_galois --config config.json"
+      sh -c "python -m py_galois --config config.json --host ${HOST} --port ${PORT}"
     healthcheck:
-      test: [ "CMD-SHELL", "python -c 'import urllib.request; urllib.request.urlopen(\"http://localhost:8000/health\")' || exit 1" ]
+      test: [ "CMD-SHELL", "python -c 'import urllib.request; urllib.request.urlopen(\"http://${HOST}:${PORT}/health\")' || exit 1" ]
       interval: 10s
       timeout: 5s
       retries: 5
@@ -54,17 +56,15 @@ services:
       - -lc
       - |
         python run_batch_export.py \
-          --api_url http://172.200.0.10:8000/query \
+          --api_url http://172.200.0.10:${PORT}/query \
           --ground ./ground \
           --data_root ./data
-
     depends_on:
       app:
         condition: service_healthy
     networks:
       galois:
         ipv4_address: 172.200.0.11
-
 
 networks:
   galois:

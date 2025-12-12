@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-import os
 import argparse
+import os
+from typing import Type, Any
 
 from galois.config.profile_system_config import ProfileSystemConfig
 from py_galois_server import GaloisServer
-from typing import Type, Any
 
 
 def load_config(config_path: str, config_class: Type[Any]) -> Any:
@@ -51,7 +51,6 @@ def load_config(config_path: str, config_class: Type[Any]) -> Any:
     if not os.path.exists(config_path):
         raise FileNotFoundError(f"Configuration file '{config_path}' does not exist.")
 
-
     with open(config_path, 'r', encoding='utf-8') as f:
         json_str = f.read()  # Read as string, not dict
 
@@ -69,14 +68,14 @@ if __name__ == "__main__":
     parser.add_argument(
         "--host",
         type=str,
-        default="0.0.0.0",
-        help="Host address to bind to (default: 0.0.0.0)"
+        default=os.getenv("HOST", "0.0.0.0"),
+        help="Host address to bind to (default: env HOST or 0.0.0.0)"
     )
     parser.add_argument(
         "--port",
         type=int,
-        default=8000,
-        help="Port to bind to (default: 8000)"
+        default=int(os.getenv("PORT", "8000")),
+        help="Port to bind to (default: env PORT or 8000)"
     )
     args = parser.parse_args()
 
