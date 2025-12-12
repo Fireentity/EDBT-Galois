@@ -1,3 +1,4 @@
+import os
 import duckdb
 from fastapi import FastAPI
 from pydantic import BaseModel
@@ -26,6 +27,10 @@ logging.basicConfig(
     datefmt='%Y-%m-%d %H:%M:%S'
 )
 logger = logging.getLogger(__name__)
+
+DEFAULT_HOST = os.getenv("HOST", "0.0.0.0")
+DEFAULT_PORT = int(os.getenv("PORT", "8000"))
+
 
 class QueryResponse(BaseModel):
     rows: List[Dict[str, Any]]
@@ -63,9 +68,11 @@ class GaloisServer(SQLToJSONSchemaMixin, SQLAliasMixin, SQLSelectionMixin, SQLFu
 
         self.pipelines = {name: p.operator.to_runtime() for name, p in config.profiles.items()}
 
-    def start(self, host: str = "0.0.0.0", port: int = 8000):
-        logger.info("Starting GALOIS server on http://0.0.0.0:8000")
-        uvicorn.run(self.app, host=host, port=port, access_log = False)
+    def start(self, host: str | None = None, port: int | None = None):
+        host = host or DEFAULT_HOST
+        port = port or DEFAULT_PORT
+        logger.info(f"Starting GALOIS server on http://{host}:{port}")
+        uvicorn.run(self.app, host=host, port=port, access_log=False)
 
     async def health_check(self) -> HealthCheck:
         """
