@@ -15,16 +15,8 @@
       "birthyear": 1946,
       "deathyear": 0,
       "runtimeminutes": 127
-    },
-    {
-      "originaltitle": "Amistad",
-      "startyear": 1997,
-      "genres": "Drama",
-      "birthyear": 1946,
-      "deathyear": 0,
-      "runtimeminutes": 154
     }
   ],
-  "tokens": 1313,
-  "time": 9.922309875488281
+  "tokens": 1201,
+  "time": 5.005701303482056
 }

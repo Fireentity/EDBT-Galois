@@ -38,7 +38,7 @@
     {
       "state_name": "Delaware",
       "capital": "Dover",
-      "area_squared_miles": 2487.0
+      "area_squared_miles": 2489.0
     },
     {
       "state_name": "Florida",
@@ -112,7 +112,7 @@
     },
     {
       "state_name": "Minnesota",
-      "capital": "Saint Paul",
+      "capital": "St. Paul",
       "area_squared_miles": 86936.0
     },
     {
@@ -158,7 +158,7 @@
     {
       "state_name": "New York",
       "capital": "Albany",
-      "area_squared_miles": 54475.0
+      "area_squared_miles": 54575.0
     },
     {
       "state_name": "North Carolina",
@@ -243,7 +243,7 @@
     {
       "state_name": "Wisconsin",
       "capital": "Madison",
-      "area_squared_miles": 54475.0
+      "area_squared_miles": 55994.0
     },
     {
       "state_name": "Wyoming",
@@ -251,6 +251,6 @@
       "area_squared_miles": 97818.0
     }
   ],
-  "tokens": 21295,
-  "time": 127.0006685256958
+  "tokens": 29289,
+  "time": 106.77864813804626
 }

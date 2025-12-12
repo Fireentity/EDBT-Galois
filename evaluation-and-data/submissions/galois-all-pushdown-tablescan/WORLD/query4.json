@@ -10,9 +10,12 @@
       "region": "Africa"
     },
     {
+      "region": "Asia"
+    },
+    {
       "region": "North America"
     }
   ],
-  "tokens": 5514,
-  "time": 77.15002179145813
+  "tokens": 4667,
+  "time": 38.41406583786011
 }

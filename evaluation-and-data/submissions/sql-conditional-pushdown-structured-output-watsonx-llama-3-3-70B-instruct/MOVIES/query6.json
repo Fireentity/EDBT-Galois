@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Hook",
+      "startyear": 1991,
+      "genres": "Adventure, Fantasy",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 142
+    },
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Drama, History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 195
+    },
+    {
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Science Fiction, Adventure",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 127
+    }
+  ],
+  "tokens": 1232,
+  "time": 13.327733993530273
+}

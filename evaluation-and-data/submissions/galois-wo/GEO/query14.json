@@ -1,5 +1,33 @@
 {
-  "result_set": [],
-  "tokens": 367,
-  "time": 1.1486585140228271
+  "result_set": [
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Pontchartrain"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    }
+  ],
+  "tokens": 10164,
+  "time": 45.31161189079285
 }

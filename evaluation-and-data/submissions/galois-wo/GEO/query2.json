@@ -1,7 +1,7 @@
 {
   "result_set": [
     {
-      "city_name": "New York"
+      "city_name": "New York City"
     },
     {
       "city_name": "Los Angeles"
@@ -28,12 +28,9 @@
       "city_name": "Dallas"
     },
     {
-      "city_name": "Dallas"
-    },
-    {
       "city_name": "San Jose"
     }
   ],
-  "tokens": 5071,
-  "time": 20.40820598602295
+  "tokens": 6511,
+  "time": 24.418542861938477
 }

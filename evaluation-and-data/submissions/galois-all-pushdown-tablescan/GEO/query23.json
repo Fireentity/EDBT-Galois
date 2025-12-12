@@ -13,33 +13,12 @@
       "capital": "Boston"
     },
     {
+      "capital": "Annapolis"
+    },
+    {
       "capital": "Jackson"
-    },
-    {
-      "capital": "Raleigh"
-    },
-    {
-      "capital": "Columbus"
-    },
-    {
-      "capital": "Oklahoma City"
-    },
-    {
-      "capital": "Providence"
-    },
-    {
-      "capital": "Nashville"
-    },
-    {
-      "capital": "Austin"
-    },
-    {
-      "capital": "Salt Lake City"
-    },
-    {
-      "capital": "Charleston"
     }
   ],
-  "tokens": 4066,
-  "time": 40.03002429008484
+  "tokens": 4198,
+  "time": 30.11594271659851
 }

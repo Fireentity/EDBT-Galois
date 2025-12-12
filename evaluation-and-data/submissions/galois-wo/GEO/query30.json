@@ -13,6 +13,10 @@
       "capital": "Austin"
     },
     {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge"
+    },
+    {
       "state_name": "Nevada",
       "capital": "Carson City"
     },
@@ -53,16 +57,8 @@
       "capital": "Phoenix"
     },
     {
-      "state_name": "North Carolina",
-      "capital": "Raleigh"
-    },
-    {
       "state_name": "California",
       "capital": "Sacramento"
-    },
-    {
-      "state_name": "Minnesota",
-      "capital": "Saint Paul"
     },
     {
       "state_name": "Oregon",
@@ -75,8 +71,16 @@
     {
       "state_name": "Illinois",
       "capital": "Springfield"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul"
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee"
     }
   ],
-  "tokens": 22027,
-  "time": 98.75591659545898
+  "tokens": 30684,
+  "time": 131.5669755935669
 }

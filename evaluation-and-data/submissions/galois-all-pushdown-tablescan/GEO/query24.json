@@ -62,7 +62,7 @@
     },
     {
       "state_name": "Illinois",
-      "population": 12886124,
+      "population": 12880632,
       "area_squared_miles": 59918.0
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "state_name": "Kansas",
-      "population": 2910745,
+      "population": 2899581,
       "area_squared_miles": 82277.0
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "state_name": "Maryland",
-      "population": 6042718,
+      "population": 6041380,
       "area_squared_miles": 12407.0
     },
     {
@@ -112,7 +112,7 @@
     },
     {
       "state_name": "Minnesota",
-      "population": 5639632,
+      "population": 5648223,
       "area_squared_miles": 86936.0
     },
     {
@@ -147,7 +147,7 @@
     },
     {
       "state_name": "New Jersey",
-      "population": 8944461,
+      "population": 8944469,
       "area_squared_miles": 8722.0
     },
     {
@@ -172,12 +172,12 @@
     },
     {
       "state_name": "Ohio",
-      "population": 11689100,
+      "population": 11754200,
       "area_squared_miles": 44828.0
     },
     {
       "state_name": "Oklahoma",
-      "population": 3930784,
+      "population": 3920861,
       "area_squared_miles": 69662.0
     },
     {
@@ -187,7 +187,7 @@
     },
     {
       "state_name": "Pennsylvania",
-      "population": 12802023,
+      "population": 12802000,
       "area_squared_miles": 46055.0
     },
     {
@@ -201,56 +201,61 @@
       "area_squared_miles": 32744.0
     },
     {
-      "state_name": "Utah",
+      "state_name": "Wyoming",
       "population": 579315,
-      "area_squared_miles": 42775.0
+      "area_squared_miles": 75886.0
+    },
+    {
+      "state_name": "South Dakota",
+      "population": 579310,
+      "area_squared_miles": 24214.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 892508,
+      "area_squared_miles": 77047.0
     },
     {
       "state_name": "South Carolina",
-      "population": 579310,
-      "area_squared_miles": 24170.0
+      "population": 1896190,
+      "area_squared_miles": 40815.0
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 2943120,
+      "area_squared_miles": 27491.0
     },
     {
       "state_name": "Texas",
       "population": 28995881,
-      "area_squared_miles": 77116.0
+      "area_squared_miles": 268597.0
     },
     {
-      "state_name": "Wyoming",
-      "population": 579381,
-      "area_squared_miles": 146757.0
+      "state_name": "Utah",
+      "population": 3251944,
+      "area_squared_miles": 84997.0
     },
     {
-      "state_name": "Tennessee",
-      "population": 2943075,
-      "area_squared_miles": 39748.0
-    },
-    {
-      "state_name": "South Dakota",
-      "population": 892508,
-      "area_squared_miles": 24310.0
-    },
-    {
-      "state_name": "West Virginia",
-      "population": 1298753,
-      "area_squared_miles": 10991.0
-    },
-    {
-      "state_name": "Washington",
-      "population": 5822564,
-      "area_squared_miles": 55894.0
+      "state_name": "Vermont",
+      "population": 643077,
+      "area_squared_miles": 9615.0
     },
     {
       "state_name": "Virginia",
-      "population": 1787117,
-      "area_squared_miles": 24230.0
+      "population": 8631390,
+      "area_squared_miles": 42775.0
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 7554999,
+      "area_squared_miles": 71067.0
     },
     {
       "state_name": "Wisconsin",
-      "population": 5821231,
-      "area_squared_miles": 24080.0
+      "population": 5832400,
+      "area_squared_miles": 55994.0
     }
   ],
-  "tokens": 5460,
-  "time": 43.92225885391235
+  "tokens": 5496,
+  "time": 43.97047758102417
 }

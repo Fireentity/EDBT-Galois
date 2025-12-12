@@ -17,10 +17,6 @@
       "party": "Republican"
     },
     {
-      "name": "Gerald Ford",
-      "party": "Republican"
-    },
-    {
       "name": "Richard Nixon",
       "party": "Republican"
     },
@@ -53,6 +49,6 @@
       "party": "Republican"
     }
   ],
-  "tokens": 1267,
-  "time": 10.175153017044067
+  "tokens": 1225,
+  "time": 10.340131521224976
 }

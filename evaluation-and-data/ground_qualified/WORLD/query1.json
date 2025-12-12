@@ -1,0 +1,5 @@
+[
+  {
+    "count(DISTINCT country.government_form)": 10
+  }
+]
