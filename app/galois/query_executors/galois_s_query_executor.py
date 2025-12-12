@@ -1,9 +1,8 @@
-from itertools import filterfalse
 from typing import Union, Optional, List, Dict, Tuple
 
-from galois.config import IBMStructuredOutputLLMConfig, StructuredOutputLLMConfig
 from galois.llm import StructuredOutputLLM, StructuredOutputIBMLLM
-from galois.operators import JoinBreakerOperator, TableScanOperator, StructuredOutputOperator, ConditionalPushdownOperator
+from galois.operators import JoinBreakerOperator, TableScanOperator, StructuredOutputOperator, \
+    ConditionalPushdownOperator
 from galois.requests import QueryRequest
 
 
@@ -13,7 +12,7 @@ class GaloisSQueryExecutor:
                  threshold: float,
                  initial_user_prompt: str,
                  initial_system_prompt: str,
-                 max_iterations: int,
+                 max_scan_iterations: int,
                  continuation_user_prompt: str,
                  continuation_system_prompt: str,
                  filter_confidence_user_prompt: str,
@@ -30,7 +29,7 @@ class GaloisSQueryExecutor:
                     ),
                     initial_system_prompt=initial_system_prompt,
                     initial_user_prompt=initial_user_prompt,
-                    max_iterations=max_iterations,
+                    max_iterations=max_scan_iterations,
                     continuation_user_prompt=continuation_user_prompt,
                     continuation_system_prompt=continuation_system_prompt
                 )

@@ -1,19 +1,20 @@
 from json.decoder import scanstring
-from typing import Union
+from typing import Union, Optional, Tuple, List, Dict
 
 from galois.llm import StructuredOutputLLM, StructuredOutputIBMLLM
 from galois.operators import JoinBreakerOperator, TableScanOperator, StructuredOutputOperator, \
     ConditionalPushdownOperator, KeyScanOperator
 from galois.operators.physical.conditional_scanner_operator import ConditionalScannerOperator
+from galois.requests import QueryRequest
 
 
-class GaloisAQueryExecutor:
+class GaloisFQueryExecutor:
     def __init__(self,
                  llm: Union[StructuredOutputIBMLLM, StructuredOutputLLM],
                  threshold: float,
                  initial_user_prompt: str,
                  initial_system_prompt: str,
-                 max_key_iterations: int,
+                 max_scan_iterations: int,
                  continuation_user_prompt: str,
                  continuation_system_prompt: str,
                  tuple_system_prompt: str,
@@ -35,7 +36,7 @@ class GaloisAQueryExecutor:
                     threshold=threshold,
                     routing_llm=llm,
                     high_confidence_operator=KeyScanOperator(
-                        max_key_iterations=max_key_iterations,
+                        max_key_iterations=max_scan_iterations,
                         initial_system_prompt=continuation_user_prompt,
                         initial_user_prompt=continuation_user_prompt,
                         continuation_system_prompt=continuation_system_prompt,
@@ -50,7 +51,7 @@ class GaloisAQueryExecutor:
                         )
                     ),
                     low_confidence_operator=TableScanOperator(
-                        max_iterations=max_key_iterations,
+                        max_iterations=max_scan_iterations,
                         initial_system_prompt=initial_system_prompt,
                         initial_user_prompt=initial_user_prompt,
                         continuation_system_prompt=continuation_system_prompt,

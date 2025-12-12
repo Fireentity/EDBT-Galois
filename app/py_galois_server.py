@@ -66,7 +66,7 @@ class GaloisServer(SQLToJSONSchemaMixin, SQLAliasMixin, SQLSelectionMixin, SQLFu
             tags=["healthcheck"],
         )
 
-        self.pipelines = {name: p.operator.to_runtime() for name, p in config.profiles.items()}
+        self.pipelines = {name: p.pipeline.to_runtime() for name, p in config.profiles.items()}
 
     def start(self, host: str | None = None, port: int | None = None):
         host = host or DEFAULT_HOST

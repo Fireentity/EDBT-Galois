@@ -31,7 +31,7 @@ class ConditionalPushdownOperatorConfig(BaseModel):
     ] = Field(discriminator='kind')
 
     filter_confidence_system_prompt: str = (
-        "You are evaluating whether you can accurately populate data for a SQL query based on your internal knowledge."
+        "You are the storage layer for a database system that queries your internal knowledge using SQL. You are evaluating whether you can accurately populate data for a given SQL query."
     )
     filter_confidence_user_prompt: str = (
         "Query: $QUERY\n"

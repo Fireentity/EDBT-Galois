@@ -11,7 +11,7 @@ class GaloisAQueryExecutorConfig(BaseModel):
     llm: Union[IBMStructuredOutputLLMConfig, StructuredOutputLLMConfig] = Field(discriminator="kind")
     initial_user_prompt: str
     initial_system_prompt: str
-    max_iterations: int
+    max_scan_iterations: int
     continuation_user_prompt: str
     continuation_system_prompt: str
 
@@ -20,7 +20,7 @@ class GaloisAQueryExecutorConfig(BaseModel):
             llm=self.llm.to_runtime(),
             initial_user_prompt=self.initial_user_prompt,
             initial_system_prompt=self.initial_system_prompt,
-            max_iterations=self.max_iterations,
+            max_scan_iterations=self.max_scan_iterations,
             continuation_user_prompt=self.continuation_user_prompt,
             continuation_system_prompt=self.continuation_system_prompt
         )

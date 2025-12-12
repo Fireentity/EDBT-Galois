@@ -12,6 +12,10 @@ from .operator.physical.conditional_scanner_operator_config import ConditionalSc
 from .operator.physical.plain_query_operator_config import PlainOperatorConfig
 from .operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 from .operator.physical.table_scan_operator_config import TableScanOperatorConfig
+from .query_executors.galois_a_query_executor_config import GaloisAQueryExecutorConfig
+from .query_executors.galois_f_query_executor_config import GaloisFQueryExecutorConfig
+from .query_executors.galois_s_query_executor_config import GaloisSQueryExecutorConfig
+from .query_executors.galois_wo_query_executor_config import GaloisWOQueryExecutorConfig
 
 
 class SystemConfig(BaseModel):
@@ -22,7 +26,11 @@ class SystemConfig(BaseModel):
     configurations. Each variant must implement `to_runtime()`, which returns
     the concrete runtime pipeline/operator used by the server.
     """
-    operator: Union[
+    pipeline: Union[
+        GaloisFQueryExecutorConfig,
+        GaloisSQueryExecutorConfig,
+        GaloisAQueryExecutorConfig,
+        GaloisWOQueryExecutorConfig,
         JsonModeOperatorConfig,
         StructuredOutputOperatorConfig,
         PlainOperatorConfig,
