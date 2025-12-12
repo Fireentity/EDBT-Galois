@@ -17,10 +17,10 @@ class GaloisAQueryExecutorConfig(BaseModel):
 
     def to_runtime(self) -> GaloisAQueryExecutor:
         return GaloisAQueryExecutor(
-            self.llm.to_runtime(),
-            self.initial_user_prompt,
-            self.initial_system_prompt,
-            self.max_iterations,
-            self.continuation_user_prompt,
-            self.continuation_system_prompt
+            llm=self.llm.to_runtime(),
+            initial_user_prompt=self.initial_user_prompt,
+            initial_system_prompt=self.initial_system_prompt,
+            max_iterations=self.max_iterations,
+            continuation_user_prompt=self.continuation_user_prompt,
+            continuation_system_prompt=self.continuation_system_prompt
         )
