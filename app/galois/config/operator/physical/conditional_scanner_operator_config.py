@@ -8,8 +8,8 @@ from galois.config.operator.physical.key_scan_operator_config import KeyScanOper
 from galois.config.operator.physical.table_scan_operator_config import TableScanOperatorConfig
 
 
-class PhysicalRouterOperatorConfig(BaseModel):
-    kind: Literal['physical-router']
+class ConditionalScannerOperatorConfig(BaseModel):
+    kind: Literal['conditional-scanner']
 
     # LLM used for confidence estimation
     routing_llm: Union[
@@ -18,11 +18,11 @@ class PhysicalRouterOperatorConfig(BaseModel):
     ] = Field(discriminator='kind')
 
     # Prompts used to compute the confidence score
-    system_prompt: str = (
+    scan_confidence_system_prompt: str = (
         "You are a database optimizer. Estimate the confidence (score between 0 and 100) "
         "that you can retrieve ALL primary keys for this query without hallucinations."
     )
-    user_prompt: str = (
+    scan_confidence_user_prompt: str = (
         "Query: {QUERY}\n"
         "Schema: {DB_DESCRIPTION}\n\n"
         "Provide the confidence score."
@@ -43,12 +43,12 @@ class PhysicalRouterOperatorConfig(BaseModel):
     ] = Field(discriminator='kind')
 
     def to_runtime(self):
-        from galois.operators.physical.physical_router_operator import PhysicalRouterOperator
+        from galois.operators.physical.conditional_scanner_operator import ConditionalScannerOperator
 
-        return PhysicalRouterOperator(
+        return ConditionalScannerOperator(
             routing_llm=self.routing_llm.to_runtime(),
-            system_prompt=self.system_prompt,
-            user_prompt=self.user_prompt,
+            scan_confidence_system_prompt=self.scan_confidence_system_prompt,
+            scan_confidence_user_prompt=self.scan_confidence_user_prompt,
             threshold=self.threshold,
             high_confidence_operator=self.high_confidence_operator.to_runtime(),
             low_confidence_operator=self.low_confidence_operator.to_runtime()

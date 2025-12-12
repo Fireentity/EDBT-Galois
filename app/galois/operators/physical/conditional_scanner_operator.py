@@ -17,19 +17,19 @@ class ConfidenceItem(BaseModel):
     confidence_score: int = Field(..., ge=0, le=100)
 
 
-class PhysicalRouterOperator(Operator):
+class ConditionalScannerOperator(Operator):
     def __init__(
             self,
             routing_llm: Union[StructuredOutputLLM, StructuredOutputIBMLLM],
-            system_prompt: str,
-            user_prompt: str,
+            scan_confidence_system_prompt: str,
+            scan_confidence_user_prompt: str,
             threshold: float,
             high_confidence_operator: Operator,
             low_confidence_operator: Operator
     ):
         self.routing_llm = routing_llm
-        self.system_prompt = system_prompt
-        self.user_prompt = user_prompt
+        self.scan_confidence_system_prompt = scan_confidence_system_prompt
+        self.scan_confidence_user_prompt = scan_confidence_user_prompt
         self.threshold = threshold
         self.high_confidence_op = high_confidence_operator
         self.low_confidence_op = low_confidence_operator
@@ -40,8 +40,8 @@ class PhysicalRouterOperator(Operator):
             ctx = {"QUERY": query, "DB_DESCRIPTION": db_desc}
 
             response, tokens = self.routing_llm.send_query(
-                user_prompt=Template(self.user_prompt).safe_substitute(ctx),
-                system_prompt=Template(self.system_prompt).safe_substitute(ctx),
+                user_prompt=Template(self.scan_confidence_user_prompt).safe_substitute(ctx),
+                system_prompt=Template(self.scan_confidence_system_prompt).safe_substitute(ctx),
                 result_model=self.ResultModel,
                 validation_result_model=self.ResultModel
             )

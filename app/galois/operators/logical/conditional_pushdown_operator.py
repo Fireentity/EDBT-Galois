@@ -31,14 +31,14 @@ class ConditionalPushdownOperator(Operator, SQLToJSONSchemaMixin, SQLExtractMixi
     def __init__(
             self,
             estimator_llm: Union[StructuredOutputLLM,StructuredOutputIBMLLM],
-            system_prompt: str,
-            user_prompt: str,
+            filter_confidence_system_prompt: str,
+            filter_confidence_user_prompt: str,
             threshold: float,
             child_operator: Operator
     ):
         self.estimator_llm = estimator_llm
-        self.system_prompt = system_prompt
-        self.user_prompt = user_prompt
+        self.logical_pushdown_system_prompt = filter_confidence_system_prompt
+        self.logical_pushdown_user_prompt = filter_confidence_user_prompt
         self.threshold = threshold
         self.child_operator = child_operator
         self.ConfidenceResultModel = ConditionConfidence
@@ -69,8 +69,8 @@ class ConditionalPushdownOperator(Operator, SQLToJSONSchemaMixin, SQLExtractMixi
         }
 
         response, tokens = self.estimator_llm.send_query(
-            user_prompt=Template(self.user_prompt).safe_substitute(ctx),
-            system_prompt=Template(self.system_prompt).safe_substitute(ctx),
+            user_prompt=Template(self.logical_pushdown_user_prompt).safe_substitute(ctx),
+            system_prompt=Template(self.logical_pushdown_system_prompt).safe_substitute(ctx),
             result_model=self.ConfidenceResultModel,
             validation_result_model=self.ConfidenceResultModel
         )

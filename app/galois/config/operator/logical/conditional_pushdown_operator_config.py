@@ -3,7 +3,7 @@ from galois.config.llm.structured_output_llm_config import StructuredOutputLLMCo
 from galois.config.llm.ibm_structured_output_llm_config import IBMStructuredOutputLLMConfig
 from galois.config.operator.physical.key_scan_operator_config import KeyScanOperatorConfig
 from galois.config.operator.physical.json_mode_operator_config import JsonModeOperatorConfig
-from galois.config.operator.physical.physical_router_operator_config import PhysicalRouterOperatorConfig
+from galois.config.operator.physical.conditional_scanner_operator_config import ConditionalScannerOperatorConfig
 from galois.config.operator.physical.plain_query_operator_config import PlainOperatorConfig
 from galois.config.operator.physical.structured_output_operator_config import StructuredOutputOperatorConfig
 from galois.operators.logical.conditional_pushdown_operator import ConditionalPushdownOperator
@@ -27,13 +27,13 @@ class ConditionalPushdownOperatorConfig(BaseModel):
         StructuredOutputOperatorConfig,
         PlainOperatorConfig,
         TableScanOperatorConfig,
-        PhysicalRouterOperatorConfig
+        ConditionalScannerOperatorConfig
     ] = Field(discriminator='kind')
 
-    system_prompt: str = (
+    filter_confidence_system_prompt: str = (
         "You are evaluating whether you can accurately populate data for a SQL query based on your internal knowledge."
     )
-    user_prompt: str = (
+    filter_confidence_user_prompt: str = (
         "Query: $QUERY\n"
         "Schema: $DB_DESCRIPTION\n"
         "WHERE Condition: $CONDITION\n"
@@ -48,8 +48,8 @@ class ConditionalPushdownOperatorConfig(BaseModel):
     def to_runtime(self):
         return ConditionalPushdownOperator(
             self.estimator_llm.to_runtime(),
-            self.system_prompt,
-            self.user_prompt,
+            self.filter_confidence_system_prompt,
+            self.filter_confidence_user_prompt,
             self.threshold,
             self.child_operator.to_runtime()
         )

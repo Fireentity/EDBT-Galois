@@ -1,0 +1,67 @@
+from json.decoder import scanstring
+from typing import Union
+
+from galois.llm import StructuredOutputLLM, StructuredOutputIBMLLM
+from galois.operators import JoinBreakerOperator, TableScanOperator, StructuredOutputOperator, \
+    ConditionalPushdownOperator, KeyScanOperator
+from galois.operators.physical.conditional_scanner_operator import ConditionalScannerOperator
+
+
+class GaloisAQueryExecutor:
+    def __init__(self,
+                 llm: Union[StructuredOutputIBMLLM, StructuredOutputLLM],
+                 threshold: float,
+                 initial_user_prompt: str,
+                 initial_system_prompt: str,
+                 max_key_iterations: int,
+                 continuation_user_prompt: str,
+                 continuation_system_prompt: str,
+                 tuple_system_prompt: str,
+                 tuple_user_prompt: str,
+                 scan_confidence_system_prompt: str,
+                 scan_confidence_user_prompt: str,
+                 filter_confidence_system_prompt: str,
+                 filter_confidence_user_prompt: str,
+                 ):
+        self.root_operator = JoinBreakerOperator(
+            child_operator=ConditionalPushdownOperator(
+                estimator_llm=llm,
+                threshold=threshold,
+                filter_confidence_system_prompt=filter_confidence_system_prompt,
+                filter_confidence_user_prompt=filter_confidence_user_prompt,
+                child_operator=ConditionalScannerOperator(
+                    scan_confidence_system_prompt=scan_confidence_system_prompt,
+                    scan_confidence_user_prompt=scan_confidence_user_prompt,
+                    threshold=threshold,
+                    routing_llm=llm,
+                    high_confidence_operator=KeyScanOperator(
+                        max_key_iterations=max_key_iterations,
+                        initial_system_prompt=continuation_user_prompt,
+                        initial_user_prompt=continuation_user_prompt,
+                        continuation_system_prompt=continuation_system_prompt,
+                        continuation_user_prompt=continuation_user_prompt,
+                        tuple_system_prompt=tuple_system_prompt,
+                        tuple_user_prompt=tuple_user_prompt,
+                        key_operator=StructuredOutputOperator(
+                            llm=llm
+                        ),
+                        tuple_operator=StructuredOutputOperator(
+                            llm=llm
+                        )
+                    ),
+                    low_confidence_operator=TableScanOperator(
+                        max_iterations=max_key_iterations,
+                        initial_system_prompt=initial_system_prompt,
+                        initial_user_prompt=initial_user_prompt,
+                        continuation_system_prompt=continuation_system_prompt,
+                        continuation_user_prompt=continuation_system_prompt,
+                        tuple_operator=StructuredOutputOperator(
+                            llm=llm
+                        )
+                    )
+                )
+            )
+        )
+
+    def execute(self, query):
+        pass
