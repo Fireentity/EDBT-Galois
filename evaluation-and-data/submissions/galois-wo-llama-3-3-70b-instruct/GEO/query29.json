@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "density": 394.2,
+      "population": 21244317
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 183.0,
+      "population": 6732219
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 634.0,
+      "population": 6045680
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 839.4,
+      "population": 6892503
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 284.9,
+      "population": 11667002
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 284.9,
+      "population": 12802000
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 157.0,
+      "population": 5027414
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 63.6,
+      "population": 6892500
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.0,
+      "population": 8518793
+    }
+  ],
+  "tokens": 33524,
+  "time": 120.57498025894165
+}

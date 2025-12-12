@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Marion"
+    },
+    {
+      "lake_name": "Lake Whitney"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Palestine"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Pontchartrain"
+    }
+  ],
+  "tokens": 39779,
+  "time": 119.2932379245758
+}
