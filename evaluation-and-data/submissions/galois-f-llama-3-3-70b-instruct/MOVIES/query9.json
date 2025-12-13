@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Quentin Tarantino",
+      "(movies.startyear - movies.birthyear)": 40
+    }
+  ],
+  "tokens": 1170,
+  "time": 5.696507930755615
+}

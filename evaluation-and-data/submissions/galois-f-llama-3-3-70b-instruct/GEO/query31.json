@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "population": 3314296
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "population": 4217736
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5758741
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7158024
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7535591
+    }
+  ],
+  "tokens": 10082,
+  "time": 29.971075296401978
+}

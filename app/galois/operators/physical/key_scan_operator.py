@@ -167,7 +167,7 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
             # Determine which prompts to use
             if iteration == 0:
                 replacements = {
-                    'QUERY': query_request.query,
+                    'QUERY': key_request.query,
                     'DB_DESCRIPTION': query_request.db_description.model_dump_json()
                 }
                 current_user_prompt = Template(self.initial_user_prompt).safe_substitute(replacements)
@@ -177,7 +177,7 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
                 seen_keys_formatted = self.format_seen_keys(seen_keys, key_columns)
                 replacements = {
                     'SEEN_KEYS': seen_keys_formatted,
-                    'QUERY': query_request.query,
+                    'QUERY': key_request.query,
                     'DB_DESCRIPTION': query_request.db_description.model_dump_json()
                 }
 
