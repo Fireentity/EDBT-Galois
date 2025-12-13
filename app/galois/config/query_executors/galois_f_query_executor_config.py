@@ -10,11 +10,15 @@ class GaloisFQueryExecutorConfig(BaseModel):
     kind: Literal["galois-f"]
     llm: Union[IBMStructuredOutputLLMConfig, StructuredOutputLLMConfig] = Field(discriminator="kind")
     threshold: float
-    initial_user_prompt: str
-    initial_system_prompt: str
     max_scan_iterations: int
-    continuation_user_prompt: str
-    continuation_system_prompt: str
+    low_confidence_initial_user_prompt: str
+    low_confidence_initial_system_prompt: str
+    low_confidence_continuation_user_prompt: str
+    low_confidence_continuation_system_prompt: str
+    high_confidence_initial_user_prompt: str
+    high_confidence_initial_system_prompt: str
+    high_confidence_continuation_user_prompt: str
+    high_confidence_continuation_system_prompt: str
     tuple_system_prompt: str
     tuple_user_prompt: str
     scan_confidence_system_prompt: str
@@ -26,11 +30,15 @@ class GaloisFQueryExecutorConfig(BaseModel):
         return GaloisFQueryExecutor(
             llm=self.llm.to_runtime(),
             threshold=self.threshold,
-            initial_user_prompt=self.initial_user_prompt,
-            initial_system_prompt=self.initial_system_prompt,
             max_scan_iterations=self.max_scan_iterations,
-            continuation_user_prompt=self.continuation_user_prompt,
-            continuation_system_prompt=self.continuation_system_prompt,
+            low_confidence_initial_user_prompt=self.low_confidence_initial_user_prompt,
+            low_confidence_initial_system_prompt=self.low_confidence_initial_system_prompt,
+            low_confidence_continuation_user_prompt=self.low_confidence_continuation_user_prompt,
+            low_confidence_continuation_system_prompt=self.low_confidence_continuation_system_prompt,
+            high_confidence_initial_user_prompt = self.high_confidence_initial_user_prompt,
+            high_confidence_initial_system_prompt = self.high_confidence_initial_system_prompt,
+            high_confidence_continuation_user_prompt = self.high_confidence_continuation_user_prompt,
+            high_confidence_continuation_system_prompt = self.high_confidence_continuation_system_prompt,
             tuple_system_prompt =self.tuple_system_prompt,
             tuple_user_prompt=self.tuple_user_prompt,
             scan_confidence_system_prompt=self.scan_confidence_system_prompt,
