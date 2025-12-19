@@ -4,13 +4,21 @@
 This chapter defines the architecture of our system and the design choices by detailing how configuration and dependency management are handled, how the query layer feeds into logical planning and Galois-inspired logical operators, how physical scan operators and optimization strategies over LLMs are structured, how LLM orchestration and prompting templates are implemented, how output schemas are aligned with the evaluation tooling, and how logging support observability during iterative development.
 
 
+
 \subsection{System Architecture}
 
-Our system adopts an API-first architecture that exposes Galois-style functionality through a FastAPI service, which separates query handling from experiment orchestration and evaluation.
+Our system adopts an \emph{API-first} architecture that exposes Galois-style query execution through a FastAPI service, cleanly separating request handling from the internal execution logic.
+The server implementation (\texttt{pygaloisserver.py}) provides a uniform HTTP interface with a \texttt{POST /query} endpoint for running queries and a \texttt{GET /health} endpoint for health checks, so clients interact with a stable contract independent of the underlying pipeline variant.
+When a request arrives, the API layer prepares an in-memory DuckDB environment (schema creation, table creation) and applies SQL normalization steps (e.g., column qualification and alias removal) before dispatching the request to the chosen runtime pipeline.
 
-The server provides a uniform HTTP interface that currently accepts both NL and SQL queries and delegates execution to modular back-end components for large language model interaction and query execution.
-These responsibilities are captured by abstract interfaces (for example, \texttt{LargeLanguageModel} and \texttt{QueryExecutor}) with multiple concrete implementations (such as \texttt{WatsonxModel} or \texttt{JsonModeModel} and \texttt{JsonModeQueryExecutor}), which are instantiated at startup from a JSON configuration via the \texttt{SystemConfig} / \texttt{ProfileSystemConfig} layer and the \texttt{py\_galois.py} entrypoint.
-This configuration-driven design allows switching between NL and SQL baselines, as well as between different LLM providers or prompting strategies, without modifying the core FastAPI server or its routing logic.
+Behind this API boundary, execution is expressed as a \emph{node structure} of composable operators organized into logical and physical layers under \texttt{galois/operators}.
+Logical nodes (e.g., \texttt{JoinBreakerOperator}, \texttt{NoPushdownOperator}, \texttt{ConditionalPushdownOperator}) rewrite or decompose the query plan, while physical nodes (e.g., \texttt{KeyScanOperator}, \texttt{TableScanOperator}, \texttt{ConditionalScannerOperator}) implement concrete retrieval strategies.
+These operator nodes are assembled into end-to-end pipelines by dedicated \texttt{QueryExecutor} implementations (e.g., \texttt{GaloisWOQueryExecutor}, \texttt{GaloisSQueryExecutor}, \texttt{GaloisAQueryExecutor}, \texttt{GaloisFQueryExecutor}), each defining a \texttt{rootoperator} that nests the required operators in the correct order.
+
+The selection and construction of pipelines is configuration-driven through profile JSON files (e.g., \texttt{config.json}, \texttt{all-config.json}) parsed by the \texttt{ProfileSystemConfig} layer, enabling multiple system variants to coexist behind the same API.
+Each profile specifies the pipeline kind (e.g., \texttt{galois-wo}, \texttt{galois-s}, \texttt{galois-a}, \texttt{galois-f}) and the prompting/iteration parameters used by the operators (e.g., initial/continuation prompts, thresholds, and maximum iterations), allowing controlled swaps of execution strategy without modifying server routing code.
+At runtime, the FastAPI server maps profile names to their compiled pipelines (via \texttt{to\_runtime}), and the \texttt{/query} handler simply invokes the selected pipeline’s \texttt{execute} method to produce rows and token counts.
+
 
 
 For deployment and reproducibility, the stack is fully containerized with Docker and orchestrated via Docker Compose, with a clear separation between the application service and the evaluation environment.
@@ -20,7 +28,7 @@ A separate \texttt{eval} service mounts the tutor-provided \texttt{evaluation-an
 
 As shown in Figure~\ref{fig:system-overview} This layout mirrors the conceptual boundary between the query processor and the evaluation pipeline, and lets each container evolve independently in terms of dependencies, resource limits, and lifecycle management.
 
-
+%% TODO: check if the figure needs to be updated to reflect the new structure
 \begin{figure}[t]
   \centering
   \includegraphics[width=\linewidth]{figures/system-overview}
@@ -34,9 +42,6 @@ As shown in Figure~\ref{fig:system-overview} This layout mirrors the conceptual 
 The core of the system is exposed as an API, which is responsible for creating the \texttt{FastAPI} application instance, wiring routes, and orchestrating query execution.
 Two Pydantic models, \texttt{QueryResponse} and \texttt{HealthCheck}, encapsulate the response payloads for the main endpoints: \texttt{/query}, which returns query results and token statistics, and \texttt{/health}, which reports a simple status flag used by Docker health checks.
 
-%The system entry point \texttt{app/py\_galois.py} loads a JSON configuration file into a \texttt{ProfileSystemConfig} object, instantiates a \texttt{GaloisServer}, and starts the FastAPI application with \texttt{uvicorn}, binding by default to the localhost and port \texttt{8000}, which are also referenced by the Docker Compose configuration.
-%
-%The server maintains a dictionary of pipelines that maps experiment/profile names from the configuration (instances of \texttt{ProfileSystemConfig} to concrete query executor instances, allowing the same API surface to route different requests to different execution strategies depending on the \texttt{experiment} field of the incoming request (more information about these profiles and their fields are provided in the Subsection~\ref{config}).
 
 
 The \texttt{/query} endpoint is registered as a \texttt{POST} handler that calls a method which selects the appropriate pipeline, logs the outcome, and normalizes the executor's output to a list of dictionaries that is returned inside a \texttt{QueryResponse} object together with the total token count and any error string.
@@ -131,10 +136,22 @@ As for the output, we decided to explain it in a dedicated subsection in this re
 
 
 \paragraph{SQL Parsing Layer}
-In the original Galois system, SQL queries are first parsed into a logical plan over relational algebra operators such as \texttt{Selection}, \texttt{Projection}, \texttt{Join}, and \texttt{Grouping}, and then rewritten into multiple alternative plans by varying the pushdown of \texttt{WHERE} conditions before any physical scan operator is chosen.
-This design assumes a full SQL parser and planner that can decompose queries of the form \texttt{SELECT attr, agg(attr) FROM ST WHERE predicate GROUP BY attr HAVING \dots} into logical trees, which are subsequently optimized for both result quality and token cost.
+To centralize parsing and avoid rewritieng its logic across pipelines,
+SQL parsing and query handling are treated as a first-class preprocessing stage that happens before the execution pipeline is invoked.
 
-In our implementation, we preserve the assumption that SQL scripts are the main query language but deliberately restrict the parsing layer to the minimal functionality needed by the current baselines, leaving the full logical planning and operator graph construction for future work; since the structure of a \texttt{query\_executor} already exists, for implementing it for the different versions of Galois, it is only enough that we implement the specific query executor.
+
+At the API boundary, the server receives a \texttt{QueryRequest} and then applies a sequence of SQL-oriented transformations using shared mixin utilities; the request query is normalized through operations such as column qualification, removal of aliases (both table and column),
+which reduces ambiguity and makes downstream operators and executors less sensitive to syntactic variation in user SQL.
+
+\paragraph*{Relaxed equality for strings and numbers}
+Fuzzy functions are registered at runtime to deliberately relax ``brittle'' SQL predicates that would otherwise miss relevant tuples due to spelling variation, formatting differences, or measurement noise, which is especially important because ??????? %% TODO: why is it important??
+
+
+Two complementary fuzzy capabilities are supported: (i) string fuzzy matching, which leverages an external fuzzy-matching library (the project depends on RapidFuzz) to compute similarity between text values and therefore tolerate typos, formatting differences, or minor lexical variation; and (ii) a numeric tolerance mechanism that replaces brittle numerical equality with an interval-based check, so a predicate that would otherwise be expressed as strict equality can be treated as ``close enough'' by rewriting it into a bounded range (conceptually, an equality-to-\texttt{BETWEEN} relaxation) and then evaluated efficiently by the database engine.
+
+
+It is important to note that, to avoid confusing the LLM with extra non-standard SQL semantics, fuzzy matching is treated as a \emph{database-side postprocessing} capability: the LLM is primarily asked to return structured JSON results (keys/tuples) under a clean, conventional query that was proprocessed, as mentioned, before the execution pipeline is invoked.
+
 
 
 \paragraph{Logical Planning and Operator Implementation}
@@ -144,16 +161,12 @@ This logical optimization step explicitly separates LLM-facing operators (which 
 In our current implementation, the logical planning layer is deliberately simplified: there is no explicit construction of a full algebra tree with separate nodes for \texttt{LLMScan}, joins, and aggregations.
 For our current baseline executors, the "logical plan" reduces to a single step where the entire query (for example: the whole SQL query) is sent to the LLM and the resulting tuples are parsed.
 
-%and most of the relational reasoning is delegated either to DuckDB or to the SQL itself.
-%For baseline executors such as \texttt{SimpleQueryExecutor} and \texttt{JsonModeQueryExecutor} in \texttt{app/galois/queryexecutors}, , or to a direct DuckDB execution for reference runs, with any additional filtering or projection handled in Python post-processing rather than through explicit logical operators.
-%The more Galois-like executor in \texttt{galois\_query\_executor.py} partially mirrors the logical decomposition of the paper by generating auxiliary queries such as \texttt{key\_only\_query}, \texttt{tuple\_query}, and \texttt{cell\_query} on top of the original SQL using helper functions like \texttt{projected\_columns} and \texttt{key\_column}, but this logic is still encoded as a fixed control flow rather than as a general-purpose logical plan enumerator.
-
 
 \paragraph{Physical Operator Implementation}
 On the physical side, Galois introduces two concrete implementations of the logical scan operator over LLMs: \emph{Table-Scan}, which prompts the model to return complete tuples in an iterative fashion, and \emph{Key-Scan}, which first collects key values and then queries the remaining attributes per key in a second phase.
 
 In the Python implementation, the physical behavior of scans is encapsulated inside the concrete query executor classes rather than in a separate physical planner component.
-%The Galois-style executor \texttt{GaloisQueryExecutor} in \texttt{app/galois/query\_executors/galois\_query\_executor.py} encodes deterministic variants of Table-Scan and Key-Scan by composing the auxiliary SQL fragments produced by \texttt{projected\_columns}, \texttt{key\_only\_query}, \texttt{tuple\_query}, and \texttt{cell\_query} with calls to the configured \texttt{LargeLanguageModel} implementation, looping until no new keys or tuples are observed and handling JSON parsing and merging in Python.
+
 For now, the query executors
 \texttt{StructuredOutputQueryExecutor} and \texttt{JSONModeQueryExecutor} implement physical strategy closer to a single-step Table-Scan : given a format for the query response, they dynamically build Pydantic models to describe the output shape, and delegate the actual tuple generation to their respective LLM class, which uses the LLM provider's functionalities to enforce the schemas instead of relying on free-form prompts and post-hoc repair.
 
