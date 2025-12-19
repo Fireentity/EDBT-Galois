@@ -1,7 +1,7 @@
 \section{Methodology and Design}
 \label{sec:methodology}
 
-This chapter defines the architecture of our system and the design choices by detailing how configuration and dependency management are handled, how the query layer feeds into logical planning and Galois-inspired logical operators, how physical scan operators and optimization strategies over LLMs are structured, how LLM orchestration and prompting templates are implemented, how output schemas are aligned with the evaluation tooling, and how logging support observability during iterative development.
+This section defines the architecture of our system and the design choices by detailing how configuration and dependency management are handled, how the query layer feeds into logical planning and Galois-inspired logical operators, how physical scan operators and optimization strategies over LLMs are structured, how LLM orchestration and prompting templates are implemented, how output schemas are aligned with the evaluation tooling, and how logging support observability during iterative development.
 
 
 
@@ -17,7 +17,7 @@ These operator nodes are assembled into end-to-end pipelines by dedicated \textt
 
 The selection and construction of pipelines is configuration-driven through profile JSON files (e.g., \texttt{config.json}, \texttt{all-config.json}) parsed by the \texttt{ProfileSystemConfig} layer, enabling multiple system variants to coexist behind the same API.
 Each profile specifies the pipeline kind (e.g., \texttt{galois-wo}, \texttt{galois-s}, \texttt{galois-a}, \texttt{galois-f}) and the prompting/iteration parameters used by the operators (e.g., initial/continuation prompts, thresholds, and maximum iterations), allowing controlled swaps of execution strategy without modifying server routing code.
-At runtime, the FastAPI server maps profile names to their compiled pipelines (via \texttt{to\_runtime}), and the \texttt{/query} handler simply invokes the selected pipeline’s \texttt{execute} method to produce rows and token counts.
+At runtime, the FastAPI server maps profile names to their compiled pipelines (via \texttt{to\_runtime}), and the \texttt{/query} handler simply invokes the selected pipeline's \texttt{execute} method to produce rows and token counts.
 
 
 
@@ -129,8 +129,7 @@ The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-w
 \subsection{LLM Orchestration Layer}
 
 The LLM orchestration layer is responsible for turning query requests into typed Python objects that can be evaluated.
-It is built around an abstract \texttt{LargeLanguageModel} interface, and around query executors that decide which query type to send (NL or SQL), and how to post-process the response.
-Profiles defined in \texttt{config.json} bind each experiment name to a specific combination of LLM implementation, prompting mode, and executor.
+It is built around an abstract \texttt{LargeLanguageModel} interface, and around query executors that decide the operators inside the pipeline.
 
 As for the output, we decided to explain it in a dedicated subsection in this report so that we can explain the different approaches of our system in detail.
 
@@ -139,49 +138,33 @@ As for the output, we decided to explain it in a dedicated subsection in this re
 To centralize parsing and avoid rewritieng its logic across pipelines,
 SQL parsing and query handling are treated as a first-class preprocessing stage that happens before the execution pipeline is invoked.
 
-
 At the API boundary, the server receives a \texttt{QueryRequest} and then applies a sequence of SQL-oriented transformations using shared mixin utilities; the request query is normalized through operations such as column qualification, removal of aliases (both table and column),
 which reduces ambiguity and makes downstream operators and executors less sensitive to syntactic variation in user SQL.
 
 \paragraph*{Relaxed equality for strings and numbers}
 Fuzzy functions are registered at runtime to deliberately relax ``brittle'' SQL predicates that would otherwise miss relevant tuples due to spelling variation, formatting differences, or measurement noise, which is especially important because ??????? %% TODO: why is it important??
 
-
 Two complementary fuzzy capabilities are supported: (i) string fuzzy matching, which leverages an external fuzzy-matching library (the project depends on RapidFuzz) to compute similarity between text values and therefore tolerate typos, formatting differences, or minor lexical variation; and (ii) a numeric tolerance mechanism that replaces brittle numerical equality with an interval-based check, so a predicate that would otherwise be expressed as strict equality can be treated as ``close enough'' by rewriting it into a bounded range (conceptually, an equality-to-\texttt{BETWEEN} relaxation) and then evaluated efficiently by the database engine.
-
 
 It is important to note that, to avoid confusing the LLM with extra non-standard SQL semantics, fuzzy matching is treated as a \emph{database-side postprocessing} capability: the LLM is primarily asked to return structured JSON results (keys/tuples) under a clean, conventional query that was proprocessed, as mentioned, before the execution pipeline is invoked.
 
 
-
+%% TODO: do these paragraphs need to become subsections???? and get more detaile explanation???
 \paragraph{Logical Planning and Operator Implementation}
-At the logical level, the original Galois system parses each SQL query into a relational algebra plan over operators such as \texttt{LLMScan}, \texttt{Filter-LLMScan}, \texttt{Selection}, \texttt{Projection}, \texttt{Join}, \texttt{Distinct}, and \texttt{Grouping}, and then generates multiple alternative plans by varying which \texttt{WHERE} predicates are pushed into the LLM-based scan operators.
-This logical optimization step explicitly separates LLM-facing operators (which fetch tuples from the model) from purely in-memory relational operators (which run without further LLM calls).
-
-In our current implementation, the logical planning layer is deliberately simplified: there is no explicit construction of a full algebra tree with separate nodes for \texttt{LLMScan}, joins, and aggregations.
-For our current baseline executors, the "logical plan" reduces to a single step where the entire query (for example: the whole SQL query) is sent to the LLM and the resulting tuples are parsed.
-
+At the logical level, the updated system does not build an explicit relational-algebra tree with dedicated nodes for \texttt{Selection}, \texttt{Projection}, \texttt{Join}, \texttt{Distinct}, or \texttt{Grouping}. 
+Instead, logical ``planning'' is represented by composing a small set of logical operator nodes that rewrite or restructure the input query before any physical retrieval strategy is executed, notably \texttt{JoinBreakerOperator} (to normalize/decompose join structure) and pushdown-related nodes such as \texttt{NoPushdownOperator} and \texttt{ConditionalPushdownOperator}. 
+In practice, the logical layer is embedded directly into each executor's operator chain via a \texttt{rootoperator} (rather than being produced by a standalone planner that enumerates alternatives), so the logical behavior is determined by which logical operators are included in the pipeline for a given profile.
 
 \paragraph{Physical Operator Implementation}
-On the physical side, Galois introduces two concrete implementations of the logical scan operator over LLMs: \emph{Table-Scan}, which prompts the model to return complete tuples in an iterative fashion, and \emph{Key-Scan}, which first collects key values and then queries the remaining attributes per key in a second phase.
-
-In the Python implementation, the physical behavior of scans is encapsulated inside the concrete query executor classes rather than in a separate physical planner component.
-
-For now, the query executors
-\texttt{StructuredOutputQueryExecutor} and \texttt{JSONModeQueryExecutor} implement physical strategy closer to a single-step Table-Scan : given a format for the query response, they dynamically build Pydantic models to describe the output shape, and delegate the actual tuple generation to their respective LLM class, which uses the LLM provider's functionalities to enforce the schemas instead of relying on free-form prompts and post-hoc repair.
-
-%In all cases, the choice of physical behavior (e.g., whether to use a Table-Scan-like or Key-Scan-like strategy) is fixed per experiment via configuration rather than decided dynamically at runtime.
-
+On the physical side, the system explicitly implements both scan strategies that mirror the Galois paper: a \emph{Table-Scan} operator (\texttt{TableScanOperator}) that iteratively retrieves tuples, and a \emph{Key-Scan} operator (\texttt{KeyScanOperator}) that performs two-phase retrieval by extracting primary keys first and then materializing full tuples per key. 
+These strategies are implemented as physical operator nodes and are instantiated/connected by the query executors rather than by a separate physical planning component. 
+Concretely, \texttt{TableScanOperator} executes multi-round tuple extraction with initial/continuation prompts and deduplicates results across iterations, while \texttt{KeyScanOperator} rewrites the input SQL into a key-only query and then synthesizes per-key tuple queries to retrieve full records. 
 
 \paragraph{Optimization Layer: Logical and Physical}
-The Galois optimizer jointly reasons about logical and physical choices: given a SQL query and schema, it generates many candidate logical plans using different predicate pushdown strategies and, for each logical \texttt{LLMScan}, chooses between Table-Scan and Key-Scan based on an LLM-derived confidence estimate.
-Logical optimization focuses on which \texttt{WHERE} atoms to push into \texttt{Filter-LLMScan}, using the LLM as a classifier that labels each condition as high- or low-confidence and then constructing only a subset of all possible plans to avoid combinatorial explosion, while physical optimization uses a confidence threshold to decide whether the scan for a given query should use Key-Scan (when confidence is high) or Table-Scan (when confidence is low).
+The updated project encodes the logical--physical choices of the Galois variants through configuration-selected pipelines rather than through an optimizer that enumerates and scores many candidate plans. 
+For example, the ``full'' variant pipeline (\texttt{GaloisFQueryExecutor}) composes \texttt{ConditionalPushdownOperator} (logical) with a routing physical operator (\texttt{ConditionalScannerOperator}) that uses LLM-driven confidence prompts and a threshold to decide between a high-confidence branch (\texttt{KeyScanOperator}) and a low-confidence branch (\texttt{TableScanOperator}). 
+As a result, plan selection is realized by selecting a profile (e.g., \texttt{galois-wo}, \texttt{galois-s}, \texttt{galois-a}, \texttt{galois-f}) and its associated parameters (thresholds, iteration bounds, and prompt templates), which makes the current system a modular baseline platform that reproduces specific Galois-style logical/physical behaviors without implementing full plan enumeration. 
 
-%In addition, Galois introduces cost optimizations that restrict the attributes requested from the LLM to those actually needed in the \texttt{SELECT} clause, reducing the number of output tokens while still including the full schema in the prompt for context, and evaluates plans using both quality metrics (e.g., AVG-Score) and token/time costs.
-
-The current system does not implement an optimizer that enumerates and scores multiple plans; instead, plan "selection" is encoded statically through the configuration mechanism and the choice of query executor for each profile.
-
-As a result, the current implementation can be viewed as a modular baseline platform that reproduces specific logical--physical choices from Galois under different configurations, while leaving the LLM-driven optimization layer as future work.
 
 \paragraph*{Prompting}
 
@@ -193,7 +176,6 @@ The same high-level template is used for both JSON-mode and structured-output pr
 The user prompt is constructed dynamically for each query from the fields of the \texttt{QueryRequest} object and abstracts over the input modality.
 For SQL baselines, the user prompt embeds the raw SQL text and the database description (plus the optional reconstructed schema for structured-output profiles) and asks the model to produce all tuples satisfying that statement.
 For NL baselines, the \texttt{query} field contains a natural language description of the desired result (attributes and conditions), and the system prompt clarifies that the model must interpret this description as a declarative query over the given schema and still respond with a structured \texttt{results} array.
-
 
 
 \subsection{Output Format}
@@ -252,29 +234,6 @@ From the perspective of the rest of the system, both JSON mode and structured-ou
 Profiles whose names follow the pattern \texttt{[sql/nl]-json-mode-[model-and-provider]} are bound to \texttt{JsonModeLLM}, while profiles of the form \texttt{[sql/nl]-structured-output-[model-and-provider]} use \texttt{StructuredOutputLLM}; query executors such as \texttt{JsonModeQueryExecutor} and \texttt{StructuredOutputQueryExecutor} are configured accordingly.
 This design allows experiments to be run across different models and output formats simply by changing configuration entries and experiment names, without altering the FastAPI endpoints, the evaluation code, or the dataset-specific logic.
 
-
-%While the original Galois implementation utilized the Outlines library for structured output retrieval, our system adopts OpenAI's Structured Outputs for operational efficiency and implementation simplicity.
-%OpenAI's server-side token-level constraints guarantee schema adherence without client-side processing overhead, and critically, schema definitions do not count as input tokens, substantially reducing API costs when dynamically generated Pydantic models are applied across batch evaluations.
-%The seamless integration with OpenAI's native SDK through the \texttt{beta.chat.completions.parse} endpoint eliminated external dependencies and avoided the computational burden of Outlines' client-side Finite State Machine construction and logit masking, which would impose additional latency on concurrent query requests processed by the FastAPI server.
-%
-%We are aware that this choice introduces vendor lock-in, restricting the system to OpenAI-compatible models and precluding support for alternative providers or locally deployed models without refactoring.
-%However, the modular architecture partially mitigates this limitation through abstract interfaces and configuration-driven instantiation, preserving the option to incorporate other native structured output approaches for other LLM providers we intend
-%to add in the future.
-%For the current implementation scope, the advantages of reduced cost, simplified integration, and server-side constraint enforcement outweighed the flexibility trade-offs inherent in provider-specific tooling.
-
-
-%
-%\subsection{Testing}
-%
-%Given the focus on reproducing the original Galois baselines and metrics, testing in this project is primarily realized through end-to-end evaluation pipelines rather than through a large suite of unit tests.
-%The evaluation-and-data module provides \texttt{run\_batch\_export.py}, which programmatically reads queries and database descriptions from each dataset, constructs \texttt{QueryRequest}-compatible JSON payloads, and submits them to API.
-%The resulting JSON submissions are then consumed by \texttt{galois\_eval.py}, a reimplementation of the original Galois evaluator done by the teaching assistant, which computes F1-Cell, Cardinality, Tuple-Constraint, AVG-Score, and timing/token statistics per dataset and experiment, effectively acting as regression tests that surface deviations from the expected behavior (more description about the metrics in the Experiments Section).
-%Sanity checks are embedded throughout these scripts: for example, \texttt{run\_batch\_export.py} verifies the existence of dataset folders and configuration files, logs warnings when query or database-description files are missing, and skips misconfigured experiments instead of failing silently.
-%
-%Type-level validation complements these integration tests.
-%Pydantic models such as \texttt{QueryRequest} and \texttt{QueryResponse} ensure that all incoming requests and outgoing responses conform to the expected structure and types, immediately rejecting malformed inputs at the API boundary.
-%In structured-output configurations, OpenAI's Structured Outputs (or, for some providers, LangChain's Pydantic-based output parsers) enforce the JSON Schema derived from the SQL query, guaranteeing that downstream components such as \texttt{galois\_eval.py} only receive well-typed tables rather than arbitrary JSON blobs.
-%Together, the combination of Pydantic validation, schema-constrained decoding, and end-to-end evaluation over the benchmark datasets provides practical coverage of the functionality in the system.
 
 \subsection{Logging}
 
