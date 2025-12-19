@@ -24,7 +24,6 @@ class JoinBreakerOperator(Operator, SQLToJSONSchemaMixin, SQLFuzzyMixin, SQLExtr
     Breaks a JOIN query into per-table LLM queries, stores results in DuckDB
     temp tables, and then runs the original JOIN purely in DuckDB.
 
-    - No try/except
     - Flat, early-return style (no deep nesting)
     - Any OR in WHERE is never pushed to the LLM
     - Per-table queries include all referenced columns via extract_tables_and_columns

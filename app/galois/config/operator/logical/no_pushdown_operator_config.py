@@ -1,5 +1,3 @@
-# galois/config/operator/logical/no_pushdown_operator_config.py
-
 from typing import Union, Literal
 
 from galois.config.operator.logical.join_breaker_operator_config import JoinBreakerOperatorConfig

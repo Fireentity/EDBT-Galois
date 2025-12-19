@@ -14,9 +14,6 @@ class SQLFuzzyMixin:
         def fuzzy_token_set_ratio(s1: Optional[str], s2: Optional[str]) -> float:
             if s1 is None or s2 is None:
                 return 0.0
-            logging.info(
-                f"CHECKING: {s1}, {s2}: {fuzz.token_set_ratio(s1.lower(), s2.lower())/100}"
-            )
             return fuzz.token_set_ratio(s1.lower(), s2.lower()) / 100
 
         conn.create_function(

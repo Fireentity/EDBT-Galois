@@ -8,6 +8,5 @@ __all__ = [
     "llm",
     "operators",
     "config",
-    "requests",
-    "parser",
+    "requests"
 ]

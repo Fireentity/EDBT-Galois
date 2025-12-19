@@ -1,5 +1,3 @@
-# galois/config/operator/logical/join_breaker_operator_config.py
-
 from typing import Union, Literal
 
 from galois.config.operator.physical.key_scan_operator_config import KeyScanOperatorConfig
