@@ -8,8 +8,11 @@
     },
     {
       "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
     }
   ],
-  "tokens": 33409,
-  "time": 110.7544493675232
+  "tokens": 4090,
+  "time": 15.477299213409424
 }

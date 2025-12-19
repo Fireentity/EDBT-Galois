@@ -112,7 +112,7 @@
     },
     {
       "state_name": "Minnesota",
-      "capital": "Saint Paul",
+      "capital": "St. Paul",
       "area_squared_miles": 86936.0
     },
     {
@@ -123,7 +123,7 @@
     {
       "state_name": "Missouri",
       "capital": "Jefferson City",
-      "area_squared_miles": 69557.0
+      "area_squared_miles": 69567.0
     },
     {
       "state_name": "Montana",
@@ -251,6 +251,6 @@
       "area_squared_miles": 97818.0
     }
   ],
-  "tokens": 30701,
-  "time": 111.27120423316956
+  "tokens": 29410,
+  "time": 89.25126671791077
 }

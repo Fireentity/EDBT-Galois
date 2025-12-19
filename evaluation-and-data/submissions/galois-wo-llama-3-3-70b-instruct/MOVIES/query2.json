@@ -1,9 +1,5 @@
 {
-  "result_set": [
-    {
-      "originaltitle": "Schindler's List"
-    }
-  ],
-  "tokens": 2339,
-  "time": 9.34575629234314
+  "result_set": [],
+  "tokens": 280,
+  "time": 1.0570926666259766
 }

@@ -4,6 +4,6 @@
       "count(DISTINCT usa_city.state_name)": 0
     }
   ],
-  "tokens": 6901,
-  "time": 21.14760136604309
+  "tokens": 6834,
+  "time": 18.83058452606201
 }

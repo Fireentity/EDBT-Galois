@@ -1,10 +1,5 @@
 {
-  "result_set": [
-    {
-      "party": "Republican",
-      "count(world_presidents.party)": 1
-    }
-  ],
-  "tokens": 3959,
-  "time": 17.121943950653076
+  "result_set": [],
+  "tokens": 288,
+  "time": 0.9901013374328613
 }

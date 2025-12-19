@@ -57,10 +57,6 @@
       "capital": "Phoenix"
     },
     {
-      "state_name": "North Carolina",
-      "capital": "Raleigh"
-    },
-    {
       "state_name": "California",
       "capital": "Sacramento"
     },
@@ -75,8 +71,12 @@
     {
       "state_name": "Illinois",
       "capital": "Springfield"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul"
     }
   ],
-  "tokens": 32638,
-  "time": 140.86004853248596
+  "tokens": 30803,
+  "time": 103.50585198402405
 }

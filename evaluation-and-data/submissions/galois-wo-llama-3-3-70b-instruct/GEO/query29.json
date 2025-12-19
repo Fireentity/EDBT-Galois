@@ -9,7 +9,7 @@
     {
       "state_name": "Indiana",
       "capital": "Indianapolis",
-      "density": 183.0,
+      "density": 184.2,
       "population": 6732219
     },
     {
@@ -28,7 +28,7 @@
       "state_name": "Ohio",
       "capital": "Columbus",
       "density": 284.9,
-      "population": 11667002
+      "population": 11689100
     },
     {
       "state_name": "Pennsylvania",
@@ -40,7 +40,7 @@
       "state_name": "South Carolina",
       "capital": "Columbia",
       "density": 157.0,
-      "population": 5027414
+      "population": 5024116
     },
     {
       "state_name": "Tennessee",
@@ -51,10 +51,10 @@
     {
       "state_name": "Virginia",
       "capital": "Richmond",
-      "density": 214.0,
-      "population": 8518793
+      "density": 209.2,
+      "population": 8517685
     }
   ],
-  "tokens": 33524,
-  "time": 120.57498025894165
+  "tokens": 32183,
+  "time": 103.51903891563416
 }
