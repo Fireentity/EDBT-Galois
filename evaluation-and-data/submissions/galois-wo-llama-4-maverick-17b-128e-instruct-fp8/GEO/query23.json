@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Madison"
+    }
+  ],
+  "tokens": 87134,
+  "time": 125.08534979820251
+}

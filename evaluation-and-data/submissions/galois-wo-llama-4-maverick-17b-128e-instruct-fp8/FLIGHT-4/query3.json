@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "name": "John F Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    }
+  ],
+  "tokens": 179471,
+  "time": 510.66731572151184
+}

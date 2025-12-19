@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Gurvinder Singh",
+      "(movies.startyear - movies.birthyear)": 226
+    }
+  ],
+  "tokens": 166134,
+  "time": 951.4324927330017
+}

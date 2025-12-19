@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Umatilla"
+    },
+    {
+      "lake_name": "Baker Lake"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Fort Peck"
+    }
+  ],
+  "tokens": 45347,
+  "time": 57.79581594467163
+}

@@ -1,0 +1,108 @@
+{
+  "result_set": [
+    {
+      "region": "Eastern Europe"
+    },
+    {
+      "region": "Micronesia/Caroline Islands"
+    },
+    {
+      "region": "Eastern Asia"
+    },
+    {
+      "region": "Nordic Countries"
+    },
+    {
+      "region": "Middle East"
+    },
+    {
+      "region": "South America"
+    },
+    {
+      "region": "Oceania"
+    },
+    {
+      "region": "Southeast Asia / Oceania"
+    },
+    {
+      "region": "Oceania/Australia"
+    },
+    {
+      "region": "Western Europe"
+    },
+    {
+      "region": "Southern and Central Asia"
+    },
+    {
+      "region": "Micronesia"
+    },
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Southern Europe"
+    },
+    {
+      "region": "Micronesia, Oceania (Australia and New Zealand)"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Europe"
+    },
+    {
+      "region": "Australia and New Zealand"
+    },
+    {
+      "region": "Central America and Caribbean"
+    },
+    {
+      "region": "Antarctica"
+    },
+    {
+      "region": "Africa"
+    },
+    {
+      "region": "Eastern Africa"
+    },
+    {
+      "region": "Caribbean Islands"
+    },
+    {
+      "region": "Central America "
+    },
+    {
+      "region": "Southeast Asia"
+    },
+    {
+      "region": "Europe (Western)"
+    },
+    {
+      "region": "Western Africa"
+    },
+    {
+      "region": "Caribbean Area, North America."
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Western Asia"
+    },
+    {
+      "region": "Northern Europe"
+    },
+    {
+      "region": "Northern Africa"
+    },
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Central Africa"
+    }
+  ],
+  "tokens": 254336,
+  "time": 640.4574801921844
+}

@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "call_sign": "JETBLUE"
+    },
+    {
+      "call_sign": "USAIR"
+    },
+    {
+      "call_sign": "JETBLUE"
+    },
+    {
+      "call_sign": "JETBLUE"
+    },
+    {
+      "call_sign": "JETBLUE"
+    },
+    {
+      "call_sign": "JETBLUE"
+    },
+    {
+      "call_sign": "JETBLUE"
+    },
+    {
+      "call_sign": "USAIR"
+    },
+    {
+      "call_sign": "JETBLUE"
+    },
+    {
+      "call_sign": "USAIR"
+    },
+    {
+      "call_sign": "JETBLUE"
+    }
+  ],
+  "tokens": 76065,
+  "time": 248.11306715011597
+}

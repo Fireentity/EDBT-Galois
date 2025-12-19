@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Biwa"
+    },
+    {
+      "lake_name": "Lake Clark"
+    },
+    {
+      "lake_name": "Lake Evans"
+    },
+    {
+      "lake_name": "Lake Champlain"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Lake Hazen"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Lake Kaweah"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Hamilton"
+    },
+    {
+      "lake_name": "Lake Melones"
+    },
+    {
+      "lake_name": "Lake Okeechobee"
+    },
+    {
+      "lake_name": "Lake Bomoseen"
+    },
+    {
+      "lake_name": "Lake Geneva"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Saint Clair"
+    },
+    {
+      "lake_name": "Lake St Clair"
+    }
+  ],
+  "tokens": 127556,
+  "time": 165.5543351173401
+}
