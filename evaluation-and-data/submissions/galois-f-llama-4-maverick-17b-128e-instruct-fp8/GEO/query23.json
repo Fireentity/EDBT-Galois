@@ -1,0 +1,33 @@
+{
+  "result_set": [
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Columbus"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Charleston"
+    }
+  ],
+  "tokens": 151881,
+  "time": 276.5176565647125
+}

@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Satyajit Ray",
+      "(movies.startyear - movies.birthyear)": 68
+    }
+  ],
+  "tokens": 7914,
+  "time": 21.503358840942383
+}

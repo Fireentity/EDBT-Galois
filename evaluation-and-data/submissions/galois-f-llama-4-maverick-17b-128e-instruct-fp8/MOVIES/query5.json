@@ -1,0 +1,90 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Adventure,Drama,Family",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Action,Adventure,Drama",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "The Post",
+      "startyear": 2017,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005,
+      "genres": "Drama,History,War",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Adventure,Drama,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005,
+      "genres": "Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Action,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Drama,Mystery,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "The Terminal",
+      "startyear": 2004,
+      "genres": "Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 2004,
+      "genres": "Action,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography,Drama,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005,
+      "genres": "Drama,History,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Ready Player One",
+      "startyear": 2018,
+      "genres": "Drama,Sport",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 4406,
+  "time": 20.99888777732849
+}

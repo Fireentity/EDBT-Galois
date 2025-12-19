@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party": "Democrats",
+      "count(world_presidents.party)": 13
+    },
+    {
+      "party": "Military",
+      "count(world_presidents.party)": 4
+    },
+    {
+      "party": "Andeans",
+      "count(world_presidents.party)": 2
+    }
+  ],
+  "tokens": 4936,
+  "time": 15.698453903198242
+}

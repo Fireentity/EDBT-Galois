@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "name": "Chester A. Arthur",
+      "party": "Republican Party (United States)"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican Party (United States)"
+    },
+    {
+      "name": "George H. W. Bush",
+      "party": "Republican Party"
+    },
+    {
+      "name": "George W. Bush",
+      "party": "Republican Party"
+    },
+    {
+      "name": "Gerald Ford",
+      "party": "Republican Party"
+    },
+    {
+      "name": "Richard Nixon",
+      "party": "Republican"
+    },
+    {
+      "name": "Ronald Reagan",
+      "party": "Republican Party (United States)"
+    },
+    {
+      "name": "Ulysses S. Grant",
+      "party": "Republican Party (United States)"
+    },
+    {
+      "name": "Warren G. Harding",
+      "party": "Republican Party (United States)"
+    },
+    {
+      "name": "William McKinley",
+      "party": "Republican Party"
+    },
+    {
+      "name": "Donald Trump",
+      "party": "Republican Party"
+    },
+    {
+      "name": "Rutherford B. Hayes",
+      "party": "Republican Party (United States)"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "party": "Republican"
+    },
+    {
+      "name": "Herbert Hoover",
+      "party": "Republican Party"
+    },
+    {
+      "name": "Richard Nixon",
+      "party": "Republican"
+    },
+    {
+      "name": "George W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "Herbert Hoover",
+      "party": "Republican"
+    }
+  ],
+  "tokens": 10649,
+  "time": 20.55876851081848
+}

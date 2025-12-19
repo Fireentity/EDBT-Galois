@@ -1,0 +1,41 @@
+{
+  "result_set": [
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": "Conservative",
+      "start_year": 1879,
+      "end_year": 1884,
+      "cardinal_number": "8"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": "Conservative",
+      "start_year": 1884,
+      "end_year": 1886,
+      "cardinal_number": "10"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": "Conservative",
+      "start_year": 1886,
+      "end_year": 1887,
+      "cardinal_number": "12"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": "Conservative",
+      "start_year": 1880,
+      "end_year": 1880,
+      "cardinal_number": "9"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": "Conservative",
+      "start_year": 1887,
+      "end_year": 1887,
+      "cardinal_number": "11"
+    }
+  ],
+  "tokens": 3253,
+  "time": 5.201620101928711
+}

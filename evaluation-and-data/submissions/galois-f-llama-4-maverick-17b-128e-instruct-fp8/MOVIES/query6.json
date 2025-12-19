@@ -1,0 +1,70 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1942,
+      "deathyear": 2018,
+      "runtimeminutes": 127
+    },
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Drama,History,War",
+      "birthyear": 1939,
+      "deathyear": 2014,
+      "runtimeminutes": 169
+    },
+    {
+      "originaltitle": "Hook",
+      "startyear": 1991,
+      "genres": "Adventure,Drama,Family",
+      "birthyear": 1942,
+      "deathyear": 2018,
+      "runtimeminutes": 142
+    },
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1942,
+      "deathyear": 2018,
+      "runtimeminutes": 195
+    },
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1933,
+      "deathyear": 2014,
+      "runtimeminutes": 195
+    },
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1933,
+      "deathyear": 2014,
+      "runtimeminutes": 195
+    },
+    {
+      "originaltitle": "Hook",
+      "startyear": 1991,
+      "genres": "Adventure,Family,Fantasy",
+      "birthyear": 1947,
+      "deathyear": 2014,
+      "runtimeminutes": 144
+    },
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Drama,War",
+      "birthyear": 1946,
+      "deathyear": 2018,
+      "runtimeminutes": 169
+    }
+  ],
+  "tokens": 12218,
+  "time": 80.43739080429077
+}

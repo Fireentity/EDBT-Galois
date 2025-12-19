@@ -1,0 +1,62 @@
+{
+  "result_set": [
+    {
+      "name": "Carlos Soublette (liberal)",
+      "party": "Liberal Party of Venezuela"
+    },
+    {
+      "name": "Antonio Guzm\u001b0n Blanco (liberal)",
+      "party": "Liberal Party (Venezuela)"
+    },
+    {
+      "name": "Antonio Guzm\u001b0n Blanco (liberal)",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\u00fal (liberal)",
+      "party": "Liberal Party of Venezuela (historical)"
+    },
+    {
+      "name": "Raimundo Andueza Palacio (liberal)",
+      "party": "Liberal"
+    },
+    {
+      "name": "Joaqu\u00edn Crespo (liberal)",
+      "party": "Liberal Party of Venezuela (19th century)"
+    },
+    {
+      "name": "Joaqu\u00edn Crespo (liberal)",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Cris\u00f3stomo Falc\u00f3n (liberal)",
+      "party": "Liberal Party (Venezuela)"
+    },
+    {
+      "name": "Jos\u00e9 Tadeo Monagas (liberal)",
+      "party": "Liberal Party"
+    },
+    {
+      "name": "Jos\u00e9 Gregorio Monagas (liberal)",
+      "party": "Liberal Party (Venezuela)"
+    },
+    {
+      "name": "Francisco Linares Alc\u00e1ntara (liberal)",
+      "party": "Liberal Party (Venezuela)"
+    },
+    {
+      "name": "Cipriano Castro",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez (military/liberal)",
+      "party": "Liberal"
+    },
+    {
+      "name": "Isa\u00edas Medina Angarita",
+      "party": "Liberal Party of Venezuela (military)"
+    }
+  ],
+  "tokens": 8316,
+  "time": 20.545768976211548
+}

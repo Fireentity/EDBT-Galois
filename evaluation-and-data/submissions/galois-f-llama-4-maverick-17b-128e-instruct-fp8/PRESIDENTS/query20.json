@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "Federalist Party (USA)",
+      "count(world_presidents.party)": 56
+    }
+  ],
+  "tokens": 19979,
+  "time": 75.75740671157837
+}
