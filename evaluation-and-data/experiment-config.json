@@ -1,14 +1,5 @@
 {
-  "galois-wo-llama-3-3-70b-instruct": {
-    "query_file": "queries_*.sql"
-  },
-  "galois-a-llama-3-3-70b-instruct": {
-    "query_file": "queries_*.sql"
-  },
-  "galois-s-llama-3-3-70b-instruct": {
-    "query_file": "queries_*.sql"
-  },
-  "galois-f-llama-3-3-70b-instruct": {
+  "galois-wo-llama-4-maverick-17b-128e-instruct-fp8": {
     "query_file": "queries_*.sql"
   }
 }
