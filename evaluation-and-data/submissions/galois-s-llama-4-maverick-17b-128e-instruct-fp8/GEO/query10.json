@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Athabasca (shared with Canada)"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Othello"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Mead (shared with Mexico is not true, but with USA and some parts in Mexico is not true; it is on the border of Nevada and Arizona)"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Great Slave Lake"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Superior (shared with Canada)"
+    },
+    {
+      "lake_name": "Lake Michigan-Huron (shared with Canada)"
+    },
+    {
+      "lake_name": "Lake Huron (shared with Canada)"
+    }
+  ],
+  "tokens": 4108,
+  "time": 10.543564319610596
+}

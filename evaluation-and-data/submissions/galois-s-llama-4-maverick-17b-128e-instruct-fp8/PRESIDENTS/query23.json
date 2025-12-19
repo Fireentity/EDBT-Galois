@@ -1,0 +1,62 @@
+{
+  "result_set": [
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1885,
+      "cardinal_number": "17"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": "22"
+    },
+    {
+      "name": "Andrew Johnson",
+      "party": "Democratic",
+      "start_year": 1865,
+      "end_year": 1869,
+      "cardinal_number": "15"
+    },
+    {
+      "name": "Abraham Lincoln",
+      "party": "Democratic",
+      "start_year": 1861,
+      "end_year": 1865,
+      "cardinal_number": "14"
+    },
+    {
+      "name": "James Buchanan",
+      "party": "Democratic",
+      "start_year": 1857,
+      "end_year": 1861,
+      "cardinal_number": "11"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1881,
+      "cardinal_number": "17"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1893,
+      "cardinal_number": "22"
+    },
+    {
+      "name": "Andrew Johnson",
+      "party": "Democratic",
+      "start_year": 1865,
+      "end_year": 1865,
+      "cardinal_number": "15"
+    }
+  ],
+  "tokens": 3740,
+  "time": 17.742011308670044
+}

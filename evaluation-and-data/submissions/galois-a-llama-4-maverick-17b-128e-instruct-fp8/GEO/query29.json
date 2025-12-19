@@ -1,0 +1,114 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 239.1,
+      "population": 39512223
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.3,
+      "population": 11799448
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 181.0,
+      "population": 6732219
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 157.1,
+      "population": 5084127
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "density": 93.8,
+      "population": 5122128
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 206.7,
+      "population": 8631398
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 644.8,
+      "population": 6042718
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "density": 121.7,
+      "population": 21244317
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "density": 108.3,
+      "population": 27469114
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 174.8,
+      "population": 10077331
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 218.4,
+      "population": 10381616
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 174.0,
+      "population": 6910847
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "density": 232.1,
+      "population": 12659682
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 280.1,
+      "population": 12773801
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Tucson",
+      "density": 24.2,
+      "population": 7151502
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Kansas City",
+      "density": 87.3,
+      "population": 6126452
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 106.2,
+      "population": 5893718
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Minneapolis",
+      "density": 71.6,
+      "population": 5671284
+    }
+  ],
+  "tokens": 5867,
+  "time": 23.537302017211914
+}

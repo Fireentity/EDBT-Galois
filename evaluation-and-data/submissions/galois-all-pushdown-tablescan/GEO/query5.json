@@ -1,9 +1,0 @@
-{
-  "result_set": [
-    {
-      "count(usa_state.state_name)": 50
-    }
-  ],
-  "tokens": 1784,
-  "time": 12.841257572174072
-}

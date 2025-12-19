@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Portland"
+    }
+  ],
+  "tokens": 10619,
+  "time": 34.146262645721436
+}

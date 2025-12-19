@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\u00fal",
+      "party": "Liberal"
+    },
+    {
+      "name": "Raimundo Andueza Palacio",
+      "party": "Liberal"
+    },
+    {
+      "name": "Ignacio Andrade",
+      "party": "Liberal"
+    },
+    {
+      "name": "Gualberto Villarroel",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Cris\u00f3stomo Falc\u00f3n",
+      "party": "Liberal"
+    },
+    {
+      "name": "Jos\u00e9 Tadeo Monagas",
+      "party": "Liberal"
+    },
+    {
+      "name": "Jos\u00e9 Gregorio Monagas",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Bautista P\u00e9rez",
+      "party": "Liberal"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Liberal"
+    },
+    {
+      "name": "Carlos Soublette",
+      "party": "Liberal"
+    },
+    {
+      "name": "Joaqu\u00edn Crespo",
+      "party": "Liberal"
+    }
+  ],
+  "tokens": 3171,
+  "time": 5.69743537902832
+}

@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "party": "Acci\u0000f3n Democr\u0000e1tica",
+      "count(world_presidents.party)": 10
+    },
+    {
+      "party": "G\u0000f3mez",
+      "count(world_presidents.party)": 9
+    },
+    {
+      "party": "Dem\u0000f3crata",
+      "count(world_presidents.party)": 4
+    },
+    {
+      "party": "Copei",
+      "count(world_presidents.party)": 3
+    },
+    {
+      "party": "Andino Liberal",
+      "count(world_presidents.party)": 3
+    },
+    {
+      "party": "Independent",
+      "count(world_presidents.party)": 3
+    },
+    {
+      "party": "Dem\u0000f3crata Cristiano",
+      "count(world_presidents.party)": 2
+    },
+    {
+      "party": "Restoraci\u0000f3n Liberal",
+      "count(world_presidents.party)": 1
+    },
+    {
+      "party": "Movimiento Quinta Rep\u0000fablica",
+      "count(world_presidents.party)": 1
+    },
+    {
+      "party": "Castro",
+      "count(world_presidents.party)": 1
+    },
+    {
+      "party": "Perez Jimenez",
+      "count(world_presidents.party)": 1
+    },
+    {
+      "party": "Dictatorship",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 5071,
+  "time": 23.815563678741455
+}

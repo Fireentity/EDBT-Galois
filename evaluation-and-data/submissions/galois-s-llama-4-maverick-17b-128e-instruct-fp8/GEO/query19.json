@@ -1,0 +1,162 @@
+{
+  "result_set": [
+    {
+      "capital": "Indianapolis"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Lansing"
+    },
+    {
+      "capital": "Austin"
+    },
+    {
+      "capital": "Richmond"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Phoenix"
+    },
+    {
+      "capital": "Frankfort"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Portland"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Honolulu"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Denver"
+    },
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Saint Paul"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Richmond was not in the list but is, so we look for the next: Denver was in the list, so we look for the next:  we have it: Portland and we have:  'Frankfort' is in the list, 'Montgomery' is in the list, we have 'Salem' is in the list, 'Tallahassee' is in the list, we can return: 'Portland'}], "
+    },
+    {
+      "capital": "Des Moines"
+    },
+    {
+      "capital": "Jefferson City"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Salem"
+    },
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Topeka"
+    },
+    {
+      "capital": "Baton Rouge"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Cheyenne"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Atlanta"
+    },
+    {
+      "capital": "Raleigh"
+    },
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Sacramento"
+    },
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Oklahoma City"
+    },
+    {
+      "capital": "Salt Lake City"
+    },
+    {
+      "capital": "Boston"
+    },
+    {
+      "capital": "Columbus"
+    }
+  ],
+  "tokens": 2743,
+  "time": 6.50501561164856
+}

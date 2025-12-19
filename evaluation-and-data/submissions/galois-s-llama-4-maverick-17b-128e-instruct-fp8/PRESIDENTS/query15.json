@@ -1,0 +1,162 @@
+{
+  "result_set": [
+    {
+      "name": "George W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "George H. W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "Donald Trump",
+      "party": "Republican"
+    },
+    {
+      "name": "Richard Nixon",
+      "party": "Republican"
+    },
+    {
+      "name": "Ronald Reagan",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "Gerald Ford",
+      "party": "Republican"
+    },
+    {
+      "name": "Abraham Lincoln",
+      "party": "Republican"
+    },
+    {
+      "name": "Ulysses S. Grant",
+      "party": "Republican"
+    },
+    {
+      "name": "Warren G. Harding",
+      "party": "Republican"
+    },
+    {
+      "name": "Calvin Coolidge",
+      "party": "Republican"
+    },
+    {
+      "name": "William McKinley",
+      "party": "Republican"
+    },
+    {
+      "name": "Chester A. Arthur",
+      "party": "Republican"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "party": "Republican"
+    },
+    {
+      "name": "Herbert Hoover",
+      "party": "Republican"
+    },
+    {
+      "name": "Rutherford B. Hayes",
+      "party": "Republican"
+    },
+    {
+      "name": "William Howard Taft",
+      "party": "Republican"
+    },
+    {
+      "name": "James A. Garfield",
+      "party": "Republican"
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Republican"
+    },
+    {
+      "name": "Zachary Taylor",
+      "party": "Republican"
+    },
+    {
+      "name": "James Garfield",
+      "party": "Republican"
+    },
+    {
+      "name": "John Tyler",
+      "party": "Republican"
+    },
+    {
+      "name": "Millard Fillmore",
+      "party": "Republican"
+    },
+    {
+      "name": "Andrew Johnson",
+      "party": "Republican"
+    },
+    {
+      "name": "Chester Arthur",
+      "party": "Republican"
+    },
+    {
+      "name": "James Abram Garfield",
+      "party": "Republican"
+    },
+    {
+      "name": "Chester Alan Arthur",
+      "party": "Republican"
+    },
+    {
+      "name": "Warren Gamaliel Harding",
+      "party": "Republican"
+    },
+    {
+      "name": "Herbert Clark Hoover",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight David Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "Richard Milhous Nixon",
+      "party": "Republican"
+    },
+    {
+      "name": "Gerald Rudolph Ford",
+      "party": "Republican"
+    },
+    {
+      "name": "Ronald Wilson Reagan",
+      "party": "Republican"
+    },
+    {
+      "name": "George Herbert Walker Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "George Walker Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "Donald John Trump",
+      "party": "Republican"
+    },
+    {
+      "name": "Ulysses Simpson Grant",
+      "party": "Republican"
+    },
+    {
+      "name": "Rutherford Birchard Hayes",
+      "party": "Republican"
+    },
+    {
+      "name": "James Earl Carter",
+      "party": "Republican"
+    }
+  ],
+  "tokens": 4770,
+  "time": 15.355245113372803
+}

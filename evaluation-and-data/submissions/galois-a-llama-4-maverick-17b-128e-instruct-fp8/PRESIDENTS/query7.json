@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "United Socialist Party of Venezuela",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 2304,
+  "time": 5.296478509902954
+}

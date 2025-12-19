@@ -1,0 +1,41 @@
+{
+  "result_set": [
+    {
+      "name": "Jos\u0000e Tadeo Monagas",
+      "party": "Conservative",
+      "start_year": 1851,
+      "end_year": 1858,
+      "cardinal_number": "8"
+    },
+    {
+      "name": "Manuel Felipe de Tovar",
+      "party": "Conservative",
+      "start_year": 1859,
+      "end_year": 1861,
+      "cardinal_number": "10"
+    },
+    {
+      "name": "Jos\u0000e Antonio P\u0000e1ez",
+      "party": "Conservative",
+      "start_year": 1861,
+      "end_year": 1863,
+      "cardinal_number": "11"
+    },
+    {
+      "name": "Juli\u0000e1n Castro",
+      "party": "Conservative",
+      "start_year": 1858,
+      "end_year": 1858,
+      "cardinal_number": "9"
+    },
+    {
+      "name": "Juan Cris\u0000f3stomo Falc\u0000f3n",
+      "party": "Conservative",
+      "start_year": 1863,
+      "end_year": 1863,
+      "cardinal_number": "12"
+    }
+  ],
+  "tokens": 3135,
+  "time": 5.426796913146973
+}

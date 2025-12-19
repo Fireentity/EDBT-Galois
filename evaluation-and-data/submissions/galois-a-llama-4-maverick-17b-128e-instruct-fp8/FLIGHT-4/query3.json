@@ -1,0 +1,354 @@
+{
+  "result_set": [
+    {
+      "name": "John F Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "La Guardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 21
+    },
+    {
+      "name": "Newark Liberty International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 18
+    },
+    {
+      "name": "Stewart International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 6
+    },
+    {
+      "name": "Republic Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 128
+    },
+    {
+      "name": "Dutchess County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 178
+    },
+    {
+      "name": "Orange County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 208
+    },
+    {
+      "name": "Randall Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 245
+    },
+    {
+      "name": "Garfields Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 295
+    },
+    {
+      "name": "Sullivan County International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 713
+    },
+    {
+      "name": "Westerlo Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1724
+    },
+    {
+      "name": "Plateau Sky Ranch Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1763
+    },
+    {
+      "name": "Hunter Army Airfield",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1765
+    },
+    {
+      "name": "Schroon Lake Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1800
+    },
+    {
+      "name": "Warren County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1995
+    },
+    {
+      "name": "MacArthur Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 2199
+    },
+    {
+      "name": "Hudson Valley Regional Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 525
+    },
+    {
+      "name": "Sky Acres Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 125
+    },
+    {
+      "name": "Columbia County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 100
+    },
+    {
+      "name": "Poughkeepsie Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 170
+    },
+    {
+      "name": "Grafton Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 742
+    },
+    {
+      "name": "Taconic Sky Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1750
+    },
+    {
+      "name": "Benenson Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 530
+    },
+    {
+      "name": "Earlton Tim's Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 701
+    },
+    {
+      "name": "Withamsville Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 193
+    },
+    {
+      "name": "Schoenlengfeld Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 723
+    },
+    {
+      "name": "Freehold Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 180
+    },
+    {
+      "name": "Knox Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 702
+    },
+    {
+      "name": "Airpark East Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 198
+    },
+    {
+      "name": "Airborne Park Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 530
+    },
+    {
+      "name": "Adirondack Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1800
+    },
+    {
+      "name": "Floyd Bennett Memorial Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1750
+    },
+    {
+      "name": "Oneonta Municipal Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 399
+    },
+    {
+      "name": "Binghamton Regional Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1424
+    },
+    {
+      "name": "Griffiss International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 528
+    },
+    {
+      "name": "Edmond Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1285
+    },
+    {
+      "name": "Brookfield Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1500
+    },
+    {
+      "name": "Clermont Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1200
+    },
+    {
+      "name": "Cooperstown-Westville Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1700
+    },
+    {
+      "name": "Duanesburg Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1750
+    },
+    {
+      "name": "Gansevoort Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 2200
+    },
+    {
+      "name": "Hecla Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1500
+    },
+    {
+      "name": "Kern Valley Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1800
+    },
+    {
+      "name": "Montauk Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1600
+    },
+    {
+      "name": "South Bethlehem Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1400
+    },
+    {
+      "name": "Ticonderoga Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1600
+    },
+    {
+      "name": "Tri-County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1400
+    },
+    {
+      "name": null,
+      "city": "New York",
+      "country": null,
+      "elevation_in_ft": null
+    },
+    {
+      "name": "Schweitzer Field",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1354
+    },
+    {
+      "name": "Barnes County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1709
+    },
+    {
+      "name": "Gouverneur Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1760
+    },
+    {
+      "name": "Kingston-Ulster Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 499
+    },
+    {
+      "name": "Gansevoort Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1000
+    },
+    {
+      "name": "Yellow Creek Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1796
+    },
+    {
+      "name": "Randall Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1004
+    },
+    {
+      "name": "Willsboro Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1957
+    },
+    {
+      "name": "Randall Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 590
+    },
+    {
+      "name": "Stewart International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 787
+    }
+  ],
+  "tokens": 8662,
+  "time": 30.801533460617065
+}

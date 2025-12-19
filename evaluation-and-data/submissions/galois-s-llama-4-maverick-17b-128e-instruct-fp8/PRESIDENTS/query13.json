@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic Action",
+      "count(world_presidents.party)": 8
+    },
+    {
+      "party": "Gomez",
+      "count(world_presidents.party)": 7
+    },
+    {
+      "party": "Junta",
+      "count(world_presidents.party)": 5
+    },
+    {
+      "party": "Andeans",
+      "count(world_presidents.party)": 4
+    },
+    {
+      "party": "COPEI",
+      "count(world_presidents.party)": 3
+    },
+    {
+      "party": "Lopez Contreras",
+      "count(world_presidents.party)": 2
+    }
+  ],
+  "tokens": 4539,
+  "time": 15.466982364654541
+}

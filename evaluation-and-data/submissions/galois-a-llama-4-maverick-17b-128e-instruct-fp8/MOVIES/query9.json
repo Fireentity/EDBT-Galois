@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Christopher Nolan",
+      "(movies.startyear - movies.birthyear)": 62
+    }
+  ],
+  "tokens": 8789,
+  "time": 26.92564082145691
+}

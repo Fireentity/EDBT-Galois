@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 648,
+  "time": 0.8736896514892578
+}

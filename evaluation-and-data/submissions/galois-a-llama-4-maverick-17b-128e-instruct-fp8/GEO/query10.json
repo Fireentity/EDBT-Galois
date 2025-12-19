@@ -1,0 +1,102 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Wallula"
+    },
+    {
+      "lake_name": "Lake Livingston"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Winnebago"
+    },
+    {
+      "lake_name": "Lake Chelan"
+    },
+    {
+      "lake_name": "Devils Lake"
+    },
+    {
+      "lake_name": "Lake Winnibigoshish"
+    },
+    {
+      "lake_name": "Lake Mille Lacs"
+    },
+    {
+      "lake_name": "Toledo Bend Reservoir"
+    },
+    {
+      "lake_name": "Leech Lake"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Pend Oreille"
+    },
+    {
+      "lake_name": "Lake Roosevelt"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Koocanusa"
+    },
+    {
+      "lake_name": "Lake Athabasca"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Fort Peck"
+    },
+    {
+      "lake_name": "Lake Texoma"
+    },
+    {
+      "lake_name": "Lake Coeur d'Alene"
+    },
+    {
+      "lake_name": "Mille Lacs Lake"
+    },
+    {
+      "lake_name": "Lake Francis Case"
+    },
+    {
+      "lake_name": "Lake Othello"
+    },
+    {
+      "lake_name": "Flathead Lake"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Sharpe"
+    },
+    {
+      "lake_name": "Lake Ozette"
+    }
+  ],
+  "tokens": 6533,
+  "time": 18.07739758491516
+}

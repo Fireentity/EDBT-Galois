@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "Movimiento Bolivariano Revolucionario - 200",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 2416,
+  "time": 4.062147617340088
+}

@@ -1,0 +1,57 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "Montana, North Dakota, South Dakota, Nebraska, Iowa, Kansas, Missouri"
+    },
+    {
+      "usa_state_traversed": "Wyoming, South Dakota, Nebraska, Kansas, Oklahoma, Texas"
+    },
+    {
+      "usa_state_traversed": "British Columbia, Washington, Oregon"
+    },
+    {
+      "usa_state_traversed": "Oregon, Idaho, Washington"
+    },
+    {
+      "usa_state_traversed": "Wisconsin, Iowa, Illinois, Indiana, Ohio, West Virginia, Pennsylvania, New York"
+    },
+    {
+      "usa_state_traversed": "Montana, Idaho, Oregon, Washington"
+    },
+    {
+      "usa_state_traversed": "New Mexico, Texas"
+    },
+    {
+      "usa_state_traversed": "Colorado, Kansas, Missouri, Iowa, Illinois, Kentucky, Tennessee, Arkansas, Mississippi"
+    },
+    {
+      "usa_state_traversed": "Alberta, Montana, North Dakota, South Dakota, Nebraska, Iowa, Kansas, Missouri, Illinois, Kentucky"
+    },
+    {
+      "usa_state_traversed": "New York, Pennsylvania, New Jersey, Delaware, Maryland, Washington D.C., Virginia, North Carolina, South Carolina, Georgia, Alabama, Mississippi, Tennessee, Kentucky, Ohio, Indiana, Illinois, Missouri, Iowa, Nebraska, Kansas, Missouri, Iowa, Nebraska, South Dakota, North Dakota, Montana"
+    },
+    {
+      "usa_state_traversed": "Wyoming, Montana, Idaho"
+    },
+    {
+      "usa_state_traversed": "Colorado, Utah, Arizona, Nevada, California"
+    },
+    {
+      "usa_state_traversed": "Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, Louisiana"
+    },
+    {
+      "usa_state_traversed": "Tennessee, Kentucky, Illinois, Missouri, Arkansas, Mississippi, Louisiana"
+    },
+    {
+      "usa_state_traversed": "Pennsylvania, Ohio, West Virginia, Virginia, Kentucky"
+    },
+    {
+      "usa_state_traversed": "New York, Pennsylvania, Ohio, West Virginia, Kentucky, Tennessee, Alabama, Mississippi"
+    },
+    {
+      "usa_state_traversed": "Saskatchewan, North Dakota, South Dakota, Minnesota, Iowa, Wisconsin, Illinois, Indiana, Kentucky, Tennessee, Alabama, Mississippi"
+    }
+  ],
+  "tokens": 4541,
+  "time": 8.034918069839478
+}

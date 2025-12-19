@@ -1,0 +1,516 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 29760000,
+      "area_squared_miles": 66300.0
+    },
+    {
+      "state_name": "Alaska",
+      "population": 2129000,
+      "area_squared_miles": 54084.0
+    },
+    {
+      "state_name": "Texas",
+      "population": 6732000,
+      "area_squared_miles": 113990.0
+    },
+    {
+      "state_name": "Montana",
+      "population": 3990000,
+      "area_squared_miles": 46914.0
+    },
+    {
+      "state_name": "Florida",
+      "population": 19380000,
+      "area_squared_miles": 58400.0
+    },
+    {
+      "state_name": "Georgia",
+      "population": 12820000,
+      "area_squared_miles": 56200.0
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10610000,
+      "area_squared_miles": 64500.0
+    },
+    {
+      "state_name": "Oklahoma",
+      "population": 8948000,
+      "area_squared_miles": 77400.0
+    },
+    {
+      "state_name": "Louisiana",
+      "population": 13670000,
+      "area_squared_miles": 70700.0
+    },
+    {
+      "state_name": "New Mexico",
+      "population": 5900000,
+      "area_squared_miles": 86900.0
+    },
+    {
+      "state_name": "Arizona",
+      "population": 18550000,
+      "area_squared_miles": 96500.0
+    },
+    {
+      "state_name": "Colorado",
+      "population": 4903000,
+      "area_squared_miles": 82000.0
+    },
+    {
+      "state_name": "Oregon",
+      "population": 12878000,
+      "area_squared_miles": 54500.0
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 9980000,
+      "area_squared_miles": 56200.0
+    },
+    {
+      "state_name": "Utah",
+      "population": 6088000,
+      "area_squared_miles": 48400.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 14230000,
+      "area_squared_miles": 53200.0
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5793000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "Oklahoma is not here, actually it is: Oklahoma",
+      "population": 6233000,
+      "area_squared_miles": 42700.0
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 2967000,
+      "area_squared_miles": 46900.0
+    },
+    {
+      "state_name": "Alabama",
+      "population": 10590000,
+      "area_squared_miles": 54400.0
+    },
+    {
+      "state_name": "Missouri",
+      "population": 13280000,
+      "area_squared_miles": 77300.0
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 10530000,
+      "area_squared_miles": 48400.0
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 6043000,
+      "area_squared_miles": 44000.0
+    },
+    {
+      "state_name": "Oregon is not here, actually it is: Washington is not here, actually it is: South Carolina is not here, actually it is:  Oregon",
+      "population": 12878000,
+      "area_squared_miles": 56200.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": 5980000,
+      "area_squared_miles": 49600.0
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 5595000,
+      "area_squared_miles": 45000.0
+    },
+    {
+      "state_name": "West Virginia is not here, actually it is: Virginia",
+      "population": 11770000,
+      "area_squared_miles": 47300.0
+    },
+    {
+      "state_name": "Kansas",
+      "population": 8948000,
+      "area_squared_miles": 54400.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 19450000,
+      "area_squared_miles": 86900.0
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 12878000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "Idaho is not here, actually it is: New Hampshire is not here, actually it is: Iowa",
+      "population": 10610000,
+      "area_squared_miles": 49600.0
+    },
+    {
+      "state_name": "Nevada",
+      "population": 4903000,
+      "area_squared_miles": 42700.0
+    },
+    {
+      "state_name": "Nebraska is not here, actually it is:  New Mexico is not here, actually it is: Missouri",
+      "population": 4903000,
+      "area_squared_miles": 77300.0
+    },
+    {
+      "state_name": "Indiana is not here, actually it is:  Kansas is not here, actually it is: Kentucky",
+      "population": 4903000,
+      "area_squared_miles": 44000.0
+    },
+    {
+      "state_name": "Maine",
+      "population": 2967000,
+      "area_squared_miles": 49600.0
+    },
+    {
+      "state_name": null,
+      "population": null,
+      "area_squared_miles": 47300.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 8908000,
+      "area_squared_miles": 66400.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12878000,
+      "area_squared_miles": 77600.0
+    },
+    {
+      "state_name": "Connecticut is not here, actually it is:  South Dakota is not here, actually it is: North Dakota",
+      "population": 4903000,
+      "area_squared_miles": 54500.0
+    },
+    {
+      "state_name": "Oklahoma is not here, actually it is:  Oklahoma is not here, actually it is:  Wisconsin is not here, actually it is:  Oregon",
+      "population": 8084000,
+      "area_squared_miles": 54500.0
+    },
+    {
+      "state_name": "Oklahoma is not here, actually it is:  Nebraska",
+      "population": 5793000,
+      "area_squared_miles": 78300.0
+    },
+    {
+      "state_name": "Oklahoma is not here, actually it is:  Kansas is not here, actually it is:  Nebraska is not here, actually it is: Nebraska",
+      "population": 5793000,
+      "area_squared_miles": 77300.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 8536000,
+      "area_squared_miles": 42755.0
+    },
+    {
+      "state_name": "Delaware is not here, actually it is:  Rhode Island is not here, actually it is:  New Jersey is not here, actually it is:  Hawaii",
+      "population": 1367000,
+      "area_squared_miles": 24800.0
+    },
+    {
+      "state_name": "New Hampshire is not here, actually it is:  Vermont is not here, actually it is:  Massachusetts is not here, actually it is:  Rhode Island is not here, actually it is:  New Hampshire is not here, actually it is:  Vermont is not here, actually it is:  Massachusetts",
+      "population": 6043000,
+      "area_squared_miles": 33200.0
+    },
+    {
+      "state_name": "Vermont is not here, actually it is:  Massachusetts is not here, actually it is:  Rhode Island is not here, actually it is:  Connecticut",
+      "population": 6832000,
+      "area_squared_miles": 33200.0
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 8882000,
+      "area_squared_miles": 24800.0
+    },
+    {
+      "state_name": "North Dakota is not here, actually it is:  South Dakota",
+      "population": 4903000,
+      "area_squared_miles": 78200.0
+    },
+    {
+      "state_name": "North Dakota",
+      "population": 5793000,
+      "area_squared_miles": 121590.0
+    },
+    {
+      "state_name": "South Dakota is not here, actually it is:  West Virginia is not here, actually it is:  New York is not here, actually it is:  West Virginia is not here, actually it is:  New York is not here, actually it is:  West Virginia is not here, actually it is:  New York",
+      "population": 8536000,
+      "area_squared_miles": 77100.0
+    },
+    {
+      "state_name": "New York",
+      "population": 18550000,
+      "area_squared_miles": 54475.0
+    },
+    {
+      "state_name": "Rhode Island is not here, actually it is:  Connecticut is not here, actually it is:  Massachusetts is not here, actually it is:  New Jersey is not here, actually it is:  Connecticut is not here, actually it is:  Massachusetts is not here, actually it is:  New Jersey is not here, actually it is:  Rhode Island is not here, actually it is:  Connecticut is not here, actually it is:  Massachusetts is not here, actually it is:  New Jersey is not here, actually it is:  Rhode Island is not here, actually it is:  Connecticut is not here, actually it is:  Massachusetts is not here, actually it is:  New Jersey is not here, actually it is:  Rhode Island",
+      "population": 6043000,
+      "area_squared_miles": 24800.0
+    },
+    {
+      "state_name": "Ohio",
+      "population": 6732000,
+      "area_squared_miles": 33216.0
+    },
+    {
+      "state_name": "Virginia is not here, actually it is:  North Carolina is not here, actually it is:  North Carolina is not here, actually it is:  Virginia is not here, actually it is:  North Carolina is not here, actually it is:  Virginia is not here, actually it is:  North Carolina",
+      "population": 11770000,
+      "area_squared_miles": 64500.0
+    },
+    {
+      "state_name": null,
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Alaska is not here, actually it is: Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska",
+      "population": 29760000,
+      "area_squared_miles": 261797.0
+    },
+    {
+      "state_name": "Utah is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is:  Alaska is not here, actually it is",
+      "population": 2129000,
+      "area_squared_miles": 54084.0
+    },
+    {
+      "state_name": "Alaska",
+      "population": 731000,
+      "area_squared_miles": 261797.0
+    },
+    {
+      "state_name": "New York",
+      "population": 19453561,
+      "area_squared_miles": 54475.0
+    },
+    {
+      "state_name": "Montana",
+      "population": 1061196,
+      "area_squared_miles": 46914.0
+    },
+    {
+      "state_name": "Texas",
+      "population": 28995881,
+      "area_squared_miles": 113990.0
+    },
+    {
+      "state_name": "North Dakota",
+      "population": 760077,
+      "area_squared_miles": 121590.0
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5758736,
+      "area_squared_miles": 82000.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12671821,
+      "area_squared_miles": 77600.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 7535401,
+      "area_squared_miles": 53200.0
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 2961279,
+      "area_squared_miles": 45000.0
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 4467673,
+      "area_squared_miles": 44000.0
+    },
+    {
+      "state_name": "Maine",
+      "population": 1360301,
+      "area_squared_miles": 49600.0
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 892508,
+      "area_squared_miles": 77100.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077331,
+      "area_squared_miles": 86900.0
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5893718,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "New Hampshire",
+      "population": 1344212,
+      "area_squared_miles": 33200.0
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 1423201,
+      "area_squared_miles": 24800.0
+    },
+    {
+      "state_name": "Rhode Island",
+      "population": 1453734,
+      "area_squared_miles": 24800.0
+    },
+    {
+      "state_name": "Delaware",
+      "population": 1412977,
+      "area_squared_miles": 24800.0
+    },
+    {
+      "state_name": "Hawaii",
+      "population": 1283581,
+      "area_squared_miles": 24800.0
+    },
+    {
+      "state_name": "South Dakota",
+      "population": 4217737,
+      "area_squared_miles": 54500.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6811700,
+      "area_squared_miles": 48400.0
+    },
+    {
+      "state_name": "Nevada",
+      "population": 1618700,
+      "area_squared_miles": 45337.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 6239894,
+      "area_squared_miles": 41220.0
+    },
+    {
+      "state_name": "Ohio",
+      "population": 12830632,
+      "area_squared_miles": 34917.0
+    },
+    {
+      "state_name": "Vermont",
+      "population": 1792147,
+      "area_squared_miles": 33200.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 8537673,
+      "area_squared_miles": 32395.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 7029917,
+      "area_squared_miles": 24800.0
+    },
+    {
+      "state_name": "Wyoming",
+      "population": 760077,
+      "area_squared_miles": 121590.0
+    },
+    {
+      "state_name": "Nebraska",
+      "population": 2915888,
+      "area_squared_miles": 77796.0
+    },
+    {
+      "state_name": "Kansas",
+      "population": 6086215,
+      "area_squared_miles": 71300.0
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10488084,
+      "area_squared_miles": 64500.0
+    },
+    {
+      "state_name": "New Hampshire",
+      "population": 1360301,
+      "area_squared_miles": 49600.0
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 2961275,
+      "area_squared_miles": 45000.0
+    },
+    {
+      "state_name": "Oklahoma",
+      "population": 2943108,
+      "area_squared_miles": 77300.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12807060,
+      "area_squared_miles": 66400.0
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8583913,
+      "area_squared_miles": 47300.0
+    },
+    {
+      "state_name": "New Mexico",
+      "population": 2124433,
+      "area_squared_miles": 86900.0
+    },
+    {
+      "state_name": "Louisiana",
+      "population": 4648794,
+      "area_squared_miles": 70700.0
+    },
+    {
+      "state_name": "California",
+      "population": 39512223,
+      "area_squared_miles": 66300.0
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10439388,
+      "area_squared_miles": 64500.0
+    },
+    {
+      "state_name": "South Dakota",
+      "population": 892508,
+      "area_squared_miles": 78200.0
+    },
+    {
+      "state_name": "Oregon",
+      "population": 5084757,
+      "area_squared_miles": 56200.0
+    },
+    {
+      "state_name": "Florida",
+      "population": 2124433,
+      "area_squared_miles": 58400.0
+    },
+    {
+      "state_name": "Missouri",
+      "population": 6137428,
+      "area_squared_miles": 77300.0
+    },
+    {
+      "state_name": "",
+      "population": 779094,
+      "area_squared_miles": 121590.0
+    }
+  ],
+  "tokens": 16050,
+  "time": 54.171696186065674
+}

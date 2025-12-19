@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "G\u00fcnter Grass",
+      "(movies.startyear - movies.birthyear)": 66
+    }
+  ],
+  "tokens": 8423,
+  "time": 25.541720628738403
+}
