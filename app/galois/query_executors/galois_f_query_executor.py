@@ -12,6 +12,7 @@ class GaloisFQueryExecutor:
     def __init__(self,
                  llm: Union[StructuredOutputIBMLLM, StructuredOutputLLM],
                  threshold: float,
+                 logical_op_threshold: float,
                  max_scan_iterations: int,
                  low_confidence_initial_user_prompt: str,
                  low_confidence_initial_system_prompt: str,
@@ -31,7 +32,7 @@ class GaloisFQueryExecutor:
         self.root_operator = JoinBreakerOperator(
             child_operator=ConditionalPushdownOperator(
                 estimator_llm=llm,
-                threshold=threshold,
+                threshold=logical_op_threshold,
                 filter_confidence_system_prompt=filter_confidence_system_prompt,
                 filter_confidence_user_prompt=filter_confidence_user_prompt,
                 child_operator=ConditionalScannerOperator(

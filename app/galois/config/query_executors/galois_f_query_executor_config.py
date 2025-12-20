@@ -10,6 +10,7 @@ class GaloisFQueryExecutorConfig(BaseModel):
     kind: Literal["galois-f"]
     llm: Union[IBMStructuredOutputLLMConfig, StructuredOutputLLMConfig] = Field(discriminator="kind")
     threshold: float
+    logical_op_threshold: float = 0.6
     max_scan_iterations: int
     low_confidence_initial_user_prompt: str
     low_confidence_initial_system_prompt: str
@@ -30,6 +31,7 @@ class GaloisFQueryExecutorConfig(BaseModel):
         return GaloisFQueryExecutor(
             llm=self.llm.to_runtime(),
             threshold=self.threshold,
+            logical_op_threshold=self.logical_op_threshold,
             max_scan_iterations=self.max_scan_iterations,
             low_confidence_initial_user_prompt=self.low_confidence_initial_user_prompt,
             low_confidence_initial_system_prompt=self.low_confidence_initial_system_prompt,
