@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002
+    },
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002
+    },
+    {
+      "originaltitle": "The Terminal",
+      "startyear": 2004
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005
+    },
+    {
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005
+    },
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012
+    }
+  ],
+  "tokens": 1158,
+  "time": 2.476571798324585
+}

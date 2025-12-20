@@ -1,0 +1,276 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39512223,
+      "area_squared_miles": 155909.7
+    },
+    {
+      "state_name": "Texas",
+      "population": 28054356,
+      "area_squared_miles": 122461.3
+    },
+    {
+      "state_name": "Florida",
+      "population": 25832259,
+      "area_squared_miles": 119282.9
+    },
+    {
+      "state_name": "New York",
+      "population": 19552860,
+      "area_squared_miles": 110567.3
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12671821,
+      "area_squared_miles": 98335.2
+    },
+    {
+      "state_name": "Illinois",
+      "population": 6956215,
+      "area_squared_miles": 58969.7
+    },
+    {
+      "state_name": "Georgia",
+      "population": 8535519,
+      "area_squared_miles": 70565.4
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 7043196,
+      "area_squared_miles": 83179.0
+    },
+    {
+      "state_name": "Ohio",
+      "population": 6785528,
+      "area_squared_miles": 69881.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 6732219,
+      "area_squared_miles": 68709.4
+    },
+    {
+      "state_name": "Missouri",
+      "population": 6642245,
+      "area_squared_miles": 56554.9
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6504626,
+      "area_squared_miles": 56374.1
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6268443,
+      "area_squared_miles": 55858.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 5894121,
+      "area_squared_miles": 52596.2
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5758736,
+      "area_squared_miles": 50726.0
+    },
+    {
+      "state_name": "Arizona",
+      "population": 5630481,
+      "area_squared_miles": 49896.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 5594091,
+      "area_squared_miles": 48436.0
+    },
+    {
+      "state_name": "Virginia",
+      "population": 5466215,
+      "area_squared_miles": 47124.0
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5392958,
+      "area_squared_miles": 46936.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 5333449,
+      "area_squared_miles": 45242.0
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5281002,
+      "area_squared_miles": 44743.0
+    },
+    {
+      "state_name": "Alabama",
+      "population": 5148744,
+      "area_squared_miles": 43821.0
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5137447,
+      "area_squared_miles": 43020.0
+    },
+    {
+      "state_name": "Oregon",
+      "population": 5055400,
+      "area_squared_miles": 42463.0
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 4991118,
+      "area_squared_miles": 42397.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": 4903185,
+      "area_squared_miles": 41996.0
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 4873552,
+      "area_squared_miles": 41773.0
+    },
+    {
+      "state_name": "Oklahoma",
+      "population": 4844225,
+      "area_squared_miles": 41258.0
+    },
+    {
+      "state_name": "Utah",
+      "population": 4779795,
+      "area_squared_miles": 40407.0
+    },
+    {
+      "state_name": "Nevada",
+      "population": 4765592,
+      "area_squared_miles": 40223.0
+    },
+    {
+      "state_name": "New Mexico",
+      "population": 4751616,
+      "area_squared_miles": 39490.0
+    },
+    {
+      "state_name": null,
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Washington",
+      "population": 9895869,
+      "area_squared_miles": 170382.6
+    },
+    {
+      "state_name": "Maine",
+      "population": 8533138,
+      "area_squared_miles": 137267.9
+    },
+    {
+      "state_name": "Vermont",
+      "population": 6791179,
+      "area_squared_miles": 122517.9
+    },
+    {
+      "state_name": "New Hampshire",
+      "population": 6651060,
+      "area_squared_miles": 109788.6
+    },
+    {
+      "state_name": "Oregon",
+      "population": 6829174,
+      "area_squared_miles": 100210.9
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6268443,
+      "area_squared_miles": 95988.7
+    },
+    {
+      "state_name": "Iowa",
+      "population": 6045680,
+      "area_squared_miles": 95637.7
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 5894121,
+      "area_squared_miles": 86471.0
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5758736,
+      "area_squared_miles": 82178.8
+    },
+    {
+      "state_name": "Maryland",
+      "population": 5594091,
+      "area_squared_miles": 78163.0
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5392958,
+      "area_squared_miles": 70555.0
+    },
+    {
+      "state_name": "Alabama",
+      "population": 5148744,
+      "area_squared_miles": 66552.8
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 4873552,
+      "area_squared_miles": 64107.0
+    },
+    {
+      "state_name": "Nevada",
+      "population": 4765592,
+      "area_squared_miles": 63949.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": 4903185,
+      "area_squared_miles": 62576.0
+    },
+    {
+      "state_name": "Delaware",
+      "population": 2814578,
+      "area_squared_miles": 94534.9
+    },
+    {
+      "state_name": null,
+      "population": null,
+      "area_squared_miles": 94534.9
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 7043196,
+      "area_squared_miles": 94534.9
+    },
+    {
+      "state_name": "Ohio",
+      "population": 6785528,
+      "area_squared_miles": 90709.7
+    },
+    {
+      "state_name": "Michigan",
+      "population": 7043196,
+      "area_squared_miles": 83179.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 5594091,
+      "area_squared_miles": 60456.0
+    },
+    {
+      "state_name": "Mass",
+      "population": 5894121,
+      "area_squared_miles": 52596.2
+    }
+  ],
+  "tokens": 12670,
+  "time": 38.91833853721619
+}

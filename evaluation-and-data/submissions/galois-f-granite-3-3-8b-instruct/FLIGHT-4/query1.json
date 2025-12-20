@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "name": "Auckland Airport"
+    },
+    {
+      "name": "Atqasuk Airport"
+    },
+    {
+      "name": "Ted Stevens Anchorage International Airport"
+    },
+    {
+      "name": "Alghafoul Airport"
+    },
+    {
+      "name": "Ted Stevens Anchorage International Airport"
+    },
+    {
+      "name": "Ellington Field"
+    },
+    {
+      "name": "Alejandro Velasco Astete International Airport"
+    },
+    {
+      "name": "Asheville Regional Airport"
+    },
+    {
+      "name": "Al Maktoum International Airport"
+    },
+    {
+      "name": "Aberdeen Airport"
+    },
+    {
+      "name": "Aksaray Havalimani"
+    },
+    {
+      "name": "Bahamasair"
+    },
+    {
+      "name": "Bobby D. Abrams Regional Airport"
+    },
+    {
+      "name": "Bahamasair Hub"
+    }
+  ],
+  "tokens": 30438,
+  "time": 54.231247663497925
+}

@@ -1,0 +1,33 @@
+{
+  "result_set": [
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Australia and New Zealand"
+    },
+    {
+      "region": "Europe"
+    },
+    {
+      "region": "Antarctica"
+    },
+    {
+      "region": "Polynesia"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Middle Africa"
+    }
+  ],
+  "tokens": 66174,
+  "time": 235.82546520233154
+}

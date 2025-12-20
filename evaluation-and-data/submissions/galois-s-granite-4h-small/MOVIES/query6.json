@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Adventure, Drama, War",
+      "birthyear": 1946,
+      "deathyear": 2011,
+      "runtimeminutes": 169
+    }
+  ],
+  "tokens": 1999,
+  "time": 5.307673215866089
+}

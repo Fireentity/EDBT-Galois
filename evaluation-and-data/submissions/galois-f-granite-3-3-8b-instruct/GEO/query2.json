@@ -1,0 +1,234 @@
+{
+  "result_set": [
+    {
+      "city_name": "Austin"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "Jacksonville"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "San Diego"
+    },
+    {
+      "city_name": "Dallas"
+    },
+    {
+      "city_name": "San Jose"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Indianapolis"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Houston"
+    },
+    {
+      "city_name": "Philadelphia"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Seattle"
+    },
+    {
+      "city_name": "Denver"
+    },
+    {
+      "city_name": "Portland"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Mesa"
+    },
+    {
+      "city_name": "Virginia Beach"
+    },
+    {
+      "city_name": "Cleveland"
+    },
+    {
+      "city_name": "Oklahoma City"
+    },
+    {
+      "city_name": "Albuquerque"
+    },
+    {
+      "city_name": "Tucson"
+    },
+    {
+      "city_name": "Aurora"
+    },
+    {
+      "city_name": "Fresno"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Long Beach"
+    },
+    {
+      "city_name": "Kansas City"
+    },
+    {
+      "city_name": "Garland"
+    },
+    {
+      "city_name": "Wichita"
+    },
+    {
+      "city_name": "Laredo"
+    },
+    {
+      "city_name": "Arlington"
+    },
+    {
+      "city_name": "Colorado Springs"
+    },
+    {
+      "city_name": "Fort Wayne"
+    },
+    {
+      "city_name": "Jersey City"
+    },
+    {
+      "city_name": "Omaha"
+    },
+    {
+      "city_name": "Miami"
+    },
+    {
+      "city_name": "Tulsa"
+    },
+    {
+      "city_name": "Cincinnati"
+    },
+    {
+      "city_name": "Raleigh"
+    },
+    {
+      "city_name": "Bakersfield"
+    },
+    {
+      "city_name": "Fremont"
+    },
+    {
+      "city_name": "Anaheim"
+    },
+    {
+      "city_name": "Santa Ana"
+    },
+    {
+      "city_name": "Buffalo"
+    },
+    {
+      "city_name": "Irvine"
+    },
+    {
+      "city_name": "San Bernardino"
+    },
+    {
+      "city_name": "St. Paul"
+    },
+    {
+      "city_name": "Louisville"
+    },
+    {
+      "city_name": "Gilbert"
+    },
+    {
+      "city_name": "Huntington Beach"
+    },
+    {
+      "city_name": "Chula Vista"
+    },
+    {
+      "city_name": "Corpus Christi"
+    },
+    {
+      "city_name": "Oxnard"
+    },
+    {
+      "city_name": "El Paso"
+    },
+    {
+      "city_name": "New Orleans"
+    },
+    {
+      "city_name": "Chesapeake"
+    },
+    {
+      "city_name": "Durham"
+    },
+    {
+      "city_name": "Glendale"
+    },
+    {
+      "city_name": "San Francisco"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Santa Clarita"
+    },
+    {
+      "city_name": "Riverside"
+    },
+    {
+      "city_name": "Modesto"
+    },
+    {
+      "city_name": "Richmond"
+    },
+    {
+      "city_name": "Hayward"
+    },
+    {
+      "city_name": "Ontario"
+    },
+    {
+      "city_name": "Elk Grove"
+    },
+    {
+      "city_name": "Salinas"
+    },
+    {
+      "city_name": "Santa Rosa"
+    },
+    {
+      "city_name": "Fontana"
+    },
+    {
+      "city_name": "Moreno Valley"
+    },
+    {
+      "city_name": "Glendale"
+    },
+    {
+      "city_name": "Palmdale"
+    },
+    {
+      "city_name": "Oceanside"
+    }
+  ],
+  "tokens": 65253,
+  "time": 75.31829380989075
+}

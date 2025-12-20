@@ -1,0 +1,108 @@
+{
+  "result_set": [
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.3,
+      "population": 11570871
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 181.0,
+      "population": 6483802
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 153.9,
+      "population": 6549352
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 202.9,
+      "population": 9535483
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 174.8,
+      "population": 9938444
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "density": 169.5,
+      "population": 9687653
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 840.2,
+      "population": 6692824
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 204.5,
+      "population": 8260405
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 596.3,
+      "population": 5773552
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 196.1,
+      "population": 9535483
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 284.3,
+      "population": 12702379
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "density": 350.6,
+      "population": 18801310
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 105.2,
+      "population": 5686986
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 153.9,
+      "population": 6346105
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.3,
+      "population": 11536504
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 174.8,
+      "population": 9883640
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 204.5,
+      "population": 8001024
+    }
+  ],
+  "tokens": 15183,
+  "time": 98.75542449951172
+}

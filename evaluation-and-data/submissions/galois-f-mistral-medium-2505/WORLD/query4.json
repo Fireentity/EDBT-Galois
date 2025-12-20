@@ -1,0 +1,57 @@
+{
+  "result_set": [
+    {
+      "region": "Oceania"
+    },
+    {
+      "region": "Middle East"
+    },
+    {
+      "region": "Eastern Asia"
+    },
+    {
+      "region": "Southern Europe"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Australia and New Zealand"
+    },
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Central Africa"
+    },
+    {
+      "region": "Latin America"
+    },
+    {
+      "region": "Polynesia"
+    },
+    {
+      "region": "Western Africa"
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Melanesia"
+    },
+    {
+      "region": "British Islands"
+    },
+    {
+      "region": "Western Europe"
+    },
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Micronesia"
+    }
+  ],
+  "tokens": 103568,
+  "time": 383.7241954803467
+}

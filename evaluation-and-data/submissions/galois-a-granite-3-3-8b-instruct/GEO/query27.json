@@ -1,0 +1,11 @@
+{
+  "result_set": [
+    {
+      "state_name": "New York",
+      "population": 19453561,
+      "capital": "New York"
+    }
+  ],
+  "tokens": 9939,
+  "time": 26.749195337295532
+}

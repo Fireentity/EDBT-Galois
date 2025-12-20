@@ -1,0 +1,75 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Iliamna Lake"
+    },
+    {
+      "lake_name": "Lake Okeechobee"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Champlain"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Lake Perris"
+    },
+    {
+      "lake_name": "Lake Sam Rayburn"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Winnebago"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake of the Woods"
+    },
+    {
+      "lake_name": "Lake Pontchartrain"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Red Lake"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Havasu"
+    },
+    {
+      "lake_name": "Salton Sea"
+    }
+  ],
+  "tokens": 41480,
+  "time": 107.86813187599182
+}

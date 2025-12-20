@@ -1,0 +1,96 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography,Crime,Drama",
+      "birthyear": 1942
+    },
+    {
+      "originaltitle": "The Terminal",
+      "startyear": 2004,
+      "genres": "Comedy,Drama,Romance",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1956
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005,
+      "genres": "Action,Drama,History,Thriller",
+      "birthyear": 1933
+    },
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Action,Adventure",
+      "birthyear": 1944
+    },
+    {
+      "originaltitle": "The Adventures of Tintin: The Secret of the Unicorn",
+      "startyear": 2011,
+      "genres": "Action,Adventure,Animation,Family,Mystery",
+      "birthyear": 1965
+    },
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Drama,War",
+      "birthyear": 1957
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Drama,History,Thriller",
+      "birthyear": 1966
+    },
+    {
+      "originaltitle": "The BFG",
+      "startyear": 2016,
+      "genres": "Adventure,Family,Fantasy",
+      "birthyear": 1949
+    },
+    {
+      "originaltitle": "The Post",
+      "startyear": 2017,
+      "genres": "Drama,History,Thriller",
+      "birthyear": 1926
+    },
+    {
+      "originaltitle": "Ready Player One",
+      "startyear": 2018,
+      "genres": "Adventure,Sci-Fi",
+      "birthyear": 1971
+    },
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Action,Crime,Mystery,Sci-Fi,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "A.I. Artificial Intelligence",
+      "startyear": 2001,
+      "genres": "Adventure,Drama,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "West Side Story",
+      "startyear": 2021,
+      "genres": "Drama,Musical,Romance",
+      "birthyear": 1959
+    }
+  ],
+  "tokens": 8644,
+  "time": 32.54754829406738
+}

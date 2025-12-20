@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic Action",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 902,
+  "time": 1.097325086593628
+}

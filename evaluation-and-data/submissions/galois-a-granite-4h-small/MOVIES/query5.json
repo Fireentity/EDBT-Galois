@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Adventure, Drama, War",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "The Adventures of Tintin",
+      "startyear": 2011,
+      "genres": "Adventure, Drama, Fantasy",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "The Post",
+      "startyear": 2017,
+      "genres": "Drama, Mystery, Thriller",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 1060,
+  "time": 3.9865894317626953
+}

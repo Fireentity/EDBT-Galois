@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic Action",
+      "count(world_presidents.party)": 7
+    },
+    {
+      "party": "Military",
+      "count(world_presidents.party)": 6
+    },
+    {
+      "party": "COPEI",
+      "count(world_presidents.party)": 3
+    }
+  ],
+  "tokens": 2778,
+  "time": 14.985657930374146
+}

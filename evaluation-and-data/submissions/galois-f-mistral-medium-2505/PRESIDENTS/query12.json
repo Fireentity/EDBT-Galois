@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "party": "Military",
+      "count(world_presidents.party)": 8
+    },
+    {
+      "party": "Liberal",
+      "count(world_presidents.party)": 8
+    },
+    {
+      "party": "Liberal Party",
+      "count(world_presidents.party)": 3
+    },
+    {
+      "party": "Independent",
+      "count(world_presidents.party)": 3
+    },
+    {
+      "party": "Conservative Party",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 8286,
+  "time": 36.369462966918945
+}

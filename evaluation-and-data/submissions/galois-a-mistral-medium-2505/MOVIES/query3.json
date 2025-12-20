@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jailhouse Rock",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The House of the Seven Hawks",
+      "startyear": 1959
+    },
+    {
+      "originaltitle": "The Hound of the Baskervilles",
+      "startyear": 1959
+    },
+    {
+      "originaltitle": "The Gallant Hours",
+      "startyear": 1960
+    },
+    {
+      "originaltitle": "The Golden Arrow",
+      "startyear": 1962
+    },
+    {
+      "originaltitle": "The Horror of It All",
+      "startyear": 1963
+    },
+    {
+      "originaltitle": "The Truth About Spring",
+      "startyear": 1965
+    },
+    {
+      "originaltitle": "The Last Challenge",
+      "startyear": 1967
+    }
+  ],
+  "tokens": 1223,
+  "time": 7.122467517852783
+}

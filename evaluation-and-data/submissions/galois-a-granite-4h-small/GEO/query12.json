@@ -1,0 +1,102 @@
+{
+  "result_set": [
+    {
+      "state_name": "Illinois"
+    },
+    {
+      "state_name": "Massachusetts"
+    },
+    {
+      "state_name": "Missouri"
+    },
+    {
+      "state_name": "Ohio"
+    },
+    {
+      "state_name": "Vermont"
+    },
+    {
+      "state_name": "Connecticut"
+    },
+    {
+      "state_name": "Virginia"
+    },
+    {
+      "state_name": "Colorado"
+    },
+    {
+      "state_name": "Maryland"
+    },
+    {
+      "state_name": "Oregon"
+    },
+    {
+      "state_name": "Minnesota"
+    },
+    {
+      "state_name": "Kentucky"
+    },
+    {
+      "state_name": "Tennessee"
+    },
+    {
+      "state_name": "New Hampshire"
+    },
+    {
+      "state_name": "Maine"
+    },
+    {
+      "state_name": "New Jersey"
+    },
+    {
+      "state_name": "Wisconsin"
+    },
+    {
+      "state_name": "Indiana"
+    },
+    {
+      "state_name": "Pennsylvania"
+    },
+    {
+      "state_name": "Alabama"
+    },
+    {
+      "state_name": "South Carolina"
+    },
+    {
+      "state_name": "North Carolina"
+    },
+    {
+      "state_name": "Georgia"
+    },
+    {
+      "state_name": "Iowa"
+    },
+    {
+      "state_name": "Kansas"
+    },
+    {
+      "state_name": "Nebraska"
+    },
+    {
+      "state_name": "Nevada"
+    },
+    {
+      "state_name": "New Mexico"
+    },
+    {
+      "state_name": "North Dakota"
+    },
+    {
+      "state_name": "South Dakota"
+    },
+    {
+      "state_name": "West Virginia"
+    },
+    {
+      "state_name": "Wyoming"
+    }
+  ],
+  "tokens": 2757,
+  "time": 19.226089000701904
+}

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Crater Lake"
+    },
+    {
+      "lake_name": "Caspian Sea"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Baikal"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    }
+  ],
+  "tokens": 3221,
+  "time": 4.787105321884155
+}

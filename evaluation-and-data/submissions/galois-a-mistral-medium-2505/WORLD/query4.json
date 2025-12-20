@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "region": "Australia and New Zealand"
+    },
+    {
+      "region": "Southern and Central Asia"
+    },
+    {
+      "region": "South America"
+    },
+    {
+      "region": "Polynesia"
+    },
+    {
+      "region": "Antarctica"
+    },
+    {
+      "region": "Caribbean"
+    }
+  ],
+  "tokens": 18512,
+  "time": 157.06032538414001
+}

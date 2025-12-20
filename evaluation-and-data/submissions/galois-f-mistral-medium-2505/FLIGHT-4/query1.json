@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "name": "Amsterdam Airport Schiphol"
+    },
+    {
+      "name": "Logan International Airport"
+    },
+    {
+      "name": "Ronald Reagan Washington National Airport"
+    },
+    {
+      "name": "Newark Liberty International Airport"
+    },
+    {
+      "name": "Leonardo da Vinci International Airport"
+    },
+    {
+      "name": "Hong Kong International Airport"
+    },
+    {
+      "name": "John F Kennedy International Airport"
+    },
+    {
+      "name": "La Guardia"
+    },
+    {
+      "name": "Miami International Airport"
+    },
+    {
+      "name": "Philadelphia International Airport"
+    },
+    {
+      "name": "Shanghai Pudong International Airport"
+    },
+    {
+      "name": "San Francisco International Airport"
+    },
+    {
+      "name": "Singapore Changi Airport"
+    },
+    {
+      "name": "Sydney Kingsford Smith International Airport"
+    },
+    {
+      "name": "Taiwan Taoyuan International Airport"
+    },
+    {
+      "name": "Vancouver International Airport"
+    }
+  ],
+  "tokens": 15882,
+  "time": 41.803165674209595
+}

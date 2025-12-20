@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Australia and New Zealand"
+    },
+    {
+      "region": "Polynesia"
+    },
+    {
+      "region": "Antarctica"
+    }
+  ],
+  "tokens": 22024,
+  "time": 203.54646468162537
+}

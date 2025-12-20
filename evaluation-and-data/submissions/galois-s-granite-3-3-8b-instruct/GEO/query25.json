@@ -1,0 +1,101 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alaska",
+      "capital": "Juneau",
+      "area_squared_miles": 155909.7
+    },
+    {
+      "state_name": "Alaska",
+      "capital": "Anchorage",
+      "area_squared_miles": 122461.3
+    },
+    {
+      "state_name": "Hawaii",
+      "capital": "Honolulu",
+      "area_squared_miles": 57963.5
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "area_squared_miles": 107067.5
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "area_squared_miles": 110567.3
+    },
+    {
+      "state_name": "Hawaii",
+      "capital": "Honolulu",
+      "area_squared_miles": 122461.3
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "area_squared_miles": 147093.8
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "area_squared_miles": 113594.0
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "area_squared_miles": 121298.1
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "area_squared_miles": 170382.6
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "area_squared_miles": 121401.3
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "area_squared_miles": 173790.7
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "area_squared_miles": 122517.9
+    },
+    {
+      "state_name": "Maine",
+      "capital": "Augusta",
+      "area_squared_miles": 119282.6
+    },
+    {
+      "state_name": "North Dakota",
+      "capital": "Bismarck",
+      "area_squared_miles": 155952.5
+    },
+    {
+      "state_name": "South Dakota",
+      "capital": "Pierre",
+      "area_squared_miles": 110567.3
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "area_squared_miles": 147093.8
+    },
+    {
+      "state_name": "West Virginia",
+      "capital": "Charleston",
+      "area_squared_miles": 173790.7
+    },
+    {
+      "state_name": "Mississippi",
+      "capital": "Jackson",
+      "area_squared_miles": 119781.5
+    }
+  ],
+  "tokens": 7876,
+  "time": 24.74395728111267
+}

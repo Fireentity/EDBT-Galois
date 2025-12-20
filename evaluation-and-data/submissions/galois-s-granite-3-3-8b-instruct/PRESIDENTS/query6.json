@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "1",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Hugo Chavez",
+      "start_year": 1999,
+      "end_year": 2013,
+      "cardinal_number": "2",
+      "party": "Fifth Republic Movement"
+    },
+    {
+      "name": "Nicolas Maduro",
+      "start_year": 2013,
+      "end_year": 2017,
+      "cardinal_number": "3",
+      "party": "United Socialist Party of Venezuela"
+    }
+  ],
+  "tokens": 1506,
+  "time": 2.452798843383789
+}

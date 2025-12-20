@@ -1,0 +1,146 @@
+{
+  "result_set": [
+    {
+      "name": "Woodrow Wilson",
+      "party": "Democratic",
+      "start_year": 1913,
+      "end_year": 1913,
+      "cardinal_number": "28"
+    },
+    {
+      "name": "Woodrow Wilson",
+      "party": "Democratic",
+      "start_year": 1917,
+      "end_year": 1921,
+      "cardinal_number": "29"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933,
+      "end_year": 1945,
+      "cardinal_number": "32"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1937,
+      "end_year": 1949,
+      "cardinal_number": "33"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1941,
+      "end_year": 1953,
+      "cardinal_number": "34"
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1945,
+      "end_year": 1953,
+      "cardinal_number": "35"
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1949,
+      "end_year": 1961,
+      "cardinal_number": "36"
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1963,
+      "end_year": 1965,
+      "cardinal_number": "37"
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1965,
+      "end_year": 1969,
+      "cardinal_number": "38"
+    },
+    {
+      "name": "Jimmy Carter",
+      "party": "Democratic",
+      "start_year": 1977,
+      "end_year": 1977,
+      "cardinal_number": "39"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933,
+      "end_year": 1941,
+      "cardinal_number": "32"
+    },
+    {
+      "name": "Woodrow Wilson",
+      "party": "Democratic",
+      "start_year": 1913,
+      "end_year": 1923,
+      "cardinal_number": "30"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1929,
+      "end_year": 1929,
+      "cardinal_number": "31"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933,
+      "end_year": 1937,
+      "cardinal_number": "32"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1937,
+      "end_year": 1941,
+      "cardinal_number": "33"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1941,
+      "end_year": 1945,
+      "cardinal_number": "34"
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1945,
+      "end_year": 1949,
+      "cardinal_number": "35"
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1949,
+      "end_year": 1953,
+      "cardinal_number": "36"
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": 1963,
+      "cardinal_number": "37"
+    },
+    {
+      "name": "Jimmy Carter",
+      "party": "Democratic",
+      "start_year": 1977,
+      "end_year": 1981,
+      "cardinal_number": "39"
+    }
+  ],
+  "tokens": 6323,
+  "time": 26.782930850982666
+}

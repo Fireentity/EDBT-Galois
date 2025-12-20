@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "Woodrow Wilson",
+      "party": "Democratic",
+      "start_year": 1913,
+      "end_year": 1913,
+      "cardinal_number": "42"
+    },
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933,
+      "end_year": 1933,
+      "cardinal_number": "46"
+    }
+  ],
+  "tokens": 2787,
+  "time": 4.394931316375732
+}

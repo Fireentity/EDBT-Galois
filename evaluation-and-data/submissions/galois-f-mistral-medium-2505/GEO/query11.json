@@ -1,0 +1,87 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "Colorado, Kansas, Oklahoma, Arkansas"
+    },
+    {
+      "usa_state_traversed": "Iowa"
+    },
+    {
+      "usa_state_traversed": "Pennsylvania, West Virginia, Ohio, Kentucky, Indiana, Illinois"
+    },
+    {
+      "usa_state_traversed": "Montana, North Dakota, South Dakota, Nebraska, Iowa, Kansas, Missouri"
+    },
+    {
+      "usa_state_traversed": "Texas"
+    },
+    {
+      "usa_state_traversed": "Washington, Oregon"
+    },
+    {
+      "usa_state_traversed": "New Mexico, Texas"
+    },
+    {
+      "usa_state_traversed": "New York"
+    },
+    {
+      "usa_state_traversed": "Wyoming, Montana, North Dakota"
+    },
+    {
+      "usa_state_traversed": "Louisiana"
+    },
+    {
+      "usa_state_traversed": "Texas, Louisiana, Arkansas"
+    },
+    {
+      "usa_state_traversed": "Alaska"
+    },
+    {
+      "usa_state_traversed": "Arkansas"
+    },
+    {
+      "usa_state_traversed": "Kentucky, Tennessee"
+    },
+    {
+      "usa_state_traversed": "Indiana"
+    },
+    {
+      "usa_state_traversed": "Arkansas, Louisiana"
+    },
+    {
+      "usa_state_traversed": "Texas, Louisiana"
+    },
+    {
+      "usa_state_traversed": "Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, Louisiana"
+    },
+    {
+      "usa_state_traversed": "Wyoming, Idaho, Washington"
+    },
+    {
+      "usa_state_traversed": "New Mexico, Texas, Oklahoma"
+    },
+    {
+      "usa_state_traversed": "Tennessee, Alabama, Kentucky, Mississippi"
+    },
+    {
+      "usa_state_traversed": "Colorado, Kansas, New Mexico, Oklahoma"
+    },
+    {
+      "usa_state_traversed": "Kentucky, Tennessee, Utah, Wyoming, Colorado"
+    },
+    {
+      "usa_state_traversed": "Nebraska, South Dakota, Wyoming"
+    },
+    {
+      "usa_state_traversed": "Colorado, New Mexico, Texas"
+    },
+    {
+      "usa_state_traversed": "Arizona, California, Colorado, Nevada, Utah"
+    },
+    {
+      "usa_state_traversed": "Mississippi"
+    }
+  ],
+  "tokens": 42505,
+  "time": 102.33468723297119
+}

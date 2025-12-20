@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic-Republican",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 2196,
+  "time": 21.887248992919922
+}

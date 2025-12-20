@@ -1,0 +1,121 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39538223,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Texas",
+      "population": 29145505,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Florida",
+      "population": 21477737,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "New York",
+      "population": 19745289,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12702379,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12802023,
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11799448,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10711908,
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10488084,
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Michigan",
+      "population": 9938444,
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 8791894,
+      "capital": "Trenton"
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8631393,
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "Washington",
+      "population": 7693600,
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7151502,
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 6892503,
+      "capital": "Boston"
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6910840,
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6785528,
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6177224,
+      "capital": "Annapolis"
+    },
+    {
+      "state_name": "Missouri",
+      "population": 6137428,
+      "capital": "Jefferson City"
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5822434,
+      "capital": "Madison"
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5773714,
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5706494,
+      "capital": "Saint Paul"
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5118425,
+      "capital": "Columbia"
+    }
+  ],
+  "tokens": 31203,
+  "time": 72.09500765800476
+}

@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 127
+    },
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Biography, Drama, History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 195
+    },
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Action,Drama,War",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 169
+    },
+    {
+      "originaltitle": "Amistad",
+      "startyear": 1997,
+      "genres": "Drama,History",
+      "birthyear": 1936,
+      "deathyear": 2023,
+      "runtimeminutes": 155
+    }
+  ],
+  "tokens": 3896,
+  "time": 12.140789270401001
+}

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Columbia"
+    }
+  ],
+  "tokens": 15894,
+  "time": 54.574416399002075
+}

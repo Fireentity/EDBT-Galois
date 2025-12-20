@@ -1,0 +1,74 @@
+{
+  "result_set": [
+    {
+      "state_name": "New York",
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis"
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge"
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston"
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City"
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines"
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford"
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City"
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul"
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton"
+    }
+  ],
+  "tokens": 4062,
+  "time": 23.5434627532959
+}

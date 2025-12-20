@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "Whig",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 1915,
+  "time": 21.441987991333008
+}

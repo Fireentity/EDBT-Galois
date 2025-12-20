@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "population": 3951222
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5758736
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 5893718
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "population": 5893718
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7151502
+    }
+  ],
+  "tokens": 4746,
+  "time": 6.495425701141357
+}

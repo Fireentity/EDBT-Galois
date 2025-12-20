@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "Liberal",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 1820,
+  "time": 4.155967473983765
+}

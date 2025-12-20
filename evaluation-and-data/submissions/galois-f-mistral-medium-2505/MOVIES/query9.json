@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Martin Scorsese",
+      "(movies.startyear - movies.birthyear)": 70
+    }
+  ],
+  "tokens": 21286,
+  "time": 87.61666512489319
+}

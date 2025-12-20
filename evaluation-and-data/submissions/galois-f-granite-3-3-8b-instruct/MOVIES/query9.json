@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Steven Spielberg",
+      "(movies.startyear - movies.birthyear)": 111
+    }
+  ],
+  "tokens": 6407,
+  "time": 11.523729801177979
+}

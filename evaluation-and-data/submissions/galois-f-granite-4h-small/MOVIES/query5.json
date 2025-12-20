@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography,Crime,Drama",
+      "birthyear": 1939
+    },
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Action, Adventure, Sci-Fi",
+      "birthyear": 1956
+    }
+  ],
+  "tokens": 3232,
+  "time": 25.92204737663269
+}

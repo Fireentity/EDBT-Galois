@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Crater Lake"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    }
+  ],
+  "tokens": 2400,
+  "time": 3.2608253955841064
+}

@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "population": 3011525
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "population": 3080156
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "population": 3155070
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "population": 3271616
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3956987
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "population": 4237262
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 4903185
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5773714
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 5893718
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "population": 6129444
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7151502
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7614893
+    }
+  ],
+  "tokens": 34890,
+  "time": 42.053969860076904
+}

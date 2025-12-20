@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "PSUV",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 1108,
+  "time": 3.424403190612793
+}

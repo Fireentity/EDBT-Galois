@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "The Young in Heart",
+      "startyear": 1953
+    },
+    {
+      "originaltitle": "The Lost Patrol",
+      "startyear": 1954
+    },
+    {
+      "originaltitle": "The Tin Star",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The Girl in the Red Velvet Swing",
+      "startyear": 1955
+    },
+    {
+      "originaltitle": "The Last Wagon",
+      "startyear": 1956
+    },
+    {
+      "originaltitle": "The Eddie Duchin Story",
+      "startyear": 1956
+    }
+  ],
+  "tokens": 2687,
+  "time": 4.130225658416748
+}

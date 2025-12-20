@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "Fifth Republic Movement",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 1730,
+  "time": 4.919313669204712
+}

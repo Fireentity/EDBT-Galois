@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "avg(country.gnp)": 2.1,
+      "sum(country.population)": 299414
+    }
+  ],
+  "tokens": 1036,
+  "time": 1.5754923820495605
+}

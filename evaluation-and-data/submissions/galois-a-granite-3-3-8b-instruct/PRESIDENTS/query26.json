@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic",
+      "count_star()": 18
+    },
+    {
+      "party": "Republican",
+      "count_star()": 5
+    }
+  ],
+  "tokens": 3571,
+  "time": 16.209670305252075
+}

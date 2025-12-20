@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Francis Ford Coppola",
+      "(movies.startyear - movies.birthyear)": 65
+    }
+  ],
+  "tokens": 10859,
+  "time": 88.78502345085144
+}

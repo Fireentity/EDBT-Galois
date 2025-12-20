@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933,
+      "end_year": 1945,
+      "cardinal_number": "32"
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": 1963,
+      "cardinal_number": "35"
+    }
+  ],
+  "tokens": 2136,
+  "time": 5.79237699508667
+}

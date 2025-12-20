@@ -1,0 +1,117 @@
+{
+  "result_set": [
+    {
+      "capital": "Boston"
+    },
+    {
+      "capital": "Phoenix"
+    },
+    {
+      "capital": "Honolulu"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Denver"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Lansing"
+    },
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Indianapolis"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Jefferson City"
+    },
+    {
+      "capital": "Baton Rouge"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Raleigh"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Atlanta"
+    },
+    {
+      "capital": "Sacramento"
+    },
+    {
+      "capital": "Austin"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Saint Paul"
+    },
+    {
+      "capital": "Columbus"
+    },
+    {
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Oklahoma City"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Richmond"
+    }
+  ],
+  "tokens": 3230,
+  "time": 9.113177299499512
+}

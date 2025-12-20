@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Clear Lake"
+    },
+    {
+      "lake_name": "Shasta Lake"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    }
+  ],
+  "tokens": 1495,
+  "time": 1.8095753192901611
+}

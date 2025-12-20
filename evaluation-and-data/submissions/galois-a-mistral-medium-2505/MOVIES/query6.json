@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Action,Adventure,Sci-Fi,Thriller",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 127
+    },
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Drama,History,War",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 195
+    },
+    {
+      "originaltitle": "Hook",
+      "startyear": 1991,
+      "genres": "Adventure,Family,Fantasy",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 142
+    },
+    {
+      "originaltitle": "The Lost World: Jurassic Park",
+      "startyear": 1997,
+      "genres": "Adventure,Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 129
+    },
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Drama,History,War",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 169
+    },
+    {
+      "originaltitle": "Amistad",
+      "startyear": 1997,
+      "genres": "Drama,History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 155
+    }
+  ],
+  "tokens": 1841,
+  "time": 11.106414079666138
+}

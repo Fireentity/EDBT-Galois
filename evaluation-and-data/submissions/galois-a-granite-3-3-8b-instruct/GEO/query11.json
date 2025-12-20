@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": ""
+    },
+    {
+      "usa_state_traversed": "Alaska"
+    },
+    {
+      "usa_state_traversed": "California"
+    }
+  ],
+  "tokens": 7735,
+  "time": 19.13124108314514
+}

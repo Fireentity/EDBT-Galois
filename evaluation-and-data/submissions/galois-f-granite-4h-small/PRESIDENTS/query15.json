@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "name": "Abraham Lincoln",
+      "party": "Republican"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "George H. W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "George W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "Rutherford B. Hayes",
+      "party": "Republican"
+    },
+    {
+      "name": "Ulysses S. Grant",
+      "party": "Republican"
+    },
+    {
+      "name": "Warren G. Harding",
+      "party": "Republican"
+    },
+    {
+      "name": "William Howard Taft",
+      "party": "Republican"
+    },
+    {
+      "name": "William McKinley",
+      "party": "Republican"
+    }
+  ],
+  "tokens": 4994,
+  "time": 18.710277318954468
+}

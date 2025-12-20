@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge"
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City"
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    }
+  ],
+  "tokens": 5986,
+  "time": 13.17610502243042
+}

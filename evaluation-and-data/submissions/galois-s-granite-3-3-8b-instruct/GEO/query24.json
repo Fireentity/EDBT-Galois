@@ -1,0 +1,196 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39512223,
+      "area_squared_miles": 155909.7
+    },
+    {
+      "state_name": "Texas",
+      "population": 28054356,
+      "area_squared_miles": 122461.3
+    },
+    {
+      "state_name": "Florida",
+      "population": 25832259,
+      "area_squared_miles": 119282.9
+    },
+    {
+      "state_name": "New York",
+      "population": 19552860,
+      "area_squared_miles": 110567.3
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12671821,
+      "area_squared_miles": 98335.2
+    },
+    {
+      "state_name": "Illinois",
+      "population": 6956215,
+      "area_squared_miles": 58969.7
+    },
+    {
+      "state_name": "Georgia",
+      "population": 8535519,
+      "area_squared_miles": 70565.4
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 7043196,
+      "area_squared_miles": 83179.0
+    },
+    {
+      "state_name": "Ohio",
+      "population": 6785528,
+      "area_squared_miles": 69881.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 6732219,
+      "area_squared_miles": 68709.4
+    },
+    {
+      "state_name": "Missouri",
+      "population": 6642245,
+      "area_squared_miles": 56554.9
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6504626,
+      "area_squared_miles": 56374.1
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6268443,
+      "area_squared_miles": 55858.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 5894121,
+      "area_squared_miles": 52596.2
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5758736,
+      "area_squared_miles": 50720.7
+    },
+    {
+      "state_name": "Maryland",
+      "population": 5630481,
+      "area_squared_miles": 49896.6
+    },
+    {
+      "state_name": "Virginia",
+      "population": 5594483,
+      "area_squared_miles": 48217.4
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5466862,
+      "area_squared_miles": 47254.9
+    },
+    {
+      "state_name": "Washington",
+      "population": 5392958,
+      "area_squared_miles": 46936.1
+    },
+    {
+      "state_name": "Arizona",
+      "population": 5287884,
+      "area_squared_miles": 45242.4
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5137494,
+      "area_squared_miles": 44746.3
+    },
+    {
+      "state_name": "Oregon",
+      "population": 5051197,
+      "area_squared_miles": 43821.6
+    },
+    {
+      "state_name": "Alabama",
+      "population": 4903185,
+      "area_squared_miles": 43020.6
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 4876529,
+      "area_squared_miles": 42433.7
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 4844225,
+      "area_squared_miles": 42390.2
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 4765591,
+      "area_squared_miles": 41996.3
+    },
+    {
+      "state_name": "Iowa",
+      "population": 4751616,
+      "area_squared_miles": 41773.9
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 4670724,
+      "area_squared_miles": 41258.9
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 4648794,
+      "area_squared_miles": 40407.9
+    },
+    {
+      "state_name": "Utah",
+      "population": 4533374,
+      "area_squared_miles": 40223.9
+    },
+    {
+      "state_name": "Kansas",
+      "population": 4426088,
+      "area_squared_miles": 39898.0
+    },
+    {
+      "state_name": null,
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Washington",
+      "population": 9895884,
+      "area_squared_miles": 170382.6
+    },
+    {
+      "state_name": "Alaska",
+      "population": 29145536,
+      "area_squared_miles": 116070.0
+    },
+    {
+      "state_name": "California",
+      "population": 7267706,
+      "area_squared_miles": 170382.6
+    },
+    {
+      "state_name": "Florida",
+      "population": 29761493,
+      "area_squared_miles": 122461.3
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12801989,
+      "area_squared_miles": 56374.1
+    },
+    {
+      "state_name": "New York",
+      "population": 21477737,
+      "area_squared_miles": 119282.9
+    }
+  ],
+  "tokens": 9366,
+  "time": 19.525116443634033
+}

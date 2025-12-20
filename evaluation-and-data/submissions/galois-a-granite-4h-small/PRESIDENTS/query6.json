@@ -1,0 +1,83 @@
+{
+  "result_set": [
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "start_year": 1959,
+      "end_year": 1999,
+      "cardinal_number": "1",
+      "party": "AD"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "start_year": 1964,
+      "end_year": 1964,
+      "cardinal_number": "2",
+      "party": "AD"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1973,
+      "end_year": 1974,
+      "cardinal_number": "3",
+      "party": "AD"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "start_year": 1979,
+      "end_year": 1979,
+      "cardinal_number": "4",
+      "party": "COPEI"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "start_year": 1984,
+      "end_year": 1984,
+      "cardinal_number": "5",
+      "party": "AD"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1989,
+      "end_year": 1989,
+      "cardinal_number": "6",
+      "party": "AD"
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": 1993,
+      "cardinal_number": "7",
+      "party": "COPEI"
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "8",
+      "party": "COPEI"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999,
+      "end_year": 2002,
+      "cardinal_number": "9",
+      "party": "PSUV"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999,
+      "end_year": 2013,
+      "cardinal_number": "10",
+      "party": "PSUV"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013,
+      "end_year": 2013,
+      "cardinal_number": "11",
+      "party": "PSUV"
+    }
+  ],
+  "tokens": 1961,
+  "time": 13.226583242416382
+}

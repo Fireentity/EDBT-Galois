@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jailhouse Rock",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The House of the Seven Hawks",
+      "startyear": 1959
+    },
+    {
+      "originaltitle": "The Hound of the Baskervilles",
+      "startyear": 1959
+    },
+    {
+      "originaltitle": "The Gallant Hours",
+      "startyear": 1960
+    },
+    {
+      "originaltitle": "The Horsehunters",
+      "startyear": 1960
+    },
+    {
+      "originaltitle": "The Golden Arrow",
+      "startyear": 1962
+    },
+    {
+      "originaltitle": "The Sword of Ali Baba",
+      "startyear": 1965
+    },
+    {
+      "originaltitle": "The Last Challenge",
+      "startyear": 1967
+    }
+  ],
+  "tokens": 1755,
+  "time": 7.935712575912476
+}

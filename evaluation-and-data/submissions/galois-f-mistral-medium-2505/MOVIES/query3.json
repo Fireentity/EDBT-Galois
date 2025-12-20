@@ -1,0 +1,50 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jailhouse Rock",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The House of the Seven Hawks",
+      "startyear": 1959
+    },
+    {
+      "originaltitle": "Vengeance Valley",
+      "startyear": 1951
+    },
+    {
+      "originaltitle": "The Prisoner of Zenda",
+      "startyear": 1952
+    },
+    {
+      "originaltitle": "The Adventures of Quentin Durward",
+      "startyear": 1955
+    },
+    {
+      "originaltitle": "Ten Thousand Bedrooms",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "Killers of Kilimanjaro",
+      "startyear": 1959
+    },
+    {
+      "originaltitle": "The Horizontal Lieutenant",
+      "startyear": 1962
+    },
+    {
+      "originaltitle": "The Golden Head",
+      "startyear": 1964
+    },
+    {
+      "originaltitle": "That Funny Feeling",
+      "startyear": 1965
+    },
+    {
+      "originaltitle": "The Truth About Spring",
+      "startyear": 1965
+    }
+  ],
+  "tokens": 16369,
+  "time": 75.59576368331909
+}

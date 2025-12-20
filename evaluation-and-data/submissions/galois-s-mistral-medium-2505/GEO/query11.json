@@ -1,0 +1,129 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "Arkansas"
+    },
+    {
+      "usa_state_traversed": "Alabama"
+    },
+    {
+      "usa_state_traversed": "Columbia"
+    },
+    {
+      "usa_state_traversed": "James"
+    },
+    {
+      "usa_state_traversed": "Cimarron"
+    },
+    {
+      "usa_state_traversed": "Ohio"
+    },
+    {
+      "usa_state_traversed": "Willamette"
+    },
+    {
+      "usa_state_traversed": "Rio Grande"
+    },
+    {
+      "usa_state_traversed": "Green"
+    },
+    {
+      "usa_state_traversed": "Missouri"
+    },
+    {
+      "usa_state_traversed": "Yukon"
+    },
+    {
+      "usa_state_traversed": "Nechako"
+    },
+    {
+      "usa_state_traversed": "Albemarle"
+    },
+    {
+      "usa_state_traversed": "San Joaquin"
+    },
+    {
+      "usa_state_traversed": "Red"
+    },
+    {
+      "usa_state_traversed": "Hudson"
+    },
+    {
+      "usa_state_traversed": "St. Lawrence"
+    },
+    {
+      "usa_state_traversed": "Mobile"
+    },
+    {
+      "usa_state_traversed": "Detroit"
+    },
+    {
+      "usa_state_traversed": "Canadian"
+    },
+    {
+      "usa_state_traversed": "Sacramento"
+    },
+    {
+      "usa_state_traversed": "Kuskokw"
+    },
+    {
+      "usa_state_traversed": "Mississippi"
+    },
+    {
+      "usa_state_traversed": "Atchafalaya"
+    },
+    {
+      "usa_state_traversed": "Platte"
+    },
+    {
+      "usa_state_traversed": "Kuskokwim"
+    },
+    {
+      "usa_state_traversed": "Altamaha"
+    },
+    {
+      "usa_state_traversed": "Trinity"
+    },
+    {
+      "usa_state_traversed": "Colorado"
+    },
+    {
+      "usa_state_traversed": "Tennessee"
+    },
+    {
+      "usa_state_traversed": "Pearl"
+    },
+    {
+      "usa_state_traversed": "Snake"
+    },
+    {
+      "usa_state_traversed": "Chattahoochee"
+    },
+    {
+      "usa_state_traversed": "Neches"
+    },
+    {
+      "usa_state_traversed": "St. Johns"
+    },
+    {
+      "usa_state_traversed": "Brazos"
+    },
+    {
+      "usa_state_traversed": "White"
+    },
+    {
+      "usa_state_traversed": "Susquehanna"
+    },
+    {
+      "usa_state_traversed": "Wabash"
+    },
+    {
+      "usa_state_traversed": "Savannah"
+    },
+    {
+      "usa_state_traversed": "Coosa"
+    }
+  ],
+  "tokens": 11999,
+  "time": 84.88237023353577
+}

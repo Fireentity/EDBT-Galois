@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "Mississippi"
+    },
+    {
+      "usa_state_traversed": "Missouri"
+    }
+  ],
+  "tokens": 1421,
+  "time": 5.438636541366577
+}

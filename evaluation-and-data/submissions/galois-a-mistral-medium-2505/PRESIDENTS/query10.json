@@ -1,0 +1,41 @@
+{
+  "result_set": [
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action",
+      "start_year": 1984,
+      "end_year": 1999,
+      "cardinal_number": "53rd"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "Democratic Action",
+      "start_year": 1979,
+      "end_year": 1984,
+      "cardinal_number": "52nd"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "party": "Democratic Action",
+      "start_year": 1964,
+      "end_year": 1969,
+      "cardinal_number": "50th"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action",
+      "start_year": 1945,
+      "end_year": 1958,
+      "cardinal_number": "49th"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "Democratic Action",
+      "start_year": 1969,
+      "end_year": 1974,
+      "cardinal_number": "51st"
+    }
+  ],
+  "tokens": 2114,
+  "time": 8.043744564056396
+}
