@@ -1,0 +1,264 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York City",
+      "population": 8405837,
+      "country_name": "USA",
+      "state_name": "New York"
+    },
+    {
+      "city_name": "Los Angeles",
+      "population": 3990456,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Chicago",
+      "population": 2698459,
+      "country_name": "USA",
+      "state_name": "Illinois"
+    },
+    {
+      "city_name": "Houston",
+      "population": 2313531,
+      "country_name": "USA",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Phoenix",
+      "population": 1732125,
+      "country_name": "USA",
+      "state_name": "Arizona"
+    },
+    {
+      "city_name": "Philadelphia",
+      "country_name": "USA",
+      "population": 1493479,
+      "state_name": "Pennsylvania"
+    },
+    {
+      "city_name": "San Antonio",
+      "country_name": "USA",
+      "population": 1513263,
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "San Diego",
+      "country_name": "USA",
+      "population": 1425694,
+      "state_name": "California"
+    },
+    {
+      "city_name": "Dallas",
+      "country_name": "USA",
+      "population": 1347776,
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "San Jose",
+      "country_name": "USA",
+      "population": 1037113,
+      "state_name": "California"
+    },
+    {
+      "city_name": "Austin",
+      "country_name": "USA",
+      "population": 967000,
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Jacksonville",
+      "country_name": "USA",
+      "population": 944477,
+      "state_name": "Florida"
+    },
+    {
+      "city_name": "San Francisco",
+      "country_name": "USA",
+      "population": 884271,
+      "state_name": "California"
+    },
+    {
+      "city_name": "Indianapolis",
+      "country_name": "USA",
+      "population": 872680,
+      "state_name": "Indiana"
+    },
+    {
+      "city_name": "Columbus",
+      "country_name": "USA",
+      "population": 892800,
+      "state_name": "Ohio"
+    },
+    {
+      "city_name": "Fort Worth",
+      "country_name": "USA",
+      "population": 925000,
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Charlotte",
+      "country_name": "USA",
+      "population": 886475,
+      "state_name": "North Carolina"
+    },
+    {
+      "city_name": "Memphis",
+      "country_name": "USA",
+      "population": 633104,
+      "state_name": "Tennessee"
+    },
+    {
+      "city_name": "Boston",
+      "country_name": "USA",
+      "population": 694583,
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Baltimore",
+      "country_name": "USA",
+      "population": 621849,
+      "state_name": "Maryland"
+    },
+    {
+      "city_name": "Seattle",
+      "country_name": "USA",
+      "population": "730400",
+      "state_name": "Washington"
+    },
+    {
+      "city_name": "Denver",
+      "country_name": "USA",
+      "population": "716492",
+      "state_name": "Colorado"
+    },
+    {
+      "city_name": "Washington D.C.",
+      "country_name": "USA",
+      "population": "702455",
+      "state_name": "District of Columbia"
+    },
+    {
+      "city_name": "Milwaukee",
+      "country_name": "USA",
+      "population": "595351",
+      "state_name": "Wisconsin"
+    },
+    {
+      "city_name": "Portland",
+      "country_name": "USA",
+      "population": "653100",
+      "state_name": "Oregon"
+    },
+    {
+      "city_name": "Oklahoma City",
+      "country_name": "USA",
+      "population": "649327",
+      "state_name": "Oklahoma"
+    },
+    {
+      "city_name": "Nashville",
+      "country_name": "USA",
+      "population": "691084",
+      "state_name": "Tennessee"
+    },
+    {
+      "city_name": "Kansas City",
+      "country_name": "USA",
+      "population": "491918",
+      "state_name": "Missouri"
+    },
+    {
+      "city_name": "St. Louis",
+      "country_name": "USA",
+      "population": "302838",
+      "state_name": "Missouri"
+    },
+    {
+      "city_name": "Raleigh",
+      "country_name": "USA",
+      "population": "479332",
+      "state_name": "North Carolina"
+    },
+    {
+      "city_name": "Miami",
+      "country_name": "USA",
+      "population": "463347",
+      "state_name": "Florida"
+    },
+    {
+      "city_name": "Oakland",
+      "country_name": "USA",
+      "population": "425097",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Minneapolis",
+      "country_name": "USA",
+      "population": "428296",
+      "state_name": "Minnesota"
+    },
+    {
+      "city_name": "Tulsa",
+      "country_name": "USA",
+      "population": "403090",
+      "state_name": "Oklahoma"
+    },
+    {
+      "city_name": "New Orleans",
+      "country_name": "USA",
+      "population": "393292",
+      "state_name": "Louisiana"
+    },
+    {
+      "city_name": "Cleveland",
+      "country_name": "USA",
+      "population": "385809",
+      "state_name": "Ohio"
+    },
+    {
+      "city_name": "Sacramento",
+      "country_name": "USA",
+      "population": "495000",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Atlanta",
+      "country_name": "USA",
+      "population": "498715",
+      "state_name": "Georgia"
+    },
+    {
+      "city_name": "Pittsburgh",
+      "country_name": "USA",
+      "population": "302400",
+      "state_name": "Pennsylvania"
+    },
+    {
+      "city_name": "Detroit",
+      "country_name": "USA",
+      "population": "677116",
+      "state_name": "Michigan"
+    },
+    {
+      "city_name": "El Paso",
+      "country_name": "USA",
+      "population": "694827",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Virginia Beach",
+      "country_name": "USA",
+      "population": "450435",
+      "state_name": "Virginia"
+    },
+    {
+      "city_name": "Colorado Springs",
+      "country_name": "USA",
+      "population": "465101",
+      "state_name": "Colorado"
+    }
+  ],
+  "tokens": 6212,
+  "time": 37.86669707298279
+}

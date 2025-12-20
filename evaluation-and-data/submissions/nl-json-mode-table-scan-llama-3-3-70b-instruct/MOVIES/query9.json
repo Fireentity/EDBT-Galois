@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "director": "John Ford",
+      "birthyear": 1894
+    },
+    {
+      "director": "John Huston",
+      "birthyear": 1906
+    },
+    {
+      "birthyear": 1888,
+      "director": "D.W. Griffith"
+    },
+    {
+      "birthyear": 1880,
+      "director": "Edward Raymond Turner"
+    }
+  ],
+  "tokens": 1835,
+  "time": 7.081256866455078
+}

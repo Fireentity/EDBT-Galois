@@ -1,0 +1,96 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 31800,
+      "country_name": "United States",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58000,
+      "country_name": "United States",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 23600,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25700,
+      "country_name": "United States",
+      "state_name": "Ohio"
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": 19400,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 4400,
+      "country_name": "United States",
+      "state_name": "Utah"
+    },
+    {
+      "lake_name": "Lake Mead",
+      "area_squared_km": 640,
+      "country_name": "United States",
+      "state_name": "Arizona"
+    },
+    {
+      "lake_name": "Lake Powell",
+      "area_squared_km": 658,
+      "country_name": "United States",
+      "state_name": "Arizona"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 496,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake George",
+      "area_squared_km": 120,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Lake Sakakawea",
+      "area_squared_km": "1480",
+      "country_name": "United States",
+      "state_name": "North Dakota"
+    },
+    {
+      "lake_name": "Lake Oahe",
+      "area_squared_km": "3730",
+      "country_name": "United States",
+      "state_name": "North Dakota"
+    },
+    {
+      "lake_name": "Lake Pontchartrain",
+      "area_squared_km": "1890",
+      "country_name": "United States",
+      "state_name": "Louisiana"
+    },
+    {
+      "lake_name": "Lake Winnibigoshish",
+      "area_squared_km": 39,
+      "country_name": "United States",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Lake Chelan",
+      "area_squared_km": "135",
+      "country_name": "United States",
+      "state_name": "Washington"
+    }
+  ],
+  "tokens": 4708,
+  "time": 19.26134729385376
+}

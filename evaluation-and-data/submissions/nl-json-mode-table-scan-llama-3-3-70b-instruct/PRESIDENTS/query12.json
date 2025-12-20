@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "Conservative Party",
+      "count": 4
+    },
+    {
+      "party": "Liberal Party",
+      "count": 5
+    }
+  ],
+  "tokens": 677,
+  "time": 2.6516060829162598
+}

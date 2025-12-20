@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "government_form": "Federal Republic",
+      "count": 5
+    },
+    {
+      "government_form": "Republic",
+      "count": 23
+    },
+    {
+      "government_form": "Constitutional monarchy",
+      "count": 2
+    },
+    {
+      "government_form": "Islamic Republic",
+      "count": 1
+    },
+    {
+      "government_form": "Monarchy",
+      "count": 2
+    },
+    {
+      "government_form": "Federal Islamic Republic",
+      "count": 1
+    }
+  ],
+  "tokens": 1037,
+  "time": 6.14731240272522
+}

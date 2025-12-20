@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "name": "Amsterdam Airport Schiphol"
+    },
+    {
+      "name": "Rotterdam The Hague Airport"
+    },
+    {
+      "name": "Vlieland Airport"
+    },
+    {
+      "name": "Schiphol Airport"
+    }
+  ],
+  "tokens": 1804,
+  "time": 5.478213310241699
+}

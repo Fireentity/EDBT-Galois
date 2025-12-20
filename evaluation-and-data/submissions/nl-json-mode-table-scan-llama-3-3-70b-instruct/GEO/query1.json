@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "state_name": "New Mexico",
+      "area_squared_miles": 121669
+    },
+    {
+      "state_name": "New Mexico",
+      "area_squared_miles": null
+    },
+    {
+      "area_squared_miles": "121592",
+      "state_name": "New Mexico"
+    }
+  ],
+  "tokens": 2211,
+  "time": 6.139400005340576
+}

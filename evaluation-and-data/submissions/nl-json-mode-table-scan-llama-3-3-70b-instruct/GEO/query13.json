@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Charlevoix"
+    },
+    {
+      "lake_name": "Mullett Lake"
+    },
+    {
+      "lake_name": "Houghton Lake"
+    },
+    {
+      "lake_name": "Lake Leelanau"
+    },
+    {
+      "lake_name": "Lake Allegan"
+    },
+    {
+      "lake_name": "Manistique Lake"
+    },
+    {
+      "lake_name": "Torch Lake"
+    },
+    {
+      "lake_name": "Long Lake"
+    }
+  ],
+  "tokens": 2956,
+  "time": 10.825193881988525
+}

@@ -1,0 +1,33 @@
+{
+  "result_set": [
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Western Europe"
+    },
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Australia and Oceania"
+    },
+    {
+      "region": "Eastern Europe"
+    },
+    {
+      "region": "Eastern Asia"
+    },
+    {
+      "region": "South America"
+    },
+    {
+      "region": "Middle East"
+    },
+    {
+      "region": "Sub-Saharan Africa"
+    }
+  ],
+  "tokens": 2425,
+  "time": 29.869439363479614
+}

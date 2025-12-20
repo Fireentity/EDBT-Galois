@@ -1,0 +1,72 @@
+{
+  "result_set": [
+    {
+      "name": "James Buchanan",
+      "party": "Democratic",
+      "start_year": 1857,
+      "end_year": 1861,
+      "cardinal_number": "15th"
+    },
+    {
+      "name": "Andrew Johnson",
+      "party": "Democratic",
+      "start_year": 1865,
+      "end_year": 1869,
+      "cardinal_number": "17th"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": "22nd"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": "24th"
+    },
+    {
+      "name": "Franklin Pierce",
+      "party": "Democratic",
+      "start_year": 1853,
+      "end_year": 1857,
+      "cardinal_number": "14th"
+    },
+    {
+      "name": "James K. Polk",
+      "party": "Democratic",
+      "start_year": 1845,
+      "end_year": 1849,
+      "cardinal_number": "11th"
+    },
+    {
+      "name": "Andrew Jackson",
+      "party": "Democratic",
+      "start_year": 1829,
+      "end_year": 1837,
+      "cardinal_number": "7th"
+    },
+    {
+      "name": "Andrew Johnson"
+    },
+    {
+      "name": "James A. Garfield",
+      "party": "Democratic",
+      "start_year": 1881,
+      "end_year": 1881,
+      "cardinal_number": "20th"
+    },
+    {
+      "name": "Rutherford B. Hayes",
+      "party": "Democratic",
+      "start_year": 1877,
+      "end_year": 1881,
+      "cardinal_number": "19th"
+    }
+  ],
+  "tokens": 2973,
+  "time": 14.091021299362183
+}

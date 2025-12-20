@@ -1,0 +1,278 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39512223,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Texas",
+      "population": 28995881,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Florida",
+      "population": 21244317,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "New York",
+      "population": 19453561,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12802023,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12880632,
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11689100,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10511131,
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10420000,
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077331,
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "Washington",
+      "population": 7593630,
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7278717,
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 6892503,
+      "capital": "Boston"
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6732219,
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6828458,
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Missouri",
+      "population": 6137428,
+      "capital": "Jefferson City"
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6040668,
+      "capital": "Annapolis"
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5696306,
+      "capital": "Saint Paul"
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5758741,
+      "capital": "Denver"
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5148714,
+      "capital": "Columbia"
+    },
+    {
+      "state_name": "Alabama",
+      "population": 4903186,
+      "capital": "Montgomery"
+    },
+    {
+      "state_name": "Louisiana",
+      "population": 4648794,
+      "capital": "Baton Rouge"
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 4463454,
+      "capital": "Frankfort"
+    },
+    {
+      "state_name": "Oklahoma",
+      "population": 3956971,
+      "capital": "Oklahoma City"
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 3571520,
+      "capital": "Hartford"
+    },
+    {
+      "state_name": "Iowa",
+      "population": 3155070,
+      "capital": "Des Moines"
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 2961279,
+      "capital": "Jackson"
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 1793487,
+      "capital": "Charleston"
+    },
+    {
+      "state_name": "New Hampshire",
+      "population": 1376521,
+      "capital": "Concord"
+    },
+    {
+      "state_name": "New Mexico",
+      "population": 2137499,
+      "capital": "Santa Fe"
+    },
+    {
+      "state_name": "Nevada",
+      "population": 3139651,
+      "capital": "Carson City"
+    },
+    {
+      "state_name": "Utah",
+      "population": 3255954,
+      "capital": "Salt Lake City"
+    },
+    {
+      "state_name": "Oregon",
+      "population": 4237251,
+      "capital": "Salem"
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5822564,
+      "capital": "Madison"
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 8944469,
+      "capital": "Trenton"
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8535759,
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "Oklahoma",
+      "population": 3956971
+    },
+    {
+      "state_name": "Delaware",
+      "population": 984307,
+      "capital": "Dover"
+    },
+    {
+      "state_name": "Maine",
+      "population": 1361425,
+      "capital": "Augusta"
+    },
+    {
+      "state_name": "Vermont",
+      "population": 643077,
+      "capital": "Montpelier"
+    },
+    {
+      "state_name": "Rhode Island",
+      "population": 1097379,
+      "capital": "Providence"
+    },
+    {
+      "state_name": "Wyoming",
+      "population": 579315,
+      "capital": "Cheyenne"
+    },
+    {
+      "state_name": "North Dakota",
+      "population": 760077,
+      "capital": "Bismarck"
+    },
+    {
+      "state_name": "Alaska",
+      "population": 739795,
+      "capital": "Juneau"
+    },
+    {
+      "state_name": "South Dakota",
+      "population": 892508,
+      "capital": "Pierre"
+    },
+    {
+      "state_name": "Montana",
+      "population": 1068778,
+      "capital": "Helena"
+    },
+    {
+      "state_name": "Idaho",
+      "population": 1839103,
+      "capital": "Boise"
+    },
+    {
+      "state_name": "Nebraska",
+      "population": 1929228,
+      "capital": "Lincoln"
+    },
+    {
+      "state_name": "Kansas",
+      "population": 2910743,
+      "capital": "Topeka"
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 3009733,
+      "capital": "Little Rock"
+    },
+    {
+      "state_name": "Hawaii",
+      "population": 1420593,
+      "capital": "Honolulu"
+    },
+    {
+      "state_name": "District of Columbia",
+      "population": 701547,
+      "capital": "Washington D.C."
+    },
+    {
+      "state_name": "Florida"
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5639774,
+      "capital": "Saint Paul"
+    },
+    {
+      "state_name": "Washington",
+      "population": 7535591,
+      "capital": "Olympia"
+    }
+  ],
+  "tokens": 8379,
+  "time": 78.78427410125732
+}

@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "party": "Acci\u00f3n Democr\u00e1tica",
+      "count": 5
+    },
+    {
+      "party": "COPEI",
+      "count": 3
+    },
+    {
+      "party": "Partido Comunista de Venezuela",
+      "count": 1
+    },
+    {
+      "party": "Uni\u00f3n Republicana Democr\u00e1tica",
+      "count": 1
+    }
+  ],
+  "tokens": 750,
+  "time": 3.6391029357910156
+}
