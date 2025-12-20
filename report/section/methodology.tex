@@ -208,6 +208,13 @@ In our setting, the \texttt{JsonModeLLM} implementation instructs the model to r
 The corresponding response is then parsed into a Pydantic model and performs minimal structural checks (e.g., presence of the \texttt{results} key).
 
 \paragraph*{Structured Output}
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=\linewidth]{figures/structured-output}
+  \caption{A simplified overview of how structured output works.}
+  \label{fig:structured-output}
+\end{figure}
+
 To ensure type-safety in the fields of the response returned by the LLM, our system also implements a \emph{structured-output} pipeline in which the expected result format is automatically derived from the SQL query and enforced using the native structured-output capabilities of the models.
 This has two important consequences: (i) token-level constraint enforcement happens on the server side, so the FastAPI application no longer needs to run client-side finite-state machines or logit masking; and (ii) schema definitions do not count as input tokens, which is beneficial when running large batches of structurally similar queries.
 
