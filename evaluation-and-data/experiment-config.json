@@ -1,5 +1,6 @@
 {
-  "galois-wo-llama-4-maverick-17b-128e-instruct-fp8": {
-    "query_file": "queries_*.sql"
+  "nl-json-mode-llama-3-3-70b-instruct": {
+    "kind": "nl",
+    "query_file": "queries_*.txt"
   }
 }

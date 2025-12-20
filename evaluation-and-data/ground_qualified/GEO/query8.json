@@ -1,5 +1,0 @@
-[
-  {
-    "count(DISTINCT usa_river.river_name)": 46
-  }
-]

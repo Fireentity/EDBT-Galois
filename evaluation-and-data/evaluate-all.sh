@@ -19,19 +19,20 @@ models=(
   "galois-s-mistral-medium-2505"
   "galois-wo-llama-3-3-70b-instruct"
   "galois-wo-llama-4-maverick-17b-128e-instruct-fp8"
+  "nl-json-mode-table-scan-llama-3-3-70b-instruct"
 )
 
 for model in "${models[@]}"; do
   # Cattura l'output grezzo in una variabile
   raw_output=$(python3 galois_eval.py \
-    --ground ./ground_qualified/ \
+    --ground ./ground/ \
     --submissions "./submissions/$model" \
     --datasets FLIGHT-2 FLIGHT-4 GEO MOVIES PRESIDENTS WORLD \
     --format json)
 
   echo "Evaluating model (stderr): $model" >&2
   python3 galois_eval.py \
-    --ground ./ground_qualified/ \
+    --ground ./ground/ \
     --overall \
     --datasets FLIGHT-2 FLIGHT-4 GEO MOVIES PRESIDENTS WORLD \
     --submissions "./submissions/$model" >&2

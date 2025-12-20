@@ -1,5 +1,0 @@
-[
-  {
-    "count(DISTINCT usa_city.state_name)": 4
-  }
-]
