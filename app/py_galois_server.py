@@ -49,14 +49,26 @@ class GaloisServer(SQLToJSONSchemaMixin, SQLAliasMixin, SQLSelectionMixin, SQLFu
         self.config = config
         self.pipelines = {}
 
+        # New SQL-specific endpoint with preprocessing
         self.app.add_api_route(
-            "/query",
-            self.run_queries,
+            "/query/sql",
+            self.run_sql_queries,
             methods=["POST"],
             response_model=QueryResponse,
             status_code=201,
             tags=["queries"],
         )
+
+        # New NL endpoint without SQL preprocessing
+        self.app.add_api_route(
+            "/query/nl",
+            self.run_nl_queries,
+            methods=["POST"],
+            response_model=QueryResponse,
+            status_code=201,
+            tags=["queries"],
+        )
+
         self.app.add_api_route(
             "/health",
             self.health_check,
@@ -80,9 +92,9 @@ class GaloisServer(SQLToJSONSchemaMixin, SQLAliasMixin, SQLSelectionMixin, SQLFu
         """
         return HealthCheck(status="ok")
 
-    async def run_queries(self, request: QueryRequest) -> QueryResponse:
+    async def run_sql_queries(self, request: QueryRequest) -> QueryResponse:
         """
-        POST /query endpoint that receives a QueryRequest object and processes the query files.
+        POST /query/sql endpoint with SQL preprocessing (column qualification and alias removal).
         """
 
         try:
@@ -96,6 +108,27 @@ class GaloisServer(SQLToJSONSchemaMixin, SQLAliasMixin, SQLSelectionMixin, SQLFu
             request = request.model_copy(update={"query": self.qualify_sql_columns(request.query, request.get_sqlglot_schema())})
             request = request.model_copy(update={"query": self.remove_aliases(request.query)})
             logging.info(f"Cleaned query: {request.query}")
+            rows, tokens = (self.pipelines[request.experiment].execute(connection, request))
+            logger.info(f"Query completed: {len(rows)} rows, {tokens} tokens")
+            dict_rows = [r.dict() if hasattr(r, "dict") else dict(r) if hasattr(r, "__dict__") else r for r in rows]
+            return QueryResponse(tokens=tokens, rows=dict_rows, error="")
+
+        except json.JSONDecodeError as e:
+            logger.error(f"JSON parsing failed: {e}")
+            return QueryResponse(tokens=0, rows=[], error=f"Invalid JSON response: {str(e)}")
+        except Exception as e:
+            logger.error(f"Query execution failed: {e}", exc_info=True)
+            return QueryResponse(tokens=0, rows=[], error=str(e))
+
+    async def run_nl_queries(self, request: QueryRequest) -> QueryResponse:
+        """
+        POST /query/nl endpoint without SQL preprocessing for natural language queries.
+        """
+
+        try:
+            logging.info(f"=" * 100)
+            logging.info(f"Query: {request.query}")
+            connection = duckdb.connect(":memory:")
             rows, tokens = (self.pipelines[request.experiment].execute(connection, request))
             logger.info(f"Query completed: {len(rows)} rows, {tokens} tokens")
             dict_rows = [r.dict() if hasattr(r, "dict") else dict(r) if hasattr(r, "__dict__") else r for r in rows]

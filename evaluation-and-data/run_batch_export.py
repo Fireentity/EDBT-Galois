@@ -7,17 +7,44 @@ import argparse
 import subprocess
 import logging
 from pathlib import Path
-from typing import Dict
+from typing import Dict, Union, Literal, Annotated
 from pydantic import BaseModel, Field
 import time
 
 
-class ExperimentConfig(BaseModel):
+class BaseExperiment(BaseModel):
+    """Base class for all experiment types"""
     query_file: str = Field(..., description="Query file pattern")
+
+    def get_endpoint(self, base_url: str) -> str:
+        """Return the full endpoint URL for this experiment type"""
+        raise NotImplementedError
+
+
+class NLExperiment(BaseExperiment):
+    """Natural Language experiment configuration"""
+    kind: Literal['nl'] = 'nl'
+
+    def get_endpoint(self, base_url: str) -> str:
+        """Direct queries to /nl endpoint"""
+        return f"{base_url}/nl"
+
+
+class SQLExperiment(BaseExperiment):
+    """SQL experiment configuration"""
+    kind: Literal['sql'] = 'sql'
+
+    def get_endpoint(self, base_url: str) -> str:
+        """Direct queries to /sql endpoint"""
+        return f"{base_url}/sql"
+
+
+# Discriminated union: Pydantic automatically selects the correct subclass based on 'kind'
+Experiment = Annotated[Union[NLExperiment, SQLExperiment], Field(discriminator='kind')]
 
 
 class Config(BaseModel):
-    experiments: Dict[str, ExperimentConfig]
+    experiments: Dict[str, Experiment]
 
 
 def load_config(config_path):
@@ -63,15 +90,15 @@ def save_response(output_dir, query_num, response, response_time):
 
 
 # Modified: Read ingest_*.sql and pass as creational_queries
-def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint):
+def process_experiment(dataset_path, dataset_name, experiment_name, exp_config: Experiment, base_url):
     query_file_path = find_file(dataset_path, exp_config.query_file)
     db_description_path = find_file(dataset_path, fr"*{dataset_name}.json")
     if not query_file_path:
-        logging.warning(f"No query file found for {experiment} in {dataset_name}")
+        logging.warning(f"No query file found for {experiment_name} in {dataset_name}")
         return
 
     if not db_description_path:
-        logging.warning(f"No database description file found for {experiment} in {dataset_name}")
+        logging.warning(f"No database description file found for {experiment_name} in {dataset_name}")
         return
 
     with open(query_file_path, 'r') as f:
@@ -80,7 +107,7 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
     with open(db_description_path, 'r') as f:
         db_description = f.read()
 
-    # NEW: Collect all ingest_*.sql files and join their contents
+    # Collect all ingest_*.sql files and join their contents
     ingest_files = glob.glob(os.path.join(dataset_path, 'ingest_*.sql'))
     if ingest_files:
         creational_queries = "\n\n".join(open(f).read() for f in ingest_files)
@@ -88,19 +115,24 @@ def process_experiment(dataset_path, dataset_name, experiment, exp_config, endpo
         creational_queries = ""
 
     queries = parse_queries(content)
-    output_dir = os.path.join("submissions", experiment, dataset_name.upper())
+    output_dir = os.path.join("submissions", experiment_name, dataset_name.upper())
+
+    # Use the discriminated union's method to get the correct endpoint
+    endpoint = exp_config.get_endpoint(base_url)
+    logging.info(f"Processing {experiment_name} ({exp_config.kind}) -> {endpoint}")
 
     for query_num, query_text in queries.items():
         # Modified: Pass creational_queries
         start_time = time.time()
-        response = send_query(endpoint, query_text, experiment, json.loads(db_description), creational_queries)
+        response = send_query(endpoint, query_text, experiment_name,
+                              json.loads(db_description), creational_queries)
         end_time = time.time()
         save_response(output_dir, query_num, response, end_time - start_time)
 
 
-def process_dataset(dataset_path, dataset_name, config, endpoint):
-    for experiment, exp_config in config.experiments.items():
-        process_experiment(dataset_path, dataset_name, experiment, exp_config, endpoint)
+def process_dataset(dataset_path, dataset_name, config, base_url):
+    for experiment_name, exp_config in config.experiments.items():
+        process_experiment(dataset_path, dataset_name, experiment_name, exp_config, base_url)
 
 
 def evaluate_experiment(experiment_name, data_root):

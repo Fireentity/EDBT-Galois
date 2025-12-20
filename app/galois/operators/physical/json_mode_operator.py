@@ -1,3 +1,4 @@
+from string import Template
 from typing import Tuple, List, Any, Optional
 
 from pydantic import BaseModel, Field
@@ -24,6 +25,7 @@ class JsonModeOperator:
                 user_prompt: Optional[str] = None,
                 system_prompt: Optional[str] = None
                 ) -> Tuple[List[BaseModel], int]:
+
         replacements = {
             'QUERY': query_request.query,
             'DB_DESCRIPTION': query_request.db_description.model_dump_json()
@@ -32,8 +34,8 @@ class JsonModeOperator:
         user_prompt = user_prompt if user_prompt else self.user_prompt
 
         return self.llm.send_query(
-            self.user_prompt.format(**replacements) if not user_prompt else user_prompt.format(**replacements),
-            self.system_prompt.format(**replacements) if not system_prompt else system_prompt.format(**replacements),
+            Template(self.user_prompt if not user_prompt else user_prompt).safe_substitute(replacements),
+            Template(self.system_prompt if not system_prompt else system_prompt).safe_substitute(replacements),
             ResponseModel,
             ResponseModel
         )
