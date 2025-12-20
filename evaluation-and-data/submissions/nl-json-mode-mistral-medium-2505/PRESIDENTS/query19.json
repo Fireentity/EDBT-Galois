@@ -132,8 +132,33 @@
       "end_year": 1881,
       "cardinal_number": "19th",
       "party": "Republican"
+    },
+    {
+      "name": "James A. Garfield",
+      "start_year": 1881,
+      "end_year": 1881,
+      "cardinal_number": "20th",
+      "party": "Republican"
+    },
+    {
+      "name": "Chester A. Arthur",
+      "start_year": 1881,
+      "end_year": 1885,
+      "cardinal_number": "21st",
+      "party": "Republican"
+    },
+    {
+      "name": "Grover Cleveland",
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": "22nd",
+      "party": "Democratic"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "start_year": 1889
     }
   ],
-  "tokens": 1384,
-  "time": 20.771779537200928
+  "tokens": 1276,
+  "time": 19.533193349838257
 }

@@ -2,149 +2,197 @@
   "result_set": [
     {
       "state_name": "Alabama",
-      "average_population": 4903185
+      "population": 4887871
     },
     {
       "state_name": "Alaska",
-      "average_population": 731545
+      "population": 733391
     },
     {
       "state_name": "Arizona",
-      "average_population": 7151502
+      "population": 7151502
     },
     {
       "state_name": "Arkansas",
-      "average_population": 3011524
+      "population": 2978204
     },
     {
       "state_name": "California",
-      "average_population": 39538223
+      "population": 39538223
     },
     {
       "state_name": "Colorado",
-      "average_population": 5758736
+      "population": 5695564
     },
     {
       "state_name": "Connecticut",
-      "average_population": 3565287
+      "population": 3605944
     },
     {
       "state_name": "Delaware",
-      "average_population": 989948
+      "population": 967171
     },
     {
       "state_name": "Florida",
-      "average_population": 21538187
+      "population": 21477737
     },
     {
       "state_name": "Georgia",
-      "average_population": 10711908
+      "population": 10617423
     },
     {
       "state_name": "Hawaii",
-      "average_population": 1415872
+      "population": 1455271
     },
     {
       "state_name": "Idaho",
-      "average_population": 1787065
+      "population": 1754208
     },
     {
       "state_name": "Illinois",
-      "average_population": 12671821
+      "population": 12812508
     },
     {
       "state_name": "Indiana",
-      "average_population": 6785528
+      "population": 6732219
     },
     {
       "state_name": "Iowa",
-      "average_population": 3190369
+      "population": 3155070
     },
     {
       "state_name": "Kansas",
-      "average_population": 2937880
+      "population": 2913314
     },
     {
       "state_name": "Kentucky",
-      "average_population": 4505836
+      "population": 4467673
     },
     {
       "state_name": "Louisiana",
-      "average_population": 4648794
+      "population": 4657757
     },
     {
       "state_name": "Maine",
-      "average_population": 1344212
+      "population": 1338404
     },
     {
       "state_name": "Maryland",
-      "average_population": 6177224
+      "population": 6177224
     },
     {
       "state_name": "Massachusetts",
-      "average_population": 7029917
+      "population": 7029917
     },
     {
       "state_name": "Michigan",
-      "average_population": 10077331
+      "population": 10077331
     },
     {
       "state_name": "Minnesota",
-      "average_population": 5706494
+      "population": 5611179
     },
     {
       "state_name": "Mississippi",
-      "average_population": 2961279
+      "population": 2976149
     },
     {
       "state_name": "Missouri",
-      "average_population": 6154913
+      "population": 6126452
     },
     {
       "state_name": "Montana",
-      "average_population": 1084225
+      "population": 1062305
     },
     {
       "state_name": "Nebraska",
-      "average_population": 1961504
+      "population": 1929268
     },
     {
       "state_name": "Nevada",
-      "average_population": 3104614
+      "population": 3034392
     },
     {
       "state_name": "New Hampshire",
-      "average_population": 1377529
+      "population": 1359711
     },
     {
       "state_name": "New Jersey",
-      "average_population": 9288994
+      "population": 9288994
     },
     {
       "state_name": "New Mexico",
-      "average_population": 2117522
+      "population": 2096829
     },
     {
       "state_name": "New York",
-      "average_population": 19453561
+      "population": 20201249
     },
     {
       "state_name": "North Carolina",
-      "average_population": 10488084
+      "population": 10439388
     },
     {
       "state_name": "North Dakota",
-      "average_population": 779094
+      "population": 760077
     },
     {
       "state_name": "Ohio",
-      "average_population": 11799448
+      "population": 11799448
     },
     {
       "state_name": "Oklahoma",
-      "average_population": 3959353
+      "population": 3943079
+    },
+    {
+      "state_name": "Oregon",
+      "population": 4190713
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 13002700
+    },
+    {
+      "state_name": "Rhode Island",
+      "population": 1097379
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5118425
+    },
+    {
+      "state_name": "South Dakota",
+      "population": 882235
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6770010
+    },
+    {
+      "state_name": "Texas",
+      "population": 28701845
+    },
+    {
+      "state_name": "Utah",
+      "population": 3161105
+    },
+    {
+      "state_name": "Vermont",
+      "population": 643077
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8517685
+    },
+    {
+      "state_name": "Washington",
+      "population": 7535591
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 1852996
     }
   ],
-  "tokens": 2052,
-  "time": 19.913675546646118
+  "tokens": 1498,
+  "time": 19.09838843345642
 }

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "party": "Fifth Republic Movement"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "party": "United Socialist Party"
+    },
+    {
+      "name": "Juan Guaid\u00f3",
+      "party": "Popular Will"
+    }
+  ],
+  "tokens": 380,
+  "time": 5.131358861923218
+}

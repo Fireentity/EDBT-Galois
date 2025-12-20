@@ -3,7 +3,7 @@
     {
       "primarytitle": "Jurassic Park",
       "startyear": 1993,
-      "genres": "Adventure,Sci-Fi,Thriller",
+      "genres": "Adventure, Sci-Fi, Thriller",
       "birthyear": 1946,
       "deathyear": null,
       "runtimeminutes": 127
@@ -11,7 +11,7 @@
     {
       "primarytitle": "Schindler's List",
       "startyear": 1993,
-      "genres": "Biography,Drama,History",
+      "genres": "Biography, Drama, History",
       "birthyear": 1946,
       "deathyear": null,
       "runtimeminutes": 195
@@ -19,7 +19,7 @@
     {
       "primarytitle": "The Lost World: Jurassic Park",
       "startyear": 1997,
-      "genres": "Action,Adventure,Sci-Fi",
+      "genres": "Adventure, Sci-Fi, Thriller",
       "birthyear": 1946,
       "deathyear": null,
       "runtimeminutes": 129
@@ -27,7 +27,7 @@
     {
       "primarytitle": "Amistad",
       "startyear": 1997,
-      "genres": "Drama,History",
+      "genres": "Drama, History",
       "birthyear": 1946,
       "deathyear": null,
       "runtimeminutes": 155
@@ -35,12 +35,12 @@
     {
       "primarytitle": "Saving Private Ryan",
       "startyear": 1998,
-      "genres": "Drama,War",
+      "genres": "Drama, War",
       "birthyear": 1946,
       "deathyear": null,
       "runtimeminutes": 169
     }
   ],
-  "tokens": 803,
-  "time": 7.3118486404418945
+  "tokens": 655,
+  "time": 7.1621153354644775
 }

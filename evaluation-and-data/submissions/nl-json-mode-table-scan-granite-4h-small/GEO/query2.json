@@ -1,0 +1,254 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York",
+      "state_name": "New York"
+    },
+    {
+      "city_name": "Los Angeles",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Chicago",
+      "state_name": "Illinois"
+    },
+    {
+      "city_name": "Houston",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Phoenix",
+      "state_name": "Arizona"
+    },
+    {
+      "city_name": "Philadelphia",
+      "state_name": "Pennsylvania"
+    },
+    {
+      "city_name": "San Antonio",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "San Diego",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Dallas",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "San Jose",
+      "state_name": "California"
+    },
+    {
+      "city_name": "San Francisco",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Seattle",
+      "state_name": "Washington"
+    },
+    {
+      "city_name": "Boston",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Atlanta",
+      "state_name": "Georgia"
+    },
+    {
+      "city_name": "Miami",
+      "state_name": "Florida"
+    },
+    {
+      "city_name": "Denver",
+      "state_name": "Colorado"
+    },
+    {
+      "city_name": "Washington",
+      "state_name": "District of Columbia"
+    },
+    {
+      "city_name": "Nashville",
+      "state_name": "Tennessee"
+    },
+    {
+      "city_name": "El Paso",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Portland",
+      "state_name": "Oregon"
+    },
+    {
+      "city_name": "Austin",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Baltimore",
+      "state_name": "Maryland"
+    },
+    {
+      "city_name": "Charlotte",
+      "state_name": "North Carolina"
+    },
+    {
+      "city_name": "Cleveland",
+      "state_name": "Ohio"
+    },
+    {
+      "city_name": "Columbus",
+      "state_name": "Ohio"
+    },
+    {
+      "city_name": "Detroit",
+      "state_name": "Michigan"
+    },
+    {
+      "city_name": "Fort Worth",
+      "state_name": "Texas"
+    },
+    {
+      "city_name": "Fresno",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Indianapolis",
+      "state_name": "Indiana"
+    },
+    {
+      "city_name": "Jacksonville",
+      "state_name": "Florida"
+    },
+    {
+      "city_name": "Kansas City",
+      "state_name": "Missouri"
+    },
+    {
+      "city_name": "Las Vegas",
+      "state_name": "Nevada"
+    },
+    {
+      "city_name": "Long Beach",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Memphis",
+      "state_name": "Tennessee"
+    },
+    {
+      "city_name": "Milwaukee",
+      "state_name": "Wisconsin"
+    },
+    {
+      "city_name": "Oakland",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Oklahoma City",
+      "state_name": "Oklahoma"
+    },
+    {
+      "city_name": "Omaha",
+      "state_name": "Nebraska"
+    },
+    {
+      "city_name": "Orlando",
+      "state_name": "Florida"
+    },
+    {
+      "city_name": "Pittsburgh",
+      "state_name": "Pennsylvania"
+    },
+    {
+      "city_name": "Sacramento",
+      "state_name": "California"
+    },
+    {
+      "city_name": "San Bernardino",
+      "state_name": "California"
+    },
+    {
+      "city_name": "San Juan",
+      "state_name": "Puerto Rico"
+    },
+    {
+      "city_name": "San Mateo",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Santa Ana",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Santa Clara",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Santa Rosa",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Scottsdale",
+      "state_name": "Arizona"
+    },
+    {
+      "city_name": "St. Louis",
+      "state_name": "Missouri"
+    },
+    {
+      "city_name": "Stockton",
+      "state_name": "California"
+    },
+    {
+      "city_name": "Tucson",
+      "state_name": "Arizona"
+    },
+    {
+      "city_name": "Tulsa",
+      "state_name": "Oklahoma"
+    },
+    {
+      "city_name": "Virginia Beach",
+      "state_name": "Virginia"
+    },
+    {
+      "city_name": "Wichita",
+      "state_name": "Kansas"
+    },
+    {
+      "city_name": "New Orleans",
+      "state_name": "Louisiana"
+    },
+    {
+      "city_name": "Minneapolis",
+      "state_name": "Minnesota"
+    },
+    {
+      "city_name": "Cincinnati",
+      "state_name": "Ohio"
+    },
+    {
+      "city_name": "Buffalo",
+      "state_name": "New York"
+    },
+    {
+      "city_name": "Tampa",
+      "state_name": "Florida"
+    },
+    {
+      "city_name": "Columbus",
+      "state_name": "Georgia"
+    },
+    {
+      "city_name": "Albuquerque",
+      "state_name": "New Mexico"
+    },
+    {
+      "city_name": "Raleigh",
+      "state_name": "North Carolina"
+    }
+  ],
+  "tokens": 6390,
+  "time": 42.163755893707275
+}

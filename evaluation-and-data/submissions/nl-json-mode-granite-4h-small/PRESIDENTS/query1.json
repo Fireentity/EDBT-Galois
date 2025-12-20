@@ -1,0 +1,142 @@
+{
+  "result_set": [
+    {
+      "name": "Nicolas Maduro",
+      "party": "PSUV"
+    },
+    {
+      "name": "Hugo Chavez",
+      "party": "PSUV"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "COPEI"
+    },
+    {
+      "name": "Carlos Andres Perez",
+      "party": "AD"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "AD"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "AD"
+    },
+    {
+      "name": "Ramon Jimenez Fuertes",
+      "party": "AD"
+    },
+    {
+      "name": "Rafael Urdaneta",
+      "party": "AD"
+    },
+    {
+      "name": "Eleazar Lopez Contreras",
+      "party": "AD"
+    },
+    {
+      "name": "Ignacio Andrade",
+      "party": "AD"
+    },
+    {
+      "name": "Juan Vicente Gomez",
+      "party": "GOMEZISTA"
+    },
+    {
+      "name": "Victorino M\u00e1rquez Bustillos",
+      "party": "GOMEZISTA"
+    },
+    {
+      "name": "Cipriano Castro",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\u00fal",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Federico Vallenilla Lanz",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Cesar de Castro",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Juan Vicente Gomez",
+      "party": "GOMEZISTA"
+    },
+    {
+      "name": "Juan Bautista Perez",
+      "party": "AD"
+    },
+    {
+      "name": "Domingo Luciani",
+      "party": "AD"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "COPEI"
+    },
+    {
+      "name": "Ramon Jimenez Fuertes",
+      "party": "AD"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "AD"
+    },
+    {
+      "name": "Carlos Andres Perez",
+      "party": "AD"
+    },
+    {
+      "name": "Perez Jimenez",
+      "party": "PEREZISTA"
+    },
+    {
+      "name": "Mark Vargas",
+      "party": "PEREZISTA"
+    },
+    {
+      "name": "Rafael Urdaneta",
+      "party": "AD"
+    },
+    {
+      "name": "Eleazar Lopez Contreras",
+      "party": "AD"
+    },
+    {
+      "name": "Ignacio Andrade",
+      "party": "AD"
+    },
+    {
+      "name": "Juan Vicente Gomez",
+      "party": "GOMEZISTA"
+    },
+    {
+      "name": "Victorino M\u00e1rquez Bustillos",
+      "party": "GOMEZISTA"
+    },
+    {
+      "name": "Cipriano Castro",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\u00fal",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Federico Vallenilla Lanz",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Cesar de Castro",
+      "party": "LIBERAL"
+    }
+  ],
+  "tokens": 1034,
+  "time": 16.193315505981445
+}

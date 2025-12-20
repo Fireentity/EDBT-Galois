@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "region": "European Union",
+      "country_code_3_letters": "NL",
+      "language": "Dutch",
+      "is_official": "true"
+    },
+    {
+      "region": "European Union",
+      "country_code_3_letters": "GB",
+      "language": "English",
+      "is_official": "true"
+    }
+  ],
+  "tokens": 519,
+  "time": 1.0953459739685059
+}

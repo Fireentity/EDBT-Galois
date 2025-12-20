@@ -1,9 +1,9 @@
 {
   "result_set": [
     {
-      "most_prolific_year": 1992
+      "startyear": 1992
     }
   ],
-  "tokens": 429,
-  "time": 0.7240314483642578
+  "tokens": 282,
+  "time": 0.7505927085876465
 }

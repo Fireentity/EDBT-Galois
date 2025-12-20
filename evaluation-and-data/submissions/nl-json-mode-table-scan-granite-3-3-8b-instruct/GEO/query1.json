@@ -1,0 +1,16 @@
+{
+  "result_set": [
+    {
+      "state_name": "New Mexico",
+      "area_squared_miles": 121296
+    },
+    {
+      "state_name": "New Mexico",
+      "area_squared_miles": 121296,
+      "population": 2096869,
+      "density": 17.2
+    }
+  ],
+  "tokens": 1900,
+  "time": 1.8377282619476318
+}

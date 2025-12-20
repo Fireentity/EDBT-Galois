@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "capital": "Sacramento",
+      "population": 38349521
+    },
+    {
+      "capital": "Denver",
+      "population": 5691287
+    },
+    {
+      "capital": "Columbus",
+      "population": 11689100
+    },
+    {
+      "capital": "Oklahoma City",
+      "population": 3923561
+    }
+  ],
+  "tokens": 549,
+  "time": 0.9787192344665527
+}

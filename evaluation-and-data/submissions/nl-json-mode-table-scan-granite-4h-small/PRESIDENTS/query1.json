@@ -1,0 +1,297 @@
+{
+  "result_set": [
+    {
+      "name": "Nicolas Maduro",
+      "party": "PSUV"
+    },
+    {
+      "name": "Hugo Chavez",
+      "party": "PSUV"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "COPEI"
+    },
+    {
+      "name": "Carlos Andres Perez",
+      "party": "AD"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "AD"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "AD"
+    },
+    {
+      "name": "Ramon Jimenez Fuertes",
+      "party": "AD"
+    },
+    {
+      "name": "Rafael Urdaneta",
+      "party": "AD"
+    },
+    {
+      "name": "Eleazar Lopez Contreras",
+      "party": "AD"
+    },
+    {
+      "name": "Ignacio Andrade",
+      "party": "AD"
+    },
+    {
+      "name": "Juan Vicente Gomez",
+      "party": "GOMEZISTA"
+    },
+    {
+      "name": "Victorino M\u00e1rquez Bustillos",
+      "party": "GOMEZISTA"
+    },
+    {
+      "name": "Cipriano Castro",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\u00fal",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Federico Vallenilla Lanz",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Cesar de Castro",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Juan Bautista Perez",
+      "party": "AD"
+    },
+    {
+      "name": "Domingo Luciani",
+      "party": "AD"
+    },
+    {
+      "name": "Perez Jimenez",
+      "party": "PEREZISTA"
+    },
+    {
+      "name": "Mark Vargas",
+      "party": "PEREZISTA"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "AD"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "AD"
+    },
+    {
+      "name": "Wolfgang Larraz\u00e1bal",
+      "party": "MILITAR"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "party": "AD"
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "party": "MILITAR"
+    },
+    {
+      "name": "Edgar Sanabria",
+      "party": "AD"
+    },
+    {
+      "name": "Rafael Ernesto Jim\u00e9nez",
+      "party": "AD"
+    },
+    {
+      "name": "R\u00f3mulo Eraso",
+      "party": "AD"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "AD"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "party": "AD"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "party": "GOMEZISTA"
+    },
+    {
+      "name": "C\u00e9sar P\u00e9rez Vivas",
+      "party": "MUD"
+    },
+    {
+      "name": "Diosdado Cabello",
+      "party": "PSUV"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "party": "PSUV"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "party": "PSUV"
+    },
+    {
+      "name": "P\u00e9rez Jim\u00e9nez",
+      "party": "PEREZISTA"
+    },
+    {
+      "name": "Ramon Jim\u00e9nez Fuertes",
+      "party": "AD"
+    },
+    {
+      "name": "Adolfo Chirino",
+      "party": "AD"
+    },
+    {
+      "name": "Alberto Lleras Camargo",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Alberto Quintero",
+      "party": "AD"
+    },
+    {
+      "name": "Alfredo Arvelo Larriva",
+      "party": "AD"
+    },
+    {
+      "name": "Alfredo Seiferheld",
+      "party": "AD"
+    },
+    {
+      "name": "Andr\u00e9s Eloy Blanco",
+      "party": "AD"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": "LIBERAL"
+    },
+    {
+      "name": "Arturo Uslar Pietri",
+      "party": "AD"
+    },
+    {
+      "name": "Baldomero Lobo",
+      "party": "AD"
+    },
+    {
+      "name": "Bartolom\u00e9 Camacho",
+      "party": "AD"
+    },
+    {
+      "name": "Carmelo Lares",
+      "party": "AD"
+    },
+    {
+      "name": "C\u00e9sar Gaviria",
+      "party": "AD"
+    },
+    {
+      "name": "Crist\u00f3bal Mendoza",
+      "party": "AD"
+    },
+    {
+      "name": "Domingo Alberto Rangel",
+      "party": "AD"
+    },
+    {
+      "name": "Eduardo Fern\u00e1ndez",
+      "party": "AD"
+    },
+    {
+      "name": "Eduardo Herrera",
+      "party": "AD"
+    },
+    {
+      "name": "Enrique Planchart",
+      "party": "AD"
+    },
+    {
+      "name": "Fernando Paz Castillo",
+      "party": "AD"
+    },
+    {
+      "name": "Francisco de Miranda",
+      "party": "AD"
+    },
+    {
+      "name": "Francisco Linares Alc\u00e1ntara",
+      "party": "AD"
+    },
+    {
+      "name": "Francisco Romero",
+      "party": "AD"
+    },
+    {
+      "name": "Francisco Salias",
+      "party": "AD"
+    },
+    {
+      "name": "Francisco Solano L\u00f3pez",
+      "party": "AD"
+    },
+    {
+      "name": "Francisco Torrealba",
+      "party": "AD"
+    },
+    {
+      "name": "Francisco Us\u00f3n",
+      "party": "AD"
+    },
+    {
+      "name": "Francisco Y\u00e9pez",
+      "party": "AD"
+    },
+    {
+      "name": "Franc"
+    },
+    {
+      "name": "Juan Pablo P\u00e9rez Alfonso",
+      "party": "AD"
+    },
+    {
+      "name": "Rafael Ram\u00edrez",
+      "party": "AD"
+    },
+    {
+      "name": "Pedro Tinoco",
+      "party": "AD"
+    },
+    {
+      "name": "Pedro Estrada",
+      "party": "AD"
+    },
+    {
+      "name": "Pedro Iturbe",
+      "party": "AD"
+    },
+    {
+      "name": "Pedro Gual",
+      "party": "AD"
+    },
+    {
+      "name": "Pedro Mar\u00eda Freites",
+      "party": "AD"
+    },
+    {
+      "name": "Pedro Rinc\u00f3n Guti\u00e9rrez",
+      "party": "AD"
+    },
+    {
+      "name": "Pedro Zuloaga",
+      "party": "AD"
+    }
+  ],
+  "tokens": 8075,
+  "time": 83.80773162841797
+}

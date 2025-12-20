@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "average_gnp": null,
+      "total_population": null
+    },
+    {
+      "average_gnp": 3000,
+      "total_population": 4041000
+    }
+  ],
+  "tokens": 1405,
+  "time": 2.2136120796203613
+}

@@ -1,0 +1,61 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Schindler's List",
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "endyear": 1993,
+      "runtimeminutes": 195,
+      "genres": "Biography | Drama | History",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Saving Private Ryan",
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "endyear": 1998,
+      "runtimeminutes": 169,
+      "genres": "Action | Drama | War",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Jurassic Park",
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "endyear": 1993,
+      "runtimeminutes": 127,
+      "genres": "Action | Sci-Fi | Thriller",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial",
+      "originaltitle": "E.T. the Extra-Terrestrial",
+      "startyear": 1982,
+      "endyear": 1982,
+      "runtimeminutes": 115,
+      "genres": "Family | Sci-Fi",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Close Encounters of the Third Kind",
+      "originaltitle": "Close Encounters of the Third Kind",
+      "startyear": 1977,
+      "endyear": 1977,
+      "runtimeminutes": 135,
+      "genres": "Adventure | Drama | Sci-Fi",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null
+    }
+  ],
+  "tokens": 826,
+  "time": 4.700865983963013
+}

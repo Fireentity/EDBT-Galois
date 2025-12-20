@@ -1,0 +1,91 @@
+{
+  "result_set": [
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "population": 12812508
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 6732219
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "population": 3162984
+    },
+    {
+      "state_name": "Kansas",
+      "capital": "Topeka",
+      "population": 2935938
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "population": 10077331
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "population": 5639632
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "population": 6154913
+    },
+    {
+      "state_name": "Nebraska",
+      "capital": "Lincoln",
+      "population": 1961504
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "population": 20201249
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "population": 10439388
+    },
+    {
+      "state_name": "North Dakota",
+      "capital": "Bismarck",
+      "population": 779094
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "population": 11799448
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "population": 5118425
+    },
+    {
+      "state_name": "South Dakota",
+      "capital": "Pierre",
+      "population": 886667
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6829174
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "population": 29145505
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 5893718
+    }
+  ],
+  "tokens": 993,
+  "time": 10.703595638275146
+}

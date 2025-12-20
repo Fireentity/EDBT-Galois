@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82100
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58000
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25700
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 3111
+    },
+    {
+      "lake_name": "Oneida Lake",
+      "area_squared_km": 170
+    },
+    {
+      "lake_name": "Chautauqua Lake",
+      "area_squared_km": 16
+    },
+    {
+      "lake_name": "Cayuga Lake",
+      "area_squared_km": 163
+    },
+    {
+      "lake_name": "Seneca Lake",
+      "area_squared_km": 163
+    },
+    {
+      "lake_name": "Keuka Lake",
+      "area_squared_km": 88
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 495
+    },
+    {
+      "lake_name": "Lake Powell",
+      "area_squared_km": 240
+    },
+    {
+      "lake_name": "Lake Mead",
+      "area_squared_km": 240
+    },
+    {
+      "lake_name": "Lake Oahe",
+      "area_squared_km": 360
+    },
+    {
+      "lake_name": "Winnipeg",
+      "area_squared_km": 20517
+    }
+  ],
+  "tokens": 2747,
+  "time": 4.386885166168213
+}

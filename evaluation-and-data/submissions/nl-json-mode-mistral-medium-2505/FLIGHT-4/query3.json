@@ -1,13 +1,13 @@
 {
   "result_set": [
     {
-      "name": "La Guardia Airport",
+      "name": "LaGuardia Airport",
       "city": "New York",
       "country": "United States",
       "elevation_in_ft": 22
     },
     {
-      "name": "John F Kennedy International Airport",
+      "name": "John F. Kennedy International Airport",
       "city": "New York",
       "country": "United States",
       "elevation_in_ft": 13
@@ -19,6 +19,6 @@
       "elevation_in_ft": 18
     }
   ],
-  "tokens": 1488,
-  "time": 2.593186855316162
+  "tokens": 510,
+  "time": 2.892770767211914
 }

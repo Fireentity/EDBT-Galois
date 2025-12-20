@@ -1,0 +1,108 @@
+{
+  "result_set": [
+    {
+      "name": "John F. Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 13
+    },
+    {
+      "name": "LaGuardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 21
+    },
+    {
+      "name": "Newark Liberty International Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 7
+    },
+    {
+      "name": "Stewart International Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 338
+    },
+    {
+      "name": "Westchester County Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 439
+    },
+    {
+      "name": "MacArthur Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 99
+    },
+    {
+      "name": "Republic Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 99
+    },
+    {
+      "name": "Long Island MacArthur Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 99
+    },
+    {
+      "name": "Westchester County Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 439
+    },
+    {
+      "name": "Danbury Municipal Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 374
+    },
+    {
+      "name": "Putnam County Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 574
+    },
+    {
+      "name": "Orange County Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 344
+    },
+    {
+      "name": "Sullivan County International Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 1410
+    },
+    {
+      "name": "West Point Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 256
+    },
+    {
+      "name": "Orange County Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 344
+    },
+    {
+      "name": "Sullivan County International Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 1410
+    },
+    {
+      "name": "West Point Airport",
+      "city": "New York",
+      "country": "United States",
+      "altitude": 256
+    }
+  ],
+  "tokens": 994,
+  "time": 13.59868049621582
+}

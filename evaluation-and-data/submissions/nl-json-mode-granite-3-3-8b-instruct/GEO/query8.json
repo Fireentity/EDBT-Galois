@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "river_name": "Missouri River",
+      "length_in_km": 3700
+    },
+    {
+      "river_name": "Mississippi River",
+      "length_in_km": 3730
+    },
+    {
+      "river_name": "Yukon River",
+      "length_in_km": 3221
+    },
+    {
+      "river_name": "Rio Grande",
+      "length_in_km": 3061
+    },
+    {
+      "river_name": "Colorado River",
+      "length_in_km": 2334
+    },
+    {
+      "river_name": "Arkansas River",
+      "length_in_km": 2340
+    },
+    {
+      "river_name": "Rio Grande",
+      "length_in_km": 3061
+    },
+    {
+      "river_name": "Trinity River",
+      "length_in_km": 1,
+      "country_name": "United States",
+      "usa_state_traversed": "Texas"
+    },
+    {
+      "river_name": "Columbia River",
+      "length_in_km": 2,
+      "country_name": "United States",
+      "usa_state_traversed": "Washington"
+    },
+    {
+      "river_name": "Snake River",
+      "length_in_km": 1,
+      "country_name": "United States",
+      "usa_state_traversed": "Washington, Idaho"
+    },
+    {
+      "river_name": "Kuskokwim River",
+      "length_in_km": 1,
+      "country_name": "United States",
+      "usa_state_traversed": "Alaska"
+    },
+    {
+      "river_name": "Yukon River",
+      "length_in_km": 3221
+    },
+    {
+      "river_name": "Porcupine River",
+      "length_in_km": 1,
+      "country_name": "United States",
+      "usa_state_traversed": "Alaska"
+    },
+    {
+      "river_name": "Mackenzie River",
+      "length_in_km": 4268
+    },
+    {
+      "river_name": "Saint Lawrence River",
+      "length_in_km": 1,
+      "country_name": "United States",
+      "usa_state_traversed": "New York"
+    }
+  ],
+  "tokens": 1130,
+  "time": 5.241456985473633
+}

@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic Party",
+      "presidents_count": 24
+    },
+    {
+      "party": "Republican Party",
+      "presidents_count": 20
+    }
+  ],
+  "tokens": 745,
+  "time": 1.0620732307434082
+}

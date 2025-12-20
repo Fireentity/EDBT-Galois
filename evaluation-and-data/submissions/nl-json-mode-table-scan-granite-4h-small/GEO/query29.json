@@ -1,0 +1,228 @@
+{
+  "result_set": [
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "density": 742.6,
+      "population": 3574097
+    },
+    {
+      "state_name": "Delaware",
+      "capital": "Dover",
+      "density": 474.2,
+      "population": 989948
+    },
+    {
+      "state_name": "Hawaii",
+      "capital": "Honolulu",
+      "density": 221.1,
+      "population": 1415872
+    },
+    {
+      "state_name": "Maine",
+      "capital": "Augusta",
+      "density": 43.0,
+      "population": 1344212
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 222.2,
+      "population": 6177224
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 869.3,
+      "population": 7017024
+    },
+    {
+      "state_name": "New Hampshire",
+      "capital": "Concord",
+      "density": 150.0,
+      "population": 1377529
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton",
+      "density": 1205.3,
+      "population": 9288994
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 421.2,
+      "population": 20201249
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 214.8,
+      "population": 10552839
+    },
+    {
+      "state_name": "Rhode Island",
+      "capital": "Providence",
+      "density": 1016.6,
+      "population": 1097379
+    },
+    {
+      "state_name": "Vermont",
+      "capital": "Montpelier",
+      "density": 68.5,
+      "population": 643077
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.0,
+      "population": 8535519
+    },
+    {
+      "state_name": "West Virginia",
+      "capital": "Charleston",
+      "density": 73.4,
+      "population": 1792147
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Santa Fe",
+      "density": 17.0,
+      "population": 2117528
+    },
+    {
+      "state_name": "Nebraska",
+      "capital": "Lincoln",
+      "density": 24.3,
+      "population": 1961504
+    },
+    {
+      "capital": "Phoenix",
+      "density": "64.0",
+      "population": "7278717",
+      "state_name": "Arizona"
+    },
+    {
+      "capital": "Little Rock",
+      "density": "57.6",
+      "population": "3101786",
+      "state_name": "Arkansas"
+    },
+    {
+      "capital": "Sacramento",
+      "density": "253.0",
+      "population": "39538223",
+      "state_name": "California"
+    },
+    {
+      "capital": "Denver",
+      "density": "56.0",
+      "population": "5773714",
+      "state_name": "Colorado"
+    },
+    {
+      "capital": "Springfield",
+      "density": "88.0",
+      "population": "12812508",
+      "state_name": "Illinois"
+    },
+    {
+      "capital": "Indianapolis",
+      "density": "187.1",
+      "population": "6732219",
+      "state_name": "Indiana"
+    },
+    {
+      "capital": "Des Moines",
+      "density": "57.9",
+      "population": "3190369",
+      "state_name": "Iowa"
+    },
+    {
+      "capital": "Topeka",
+      "density": "36.0",
+      "population": "2937880",
+      "state_name": "Kansas"
+    },
+    {
+      "capital": "Frankfort",
+      "density": "110.0",
+      "population": "4505836",
+      "state_name": "Kentucky"
+    },
+    {
+      "capital": "Baton Rouge",
+      "density": "108.0",
+      "population": "4657757",
+      "state_name": "Louisiana"
+    },
+    {
+      "capital": "Augusta",
+      "density": "43.0",
+      "population": "1367118",
+      "state_name": "Maine"
+    },
+    {
+      "capital": "Lansing",
+      "density": "174.0",
+      "population": "10077331",
+      "state_name": "Michigan"
+    },
+    {
+      "capital": "Saint Paul",
+      "density": "68.0",
+      "population": "5706494",
+      "state_name": "Minnesota"
+    },
+    {
+      "capital": "Jackson",
+      "density": "63.0",
+      "population": "2984926",
+      "state_name": "Mississippi"
+    },
+    {
+      "capital": "Jefferson City",
+      "density": "38.0",
+      "population": "6154913",
+      "state_name": "Missouri"
+    },
+    {
+      "capital": "Helena",
+      "density": "7.0",
+      "population": "1084225",
+      "state_name": "Montana"
+    },
+    {
+      "capital": "Harrisburg",
+      "density": "284.0",
+      "population": "13002700",
+      "state_name": "Pennsylvania"
+    },
+    {
+      "capital": "Columbia",
+      "density": "157.0",
+      "population": "5148714",
+      "state_name": "South Carolina"
+    },
+    {
+      "capital": "Olympia",
+      "density": "117.0",
+      "population": "8185873",
+      "state_name": "Washington"
+    },
+    {
+      "capital": "Salt Lake City",
+      "density": "39.6",
+      "population": "3278947",
+      "state_name": "Utah"
+    },
+    {
+      "capital": "Austin",
+      "density": "114.0",
+      "population": "29145505",
+      "state_name": "Texas"
+    }
+  ],
+  "tokens": 7755,
+  "time": 41.15947413444519
+}

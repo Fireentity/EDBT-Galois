@@ -1,0 +1,106 @@
+{
+  "result_set": [
+    {
+      "river_name": "Snake River",
+      "length_in_km": 2117
+    },
+    {
+      "river_name": "Salmon River",
+      "length_in_km": 708
+    },
+    {
+      "river_name": "Payette River",
+      "length_in_km": 444
+    },
+    {
+      "river_name": "Boise River",
+      "length_in_km": 321
+    },
+    {
+      "river_name": "Alturas River",
+      "length_in_km": 300
+    },
+    {
+      "river_name": "Weiser River",
+      "length_in_km": 280
+    },
+    {
+      "river_name": "South Fork of the Boise River",
+      "length_in_km": 275
+    },
+    {
+      "river_name": "Salmon River (Idaho)",
+      "length_in_km": 270
+    },
+    {
+      "river_name": "North Fork of the Clearwater River",
+      "length_in_km": 260
+    },
+    {
+      "river_name": "Selway River",
+      "length_in_km": 250
+    },
+    {
+      "river_name": "South Fork of the Clearwater River",
+      "length_in_km": 240
+    },
+    {
+      "river_name": "Salmon River (Snake River system)",
+      "length_in_km": 230
+    },
+    {
+      "river_name": "Middle Fork of the Salmon River",
+      "length_in_km": 220
+    },
+    {
+      "river_name": "North Fork of the Salmon River",
+      "length_in_km": 210
+    },
+    {
+      "river_name": "South Fork of the Clearwater River (Idaho)",
+      "length_in_km": 200
+    },
+    {
+      "river_name": "South Fork of the Boise River (Idaho)",
+      "length_in_km": 190
+    },
+    {
+      "river_name": "Salmon River (Idaho)",
+      "length_in_km": 180
+    },
+    {
+      "river_name": "North Fork of the Clearwater River (Idaho)",
+      "length_in_km": 170
+    },
+    {
+      "river_name": "South Fork of the Clearwater River (Snake River system)",
+      "length_in_km": 160
+    },
+    {
+      "river_name": "Middle Fork of the Salmon River (Idaho)",
+      "length_in_km": 150
+    },
+    {
+      "river_name": "North Fork of the Salmon River (Idaho)",
+      "length_in_km": 140
+    },
+    {
+      "river_name": "South Fork of the Clearwater River (Idaho)",
+      "length_in_km": 130
+    },
+    {
+      "river_name": "South Fork of the Boise River (Snake River system)",
+      "length_in_km": 120
+    },
+    {
+      "river_name": "Salmon River (Idaho)",
+      "length_in_km": 110
+    },
+    {
+      "river_name": "North Fork of the Clearwater River (Idaho)",
+      "length_in_km": 100
+    }
+  ],
+  "tokens": 2640,
+  "time": 7.539255619049072
+}

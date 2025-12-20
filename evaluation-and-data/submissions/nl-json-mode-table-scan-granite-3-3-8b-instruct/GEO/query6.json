@@ -1,0 +1,50 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 172
+    },
+    {
+      "lake_name": "Tahoe",
+      "area_squared_km": 495
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 3119
+    },
+    {
+      "lake_name": "Oroville",
+      "area_squared_km": 105
+    },
+    {
+      "lake_name": "Donner",
+      "area_squared_km": 40
+    },
+    {
+      "lake_name": "Castaic",
+      "area_squared_km": 48
+    },
+    {
+      "lake_name": "Silver Lake",
+      "area_squared_km": 16
+    },
+    {
+      "lake_name": "Pyramid",
+      "area_squared_km": 10
+    },
+    {
+      "lake_name": "Shasta",
+      "area_squared_km": 460
+    },
+    {
+      "lake_name": "Feather",
+      "area_squared_km": 16
+    },
+    {
+      "lake_name": "Trinity",
+      "area_squared_km": 100
+    }
+  ],
+  "tokens": 2633,
+  "time": 5.034166574478149
+}

@@ -1,0 +1,76 @@
+{
+  "result_set": [
+    {
+      "name": "Abraham Lincoln",
+      "party": "Republican",
+      "start_year": 1861,
+      "end_year": 1865,
+      "cardinal_number": "16"
+    },
+    {
+      "name": "Ulysses S. Grant",
+      "party": "Republican",
+      "start_year": 1869,
+      "end_year": 1877,
+      "cardinal_number": "18"
+    },
+    {
+      "name": "Rutherford B. Hayes",
+      "party": "Republican",
+      "start_year": 1877,
+      "end_year": 1881,
+      "cardinal_number": "19"
+    },
+    {
+      "name": "James A. Garfield",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1881,
+      "cardinal_number": "20"
+    },
+    {
+      "name": "Chester A. Arthur",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1885,
+      "cardinal_number": "21"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "party": "Republican",
+      "start_year": 1889,
+      "end_year": 1893,
+      "cardinal_number": "23"
+    },
+    {
+      "name": "William McKinley",
+      "party": "Republican",
+      "start_year": 1897,
+      "end_year": 1901,
+      "cardinal_number": "25"
+    },
+    {
+      "name": "Zachary Taylor",
+      "party": "Whig",
+      "start_year": 1849,
+      "end_year": 1850,
+      "cardinal_number": "12"
+    },
+    {
+      "name": "Millard Fillmore",
+      "party": "Whig",
+      "start_year": 1850,
+      "end_year": 1853,
+      "cardinal_number": "13"
+    },
+    {
+      "name": "William Henry Harrison",
+      "party": "Whig",
+      "start_year": 1841,
+      "end_year": 1841,
+      "cardinal_number": "9"
+    }
+  ],
+  "tokens": 3667,
+  "time": 9.846947431564331
+}

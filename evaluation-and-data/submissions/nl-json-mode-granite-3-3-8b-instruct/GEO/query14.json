@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82100
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58000
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25700
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 3111
+    },
+    {
+      "lake_name": "Oneida Lake",
+      "area_squared_km": 170
+    },
+    {
+      "lake_name": "Chautauqua Lake",
+      "area_squared_km": 16
+    }
+  ],
+  "tokens": 738,
+  "time": 2.119027614593506
+}

@@ -1,153 +1,153 @@
 {
   "result_set": [
     {
-      "state_name": "Alabama"
+      "usa_state": "Alabama"
     },
     {
-      "state_name": "Alaska"
+      "usa_state": "Alaska"
     },
     {
-      "state_name": "Arizona"
+      "usa_state": "Arizona"
     },
     {
-      "state_name": "Arkansas"
+      "usa_state": "Arkansas"
     },
     {
-      "state_name": "California"
+      "usa_state": "California"
     },
     {
-      "state_name": "Colorado"
+      "usa_state": "Colorado"
     },
     {
-      "state_name": "Connecticut"
+      "usa_state": "Connecticut"
     },
     {
-      "state_name": "Delaware"
+      "usa_state": "Delaware"
     },
     {
-      "state_name": "Florida"
+      "usa_state": "Florida"
     },
     {
-      "state_name": "Georgia"
+      "usa_state": "Georgia"
     },
     {
-      "state_name": "Idaho"
+      "usa_state": "Idaho"
     },
     {
-      "state_name": "Illinois"
+      "usa_state": "Illinois"
     },
     {
-      "state_name": "Indiana"
+      "usa_state": "Indiana"
     },
     {
-      "state_name": "Iowa"
+      "usa_state": "Iowa"
     },
     {
-      "state_name": "Kansas"
+      "usa_state": "Kansas"
     },
     {
-      "state_name": "Kentucky"
+      "usa_state": "Kentucky"
     },
     {
-      "state_name": "Louisiana"
+      "usa_state": "Louisiana"
     },
     {
-      "state_name": "Maine"
+      "usa_state": "Maine"
     },
     {
-      "state_name": "Maryland"
+      "usa_state": "Maryland"
     },
     {
-      "state_name": "Massachusetts"
+      "usa_state": "Massachusetts"
     },
     {
-      "state_name": "Michigan"
+      "usa_state": "Michigan"
     },
     {
-      "state_name": "Minnesota"
+      "usa_state": "Minnesota"
     },
     {
-      "state_name": "Mississippi"
+      "usa_state": "Mississippi"
     },
     {
-      "state_name": "Missouri"
+      "usa_state": "Missouri"
     },
     {
-      "state_name": "Montana"
+      "usa_state": "Montana"
     },
     {
-      "state_name": "Nebraska"
+      "usa_state": "Nebraska"
     },
     {
-      "state_name": "Nevada"
+      "usa_state": "Nevada"
     },
     {
-      "state_name": "New Hampshire"
+      "usa_state": "New Hampshire"
     },
     {
-      "state_name": "New Jersey"
+      "usa_state": "New Jersey"
     },
     {
-      "state_name": "New Mexico"
+      "usa_state": "New Mexico"
     },
     {
-      "state_name": "New York"
+      "usa_state": "New York"
     },
     {
-      "state_name": "North Carolina"
+      "usa_state": "North Carolina"
     },
     {
-      "state_name": "North Dakota"
+      "usa_state": "North Dakota"
     },
     {
-      "state_name": "Ohio"
+      "usa_state": "Ohio"
     },
     {
-      "state_name": "Oklahoma"
+      "usa_state": "Oklahoma"
     },
     {
-      "state_name": "Oregon"
+      "usa_state": "Oregon"
     },
     {
-      "state_name": "Pennsylvania"
+      "usa_state": "Pennsylvania"
     },
     {
-      "state_name": "Rhode Island"
+      "usa_state": "Rhode Island"
     },
     {
-      "state_name": "South Carolina"
+      "usa_state": "South Carolina"
     },
     {
-      "state_name": "South Dakota"
+      "usa_state": "South Dakota"
     },
     {
-      "state_name": "Tennessee"
+      "usa_state": "Tennessee"
     },
     {
-      "state_name": "Texas"
+      "usa_state": "Texas"
     },
     {
-      "state_name": "Utah"
+      "usa_state": "Utah"
     },
     {
-      "state_name": "Vermont"
+      "usa_state": "Vermont"
     },
     {
-      "state_name": "Virginia"
+      "usa_state": "Virginia"
     },
     {
-      "state_name": "Washington"
+      "usa_state": "Washington"
     },
     {
-      "state_name": "West Virginia"
+      "usa_state": "West Virginia"
     },
     {
-      "state_name": "Wisconsin"
+      "usa_state": "Wisconsin"
     },
     {
-      "state_name": "Wyoming"
+      "usa_state": "Wyoming"
     }
   ],
-  "tokens": 1481,
-  "time": 8.906612396240234
+  "tokens": 927,
+  "time": 8.646178007125854
 }

@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "The Big Combo",
+      "year": 1953
+    },
+    {
+      "primarytitle": "The Girl Most Likely To",
+      "year": 1958
+    },
+    {
+      "primarytitle": "The Rains of Ranchipur",
+      "year": 1955
+    },
+    {
+      "primarytitle": "The Trial",
+      "year": 1962
+    },
+    {
+      "primarytitle": "The Vikings",
+      "year": 1958
+    }
+  ],
+  "tokens": 911,
+  "time": 1.7792420387268066
+}

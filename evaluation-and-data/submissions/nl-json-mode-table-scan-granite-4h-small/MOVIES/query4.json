@@ -1,0 +1,62 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Catch Me If You Can",
+      "startyear": 2002
+    },
+    {
+      "primarytitle": "The Terminal",
+      "startyear": 2004
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "startyear": 2005
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008
+    },
+    {
+      "primarytitle": "Lincoln",
+      "startyear": 2012
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015
+    },
+    {
+      "primarytitle": "The Post",
+      "startyear": 2017
+    },
+    {
+      "primarytitle": "Ready Player One",
+      "startyear": 2018
+    },
+    {
+      "primarytitle": "West Side Story",
+      "startyear": 2021
+    },
+    {
+      "primarytitle": "Saving Private Ryan",
+      "startyear": 1998
+    },
+    {
+      "primarytitle": "Munich",
+      "startyear": 2005
+    },
+    {
+      "primarytitle": "The Adventures of Tintin",
+      "startyear": 2011
+    },
+    {
+      "primarytitle": "The BFG",
+      "startyear": 2016
+    },
+    {
+      "primarytitle": "The Fabelmans",
+      "startyear": 2022
+    }
+  ],
+  "tokens": 1753,
+  "time": 10.483211755752563
+}

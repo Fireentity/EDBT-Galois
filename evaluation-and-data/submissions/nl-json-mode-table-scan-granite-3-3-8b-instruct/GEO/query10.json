@@ -1,0 +1,134 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake of the Woods",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Great Slave Lake",
+      "state_name": "Northwest Territories"
+    },
+    {
+      "lake_name": "Winnipeg Lake",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Winnipeg",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Athabasca",
+      "state_name": "Alberta"
+    },
+    {
+      "lake_name": "Lake Claire",
+      "state_name": "Northwest Territories"
+    },
+    {
+      "lake_name": "Lake Wausauskewin",
+      "state_name": "Saskatchewan"
+    },
+    {
+      "lake_name": "Lake Diefenbaker",
+      "state_name": "Saskatchewan"
+    },
+    {
+      "lake_name": "Lake Manitoba",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Winnipegosis",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Cree",
+      "state_name": "Saskatchewan"
+    },
+    {
+      "lake_name": "Lake Buffalo",
+      "state_name": "Saskatchewan"
+    },
+    {
+      "lake_name": "Lake Renwick",
+      "state_name": "Saskatchewan"
+    },
+    {
+      "lake_name": "Reindeer Lake",
+      "state_name": "Saskatchewan"
+    },
+    {
+      "lake_name": "Cree Lake",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "Albany Lake",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "Whitesand Lake",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Riley Lake",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Little Grand Rapids Lake",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Deer Lake",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "Big Trout Lake",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "Nelson River",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Winnipeg River",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "Rainy River",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "Pigeon River",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "English River",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "Hudson Bay",
+      "state_name": "Ontario"
+    },
+    {
+      "lake_name": "Churchill Lake",
+      "state_name": "Manitoba"
+    }
+  ],
+  "tokens": 2875,
+  "time": 10.269109725952148
+}

@@ -108,48 +108,9 @@
     {
       "state_name": "Minnesota",
       "population": 5639632,
-      "capital": "Saint Paul"
-    },
-    {
-      "state_name": "South Carolina",
-      "population": 5118425,
-      "capital": "Columbia"
-    },
-    {
-      "state_name": "Alabama",
-      "population": 4903185,
-      "capital": "Montgomery"
-    },
-    {
-      "state_name": "Louisiana",
-      "population": 4657757,
-      "capital": "Baton Rouge"
-    },
-    {
-      "state_name": "Kentucky",
-      "population": 4467673,
-      "capital": "Frankfort"
-    },
-    {
-      "state_name": "Oregon",
-      "population": 4237256,
-      "capital": "Salem"
-    },
-    {
-      "state_name": "Oklahoma",
-      "population": 3956971,
-      "capital": "Oklahoma City"
-    },
-    {
-      "state_name": "Connecticut",
-      "population": 3605944,
-      "capital": "Hartford"
-    },
-    {
-      "state_name": "Utah",
-      "population": 3
+      "capital": "St. Paul"
     }
   ],
-  "tokens": 2067,
-  "time": 20.17193841934204
+  "tokens": 1130,
+  "time": 12.025642395019531
 }

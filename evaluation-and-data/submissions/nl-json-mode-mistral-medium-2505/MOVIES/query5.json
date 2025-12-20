@@ -3,7 +3,7 @@
     {
       "primarytitle": "Catch Me If You Can",
       "startyear": 2002,
-      "genres": "Crime,Drama",
+      "genres": "Biography,Crime,Drama",
       "birthyear": 1946
     },
     {
@@ -15,13 +15,13 @@
     {
       "primarytitle": "War of the Worlds",
       "startyear": 2005,
-      "genres": "Action,Adventure,Sci-Fi,Thriller",
+      "genres": "Adventure,Sci-Fi,Thriller",
       "birthyear": 1946
     },
     {
       "primarytitle": "Munich",
       "startyear": 2005,
-      "genres": "Drama,History,Thriller",
+      "genres": "Action,Drama,History",
       "birthyear": 1946
     },
     {
@@ -39,7 +39,7 @@
     {
       "primarytitle": "War Horse",
       "startyear": 2011,
-      "genres": "Drama,History,War",
+      "genres": "Action,Adventure,Drama",
       "birthyear": 1946
     },
     {
@@ -63,7 +63,7 @@
     {
       "primarytitle": "The Post",
       "startyear": 2017,
-      "genres": "Drama,History,Thriller",
+      "genres": "Biography,Drama,History",
       "birthyear": 1946
     },
     {
@@ -73,6 +73,6 @@
       "birthyear": 1946
     }
   ],
-  "tokens": 1038,
-  "time": 11.991798639297485
+  "tokens": 891,
+  "time": 11.80697512626648
 }

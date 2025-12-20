@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999,
+      "end_year": 2013,
+      "number_of_president": null,
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013,
+      "end_year": null,
+      "number_of_president": null,
+      "party": "United Socialist Party of Venezuela"
+    }
+  ],
+  "tokens": 346,
+  "time": 1.1448354721069336
+}

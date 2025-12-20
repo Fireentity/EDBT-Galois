@@ -8,8 +8,11 @@
     },
     {
       "name": "George W. Bush"
+    },
+    {
+      "name": "Donald Trump"
     }
   ],
-  "tokens": 395,
-  "time": 1.049429178237915
+  "tokens": 295,
+  "time": 1.1679491996765137
 }

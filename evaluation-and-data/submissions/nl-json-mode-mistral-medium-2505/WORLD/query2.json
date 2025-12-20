@@ -49,10 +49,7 @@
       "name": "Comoros"
     },
     {
-      "name": "Congo, Democratic Republic of the"
-    },
-    {
-      "name": "Congo, Republic of the"
+      "name": "Congo"
     },
     {
       "name": "Cyprus"
@@ -64,13 +61,7 @@
       "name": "Dominica"
     },
     {
-      "name": "Equatorial Guinea"
-    },
-    {
       "name": "Eritrea"
-    },
-    {
-      "name": "Estonia"
     },
     {
       "name": "Fiji"
@@ -115,22 +106,7 @@
       "name": "Laos"
     },
     {
-      "name": "Latvia"
-    },
-    {
       "name": "Lesotho"
-    },
-    {
-      "name": "Liberia"
-    },
-    {
-      "name": "Libya"
-    },
-    {
-      "name": "Lithuania"
-    },
-    {
-      "name": "Madagascar"
     },
     {
       "name": "Malawi"
@@ -145,19 +121,10 @@
       "name": "Malta"
     },
     {
-      "name": "Marshall Islands"
-    },
-    {
       "name": "Mauritania"
     },
     {
       "name": "Mauritius"
-    },
-    {
-      "name": "Micronesia"
-    },
-    {
-      "name": "Mongolia"
     },
     {
       "name": "Mozambique"
@@ -172,10 +139,16 @@
       "name": "Nepal"
     },
     {
+      "name": "Niger"
+    },
+    {
       "name": "Nigeria"
     },
     {
       "name": "Oman"
+    },
+    {
+      "name": "Pakistan"
     },
     {
       "name": "Palau"
@@ -202,13 +175,10 @@
       "name": "Samoa"
     },
     {
-      "name": "San Marino"
-    },
-    {
       "name": "Sao Tome and Principe"
     },
     {
-      "name": "Saudi Arabia"
+      "name": "Senegal"
     },
     {
       "name": "Seychelles"
@@ -220,16 +190,10 @@
       "name": "Singapore"
     },
     {
-      "name": "Slovenia"
-    },
-    {
       "name": "Solomon Islands"
     },
     {
       "name": "Somalia"
-    },
-    {
-      "name": "South Sudan"
     },
     {
       "name": "Sri Lanka"
@@ -256,6 +220,9 @@
       "name": "Trinidad and Tobago"
     },
     {
+      "name": "Tunisia"
+    },
+    {
       "name": "Tuvalu"
     },
     {
@@ -268,9 +235,6 @@
       "name": "Vanuatu"
     },
     {
-      "name": "Western Sahara"
-    },
-    {
       "name": "Yemen"
     },
     {
@@ -280,6 +244,6 @@
       "name": "Zimbabwe"
     }
   ],
-  "tokens": 2218,
-  "time": 17.208027601242065
+  "tokens": 1109,
+  "time": 30.800684452056885
 }

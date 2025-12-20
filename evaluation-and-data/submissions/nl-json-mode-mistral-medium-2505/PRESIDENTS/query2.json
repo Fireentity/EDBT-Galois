@@ -1,26 +1,10 @@
 {
   "result_set": [
     {
-      "name": "Jos\u00e9 Mar\u00eda Vargas",
-      "party": "Liberal"
-    },
-    {
-      "name": "Carlos Soublette",
-      "party": "Liberal"
-    },
-    {
-      "name": "Jos\u00e9 Tadeo Monagas",
-      "party": "Liberal"
-    },
-    {
-      "name": "Jos\u00e9 Gregorio Monagas",
-      "party": "Liberal"
-    },
-    {
-      "name": "Julian Castro",
+      "name": "Raimundo Andueza Palacio",
       "party": "Liberal"
     }
   ],
-  "tokens": 444,
-  "time": 2.8798599243164062
+  "tokens": 277,
+  "time": 0.9362967014312744
 }

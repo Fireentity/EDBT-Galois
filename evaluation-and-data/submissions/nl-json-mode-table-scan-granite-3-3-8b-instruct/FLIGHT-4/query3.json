@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "name": "Airport1",
+      "city": "New York",
+      "country": "USA",
+      "elevation_in_ft": 12
+    },
+    {
+      "name": "Airport2",
+      "city": "New York",
+      "country": "USA",
+      "elevation_in_ft": 3
+    }
+  ],
+  "tokens": 1017,
+  "time": 2.0482125282287598
+}

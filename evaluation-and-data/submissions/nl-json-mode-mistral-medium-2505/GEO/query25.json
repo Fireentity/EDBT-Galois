@@ -112,7 +112,7 @@
     },
     {
       "state_name": "Minnesota",
-      "capital": "St. Paul",
+      "capital": "Saint Paul",
       "area_squared_miles": 86936
     },
     {
@@ -139,37 +139,8 @@
       "state_name": "Nevada",
       "capital": "Carson City",
       "area_squared_miles": 110572
-    },
-    {
-      "state_name": "New Hampshire",
-      "capital": "Concord",
-      "area_squared_miles": 9349
-    },
-    {
-      "state_name": "New Jersey",
-      "capital": "Trenton",
-      "area_squared_miles": 8723
-    },
-    {
-      "state_name": "New Mexico",
-      "capital": "Santa Fe",
-      "area_squared_miles": 121590
-    },
-    {
-      "state_name": "New York",
-      "capital": "Albany",
-      "area_squared_miles": 54555
-    },
-    {
-      "state_name": "North Carolina",
-      "capital": "Raleigh",
-      "area_squared_miles": 53819
-    },
-    {
-      "state_name": "North Dakota",
-      "capital": "B"
     }
   ],
-  "tokens": 2053,
-  "time": 20.02353262901306
+  "tokens": 1499,
+  "time": 19.843672037124634
 }

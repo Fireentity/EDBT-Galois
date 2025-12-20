@@ -5,22 +5,78 @@
       "capital": "Juneau"
     },
     {
-      "state_name": "Montana",
-      "capital": "Helena"
+      "state_name": "Arizona",
+      "capital": "Phoenix"
     },
     {
-      "state_name": "North Dakota",
-      "capital": "Bismarck"
+      "state_name": "Colorado",
+      "capital": "Denver"
     },
     {
-      "state_name": "South Dakota",
-      "capital": "Pierre"
+      "state_name": "Florida",
+      "capital": "Tallahassee"
     },
     {
-      "state_name": "Wyoming",
-      "capital": "Cheyenne"
+      "state_name": "Georgia",
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul"
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City"
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany"
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison"
     }
   ],
-  "tokens": 1166,
-  "time": 2.5101380348205566
+  "tokens": 817,
+  "time": 6.838963985443115
 }

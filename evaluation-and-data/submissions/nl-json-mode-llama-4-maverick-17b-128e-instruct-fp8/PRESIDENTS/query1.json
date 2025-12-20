@@ -1,0 +1,86 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "party": "United Socialist Party of Venezuela"
+    },
+    {
+      "name": "Juan Guaid\u00f3",
+      "party": "Popular Will"
+    },
+    {
+      "name": "Gonzalo Barrios",
+      "party": null
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "National Convergence"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "COPEI"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Ram\u00f3n Jos\u00e9 Vel\u00e1squez",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Octavio Lepage",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "P\u00e9rez Jim\u00e9nez",
+      "party": null
+    },
+    {
+      "name": "Germ\u00e1n Su\u00e1rez Flamerich",
+      "party": null
+    },
+    {
+      "name": "Marcos P\u00e9rez Jim\u00e9nez",
+      "party": null
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Isa\u00edas Medina Angarita",
+      "party": "Democratic Party"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "party": null
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "party": null
+    },
+    {
+      "name": "V\u00edctor Hugo M\u00e1rquez",
+      "party": null
+    },
+    {
+      "name": "Pedro Esteben Carvajal",
+      "party": null
+    }
+  ],
+  "tokens": 594,
+  "time": 3.8379149436950684
+}

@@ -1,0 +1,138 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Salton Sea",
+      "area_squared_km": 970,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 490,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 177,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Mono Lake",
+      "area_squared_km": 180,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Owens Lake",
+      "area_squared_km": 280,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 1170,
+      "country_name": "USA",
+      "lake_name": "Tulare Lake",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 1100,
+      "country_name": "USA",
+      "lake_name": "Shasta Lake",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Berryessa",
+      "area_squared_km": 80,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Donner Lake",
+      "area_squared_km": 13,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Almanor",
+      "area_squared_km": 130,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Oroville",
+      "area_squared_km": 62,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Folsom Lake",
+      "area_squared_km": 79,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 260,
+      "country_name": "USA",
+      "lake_name": "Lake Casitas",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 125,
+      "country_name": "USA",
+      "lake_name": "Lake Cachuma",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 100,
+      "country_name": "USA",
+      "lake_name": "Lake Perris",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 140,
+      "country_name": "USA",
+      "lake_name": "Lake San Antonio",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 150,
+      "country_name": "USA",
+      "lake_name": "Lake Nacimiento",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 160,
+      "country_name": "USA",
+      "lake_name": "Lake Kaweah",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 170,
+      "country_name": "USA",
+      "lake_name": "Lake Success",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 180,
+      "country_name": "USA",
+      "lake_name": "Lake Isabella",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 190,
+      "country_name": "USA",
+      "lake_name": "Lake Pillsbury",
+      "state_name": "California"
+    },
+    {
+      "area_squared_km": 200,
+      "country_name": "USA",
+      "lake_name": "Lake McClure",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 4500,
+  "time": 18.20125412940979
+}

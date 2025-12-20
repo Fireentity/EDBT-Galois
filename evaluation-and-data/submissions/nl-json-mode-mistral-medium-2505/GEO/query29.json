@@ -3,76 +3,76 @@
     {
       "state_name": "Alabama",
       "capital": "Montgomery",
-      "density": 94.65,
-      "population": 4887871
+      "density": 96.2,
+      "population": 4903185
     },
     {
-      "state_name": "Arkansas",
-      "capital": "Little Rock",
-      "density": 56.39,
-      "population": 2988248
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "density": 63.7,
+      "population": 7151502
     },
     {
       "state_name": "Colorado",
       "capital": "Denver",
-      "density": 50.25,
-      "population": 5540545
+      "density": 55.4,
+      "population": 5758736
     },
     {
       "state_name": "Indiana",
       "capital": "Indianapolis",
-      "density": 182.99,
-      "population": 6691878
+      "density": 186.8,
+      "population": 6732219
     },
     {
       "state_name": "Kentucky",
       "capital": "Frankfort",
-      "density": 110.33,
-      "population": 4468402
+      "density": 112.3,
+      "population": 4467673
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 625.4,
+      "population": 6177224
     },
     {
       "state_name": "Minnesota",
       "capital": "Saint Paul",
-      "density": 67.14,
-      "population": 5611179
+      "density": 70.0,
+      "population": 5639632
     },
     {
       "state_name": "Missouri",
       "capital": "Jefferson City",
-      "density": 87.26,
-      "population": 6126452
+      "density": 89.1,
+      "population": 6137428
     },
     {
-      "state_name": "New Mexico",
-      "capital": "Santa Fe",
-      "density": 17.16,
-      "population": 2095428
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "density": 28.6,
+      "population": 3080156
     },
     {
-      "state_name": "Oklahoma",
-      "capital": "Oklahoma City",
-      "density": 55.22,
-      "population": 3930864
-    },
-    {
-      "state_name": "South Carolina",
-      "capital": "Columbia",
-      "density": 155.36,
-      "population": 5024369
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "density": 45.5,
+      "population": 4237256
     },
     {
       "state_name": "Tennessee",
       "capital": "Nashville",
-      "density": 159.06,
-      "population": 6770010
+      "density": 167.8,
+      "population": 6829174
     },
     {
       "state_name": "Wisconsin",
       "capital": "Madison",
-      "density": 105.23,
-      "population": 5813568
+      "density": 108.1,
+      "population": 5822434
     }
   ],
-  "tokens": 1640,
-  "time": 11.192227363586426
+  "tokens": 992,
+  "time": 9.063563108444214
 }

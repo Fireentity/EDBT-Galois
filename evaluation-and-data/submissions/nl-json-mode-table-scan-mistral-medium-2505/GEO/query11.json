@@ -1,0 +1,153 @@
+{
+  "result_set": [
+    {
+      "usa_state": "Alabama"
+    },
+    {
+      "usa_state": "Alaska"
+    },
+    {
+      "usa_state": "Arizona"
+    },
+    {
+      "usa_state": "Arkansas"
+    },
+    {
+      "usa_state": "California"
+    },
+    {
+      "usa_state": "Colorado"
+    },
+    {
+      "usa_state": "Connecticut"
+    },
+    {
+      "usa_state": "Delaware"
+    },
+    {
+      "usa_state": "Florida"
+    },
+    {
+      "usa_state": "Georgia"
+    },
+    {
+      "usa_state": "Idaho"
+    },
+    {
+      "usa_state": "Illinois"
+    },
+    {
+      "usa_state": "Indiana"
+    },
+    {
+      "usa_state": "Iowa"
+    },
+    {
+      "usa_state": "Kansas"
+    },
+    {
+      "usa_state": "Kentucky"
+    },
+    {
+      "usa_state": "Louisiana"
+    },
+    {
+      "usa_state": "Maine"
+    },
+    {
+      "usa_state": "Maryland"
+    },
+    {
+      "usa_state": "Massachusetts"
+    },
+    {
+      "usa_state": "Michigan"
+    },
+    {
+      "usa_state": "Minnesota"
+    },
+    {
+      "usa_state": "Mississippi"
+    },
+    {
+      "usa_state": "Missouri"
+    },
+    {
+      "usa_state": "Montana"
+    },
+    {
+      "usa_state": "Nebraska"
+    },
+    {
+      "usa_state": "Nevada"
+    },
+    {
+      "usa_state": "New Hampshire"
+    },
+    {
+      "usa_state": "New Jersey"
+    },
+    {
+      "usa_state": "New Mexico"
+    },
+    {
+      "usa_state": "New York"
+    },
+    {
+      "usa_state": "North Carolina"
+    },
+    {
+      "usa_state": "North Dakota"
+    },
+    {
+      "usa_state": "Ohio"
+    },
+    {
+      "usa_state": "Oklahoma"
+    },
+    {
+      "usa_state": "Oregon"
+    },
+    {
+      "usa_state": "Pennsylvania"
+    },
+    {
+      "usa_state": "Rhode Island"
+    },
+    {
+      "usa_state": "South Carolina"
+    },
+    {
+      "usa_state": "South Dakota"
+    },
+    {
+      "usa_state": "Tennessee"
+    },
+    {
+      "usa_state": "Texas"
+    },
+    {
+      "usa_state": "Utah"
+    },
+    {
+      "usa_state": "Vermont"
+    },
+    {
+      "usa_state": "Virginia"
+    },
+    {
+      "usa_state": "Washington"
+    },
+    {
+      "usa_state": "West Virginia"
+    },
+    {
+      "usa_state": "Wisconsin"
+    },
+    {
+      "usa_state": "Wyoming"
+    }
+  ],
+  "tokens": 1858,
+  "time": 9.134353399276733
+}

@@ -1,0 +1,171 @@
+{
+  "result_set": [
+    {
+      "name": "John Adams",
+      "party": "Federalist",
+      "start_year": 1797,
+      "end_year": 1801,
+      "cardinal_number": "2"
+    },
+    {
+      "name": "James Madison",
+      "party": "Democratic-Republican",
+      "start_year": 1809,
+      "end_year": 1817,
+      "cardinal_number": "4"
+    },
+    {
+      "name": "James Monroe",
+      "party": "Democratic-Republican",
+      "start_year": 1817,
+      "end_year": 1825,
+      "cardinal_number": "5"
+    },
+    {
+      "name": "John Quincy Adams",
+      "party": "Democratic-Republican",
+      "start_year": 1825,
+      "end_year": 1829,
+      "cardinal_number": "6"
+    },
+    {
+      "name": "Andrew Jackson",
+      "party": "Democratic",
+      "start_year": 1829,
+      "end_year": 1837,
+      "cardinal_number": "7"
+    },
+    {
+      "name": "Martin Van Buren",
+      "party": "Democratic",
+      "start_year": 1837,
+      "end_year": 1841,
+      "cardinal_number": "8"
+    },
+    {
+      "name": "William Henry Harrison",
+      "party": "Whig",
+      "start_year": 1841,
+      "end_year": 1841,
+      "cardinal_number": "9"
+    },
+    {
+      "name": "John Tyler",
+      "party": "Whig",
+      "start_year": 1841,
+      "end_year": 1845,
+      "cardinal_number": "10"
+    },
+    {
+      "name": "James K. Polk",
+      "party": "Democratic",
+      "start_year": 1845,
+      "end_year": 1849,
+      "cardinal_number": "11"
+    },
+    {
+      "name": "Zachary Taylor",
+      "party": "Whig",
+      "start_year": 1849,
+      "end_year": 1850,
+      "cardinal_number": "12"
+    },
+    {
+      "name": "Millard Fillmore",
+      "party": "Whig",
+      "start_year": 1850,
+      "end_year": 1853,
+      "cardinal_number": "13"
+    },
+    {
+      "name": "Franklin Pierce",
+      "party": "Democratic",
+      "start_year": 1853,
+      "end_year": 1857,
+      "cardinal_number": "14"
+    },
+    {
+      "name": "James Buchanan",
+      "party": "Democratic",
+      "start_year": 1857,
+      "end_year": 1861,
+      "cardinal_number": "15"
+    },
+    {
+      "name": "Abraham Lincoln",
+      "party": "Republican",
+      "start_year": 1861,
+      "end_year": 1865,
+      "cardinal_number": "16"
+    },
+    {
+      "name": "Andrew Johnson",
+      "party": "Democratic",
+      "start_year": 1865,
+      "end_year": 1869,
+      "cardinal_number": "17"
+    },
+    {
+      "name": "Ulysses S. Grant",
+      "party": "Republican",
+      "start_year": 1869,
+      "end_year": 1877,
+      "cardinal_number": "18"
+    },
+    {
+      "name": "Rutherford B. Hayes",
+      "party": "Republican",
+      "start_year": 1877,
+      "end_year": 1881,
+      "cardinal_number": "19"
+    },
+    {
+      "name": "James A. Garfield",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1881,
+      "cardinal_number": "20"
+    },
+    {
+      "name": "Chester A. Arthur",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1885,
+      "cardinal_number": "21"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "party": "Republican",
+      "start_year": 1889,
+      "end_year": 1893,
+      "cardinal_number": "23"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": "22"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": "24"
+    },
+    {
+      "name": "William McKinley",
+      "party": "Republican",
+      "start_year": 1897,
+      "end_year": 1901,
+      "cardinal_number": "25"
+    }
+  ],
+  "tokens": 5551,
+  "time": 30.651642560958862
+}

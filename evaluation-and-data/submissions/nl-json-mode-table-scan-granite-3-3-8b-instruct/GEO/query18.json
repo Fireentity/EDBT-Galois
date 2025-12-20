@@ -1,0 +1,82 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "border": "Pacific Ocean"
+    },
+    {
+      "state_name": "Colorado",
+      "border": "Missouri River"
+    },
+    {
+      "state_name": "Iowa",
+      "border": "Mississippi River"
+    },
+    {
+      "state_name": "Kansas",
+      "border": "Missouri River"
+    },
+    {
+      "state_name": "Louisiana",
+      "border": "Mississippi River"
+    },
+    {
+      "state_name": "Minnesota",
+      "border": "Mississippi River"
+    },
+    {
+      "state_name": "Montana",
+      "border": "Missouri River"
+    },
+    {
+      "state_name": "Nebraska",
+      "border": "Missouri River"
+    },
+    {
+      "state_name": "Nevada",
+      "border": "Colorado River"
+    },
+    {
+      "state_name": "North Dakota",
+      "border": "Missouri River"
+    },
+    {
+      "state_name": "Ohio",
+      "border": "Ohio River"
+    },
+    {
+      "state_name": "Oregon",
+      "border": "Pacific Ocean"
+    },
+    {
+      "state_name": "South Dakota",
+      "border": "Missouri River"
+    },
+    {
+      "state_name": "Texas",
+      "border": "Rio Grande"
+    },
+    {
+      "state_name": "Utah",
+      "border": "Colorado River"
+    },
+    {
+      "state_name": "Washington",
+      "border": "Pacific Ocean"
+    },
+    {
+      "state_name": "West Virginia",
+      "border": "Ohio River"
+    },
+    {
+      "state_name": "Wisconsin",
+      "border": "Mississippi River"
+    },
+    {
+      "state_name": "Wyoming",
+      "border": "Yellowstone River"
+    }
+  ],
+  "tokens": 2004,
+  "time": 5.432337045669556
+}

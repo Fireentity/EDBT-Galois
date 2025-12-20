@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "name": "Cipriano Castro",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "party": "Liberal"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "party": "Liberal"
+    },
+    {
+      "name": "Isa\u00edas Medina Angarita",
+      "party": "Liberal"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Liberal"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "party": "Liberal"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Liberal"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Liberal"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "Liberal"
+    }
+  ],
+  "tokens": 923,
+  "time": 5.239278078079224
+}

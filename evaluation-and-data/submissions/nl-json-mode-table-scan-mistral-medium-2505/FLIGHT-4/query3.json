@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "name": "LaGuardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 22
+    },
+    {
+      "name": "John F. Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "Newark Liberty International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 18
+    },
+    {
+      "name": "Westchester County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 439
+    },
+    {
+      "name": "Long Island MacArthur Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 91
+    },
+    {
+      "name": "Republic Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 80
+    },
+    {
+      "name": "Stewart International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 491
+    },
+    {
+      "name": "Francis S. Gabreski Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 75
+    },
+    {
+      "name": "Teterboro Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 9
+    },
+    {
+      "name": "Downtown Manhattan Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 6
+    },
+    {
+      "name": "East 34th Street Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 3
+    },
+    {
+      "name": "West 30th Street Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 3
+    }
+  ],
+  "tokens": 3488,
+  "time": 11.469864130020142
+}

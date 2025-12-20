@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "startyear": 1999
+    },
+    {
+      "startyear": 1994
+    },
+    {
+      "startyear": 1996
+    },
+    {
+      "startyear": 2001
+    },
+    {
+      "startyear": 2003
+    }
+  ],
+  "tokens": 1665,
+  "time": 2.1415176391601562
+}

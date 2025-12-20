@@ -1,0 +1,170 @@
+{
+  "result_set": [
+    {
+      "party": "Liberal",
+      "count": 1
+    },
+    {
+      "party": "Conservative",
+      "count": 1
+    },
+    {
+      "party": "Liberal Yellow",
+      "count": 1
+    },
+    {
+      "party": "Liberal Restoration",
+      "count": 1
+    },
+    {
+      "party": "Liberal Autonomist",
+      "count": 1
+    },
+    {
+      "party": "Liberal Amaryl",
+      "count": 1
+    },
+    {
+      "party": "Liberal Purge",
+      "count": 1
+    },
+    {
+      "party": "Liberal Fusionist",
+      "count": 1
+    },
+    {
+      "party": "Liberal Reformist",
+      "count": 1
+    },
+    {
+      "party": "Liberal National",
+      "count": 1
+    },
+    {
+      "party": "Liberal Constitutional",
+      "count": 1
+    },
+    {
+      "party": "Liberal Progressive",
+      "count": 1
+    },
+    {
+      "party": "Liberal Democratic",
+      "count": 1
+    },
+    {
+      "party": "Liberal Radical",
+      "count": 1
+    },
+    {
+      "party": "Liberal Independent",
+      "count": 1
+    },
+    {
+      "party": "Liberal Union",
+      "count": 1
+    },
+    {
+      "party": "Liberal Federal",
+      "count": 1
+    },
+    {
+      "party": "Liberal State",
+      "count": 1
+    },
+    {
+      "party": "Liberal Municipal",
+      "count": 1
+    },
+    {
+      "party": "Liberal Revolutionary",
+      "count": 1
+    },
+    {
+      "party": "Liberal Conservative",
+      "count": 1
+    },
+    {
+      "party": "Liberal Moderate",
+      "count": 1
+    },
+    {
+      "party": "Liberal Extreme",
+      "count": 1
+    },
+    {
+      "party": "Liberal Center",
+      "count": 1
+    },
+    {
+      "party": "Liberal Left",
+      "count": 1
+    },
+    {
+      "party": "Liberal Right",
+      "count": 1
+    },
+    {
+      "party": "Liberal Front",
+      "count": 1
+    },
+    {
+      "party": "Liberal Block",
+      "count": 1
+    },
+    {
+      "party": "Liberal Group",
+      "count": 1
+    },
+    {
+      "party": "Liberal Movement",
+      "count": 1
+    },
+    {
+      "party": "Liberal Party",
+      "count": 1
+    },
+    {
+      "party": "Liberal Organization",
+      "count": 1
+    },
+    {
+      "party": "Liberal Association",
+      "count": 1
+    },
+    {
+      "party": "Liberal Society",
+      "count": 1
+    },
+    {
+      "party": "Liberal Club",
+      "count": 1
+    },
+    {
+      "party": "Liberal Circle",
+      "count": 1
+    },
+    {
+      "party": "Liberal League",
+      "count": 1
+    },
+    {
+      "party": "Liberal Alliance",
+      "count": 1
+    },
+    {
+      "party": "Liberal Coalition",
+      "count": 1
+    },
+    {
+      "count": "1",
+      "party": "Military"
+    },
+    {
+      "count": "1",
+      "party": "Independent"
+    }
+  ],
+  "tokens": 3006,
+  "time": 19.283761739730835
+}

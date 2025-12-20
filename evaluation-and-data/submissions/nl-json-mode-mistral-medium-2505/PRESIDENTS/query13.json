@@ -1,18 +1,22 @@
 {
   "result_set": [
     {
-      "party_name": "Military",
-      "number_of_times": 1
+      "party": "Militar",
+      "count": 1
     },
     {
-      "party_name": "AD",
-      "number_of_times": 4
+      "party": "AD",
+      "count": 2
     },
     {
-      "party_name": "COPEI",
-      "number_of_times": 2
+      "party": "COPEI",
+      "count": 2
+    },
+    {
+      "party": "Independiente",
+      "count": 1
     }
   ],
-  "tokens": 429,
-  "time": 1.452369213104248
+  "tokens": 326,
+  "time": 1.5805022716522217
 }

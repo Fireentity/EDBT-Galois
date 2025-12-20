@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "border": "New Hampshire, Vermont, New York, Connecticut, Rhode Island, Atlantic Ocean"
+    },
+    {
+      "border": "New York, Connecticut, Rhode Island, Atlantic Ocean"
+    },
+    {
+      "border": "New Hampshire, Vermont, New York, Pennsylvania, New Jersey, Atlantic Ocean"
+    },
+    {
+      "border": "New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New York, Atlantic Ocean"
+    },
+    {
+      "border": "Atlantic Ocean, New York, Connecticut"
+    }
+  ],
+  "tokens": 2750,
+  "time": 2.7318997383117676
+}

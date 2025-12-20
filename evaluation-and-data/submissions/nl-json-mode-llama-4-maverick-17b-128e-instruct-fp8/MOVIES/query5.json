@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography,Crime,Drama",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Terminal",
+      "startyear": 2004,
+      "genres": "Drama,Romance",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "startyear": 2005,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Munich",
+      "startyear": 2005,
+      "genres": "Drama,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Action,Adventure,Fantasy",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Drama,War",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Post",
+      "startyear": 2017,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 615,
+  "time": 3.665670394897461
+}

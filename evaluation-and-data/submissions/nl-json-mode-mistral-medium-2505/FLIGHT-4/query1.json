@@ -4,7 +4,7 @@
       "name": "Amsterdam Airport"
     },
     {
-      "name": "Rotterdam Airport"
+      "name": "Rotterdam The Hague Airport"
     },
     {
       "name": "Eindhoven Airport"
@@ -16,6 +16,6 @@
       "name": "Maastricht Aachen Airport"
     }
   ],
-  "tokens": 1424,
-  "time": 1.9244117736816406
+  "tokens": 446,
+  "time": 2.581782102584839
 }

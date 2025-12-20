@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton"
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg"
+    }
+  ],
+  "tokens": 3013,
+  "time": 3.08378529548645
+}

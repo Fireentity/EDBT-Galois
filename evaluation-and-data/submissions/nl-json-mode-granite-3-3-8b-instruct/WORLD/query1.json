@@ -1,0 +1,149 @@
+{
+  "result_set": [
+    {
+      "code_3_letters": "ALB",
+      "government_form": "parliamentary constitutional republic"
+    },
+    {
+      "code_3_letters": "DZA",
+      "government_form": "semi-presidential republic"
+    },
+    {
+      "code_3_letters": "BEN",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "BWA",
+      "government_form": "parliamentary republic"
+    },
+    {
+      "code_3_letters": "BDI",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "BFA",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "BGD",
+      "government_form": "parliamentary republic"
+    },
+    {
+      "code_3_letters": "BUR",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "BES",
+      "government_form": "parliamentary constitutional monarchy"
+    },
+    {
+      "code_3_letters": "BOL",
+      "government_form": "democratic republic"
+    },
+    {
+      "code_3_letters": "BIH",
+      "government_form": "democratic republic"
+    },
+    {
+      "code_3_letters": "KHM",
+      "government_form": "unitary parliamentary constitutional monarchy"
+    },
+    {
+      "code_3_letters": "COM",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "COG",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "COI",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "CIV",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "CYM",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "CAF",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "TCD",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "CHL",
+      "government_form": "unitary presidential republic"
+    },
+    {
+      "code_3_letters": "CLP",
+      "government_form": "unitary presidential republic"
+    },
+    {
+      "code_3_letters": "CAM",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "CV",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "CRI",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "CUB",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "CYP",
+      "government_form": "presidential republic"
+    },
+    {
+      "code_3_letters": "CZE",
+      "government_form": "parliamentary republic"
+    },
+    {
+      "code_3_letters": "DJI",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "DEN",
+      "government_form": "constitutional monarchy"
+    },
+    {
+      "code_3_letters": "DMA",
+      "government_form": "constitutional republic"
+    },
+    {
+      "code_3_letters": "DOM",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "ECU",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "EGY",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "ERI",
+      "government_form": "federal parliamentary republic"
+    },
+    {
+      "code_3_letters": "EQG",
+      "government_form": "republic"
+    },
+    {
+      "code_3_letters": "ETH"
+    }
+  ],
+  "tokens": 1447,
+  "time": 10.259363412857056
+}

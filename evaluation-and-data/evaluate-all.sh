@@ -19,7 +19,16 @@ models=(
   "galois-s-mistral-medium-2505"
   "galois-wo-llama-3-3-70b-instruct"
   "galois-wo-llama-4-maverick-17b-128e-instruct-fp8"
+  "nl-json-mode-granite-3-3-8b-instruct"
+  "nl-json-mode-granite-4h-small"
+  "nl-json-mode-llama-3-3-70b-instruct"
+  "nl-json-mode-llama-4-maverick-17b-128e-instruct-fp8"
+  "nl-json-mode-mistral-medium-2505"
   "nl-json-mode-table-scan-llama-3-3-70b-instruct"
+  "nl-json-mode-table-scan-granite-3-3-8b-instruct"
+  "nl-json-mode-table-scan-granite-4h-small"
+  "nl-json-mode-table-scan-llama-4-maverick-17b-128e-instruct-fp8"
+  "nl-json-mode-table-scan-mistral-medium-2505"
 )
 
 for model in "${models[@]}"; do

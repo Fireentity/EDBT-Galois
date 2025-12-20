@@ -1,0 +1,70 @@
+{
+  "result_set": [
+    {
+      "name": "Donald Trump",
+      "party": "Republican"
+    },
+    {
+      "name": "George W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "George H. W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "Ronald Reagan",
+      "party": "Republican"
+    },
+    {
+      "name": "Richard Nixon",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "Calvin Coolidge",
+      "party": "Republican"
+    },
+    {
+      "name": "Warren G. Harding",
+      "party": "Republican"
+    },
+    {
+      "name": "Theodore Roosevelt",
+      "party": "Republican"
+    },
+    {
+      "name": "William Howard Taft",
+      "party": "Republican"
+    },
+    {
+      "name": "Herbert Hoover",
+      "party": "Republican"
+    },
+    {
+      "name": "Warren G. Harding",
+      "party": "Republican"
+    },
+    {
+      "name": "Calvin Coolidge",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "George Washington",
+      "party": "Republican"
+    }
+  ],
+  "tokens": 698,
+  "time": 3.954962730407715
+}

@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 57740,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82100,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    }
+  ],
+  "tokens": 1173,
+  "time": 3.482415199279785
+}

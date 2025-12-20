@@ -1,0 +1,139 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Action, Drama, War",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 169
+    },
+    {
+      "primarytitle": "The Lost World: Jurassic Park",
+      "startyear": 1997,
+      "genres": "Action, Adventure, Sci-Fi",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 129
+    },
+    {
+      "primarytitle": "Amistad",
+      "startyear": 1997,
+      "genres": "Drama, History",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 155
+    },
+    {
+      "primarytitle": "The Color Purple",
+      "startyear": 1985,
+      "genres": "Drama, Music",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 124
+    },
+    {
+      "primarytitle": "Always",
+      "startyear": 1989,
+      "genres": "Comedy, Drama, Fantasy",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 115
+    },
+    {
+      "primarytitle": "1941",
+      "startyear": 1979,
+      "genres": "Action, Adventure, Comedy",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 124
+    },
+    {
+      "primarytitle": "The Sugarland Express",
+      "startyear": 1974,
+      "genres": "Comedy, Crime, Drama",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 115
+    },
+    {
+      "primarytitle": "Duel",
+      "startyear": 1971,
+      "genres": "Thriller",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 94
+    },
+    {
+      "primarytitle": "The Terminal",
+      "startyear": 2004,
+      "genres": "Comedy, Drama, Romance",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 125
+    },
+    {
+      "primarytitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography, Crime, Drama",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 141
+    },
+    {
+      "primarytitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Action, Crime, Mystery",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 145
+    },
+    {
+      "primarytitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Adventure, Drama, History",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 146
+    },
+    {
+      "primarytitle": "Munich",
+      "startyear": 2005,
+      "genres": "Action, Drama, History",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 156
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Drama, History, Thriller",
+      "director": "Steven Spielberg",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 145
+    },
+    {
+      "primarytitle": "The Adventures of Tintin",
+      "startyear": 2011,
+      "genres": "Action, Adventure, Animation",
+      "director": "Steven Spielberg",
+      "birthyear": ""
+    }
+  ],
+  "tokens": 2514,
+  "time": 20.403640270233154
+}

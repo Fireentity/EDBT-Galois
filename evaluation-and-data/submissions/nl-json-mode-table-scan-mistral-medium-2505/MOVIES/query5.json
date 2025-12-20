@@ -1,0 +1,114 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography,Crime,Drama",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Terminal",
+      "startyear": 2004,
+      "genres": "Comedy,Drama,Romance",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "startyear": 2005,
+      "genres": "Adventure,Sci-Fi,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Munich",
+      "startyear": 2005,
+      "genres": "Action,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Action,Adventure",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Adventures of Tintin",
+      "startyear": 2011,
+      "genres": "Animation,Action,Adventure",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Drama,History,War",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "startyear": 2015,
+      "genres": "Drama,History,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The BFG",
+      "startyear": 2016,
+      "genres": "Adventure,Family,Fantasy",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Post",
+      "startyear": 2017,
+      "genres": "Drama,History,Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Ready Player One",
+      "startyear": 2018,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "West Side Story",
+      "startyear": 2021,
+      "genres": "Drama,Music,Romance",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "A.I. Artificial Intelligence",
+      "startyear": 2001,
+      "genres": "Adventure,Drama,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Action,Crime,Mystery",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Lost World: Jurassic Park",
+      "startyear": 1997,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Fabelmans",
+      "startyear": 2022,
+      "genres": "Drama",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Indiana Jones and the Dial of Destiny",
+      "startyear": 2023,
+      "genres": "Action,Adventure",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 5201,
+  "time": 17.998578548431396
+}

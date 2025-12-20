@@ -2,7 +2,7 @@
   "result_set": [
     {
       "name": "George Washington",
-      "party": "Unaffiliated"
+      "party": "Independent"
     },
     {
       "name": "John Adams",
@@ -185,6 +185,6 @@
       "party": "Democratic"
     }
   ],
-  "tokens": 1079,
-  "time": 14.385791540145874
+  "tokens": 969,
+  "time": 14.234739303588867
 }

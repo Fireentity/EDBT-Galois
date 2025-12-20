@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "population": 3951222
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "population": 7743478
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "population": 4369320
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "population": 19456057
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "population": 12801989
+    }
+  ],
+  "tokens": 756,
+  "time": 1.813359260559082
+}

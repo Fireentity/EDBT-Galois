@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "name": "null",
+      "country": "Venezuela",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "null",
+      "party": "null"
+    }
+  ],
+  "tokens": 375,
+  "time": 0.9020791053771973
+}

@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "party": "Militar",
+      "count": 1
+    },
+    {
+      "party": "AD",
+      "count": 2
+    },
+    {
+      "party": "COPEI",
+      "count": 2
+    },
+    {
+      "party": "Independiente",
+      "count": 1
+    },
+    {
+      "count": "1",
+      "party": "FCP"
+    },
+    {
+      "count": "1",
+      "party": "URD"
+    },
+    {
+      "count": "1",
+      "party": "MNR"
+    }
+  ],
+  "tokens": 1952,
+  "time": 4.11583399772644
+}

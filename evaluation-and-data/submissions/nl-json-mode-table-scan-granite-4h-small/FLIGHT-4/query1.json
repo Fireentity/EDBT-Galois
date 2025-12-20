@@ -1,0 +1,84 @@
+{
+  "result_set": [
+    {
+      "name": "Barrow/Wainwright Airport"
+    },
+    {
+      "name": "Barrow/Wainwright Seaplane Base"
+    },
+    {
+      "name": "Wainwright Airport"
+    },
+    {
+      "name": "Barrow Airport"
+    },
+    {
+      "name": "Deadhorse Airport"
+    },
+    {
+      "name": "Prudhoe Bay Airport"
+    },
+    {
+      "name": "Atqasuk Edward Burnell Sr. Memorial Airport"
+    },
+    {
+      "name": "Barter Island LRRS Airport"
+    },
+    {
+      "name": "Kaktovik International Airport"
+    },
+    {
+      "name": "Nuiqsut Airport"
+    },
+    {
+      "name": "Point Hope Airport"
+    },
+    {
+      "name": "Wainwright Air Force Station"
+    },
+    {
+      "name": "Barrow Municipal Airport"
+    },
+    {
+      "name": "Barrow Inupiat Traditional Government Airport"
+    },
+    {
+      "name": "Barrow Airport (IATA: BRW)"
+    },
+    {
+      "name": "Barrow Seaplane Base"
+    },
+    {
+      "name": "Barrow/Wainwright Airport (IATA: BWI)"
+    },
+    {
+      "name": "Barrow/Wainwright Seaplane Base (IATA: BSW)"
+    },
+    {
+      "name": "Deadhorse Airport (IATA: SCN)"
+    },
+    {
+      "name": "Prudhoe Bay Airport (IATA: SCA)"
+    },
+    {
+      "name": "Atqasuk Edward Burnell Sr. Memorial Airport (IATA: ATK)"
+    },
+    {
+      "name": "Barter Island LRRS Airport (IATA: BTI)"
+    },
+    {
+      "name": "Kaktovik International Airport (IATA: IKO)"
+    },
+    {
+      "name": "Nuiqsut Airport (IATA: NUI)"
+    },
+    {
+      "name": "Point Hope Airport (IATA: PHO)"
+    },
+    {
+      "name": "Wainwright Air Force Station (IATA: WTK)"
+    }
+  ],
+  "tokens": 3929,
+  "time": 39.13907766342163
+}

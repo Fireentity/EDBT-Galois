@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 127
+    },
+    {
+      "primarytitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Drama,War",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 169
+    },
+    {
+      "primarytitle": "A.I. Artificial Intelligence",
+      "startyear": 2001,
+      "genres": "Drama,Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 146
+    },
+    {
+      "primarytitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Biography,Crime,Drama",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 141
+    },
+    {
+      "primarytitle": "Jurassic Park III",
+      "startyear": 2001,
+      "genres": "Action,Adventure,Sci-Fi,Thriller",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 92
+    },
+    {
+      "primarytitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Action,Crime,Mystery,Sci-Fi,Thriller",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 145
+    },
+    {
+      "primarytitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 195
+    },
+    {
+      "primarytitle": "Hook",
+      "startyear": 1991,
+      "genres": "Adventure,Comedy,Family,Fantasy",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 142
+    },
+    {
+      "primarytitle": "Amistad",
+      "startyear": 1997,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 152
+    }
+  ],
+  "tokens": 4129,
+  "time": 11.505124807357788
+}

@@ -1,0 +1,56 @@
+{
+  "result_set": [
+    {
+      "startyear": 1984,
+      "endyear": 1984,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 1985,
+      "endyear": 1985,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 1988,
+      "endyear": 1988,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 1990,
+      "endyear": 1990,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 1992,
+      "endyear": 1992,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 1994,
+      "endyear": 1994,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 1996,
+      "endyear": 1996,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 2001,
+      "endyear": 2001,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 2005,
+      "endyear": 2005,
+      "director": "Tim Burton"
+    },
+    {
+      "startyear": 2012,
+      "endyear": 2012,
+      "director": "Tim Burton"
+    }
+  ],
+  "tokens": 652,
+  "time": 3.238720655441284
+}

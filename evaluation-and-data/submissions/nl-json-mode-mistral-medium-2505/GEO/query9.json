@@ -1,12 +1,9 @@
 {
   "result_set": [
     {
-      "river_name": "Rio Grande",
-      "length_in_km": 3034,
-      "country_name": "United States",
-      "usa_state_traversed": "Colorado, New Mexico, Texas"
+      "length_in_km": 3034
     }
   ],
-  "tokens": 1086,
-  "time": 1.3422467708587646
+  "tokens": 498,
+  "time": 1.4913594722747803
 }

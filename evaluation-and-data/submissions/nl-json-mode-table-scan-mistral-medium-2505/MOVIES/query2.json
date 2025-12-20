@@ -1,0 +1,552 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jaws"
+    },
+    {
+      "primarytitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "primarytitle": "Raiders of the Lost Ark"
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "primarytitle": "Jurassic Park"
+    },
+    {
+      "primarytitle": "Schindler's List"
+    },
+    {
+      "primarytitle": "Saving Private Ryan"
+    },
+    {
+      "primarytitle": "Catch Me If You Can"
+    },
+    {
+      "primarytitle": "War of the Worlds"
+    },
+    {
+      "primarytitle": "Lincoln"
+    },
+    {
+      "primarytitle": "Bridge of Spies"
+    },
+    {
+      "primarytitle": "The Post"
+    },
+    {
+      "primarytitle": "Ready Player One"
+    },
+    {
+      "primarytitle": "West Side Story"
+    },
+    {
+      "primarytitle": "The Fabelmans"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Last Crusade"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Temple of Doom"
+    },
+    {
+      "primarytitle": "The Adventures of Tintin"
+    },
+    {
+      "primarytitle": "A.I. Artificial Intelligence"
+    },
+    {
+      "primarytitle": "Amistad"
+    },
+    {
+      "primarytitle": "The BFG"
+    },
+    {
+      "primarytitle": "The Color Purple"
+    },
+    {
+      "primarytitle": "Empire of the Sun"
+    },
+    {
+      "primarytitle": "Hook"
+    },
+    {
+      "primarytitle": "The Lost World: Jurassic Park"
+    },
+    {
+      "primarytitle": "Minority Report"
+    },
+    {
+      "primarytitle": "Munich"
+    },
+    {
+      "primarytitle": "The Terminal"
+    },
+    {
+      "primarytitle": "War Horse"
+    },
+    {
+      "primarytitle": "Duel"
+    },
+    {
+      "primarytitle": "The Sugarland Express"
+    },
+    {
+      "primarytitle": "1941"
+    },
+    {
+      "primarytitle": "Always"
+    },
+    {
+      "primarytitle": "The Twilight Zone"
+    },
+    {
+      "primarytitle": "Amazing Stories"
+    },
+    {
+      "primarytitle": "Band of Brothers"
+    },
+    {
+      "primarytitle": "The Pacific"
+    },
+    {
+      "primarytitle": "Into the West"
+    },
+    {
+      "primarytitle": "On the Lot"
+    },
+    {
+      "primarytitle": "Tiny Toon Adventures"
+    },
+    {
+      "primarytitle": "Animaniacs"
+    },
+    {
+      "primarytitle": "Pinky and the Brain"
+    },
+    {
+      "primarytitle": "Freakazoid!"
+    },
+    {
+      "primarytitle": "Toonsylvania"
+    },
+    {
+      "primarytitle": "Invasion America"
+    },
+    {
+      "primarytitle": "United States of Tara"
+    },
+    {
+      "primarytitle": "Smash"
+    },
+    {
+      "primarytitle": "Extant"
+    },
+    {
+      "primarytitle": "The Goonies"
+    },
+    {
+      "primarytitle": "Back to the Future"
+    },
+    {
+      "primarytitle": "Who Framed Roger Rabbit"
+    },
+    {
+      "primarytitle": "Gremlins"
+    },
+    {
+      "primarytitle": "The Flintstones"
+    },
+    {
+      "primarytitle": "Casper"
+    },
+    {
+      "primarytitle": "Twilight Zone: The Movie"
+    },
+    {
+      "primarytitle": "The Money Pit"
+    },
+    {
+      "primarytitle": "Innerspace"
+    },
+    {
+      "primarytitle": "Batteries Not Included"
+    },
+    {
+      "primarytitle": "Harry and the Hendersons"
+    },
+    {
+      "primarytitle": "An American Tail: Fievel Goes West"
+    },
+    {
+      "primarytitle": "The Pagemaster"
+    },
+    {
+      "primarytitle": "The Mask of Zorro"
+    },
+    {
+      "primarytitle": "Men in Black"
+    },
+    {
+      "primarytitle": "Deep Impact"
+    },
+    {
+      "primarytitle": "Transformers"
+    },
+    {
+      "primarytitle": "Transformers: Revenge of the Fallen"
+    },
+    {
+      "primarytitle": "Transformers: Dark of the Moon"
+    },
+    {
+      "primarytitle": "Transformers: Age of Extinction"
+    },
+    {
+      "primarytitle": "Transformers: The Last Knight"
+    },
+    {
+      "primarytitle": "Bumblebee"
+    },
+    {
+      "primarytitle": "Super 8"
+    },
+    {
+      "primarytitle": "Cowboys & Aliens"
+    },
+    {
+      "primarytitle": "Real Steel"
+    },
+    {
+      "primarytitle": "The Hundred-Foot Journey"
+    },
+    {
+      "primarytitle": "The BFGs"
+    },
+    {
+      "primarytitle": "Poltergeist"
+    },
+    {
+      "primarytitle": "The Land Before Time"
+    },
+    {
+      "primarytitle": "An American Tail"
+    },
+    {
+      "primarytitle": "The Last Days"
+    },
+    {
+      "primarytitle": "The Unfinished Journey"
+    },
+    {
+      "primarytitle": "Surviving the Holocaust"
+    },
+    {
+      "primarytitle": "Rosewood"
+    },
+    {
+      "primarytitle": "The Haunting"
+    },
+    {
+      "primarytitle": "The Others"
+    },
+    {
+      "primarytitle": "The Time Machine"
+    },
+    {
+      "primarytitle": "The Legend of Zorro"
+    },
+    {
+      "primarytitle": "Memoirs of a Geisha"
+    },
+    {
+      "primarytitle": "Flags of Our Fathers"
+    },
+    {
+      "primarytitle": "Letters from Iwo Jima"
+    },
+    {
+      "primarytitle": "The Good Fight"
+    },
+    {
+      "primarytitle": "The Kidnapping of Edgardo Mortara"
+    },
+    {
+      "primarytitle": "The Trial of the Chicago 7"
+    },
+    {
+      "primarytitle": "The Papers"
+    },
+    {
+      "primarytitle": "The Plot Against America"
+    },
+    {
+      "primarytitle": "The 39 Steps"
+    },
+    {
+      "primarytitle": "The Long Way Home"
+    },
+    {
+      "primarytitle": "The Last Days of Patton"
+    },
+    {
+      "primarytitle": "The Battle of Britain"
+    },
+    {
+      "primarytitle": "The Battle of the Bulge"
+    },
+    {
+      "primarytitle": "The Battle of Midway"
+    },
+    {
+      "primarytitle": "The Battle of the Coral Sea"
+    },
+    {
+      "primarytitle": "The Battle of Guadalcanal"
+    },
+    {
+      "primarytitle": "The Battle of Iwo Jima"
+    },
+    {
+      "primarytitle": "The Battle of Okinawa"
+    },
+    {
+      "primarytitle": "The Battle of the Philippine Sea"
+    },
+    {
+      "primarytitle": "The Battle of Leyte Gulf"
+    },
+    {
+      "primarytitle": "The Battle of the Atlantic"
+    },
+    {
+      "primarytitle": "The Battle of the Mediterranean"
+    },
+    {
+      "primarytitle": "The Battle of the North Cape"
+    },
+    {
+      "primarytitle": "The Battle of the River Plate"
+    },
+    {
+      "primarytitle": "The Battle of the Java Sea"
+    },
+    {
+      "primarytitle": "The Battle of the Bismarck Sea"
+    },
+    {
+      "primarytitle": "The Battle of the Eastern Solomons"
+    },
+    {
+      "primarytitle": "The Battle of the Santa Cruz Islands"
+    },
+    {
+      "primarytitle": "The Battle of Tassafaronga"
+    },
+    {
+      "primarytitle": "The Battle of the Komandorski Islands"
+    },
+    {
+      "primarytitle": "The Adventures of Mutt"
+    },
+    {
+      "primarytitle": "Taken"
+    },
+    {
+      "primarytitle": "The Battle of the Savo Island"
+    },
+    {
+      "primarytitle": "The Battle of the Cape Esperance"
+    },
+    {
+      "primarytitle": "The Battle of the Tassafaronga"
+    },
+    {
+      "primarytitle": "The Battle of the Kula Gulf"
+    },
+    {
+      "primarytitle": "The Battle of the Kolombangara"
+    },
+    {
+      "primarytitle": "The Battle of the Vella Gulf"
+    },
+    {
+      "primarytitle": "The Battle of the Vella Lavella"
+    },
+    {
+      "primarytitle": "The Battle of the Empress Augusta Bay"
+    },
+    {
+      "primarytitle": "The Battle of the Cape St. George"
+    },
+    {
+      "primarytitle": "The Battle of the Ormoc Bay"
+    },
+    {
+      "primarytitle": "The Battle of the Mindoro"
+    },
+    {
+      "primarytitle": "The Battle of the Lingayen Gulf"
+    },
+    {
+      "primarytitle": "The Battle of the Luzon"
+    },
+    {
+      "primarytitle": "The Battle of the Visayas"
+    },
+    {
+      "primarytitle": "The Battle of the Tarakan"
+    },
+    {
+      "primarytitle": "The Battle of the Balikpapan"
+    },
+    {
+      "primarytitle": "The Battle of the Brunei Bay"
+    },
+    {
+      "primarytitle": "The Battle of the Labuan"
+    },
+    {
+      "primarytitle": "The Battle of the North Borneo"
+    },
+    {
+      "primarytitle": "The Battle of the Borneo"
+    },
+    {
+      "primarytitle": "The Battle of the Morotai"
+    },
+    {
+      "primarytitle": "The Battle of the Peleliu"
+    },
+    {
+      "primarytitle": "The Battle of the Angaur"
+    },
+    {
+      "primarytitle": "The Battle of the Ulithi"
+    },
+    {
+      "primarytitle": "The Battle of the Yap"
+    },
+    {
+      "primarytitle": "The Battle of the Tinian"
+    },
+    {
+      "primarytitle": "The Battle of the Saipan"
+    },
+    {
+      "primarytitle": "The Battle of the Guam"
+    },
+    {
+      "primarytitle": "The Battle of the Kwajalein"
+    },
+    {
+      "primarytitle": "The Battle of the Eniwetok"
+    },
+    {
+      "primarytitle": "The Battle of the Majuro"
+    },
+    {
+      "primarytitle": "The Battle of the Roi-Namur"
+    },
+    {
+      "primarytitle": "The Battle of the Truk"
+    },
+    {
+      "primarytitle": "The Battle of the Ponape"
+    },
+    {
+      "primarytitle": "The Battle of the Kusaie"
+    },
+    {
+      "primarytitle": "The Battle of the Wake Island"
+    },
+    {
+      "primarytitle": "The Battle of the Marcus Island"
+    },
+    {
+      "primarytitle": "The Battle of the Gilbert Islands"
+    },
+    {
+      "primarytitle": "The Battle of the Makin"
+    },
+    {
+      "primarytitle": "The Battle of the Tarawa"
+    },
+    {
+      "primarytitle": "The Battle of the Abemama"
+    },
+    {
+      "primarytitle": "The Battle of the Nauru"
+    },
+    {
+      "primarytitle": "The Battle of the Ocean Island"
+    },
+    {
+      "primarytitle": "The Battle of the Christmas Island"
+    },
+    {
+      "primarytitle": "The Battle of the Fanning Island"
+    },
+    {
+      "primarytitle": "The Battle of the Washington Island"
+    },
+    {
+      "primarytitle": "The Battle of the Midway Island"
+    },
+    {
+      "primarytitle": "The Battle of the Palmyra Island"
+    },
+    {
+      "primarytitle": "The Battle of the Johnston Island"
+    },
+    {
+      "primarytitle": "The Battle of the Hawaiian Islands"
+    },
+    {
+      "primarytitle": "The Battle of the Phoenix Islands"
+    },
+    {
+      "primarytitle": "The Battle of the Baker Island"
+    },
+    {
+      "primarytitle": "The Battle of the Howland Island"
+    },
+    {
+      "primarytitle": "The Battle of the Jarvis Island"
+    },
+    {
+      "primarytitle": "Indiana Jones and the Raiders of the Lost Ark"
+    },
+    {
+      "primarytitle": "Amblin'"
+    },
+    {
+      "primarytitle": "Men in Black: The Series"
+    },
+    {
+      "primarytitle": "Pinky, Elmyra & the Brain"
+    },
+    {
+      "primarytitle": "Falling Skies"
+    },
+    {
+      "primarytitle": "Public Morals"
+    },
+    {
+      "primarytitle": "The River"
+    },
+    {
+      "primarytitle": "Terra Nova"
+    },
+    {
+      "primarytitle": "Alliance of the Golden Triangle"
+    }
+  ],
+  "tokens": 7136,
+  "time": 73.1217589378357
+}

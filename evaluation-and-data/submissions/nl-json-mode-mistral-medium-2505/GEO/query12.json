@@ -4,15 +4,15 @@
       "state_name": "Illinois"
     },
     {
-      "state_name": "Missouri"
-    },
-    {
       "state_name": "Massachusetts"
     },
     {
       "state_name": "Oregon"
+    },
+    {
+      "state_name": "Missouri"
     }
   ],
-  "tokens": 1070,
-  "time": 1.1902637481689453
+  "tokens": 516,
+  "time": 1.2117955684661865
 }

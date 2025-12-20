@@ -1,0 +1,50 @@
+{
+  "result_set": [
+    {
+      "river_name": "Snake River",
+      "length_in_km": 2117
+    },
+    {
+      "river_name": "Salmon River",
+      "length_in_km": 708
+    },
+    {
+      "river_name": "Portneuf River",
+      "length_in_km": 200
+    },
+    {
+      "river_name": "Boise River",
+      "length_in_km": 198
+    },
+    {
+      "river_name": "Alturas River",
+      "length_in_km": 190
+    },
+    {
+      "river_name": "Weiser River",
+      "length_in_km": 188
+    },
+    {
+      "river_name": "South Fork of the Boise River",
+      "length_in_km": 185
+    },
+    {
+      "river_name": "Payette River",
+      "length_in_km": 180
+    },
+    {
+      "river_name": "Salmon River (Idaho)",
+      "length_in_km": 178
+    },
+    {
+      "river_name": "North Fork of the Clearwater River",
+      "length_in_km": 175
+    },
+    {
+      "river_name": "Snake River (Wyoming)",
+      "length_in_km": 170
+    }
+  ],
+  "tokens": 858,
+  "time": 3.272006034851074
+}

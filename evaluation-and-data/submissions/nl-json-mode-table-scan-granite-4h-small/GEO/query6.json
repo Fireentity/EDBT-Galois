@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 505,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 180,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Salton Sea",
+      "area_squared_km": 980,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Mono Lake",
+      "area_squared_km": 195,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Shasta",
+      "area_squared_km": 1200,
+      "country_name": "USA",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 1301,
+  "time": 5.537369012832642
+}

@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7587250
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "population": 8631396
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton",
+      "population": 8944464
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "population": 50381988
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "population": 10687918
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "population": 10742100
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "population": 11667080
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7158024
+    }
+  ],
+  "tokens": 694,
+  "time": 5.519763946533203
+}

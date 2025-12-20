@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "name": "Democratic-Republican Party",
+      "party_count": 10
+    },
+    {
+      "name": "Federalist Party",
+      "party_count": 3
+    },
+    {
+      "name": "Democratic Party",
+      "party_count": 2
+    }
+  ],
+  "tokens": 387,
+  "time": 0.955573320388794
+}

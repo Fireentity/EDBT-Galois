@@ -1,0 +1,96 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Fort Peck"
+    },
+    {
+      "lake_name": "Lake Garrison"
+    },
+    {
+      "lake_name": "Lake Sharpe"
+    },
+    {
+      "lake_name": "Lake Francis Case"
+    },
+    {
+      "lake_name": "Lake Othello"
+    },
+    {
+      "lake_name": "Crater Lake"
+    },
+    {
+      "lake_name": "Lake Chelan"
+    },
+    {
+      "lake_name": "Lake Pend Oreille"
+    },
+    {
+      "lake_name": "Flathead Lake"
+    },
+    {
+      "lake_name": "Whitefish Lake"
+    },
+    {
+      "lake_name": "Lake Coeur d'Alene"
+    },
+    {
+      "lake_name": "Priest Lake"
+    },
+    {
+      "lake_name": "Lake Wallula"
+    },
+    {
+      "lake_name": "Lake Umatilla"
+    },
+    {
+      "lake_name": "Lake Wenatchee"
+    },
+    {
+      "lake_name": "Lake Roosevelt"
+    },
+    {
+      "lake_name": "Lake Quinault"
+    },
+    {
+      "lake_name": "Lake Ozette"
+    },
+    {
+      "lake_name": "Lake Meriwether"
+    }
+  ],
+  "tokens": 3612,
+  "time": 5.557345151901245
+}

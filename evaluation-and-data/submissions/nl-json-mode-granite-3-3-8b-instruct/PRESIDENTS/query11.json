@@ -1,0 +1,13 @@
+{
+  "result_set": [
+    {
+      "name": "John Quincy Adams",
+      "party": "Whig",
+      "start_year": 1825,
+      "end_year": 1829,
+      "cardinal_number": "9th"
+    }
+  ],
+  "tokens": 379,
+  "time": 0.878359317779541
+}

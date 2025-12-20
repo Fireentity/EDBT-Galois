@@ -1,0 +1,94 @@
+{
+  "result_set": [
+    {
+      "year": 1977,
+      "count": 1
+    },
+    {
+      "year": 1979,
+      "count": 1
+    },
+    {
+      "year": 1981,
+      "count": 1
+    },
+    {
+      "year": 1982,
+      "count": 1
+    },
+    {
+      "year": 1984,
+      "count": 1
+    },
+    {
+      "year": 1985,
+      "count": 1
+    },
+    {
+      "year": 1987,
+      "count": 1
+    },
+    {
+      "year": 1989,
+      "count": 1
+    },
+    {
+      "year": 1993,
+      "count": 1
+    },
+    {
+      "year": 1995,
+      "count": 1
+    },
+    {
+      "year": 1997,
+      "count": 1
+    },
+    {
+      "year": 1998,
+      "count": 1
+    },
+    {
+      "year": 2001,
+      "count": 1
+    },
+    {
+      "year": 2002,
+      "count": 1
+    },
+    {
+      "year": 2004,
+      "count": 1
+    },
+    {
+      "year": 2005,
+      "count": 1
+    },
+    {
+      "year": 2008,
+      "count": 1
+    },
+    {
+      "year": 2012,
+      "count": 1
+    },
+    {
+      "year": 2015,
+      "count": 1
+    },
+    {
+      "year": 2016,
+      "count": 1
+    },
+    {
+      "year": 2018,
+      "count": 1
+    },
+    {
+      "year": 2022,
+      "count": 1
+    }
+  ],
+  "tokens": 578,
+  "time": 6.250858783721924
+}

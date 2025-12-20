@@ -1,0 +1,51 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "The Story of the Kelly Gang",
+      "director": "Charles Tait",
+      "birthyear": 1868
+    },
+    {
+      "birthyear": 1879,
+      "director": "Alfred Hitchcock",
+      "primarytitle": "Blackmail"
+    },
+    {
+      "birthyear": 1889,
+      "director": "Charlie Chaplin",
+      "primarytitle": "The Great Dictator"
+    },
+    {
+      "birthyear": 1899,
+      "director": "Howard Hawks",
+      "primarytitle": "Scarface"
+    },
+    {
+      "birthyear": 1900,
+      "director": "John Ford",
+      "primarytitle": "The Grapes of Wrath"
+    },
+    {
+      "birthyear": 1906,
+      "director": "Orson Welles",
+      "primarytitle": "Citizen Kane"
+    },
+    {
+      "birthyear": 1873,
+      "director": "D.W. Griffith",
+      "primarytitle": "The Birth of a Nation"
+    },
+    {
+      "birthyear": 1870,
+      "director": "Oscar Micheaux",
+      "primarytitle": "Within Our Gates"
+    },
+    {
+      "birthyear": 1867,
+      "director": "Alice Guy-Blach\u00e9",
+      "primarytitle": "La F\u00e9e aux Choux"
+    }
+  ],
+  "tokens": 2431,
+  "time": 7.5053253173828125
+}

@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic Action",
+      "count": 3
+    },
+    {
+      "party": "COPEI",
+      "count": 2
+    },
+    {
+      "party": "Independent",
+      "count": 4
+    }
+  ],
+  "tokens": 1019,
+  "time": 1.438098430633545
+}

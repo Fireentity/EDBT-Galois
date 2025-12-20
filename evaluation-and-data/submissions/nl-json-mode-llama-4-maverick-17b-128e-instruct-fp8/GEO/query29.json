@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 239.1,
+      "population": 39461588
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "density": 394.6,
+      "population": 21244317
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "density": 108.3,
+      "population": 28995881
+    }
+  ],
+  "tokens": 578,
+  "time": 1.2462060451507568
+}

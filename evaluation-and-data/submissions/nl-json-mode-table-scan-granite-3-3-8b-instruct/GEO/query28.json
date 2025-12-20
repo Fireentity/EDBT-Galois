@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany"
+    }
+  ],
+  "tokens": 1296,
+  "time": 1.2410783767700195
+}

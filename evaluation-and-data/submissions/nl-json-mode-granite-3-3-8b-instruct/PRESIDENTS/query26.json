@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "name": "Democratic Party",
+      "count": 14
+    },
+    {
+      "name": "Republican Party",
+      "count": 16
+    }
+  ],
+  "tokens": 358,
+  "time": 0.7005496025085449
+}

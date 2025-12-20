@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "name": "John F Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "La Guardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 21
+    },
+    {
+      "name": "Stewart International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 591
+    },
+    {
+      "name": "New York Skyports Seaplane Base",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 6
+    },
+    {
+      "name": "Downtown Manhattan/Wall Street Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 7
+    },
+    {
+      "name": "Teterboro Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 8
+    },
+    {
+      "name": "Republic Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 533
+    }
+  ],
+  "tokens": 2885,
+  "time": 4.223563194274902
+}

@@ -1,0 +1,151 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "city_name": "Birmingham"
+    },
+    {
+      "state_name": "Alaska",
+      "capital": "Juneau",
+      "city_name": "Anchorage"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "city_name": "Tucson"
+    },
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "city_name": "Little Rock"
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "city_name": "Los Angeles"
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "city_name": "Denver"
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "city_name": "Bridgeport"
+    },
+    {
+      "state_name": "Delaware",
+      "capital": "Dover",
+      "city_name": "Wilmington"
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "city_name": "Miami"
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "city_name": "Atlanta"
+    },
+    {
+      "state_name": "Hawaii",
+      "capital": "Honolulu",
+      "city_name": "Honolulu"
+    },
+    {
+      "state_name": "Idaho",
+      "capital": "Boise",
+      "city_name": "Boise"
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "city_name": "Chicago"
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "city_name": "Indianapolis"
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "city_name": "Des Moines"
+    },
+    {
+      "state_name": "Kansas",
+      "capital": "Topeka",
+      "city_name": "Wichita"
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "city_name": "Louisville"
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "city_name": "New Orleans"
+    },
+    {
+      "state_name": "Maine",
+      "capital": "Augusta",
+      "city_name": "Portland"
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "city_name": "Baltimore"
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "city_name": "Boston"
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "city_name": "Detroit"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "city_name": "Minneapolis"
+    },
+    {
+      "state_name": "Mississippi",
+      "capital": "Jackson",
+      "city_name": "Gulfport"
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "city_name": "Kansas City"
+    },
+    {
+      "state_name": "Montana",
+      "capital": "Helena",
+      "city_name": "Billings"
+    },
+    {
+      "state_name": "Nebraska",
+      "capital": "Lincoln",
+      "city_name": "Omaha"
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "city_name": "Las Vegas"
+    },
+    {
+      "state_name": "New Hampshire",
+      "capital": "Concord",
+      "city_name": "Manche"
+    }
+  ],
+  "tokens": 1547,
+  "time": 9.134943723678589
+}

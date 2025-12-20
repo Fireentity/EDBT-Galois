@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 239.1,
+      "population": 39461588
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "density": 394.6,
+      "population": 21244317
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "density": 232.1,
+      "population": 12830632
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 634.3,
+      "population": 19453561
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.5,
+      "population": 11689100
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 274.1,
+      "population": 12773801
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "density": 108.0,
+      "population": 28995881
+    }
+  ],
+  "tokens": 1461,
+  "time": 2.9062955379486084
+}

@@ -1,282 +1,162 @@
 {
   "result_set": [
     {
-      "lake_name": "Lake Superior"
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82100,
+      "country_name": "USA",
+      "state_name": "Michigan"
     },
     {
-      "lake_name": "Lake Huron"
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600,
+      "country_name": "USA",
+      "state_name": "Michigan"
     },
     {
-      "lake_name": "Lake Michigan"
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58000,
+      "country_name": "USA",
+      "state_name": "Michigan"
     },
     {
-      "lake_name": "Lake Erie"
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25700,
+      "country_name": "USA",
+      "state_name": "Ohio"
     },
     {
-      "lake_name": "Lake Ontario"
+      "lake_name": "Lake Ontario",
+      "area_squared_km": 19000,
+      "country_name": "USA",
+      "state_name": "New York"
     },
     {
-      "lake_name": "Great Salt Lake"
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 4400,
+      "country_name": "USA",
+      "state_name": "Utah"
     },
     {
-      "lake_name": "Lake of the Woods"
+      "lake_name": "Lake of the Woods",
+      "area_squared_km": 4350,
+      "country_name": "USA",
+      "state_name": "Minnesota"
     },
     {
-      "lake_name": "Iliamna Lake"
+      "lake_name": "Iliamna Lake",
+      "area_squared_km": 2620,
+      "country_name": "USA",
+      "state_name": "Alaska"
     },
     {
-      "lake_name": "Lake Okeechobee"
+      "lake_name": "Lake Okeechobee",
+      "area_squared_km": 1900,
+      "country_name": "USA",
+      "state_name": "Florida"
     },
     {
-      "lake_name": "Lake Pontchartrain"
+      "lake_name": "Lake Pontchartrain",
+      "area_squared_km": 1630,
+      "country_name": "USA",
+      "state_name": "Louisiana"
     },
     {
-      "lake_name": "Lake Champlain"
+      "lake_name": "Red Lake",
+      "area_squared_km": 1150,
+      "country_name": "USA",
+      "state_name": "Minnesota"
     },
     {
-      "lake_name": "Red Lake"
+      "lake_name": "Lake Champlain",
+      "area_squared_km": 1130,
+      "country_name": "USA",
+      "state_name": "Vermont"
     },
     {
-      "lake_name": "Lake St. Clair"
+      "lake_name": "Devils Lake",
+      "area_squared_km": 1040,
+      "country_name": "USA",
+      "state_name": "North Dakota"
     },
     {
-      "lake_name": "Becharof Lake"
+      "lake_name": "Lake Maumee",
+      "area_squared_km": 1000,
+      "country_name": "USA",
+      "state_name": "Ohio"
     },
     {
-      "lake_name": "Crater Lake"
+      "lake_name": "Pyramid Lake",
+      "area_squared_km": 487,
+      "country_name": "USA",
+      "state_name": "Nevada"
     },
     {
-      "lake_name": "Lake Tahoe"
+      "lake_name": "Salton Sea",
+      "area_squared_km": 970,
+      "country_name": "USA",
+      "state_name": "California"
     },
     {
-      "lake_name": "Pyramid Lake"
+      "lake_name": "Lake Istokpoga",
+      "area_squared_km": 73,
+      "country_name": "USA",
+      "state_name": "Florida"
     },
     {
-      "lake_name": "Devils Lake"
+      "lake_name": "Lake Tohopekaliga",
+      "area_squared_km": 290,
+      "country_name": "USA",
+      "state_name": "Florida"
     },
     {
-      "lake_name": "Salton Sea"
+      "lake_name": "Lake George",
+      "area_squared_km": 120,
+      "country_name": "USA",
+      "state_name": "New York"
     },
     {
-      "lake_name": "Lake Oahe"
+      "lake_name": "Lake Kissimmee",
+      "area_squared_km": 140,
+      "country_name": "USA",
+      "state_name": "Florida"
     },
     {
-      "lake_name": "Lake Sakakawea"
+      "lake_name": "Lake Okeechobee",
+      "area_squared_km": 1900,
+      "country_name": "USA",
+      "state_name": "Florida"
     },
     {
-      "lake_name": "Fort Peck Lake"
+      "lake_name": "Lake Seminole",
+      "area_squared_km": 146,
+      "country_name": "USA",
+      "state_name": "Florida"
     },
     {
-      "lake_name": "Lake Mead"
+      "lake_name": "Lake Winnipesaukee",
+      "area_squared_km": 180,
+      "country_name": "USA",
+      "state_name": "New Hampshire"
     },
     {
-      "lake_name": "Lake Powell"
+      "lake_name": "Lake Champlain",
+      "area_squared_km": 1130,
+      "country_name": "USA",
+      "state_name": "New York"
     },
     {
-      "lake_name": "Lake Roosevelt"
+      "lake_name": "Lake Chelan",
+      "area_squared_km": 130,
+      "country_name": "USA",
+      "state_name": "Washington"
     },
     {
-      "lake_name": "Lake Tahoma"
-    },
-    {
-      "lake_name": "Lake Chelan"
-    },
-    {
-      "lake_name": "Rainy Lake"
-    },
-    {
-      "lake_name": "Lake Winnebago"
-    },
-    {
-      "lake_name": "Lake Pepin"
-    },
-    {
-      "lake_name": "Lake Winnibigoshish"
-    },
-    {
-      "lake_name": "Lake Mille Lacs"
-    },
-    {
-      "lake_name": "Leech Lake"
-    },
-    {
-      "lake_name": "Lake Vermilion"
-    },
-    {
-      "lake_name": "Lake Kabetogama"
-    },
-    {
-      "lake_name": "Lake of the Ozarks"
-    },
-    {
-      "lake_name": "Table Rock Lake"
-    },
-    {
-      "lake_name": "Lake Texoma"
-    },
-    {
-      "lake_name": "Lake Eufaula"
-    },
-    {
-      "lake_name": "Lake Ouachita"
-    },
-    {
-      "lake_name": "Lake Dardanelle"
-    },
-    {
-      "lake_name": "Lake Hamilton"
-    },
-    {
-      "lake_name": "Lake Catherine"
-    },
-    {
-      "lake_name": "Lake Greeson"
-    },
-    {
-      "lake_name": "Lake Maumelle"
-    },
-    {
-      "lake_name": "Lake Conway"
-    },
-    {
-      "lake_name": "Lake Chicot"
-    },
-    {
-      "lake_name": "Lake Fort Smith"
-    },
-    {
-      "lake_name": "Lake Charles"
-    },
-    {
-      "lake_name": "Lake Fauske"
-    },
-    {
-      "lake_name": "Lake Havasu"
-    },
-    {
-      "lake_name": "Lake Mohave"
-    },
-    {
-      "lake_name": "Lake Pleasant"
-    },
-    {
-      "lake_name": "Lake Havasu City"
-    },
-    {
-      "lake_name": "Lake Powell"
-    },
-    {
-      "lake_name": "Lake Mead"
-    },
-    {
-      "lake_name": "Lake Mohave"
-    },
-    {
-      "lake_name": "Lake Havasu"
-    },
-    {
-      "lake_name": "Lake Pleasant"
-    },
-    {
-      "lake_name": "Lake Roosevelt"
-    },
-    {
-      "lake_name": "Lake Chelan"
-    },
-    {
-      "lake_name": "Lake Crescent"
-    },
-    {
-      "lake_name": "Lake Cushman"
-    },
-    {
-      "lake_name": "Lake Sammamish"
-    },
-    {
-      "lake_name": "Lake Washington"
-    },
-    {
-      "lake_name": "Lake Tapps"
-    },
-    {
-      "lake_name": "Lake Union"
-    },
-    {
-      "lake_name": "Lake Whatcom"
-    },
-    {
-      "lake_name": "Ross Lake"
-    },
-    {
-      "lake_name": "Diablo Lake"
-    },
-    {
-      "lake_name": "Gorge Lake"
-    },
-    {
-      "lake_name": "Lake Wenatchee"
-    },
-    {
-      "lake_name": "Lake Chelan"
-    },
-    {
-      "lake_name": "Lake Entiat"
-    },
-    {
-      "lake_name": "Lake Pateros"
-    },
-    {
-      "lake_name": "Banks Lake"
-    },
-    {
-      "lake_name": "Potholes Reservoir"
-    },
-    {
-      "lake_name": "Lake Sacajawea"
-    },
-    {
-      "lake_name": "Lake Wallula"
-    },
-    {
-      "lake_name": "Lake Umatilla"
-    },
-    {
-      "lake_name": "Lake Celilo"
-    },
-    {
-      "lake_name": "Lake Bonneville"
-    },
-    {
-      "lake_name": "Lake Lahontan"
-    },
-    {
-      "lake_name": "Lake Manly"
-    },
-    {
-      "lake_name": "Lake Mojave"
-    },
-    {
-      "lake_name": "Lake Havasu"
-    },
-    {
-      "lake_name": "Lake Mead"
-    },
-    {
-      "lake_name": "Lake Powell"
-    },
-    {
-      "lake_name": "Lake Roosevelt"
-    },
-    {
-      "lake_name": "Lake Chelan"
-    },
-    {
-      "lake_name": "Lake Crescent"
-    },
-    {
-      "lake_name": "Lake Cushman"
+      "lake_name": "Lake Coeur d'Alene",
+      "area_squared_km": 130,
+      "country_name": "USA",
+      "state_name": ""
     }
   ],
-  "tokens": 2048,
-  "time": 20.070636987686157
+  "tokens": 1494,
+  "time": 20.191131830215454
 }

@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Jurassic Park"
+    },
+    {
+      "primarytitle": "Catch Me If You Can"
+    },
+    {
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    }
+  ],
+  "tokens": 298,
+  "time": 0.6819005012512207
+}

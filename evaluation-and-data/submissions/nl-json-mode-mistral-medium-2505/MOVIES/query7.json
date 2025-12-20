@@ -1,7 +1,15 @@
 {
   "result_set": [
     {
+      "startyear": 1968,
+      "count": 1
+    },
+    {
       "startyear": 1971,
+      "count": 1
+    },
+    {
+      "startyear": 1972,
       "count": 1
     },
     {
@@ -22,7 +30,7 @@
     },
     {
       "startyear": 1981,
-      "count": 1
+      "count": 2
     },
     {
       "startyear": 1982,
@@ -62,7 +70,7 @@
     },
     {
       "startyear": 2002,
-      "count": 1
+      "count": 2
     },
     {
       "startyear": 2004,
@@ -109,6 +117,6 @@
       "count": 1
     }
   ],
-  "tokens": 882,
-  "time": 9.134663581848145
+  "tokens": 768,
+  "time": 9.621521234512329
 }

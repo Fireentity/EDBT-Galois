@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 495,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Salton Sea",
+      "area_squared_km": 970,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Clear Lake",
+      "area_squared_km": 177,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Berryessa",
+      "area_squared_km": 84,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Shasta",
+      "area_squared_km": 122,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Oroville",
+      "area_squared_km": 65,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Don Pedro",
+      "area_squared_km": 60,
+      "country_name": "USA",
+      "state_name": "California"
+    }
+  ],
+  "tokens": 696,
+  "time": 5.594935178756714
+}

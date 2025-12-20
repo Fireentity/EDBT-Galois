@@ -1,6 +1,42 @@
 {
-  "nl-json-mode-llama-3-3-70b-instruct": {
-    "kind": "nl",
-    "query_file": "queries_*.txt"
+  "sql-structured-output-table-scan-llama-3-3-70b-instruct": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-table-scan-llama-4-maverick-17b-128e-instruct-fp8": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-table-scan-granite-3-3-8b-instruct": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-table-scan-granite-4h-small": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-table-scan-mistral-medium-2505": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-llama-3-3-70b-instruct": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-llama-4-maverick-17b-128e-instruct-fp8": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-granite-3-3-8b-instruct": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-granite-4h-small": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
+  },
+  "sql-structured-output-mistral-medium-2505": {
+    "kind": "sql",
+    "query_file": "queries_*.sql"
   }
 }

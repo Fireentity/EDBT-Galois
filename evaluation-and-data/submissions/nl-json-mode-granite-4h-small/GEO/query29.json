@@ -1,0 +1,90 @@
+{
+  "result_set": [
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "density": 742.6,
+      "population": 3574097
+    },
+    {
+      "state_name": "Delaware",
+      "capital": "Dover",
+      "density": 474.2,
+      "population": 989948
+    },
+    {
+      "state_name": "Hawaii",
+      "capital": "Honolulu",
+      "density": 221.1,
+      "population": 1415872
+    },
+    {
+      "state_name": "Maine",
+      "capital": "Augusta",
+      "density": 43.0,
+      "population": 1344212
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 222.2,
+      "population": 6177224
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 869.3,
+      "population": 7017024
+    },
+    {
+      "state_name": "New Hampshire",
+      "capital": "Concord",
+      "density": 150.0,
+      "population": 1377529
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton",
+      "density": 1205.3,
+      "population": 9288994
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 421.2,
+      "population": 20201249
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 214.8,
+      "population": 10552839
+    },
+    {
+      "state_name": "Rhode Island",
+      "capital": "Providence",
+      "density": 1016.6,
+      "population": 1097379
+    },
+    {
+      "state_name": "Vermont",
+      "capital": "Montpelier",
+      "density": 68.5,
+      "population": 643077
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.0,
+      "population": 8535519
+    },
+    {
+      "state_name": "West Virginia",
+      "capital": "Charleston",
+      "density": 73.4,
+      "population": 1792147
+    }
+  ],
+  "tokens": 1037,
+  "time": 10.795804500579834
+}

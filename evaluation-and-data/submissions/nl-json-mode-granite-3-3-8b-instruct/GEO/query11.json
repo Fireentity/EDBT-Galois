@@ -1,0 +1,110 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "border": "Mexico, Oregon, Nevada, Arizona"
+    },
+    {
+      "state_name": "Texas",
+      "border": "Mexico, Oklahoma, Arkansas, Louisiana, New Mexico, Colorado"
+    },
+    {
+      "state_name": "Florida",
+      "border": "Alabama, Georgia, Gulf of Mexico"
+    },
+    {
+      "state_name": "Montana",
+      "border": "North Dakota, South Dakota, Wyoming, Idaho, Washington, Oregon"
+    },
+    {
+      "state_name": "Washington",
+      "border": "Oregon, Idaho, Canada"
+    },
+    {
+      "state_name": "Minnesota",
+      "border": "North Dakota, South Dakota, Iowa, Wisconsin, Michigan, Ontario, Canada"
+    },
+    {
+      "state_name": "New York",
+      "border": "Vermont, Massachusetts, Connecticut, New Jersey, Pennsylvania, Ontario, Canada"
+    },
+    {
+      "state_name": "Illinois",
+      "border": "Wisconsin, Missouri, Kentucky, Indiana"
+    },
+    {
+      "state_name": "Ohio",
+      "border": "Pennsylvania, West Virginia, Kentucky, Indiana, Michigan"
+    },
+    {
+      "state_name": "Missouri",
+      "border": "Iowa, Illinois, Kentucky, Tennessee, Arkansas, Oklahoma, Kansas"
+    },
+    {
+      "state_name": "Mississippi",
+      "border": "Alabama, Tennessee, Arkansas"
+    },
+    {
+      "state_name": "Louisiana",
+      "border": "Texas, Arkansas, Mississippi, Tennessee"
+    },
+    {
+      "state_name": "Alabama",
+      "border": "Georgia, Florida, Tennessee, Mississippi"
+    },
+    {
+      "state_name": "New Mexico",
+      "border": "Arizona, Utah, Colorado"
+    },
+    {
+      "state_name": "Nevada",
+      "border": "California, Oregon, Idaho, Utah, Arizona"
+    },
+    {
+      "state_name": "Utah",
+      "border": "Colorado, Wyoming, Idaho, Arizona"
+    },
+    {
+      "state_name": "Colorado",
+      "border": "Wyoming, Nebraska, Kansas, Oklahoma, New Mexico, Utah"
+    },
+    {
+      "state_name": "North Dakota",
+      "border": "South Dakota, Montana, Minnesota"
+    },
+    {
+      "state_name": "South Dakota",
+      "border": "North Dakota, Minnesota, Nebraska, Wyoming, Montana"
+    },
+    {
+      "state_name": "Virginia",
+      "border": "West Virginia, Kentucky, Tennessee, North Carolina, Maryland, Washington D.C."
+    },
+    {
+      "state_name": "West Virginia",
+      "border": "Virginia, Kentucky, Ohio, Pennsylvania"
+    },
+    {
+      "state_name": "Kentucky",
+      "border": "Virginia, West Virginia, Tennessee, Missouri, Illinois"
+    },
+    {
+      "state_name": "Maine",
+      "border": "New Hampshire, Canada"
+    },
+    {
+      "state_name": "Michigan",
+      "border": "Wisconsin, Indiana, Ohio, Ontario, Canada"
+    },
+    {
+      "state_name": "Wisconsin",
+      "border": "Illinois, Iowa, Minnesota, Michigan"
+    },
+    {
+      "state_name": "Oregon",
+      "border": "Washington, Idaho"
+    }
+  ],
+  "tokens": 1548,
+  "time": 8.734361171722412
+}

@@ -1,0 +1,11 @@
+{
+  "result_set": [
+    {
+      "state_name": "Kentucky",
+      "population": 4467673,
+      "area_squared_miles": 40435
+    }
+  ],
+  "tokens": 587,
+  "time": 0.7102389335632324
+}

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "name": "Cristobal Mendoza",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Juan Pablo P\u00e9rez Alfonzo",
+      "country": "Venezuela"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "country": "Venezuela"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Henrique Capriles Radonski",
+      "country": "Venezuela"
+    }
+  ],
+  "tokens": 482,
+  "time": 1.9783296585083008
+}

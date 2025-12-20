@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "state_name": "Texas"
+    },
+    {
+      "state_name": "Arkansas"
+    },
+    {
+      "state_name": "Indiana"
+    },
+    {
+      "state_name": "Minnesota"
+    },
+    {
+      "state_name": "Pennsylvania"
+    }
+  ],
+  "tokens": 2612,
+  "time": 2.2593672275543213
+}

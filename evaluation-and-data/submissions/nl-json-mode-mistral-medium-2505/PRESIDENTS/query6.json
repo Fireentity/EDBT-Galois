@@ -4,133 +4,136 @@
       "name": "Jos\u00e9 Antonio P\u00e1ez",
       "start_year": 1830,
       "end_year": 1835,
-      "cardinal_number": "1st",
+      "cardinal_number": "1",
       "party": "Military"
     },
     {
       "name": "Andr\u00e9s Narvarte",
       "start_year": 1835,
       "end_year": 1836,
-      "cardinal_number": "2nd",
+      "cardinal_number": "2",
       "party": "Military"
     },
     {
       "name": "Jos\u00e9 Mar\u00eda Vargas",
       "start_year": 1835,
       "end_year": 1836,
-      "cardinal_number": "3rd",
+      "cardinal_number": "3",
       "party": "Independent"
     },
     {
       "name": "Andr\u00e9s Narvarte",
       "start_year": 1836,
       "end_year": 1837,
-      "cardinal_number": "4th",
+      "cardinal_number": "4",
       "party": "Military"
     },
     {
       "name": "Jos\u00e9 Mar\u00eda Carre\u00f1o",
       "start_year": 1837,
       "end_year": 1837,
-      "cardinal_number": "5th",
-      "party": "Conservative"
+      "cardinal_number": "5",
+      "party": "Military"
+    },
+    {
+      "name": "Jos\u00e9 Mar\u00eda Vargas",
+      "start_year": 1836,
+      "end_year": 1837,
+      "cardinal_number": "6",
+      "party": "Independent"
     },
     {
       "name": "Carlos Soublette",
       "start_year": 1837,
       "end_year": 1839,
-      "cardinal_number": "6th",
-      "party": "Conservative"
+      "cardinal_number": "7",
+      "party": "Military"
     },
     {
       "name": "Jos\u00e9 Antonio P\u00e1ez",
       "start_year": 1839,
       "end_year": 1843,
-      "cardinal_number": "7th",
-      "party": "Liberal"
+      "cardinal_number": "8",
+      "party": "Military"
     },
     {
       "name": "Carlos Soublette",
       "start_year": 1843,
       "end_year": 1847,
-      "cardinal_number": "8th",
-      "party": "Conservative"
+      "cardinal_number": "9",
+      "party": "Military"
     },
     {
       "name": "Jos\u00e9 Tadeo Monagas",
       "start_year": 1847,
       "end_year": 1851,
-      "cardinal_number": "9th",
+      "cardinal_number": "10",
       "party": "Liberal"
     },
     {
       "name": "Jos\u00e9 Gregorio Monagas",
       "start_year": 1851,
       "end_year": 1855,
-      "cardinal_number": "10th",
+      "cardinal_number": "11",
       "party": "Liberal"
     },
     {
       "name": "Jos\u00e9 Tadeo Monagas",
       "start_year": 1855,
       "end_year": 1858,
-      "cardinal_number": "11th",
+      "cardinal_number": "12",
       "party": "Liberal"
     },
     {
       "name": "Pedro Gual",
       "start_year": 1858,
       "end_year": 1858,
-      "cardinal_number": "12th",
-      "party": "Liberal"
+      "cardinal_number": "13",
+      "party": "Independent"
     },
     {
       "name": "Manuel Felipe de Tovar",
       "start_year": 1859,
       "end_year": 1861,
-      "cardinal_number": "13th",
+      "cardinal_number": "14",
       "party": "Conservative"
     },
     {
       "name": "Pedro Gual",
       "start_year": 1861,
       "end_year": 1861,
-      "cardinal_number": "14th",
-      "party": "Liberal"
+      "cardinal_number": "15",
+      "party": "Independent"
     },
     {
       "name": "Jos\u00e9 Antonio P\u00e1ez",
       "start_year": 1861,
       "end_year": 1863,
-      "cardinal_number": "15th",
-      "party": "Liberal"
+      "cardinal_number": "16",
+      "party": "Military"
     },
     {
       "name": "Juan Cris\u00f3stomo Falc\u00f3n",
       "start_year": 1863,
       "end_year": 1868,
-      "cardinal_number": "16th",
+      "cardinal_number": "17",
       "party": "Liberal"
     },
     {
       "name": "Manuel Ezequiel Bruzual",
       "start_year": 1868,
       "end_year": 1868,
-      "cardinal_number": "17th",
+      "cardinal_number": "18",
       "party": "Liberal"
     },
     {
-      "name": "Guillermo Tell Villegas",
+      "name": "Jos\u00e9 Tadeo Monagas",
       "start_year": 1868,
-      "end_year": 1869,
-      "cardinal_number": "18th",
-      "party": "Liberal"
-    },
-    {
-      "name": "Jos\u00e9 Ruperto Monagas",
-      "start_year": 1869
+      "end_year": 1868,
+      "cardinal_number": "19",
+      "party": "Liber"
     }
   ],
-  "tokens": 1384,
-  "time": 21.59651803970337
+  "tokens": 1276,
+  "time": 19.320870637893677
 }

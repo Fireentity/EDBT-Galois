@@ -16,22 +16,61 @@
       "capital": "Montgomery"
     },
     {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Des Moines"
+    },
+    {
       "capital": "Frankfort"
     },
     {
-      "capital": "Bismarck"
+      "capital": "Baton Rouge"
     },
     {
-      "capital": "Helena"
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Jefferson City"
     },
     {
       "capital": "Lincoln"
     },
     {
-      "capital": "Providence"
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Trenton"
     },
     {
       "capital": "Santa Fe"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Raleigh"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Columbus"
+    },
+    {
+      "capital": "Oklahoma City"
     },
     {
       "capital": "Salem"
@@ -40,21 +79,24 @@
       "capital": "Harrisburg"
     },
     {
+      "capital": "Providence"
+    },
+    {
       "capital": "Columbia"
     },
     {
       "capital": "Olympia"
     },
     {
-      "capital": "Charleston"
+      "capital": "Salt Lake City"
     },
     {
-      "capital": "Madison"
+      "capital": "Montgomery"
     },
     {
       "capital": "Cheyenne"
     }
   ],
-  "tokens": 1179,
-  "time": 3.223639726638794
+  "tokens": 745,
+  "time": 5.292005777359009
 }

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Schindler's List",
+      "year": 1993,
+      "genres": "Biography, Drama, History",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 157
+    },
+    {
+      "primarytitle": "Saving Private Ryan",
+      "year": 1998,
+      "genres": "Action, Drama, War",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 169
+    },
+    {
+      "primarytitle": "Artificial Intelligence: AI",
+      "year": 2001,
+      "genres": "Adventure, Drama, Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": null,
+      "runtimeminutes": 145
+    }
+  ],
+  "tokens": 532,
+  "time": 2.0464303493499756
+}

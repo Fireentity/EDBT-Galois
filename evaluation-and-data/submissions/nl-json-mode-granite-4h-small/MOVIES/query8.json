@@ -1,0 +1,116 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "The Nightmare Before Christmas",
+      "originaltitle": "The Nightmare Before Christmas",
+      "startyear": 1993,
+      "endyear": 1993,
+      "runtimeminutes": 4560,
+      "genres": "Animation, Fantasy, Musical",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Edward Scissorhands",
+      "originaltitle": "Edward Scissorhands",
+      "startyear": 1990,
+      "endyear": 1990,
+      "runtimeminutes": 8100,
+      "genres": "Fantasy, Romance",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Batman",
+      "originaltitle": "Batman",
+      "startyear": 1989,
+      "endyear": 1989,
+      "runtimeminutes": 12600,
+      "genres": "Action, Adventure, Crime",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Beetlejuice",
+      "originaltitle": "Beetlejuice",
+      "startyear": 1988,
+      "endyear": 1988,
+      "runtimeminutes": 9200,
+      "genres": "Comedy, Fantasy",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Batman Returns",
+      "originaltitle": "Batman Returns",
+      "startyear": 1992,
+      "endyear": 1992,
+      "runtimeminutes": 12600,
+      "genres": "Action, Adventure, Fantasy",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Alice in Wonderland",
+      "originaltitle": "Alice in Wonderland",
+      "startyear": 2010,
+      "endyear": 2010,
+      "runtimeminutes": 6600,
+      "genres": "Adventure, Family, Fantasy",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Charlie and the Chocolate Factory",
+      "originaltitle": "Charlie and the Chocolate Factory",
+      "startyear": 2005,
+      "endyear": 2005,
+      "runtimeminutes": 7800,
+      "genres": "Adventure, Family, Fantasy",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Big Fish",
+      "originaltitle": "Big Fish",
+      "startyear": 2003,
+      "endyear": 2003,
+      "runtimeminutes": 7800,
+      "genres": "Adventure, Drama, Fantasy",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Planet of the Apes",
+      "originaltitle": "Planet of the Apes",
+      "startyear": 2001,
+      "endyear": 2001,
+      "runtimeminutes": 9600,
+      "genres": "Action, Adventure, Sci-Fi",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    },
+    {
+      "primarytitle": "Sleepy Hollow",
+      "originaltitle": "Sleepy Hollow",
+      "startyear": 1999,
+      "endyear": 1999,
+      "runtimeminutes": 9600,
+      "genres": "Horror, Mystery, Thriller",
+      "director": "Tim Burton",
+      "birthyear": 1958,
+      "deathyear": null
+    }
+  ],
+  "tokens": 1161,
+  "time": 19.5770583152771
+}

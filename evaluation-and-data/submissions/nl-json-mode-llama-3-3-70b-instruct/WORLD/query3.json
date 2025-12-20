@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "AVG(gnp)": 0.0,
+      "SUM(population)": 538300
+    }
+  ],
+  "tokens": 425,
+  "time": 1.6902098655700684
+}

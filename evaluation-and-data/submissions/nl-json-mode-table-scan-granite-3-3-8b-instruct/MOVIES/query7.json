@@ -1,0 +1,58 @@
+{
+  "result_set": [
+    {
+      "startyear": 1977,
+      "primarytitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "startyear": 1979,
+      "primarytitle": "1941"
+    },
+    {
+      "startyear": 1982,
+      "primarytitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "startyear": 1985,
+      "primarytitle": "The Color Purple"
+    },
+    {
+      "startyear": 1987,
+      "primarytitle": "Empire of the Sun"
+    },
+    {
+      "startyear": 1989,
+      "primarytitle": "Indiana Jones and the Last Crusade"
+    },
+    {
+      "startyear": 1993,
+      "primarytitle": "Jurassic Park"
+    },
+    {
+      "startyear": 1998,
+      "primarytitle": "Saving Private Ryan"
+    },
+    {
+      "startyear": 2001,
+      "primarytitle": "A.I. Artificial Intelligence"
+    },
+    {
+      "startyear": 2002,
+      "primarytitle": "Minority Report"
+    },
+    {
+      "startyear": 2005,
+      "primarytitle": "War of the Worlds"
+    },
+    {
+      "startyear": 2012,
+      "primarytitle": "Lincoln"
+    },
+    {
+      "startyear": 2016,
+      "primarytitle": "The BFG"
+    }
+  ],
+  "tokens": 1328,
+  "time": 3.5985143184661865
+}

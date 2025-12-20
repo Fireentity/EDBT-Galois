@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "Rafael Caldera",
+      "party": "Democratic Action",
+      "start_year": 1969,
+      "end_year": 1974,
+      "cardinal_number": "1"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "Democratic Action",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "2"
+    }
+  ],
+  "tokens": 773,
+  "time": 2.941941499710083
+}

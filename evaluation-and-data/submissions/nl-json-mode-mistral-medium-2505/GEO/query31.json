@@ -1,108 +1,81 @@
 {
   "result_set": [
     {
-      "state_name": "Indiana",
-      "capital": "Indianapolis",
-      "population": 6732219,
-      "area_squared_miles": 36420
-    },
-    {
-      "state_name": "Missouri",
-      "capital": "Jefferson City",
-      "population": 6137428,
-      "area_squared_miles": 69707
-    },
-    {
-      "state_name": "Tennessee",
-      "capital": "Nashville",
-      "population": 6829174,
-      "area_squared_miles": 42144
-    },
-    {
-      "state_name": "Washington",
-      "capital": "Olympia",
-      "population": 7614893,
-      "area_squared_miles": 71300
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 4887871
     },
     {
       "state_name": "Arizona",
       "capital": "Phoenix",
-      "population": 7151502,
-      "area_squared_miles": 113998
-    },
-    {
-      "state_name": "Massachusetts",
-      "capital": "Boston",
-      "population": 6892503,
-      "area_squared_miles": 10555
+      "population": 7151502
     },
     {
       "state_name": "Colorado",
       "capital": "Denver",
-      "population": 5758736,
-      "area_squared_miles": 104094
-    },
-    {
-      "state_name": "Maryland",
-      "capital": "Annapolis",
-      "population": 6177224,
-      "area_squared_miles": 12407
-    },
-    {
-      "state_name": "Minnesota",
-      "capital": "Saint Paul",
-      "population": 5639632,
-      "area_squared_miles": 86936
-    },
-    {
-      "state_name": "South Carolina",
-      "capital": "Columbia",
-      "population": 5118425,
-      "area_squared_miles": 32020
-    },
-    {
-      "state_name": "Alabama",
-      "capital": "Montgomery",
-      "population": 4903185,
-      "area_squared_miles": 52420
-    },
-    {
-      "state_name": "Louisiana",
-      "capital": "Baton Rouge",
-      "population": 4648794,
-      "area_squared_miles": 52378
-    },
-    {
-      "state_name": "Wisconsin",
-      "capital": "Madison",
-      "population": 5822434,
-      "area_squared_miles": 65496
-    },
-    {
-      "state_name": "Kentucky",
-      "capital": "Frankfort",
-      "population": 4467673,
-      "area_squared_miles": 40408
-    },
-    {
-      "state_name": "Oregon",
-      "capital": "Salem",
-      "population": 4237256,
-      "area_squared_miles": 98381
-    },
-    {
-      "state_name": "Oklahoma",
-      "capital": "Oklahoma City",
-      "population": 3959353,
-      "area_squared_miles": 69899
+      "population": 5605586
     },
     {
       "state_name": "Connecticut",
       "capital": "Hartford",
-      "population": 3605944,
-      "area_squared_miles": 5543
+      "population": 3572665
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 6691878
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "population": 4468402
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "population": 4659978
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "population": 6045680
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "population": 5611179
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "population": 6126452
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "population": 4190713
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "population": 5084127
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6770010
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7535591
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 5813568
     }
   ],
-  "tokens": 1916,
-  "time": 16.717266082763672
+  "tokens": 1038,
+  "time": 10.569469451904297
 }

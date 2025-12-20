@@ -1,0 +1,28 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "The Big Sky",
+      "originaltitle": "The Big Sky",
+      "startyear": 1952,
+      "endyear": 1952,
+      "runtimeminutes": 100,
+      "genres": "Western, Romance, Drama",
+      "director": "Richard Thorpe",
+      "birthyear": 1896,
+      "deathyear": 1991
+    },
+    {
+      "primarytitle": "Ivanhoe",
+      "originaltitle": "Ivanhoe",
+      "startyear": 1952,
+      "endyear": 1952,
+      "runtimeminutes": 108,
+      "genres": "Adventure, Romance, History",
+      "director": "Richard Thorpe",
+      "birthyear": 1896,
+      "deathyear": 1991
+    }
+  ],
+  "tokens": 1053,
+  "time": 3.583948850631714
+}

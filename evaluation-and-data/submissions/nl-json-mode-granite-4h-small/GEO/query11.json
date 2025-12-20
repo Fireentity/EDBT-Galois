@@ -1,0 +1,173 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "usa_state_traversed": "Alabama"
+    },
+    {
+      "state_name": "Alaska",
+      "usa_state_traversed": "Alaska"
+    },
+    {
+      "state_name": "Arizona",
+      "usa_state_traversed": "Arizona"
+    },
+    {
+      "state_name": "Arkansas",
+      "usa_state_traversed": "Arkansas"
+    },
+    {
+      "state_name": "California",
+      "usa_state_traversed": "California"
+    },
+    {
+      "state_name": "Colorado",
+      "usa_state_traversed": "Colorado"
+    },
+    {
+      "state_name": "Connecticut",
+      "usa_state_traversed": "Connecticut"
+    },
+    {
+      "state_name": "Delaware",
+      "usa_state_traversed": "Delaware"
+    },
+    {
+      "state_name": "Florida",
+      "usa_state_traversed": "Florida"
+    },
+    {
+      "state_name": "Georgia",
+      "usa_state_traversed": "Georgia"
+    },
+    {
+      "state_name": "Hawaii",
+      "usa_state_traversed": "Hawaii"
+    },
+    {
+      "state_name": "Idaho",
+      "usa_state_traversed": "Idaho"
+    },
+    {
+      "state_name": "Illinois",
+      "usa_state_traversed": "Illinois"
+    },
+    {
+      "state_name": "Indiana",
+      "usa_state_traversed": "Indiana"
+    },
+    {
+      "state_name": "Iowa",
+      "usa_state_traversed": "Iowa"
+    },
+    {
+      "state_name": "Kansas",
+      "usa_state_traversed": "Kansas"
+    },
+    {
+      "state_name": "Kentucky",
+      "usa_state_traversed": "Kentucky"
+    },
+    {
+      "state_name": "Louisiana",
+      "usa_state_traversed": "Louisiana"
+    },
+    {
+      "state_name": "Maine",
+      "usa_state_traversed": "Maine"
+    },
+    {
+      "state_name": "Maryland",
+      "usa_state_traversed": "Maryland"
+    },
+    {
+      "state_name": "Massachusetts",
+      "usa_state_traversed": "Massachusetts"
+    },
+    {
+      "state_name": "Michigan",
+      "usa_state_traversed": "Michigan"
+    },
+    {
+      "state_name": "Minnesota",
+      "usa_state_traversed": "Minnesota"
+    },
+    {
+      "state_name": "Mississippi",
+      "usa_state_traversed": "Mississippi"
+    },
+    {
+      "state_name": "Missouri",
+      "usa_state_traversed": "Missouri"
+    },
+    {
+      "state_name": "Montana",
+      "usa_state_traversed": "Montana"
+    },
+    {
+      "state_name": "Nebraska",
+      "usa_state_traversed": "Nebraska"
+    },
+    {
+      "state_name": "Nevada",
+      "usa_state_traversed": "Nevada"
+    },
+    {
+      "state_name": "New Hampshire",
+      "usa_state_traversed": "New Hampshire"
+    },
+    {
+      "state_name": "New Jersey",
+      "usa_state_traversed": "New Jersey"
+    },
+    {
+      "state_name": "New Mexico",
+      "usa_state_traversed": "New Mexico"
+    },
+    {
+      "state_name": "New York",
+      "usa_state_traversed": "New York"
+    },
+    {
+      "state_name": "North Carolina",
+      "usa_state_traversed": "North Carolina"
+    },
+    {
+      "state_name": "North Dakota",
+      "usa_state_traversed": "North Dakota"
+    },
+    {
+      "state_name": "Ohio",
+      "usa_state_traversed": "Ohio"
+    },
+    {
+      "state_name": "Oklahoma",
+      "usa_state_traversed": "Oklahoma"
+    },
+    {
+      "state_name": "Oregon",
+      "usa_state_traversed": "Oregon"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "usa_state_traversed": "Pennsylvania"
+    },
+    {
+      "state_name": "Rhode Island",
+      "usa_state_traversed": "Rhode Island"
+    },
+    {
+      "state_name": "South Carolina",
+      "usa_state_traversed": "South Carolina"
+    },
+    {
+      "state_name": "South Dakota",
+      "usa_state_traversed": "South Dakota"
+    },
+    {
+      "state_name": "Tennessee"
+    }
+  ],
+  "tokens": 1467,
+  "time": 23.987536668777466
+}

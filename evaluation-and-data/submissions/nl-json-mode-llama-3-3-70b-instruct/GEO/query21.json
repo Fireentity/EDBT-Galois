@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "state_name": "Massachusetts",
+      "border": "New Hampshire, Vermont, New York, Connecticut, Rhode Island, Atlantic Ocean"
+    }
+  ],
+  "tokens": 500,
+  "time": 1.5707120895385742
+}

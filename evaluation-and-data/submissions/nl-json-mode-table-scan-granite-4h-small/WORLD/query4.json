@@ -1,0 +1,75 @@
+{
+  "result_set": [
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Central Africa"
+    },
+    {
+      "region": "Eastern Africa"
+    },
+    {
+      "region": "Middle East"
+    },
+    {
+      "region": "Northern Africa"
+    },
+    {
+      "region": "South America"
+    },
+    {
+      "region": "Southeastern Africa"
+    },
+    {
+      "region": "Southern Europe"
+    },
+    {
+      "region": "Western Africa"
+    },
+    {
+      "region": "Western Europe"
+    },
+    {
+      "region": "Northern Europe"
+    },
+    {
+      "region": "Eastern Europe"
+    },
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Southern America"
+    },
+    {
+      "region": "Melanesia"
+    },
+    {
+      "region": "Micronesia"
+    },
+    {
+      "region": "Polynesia"
+    },
+    {
+      "region": "South Asia"
+    },
+    {
+      "region": "Southeast Asia"
+    },
+    {
+      "region": "East Asia"
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Oceania"
+    },
+    {
+      "region": "Central Europe"
+    }
+  ],
+  "tokens": 2388,
+  "time": 9.784080743789673
+}

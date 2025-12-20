@@ -1,0 +1,186 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "density": 96.2,
+      "population": 4903185
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "density": 63.8,
+      "population": 7151502
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "density": 54.6,
+      "population": 5758736
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 186.8,
+      "population": 6732219
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "density": 112.3,
+      "population": 4467673
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 625.4,
+      "population": 6177224
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "density": 70.0,
+      "population": 5639632
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "density": 89.1,
+      "population": 6137428
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "density": 28.3,
+      "population": 3080156
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Santa Fe",
+      "density": 17.2,
+      "population": 2096829
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 213.4,
+      "population": 10488084
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "density": 57.1,
+      "population": 3959353
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 166.0,
+      "population": 5118425
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 163.1,
+      "population": 6829174
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "density": 38.3,
+      "population": 3205958
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.3,
+      "population": 8535519
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "density": 115.6,
+      "population": 7614893
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 108.1,
+      "population": 5822434
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "density": 185.7,
+      "population": 10617423
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 177.0,
+      "population": 9986857
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton",
+      "density": 1210.1,
+      "population": 8882190
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 287.0,
+      "population": 11689442
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 286.4,
+      "population": 12801989
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "density": 231.1,
+      "population": 12671821
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "density": 405.3,
+      "population": 21538187
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "density": 110.6,
+      "population": 29145505
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 253.6,
+      "population": 39538223
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 412.3,
+      "population": 19453561
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 892.7,
+      "population": 6892503
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "density": 738.1,
+      "population": 3565287
+    }
+  ],
+  "tokens": 7646,
+  "time": 24.88298773765564
+}

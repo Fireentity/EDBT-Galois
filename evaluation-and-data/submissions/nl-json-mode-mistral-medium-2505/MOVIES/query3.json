@@ -5,16 +5,16 @@
       "startyear": 1952
     },
     {
-      "primarytitle": "All the Brothers Were Valiant",
-      "startyear": 1953
+      "primarytitle": "Ivanhoe",
+      "startyear": 1952
     },
     {
       "primarytitle": "Knights of the Round Table",
       "startyear": 1953
     },
     {
-      "primarytitle": "The Student Prince",
-      "startyear": 1954
+      "primarytitle": "All the Brothers Were Valiant",
+      "startyear": 1953
     },
     {
       "primarytitle": "Athena",
@@ -25,16 +25,16 @@
       "startyear": 1955
     },
     {
+      "primarytitle": "The Student Prince",
+      "startyear": 1954
+    },
+    {
       "primarytitle": "The Prodigal",
       "startyear": 1955
     },
     {
       "primarytitle": "The Adventures of Quentin Durward",
       "startyear": 1955
-    },
-    {
-      "primarytitle": "The Toy Tiger",
-      "startyear": 1956
     },
     {
       "primarytitle": "Ten Thousand Bedrooms",
@@ -57,6 +57,6 @@
       "startyear": 1959
     }
   ],
-  "tokens": 733,
-  "time": 6.266401290893555
+  "tokens": 584,
+  "time": 6.206925392150879
 }

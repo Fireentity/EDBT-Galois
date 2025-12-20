@@ -1,0 +1,163 @@
+{
+  "result_set": [
+    {
+      "state_name": "Massachusetts",
+      "country_name": "United States"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "New Hampshire"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "Vermont"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "New York"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "Connecticut"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "Rhode Island"
+    },
+    {
+      "state_name": "Massachusetts",
+      "border": "Atlantic Ocean"
+    },
+    {
+      "state_name": "Massachusetts",
+      "highest_elevation_in_meters": 1064,
+      "lowest_point": "Atlantic Ocean",
+      "highest_point": "Mount Greylock",
+      "lowest_elevation_in_meters": 0
+    },
+    {
+      "city_name": "Boston",
+      "population": 675647,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Worcester",
+      "population": 185597,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Springfield",
+      "population": 154306,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Lowell",
+      "population": 111670,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Cambridge",
+      "population": 110651,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "New Bedford",
+      "population": 95078,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Brockton",
+      "population": 95708,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Quincy",
+      "population": 94470,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Lynn",
+      "population": 94299,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "city_name": "Fall River",
+      "population": 89066,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "lake_name": "Quabbin Reservoir",
+      "area_squared_km": 98,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "lake_name": "Wachusett Reservoir",
+      "area_squared_km": 19,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "lake_name": "Lake Chaubunagungamaug",
+      "area_squared_km": 6,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "mountain_name": "Mount Greylock",
+      "mountain_altitude_in_meters": 1064,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "mountain_name": "Mount Williams",
+      "mountain_altitude_in_meters": 942,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "mountain_name": "Mount Fitch",
+      "mountain_altitude_in_meters": 938,
+      "country_name": "United States",
+      "state_name": "Massachusetts"
+    },
+    {
+      "river_name": "Charles River",
+      "length_in_km": 130,
+      "country_name": "United States",
+      "usa_state_traversed": "Massachusetts"
+    },
+    {
+      "river_name": "Connecticut River",
+      "length_in_km": 655,
+      "country_name": "United States",
+      "usa_state_traversed": "Massachusetts"
+    },
+    {
+      "river_name": "Merrimack River",
+      "length_in_km": 177,
+      "country_name": "United States",
+      "usa_state_traversed": "Massachusetts"
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 7029917,
+      "area_squared_miles": 10554,
+      "country_name": "United States",
+      "capital": "Boston",
+      "density": 846.5
+    }
+  ],
+  "tokens": 3455,
+  "time": 20.007192134857178
+}

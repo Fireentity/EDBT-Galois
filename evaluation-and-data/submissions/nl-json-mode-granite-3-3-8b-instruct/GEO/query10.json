@@ -1,0 +1,153 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake of the Woods",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Great Slave Lake",
+      "state_name": "Northwest Territories"
+    },
+    {
+      "lake_name": "Winnipeg Lake",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Winnipeg",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Athabasca",
+      "state_name": "Alberta"
+    },
+    {
+      "lake_name": "Lake Claire",
+      "state_name": "Northwest Territories"
+    },
+    {
+      "lake_name": "Lake Wausauskewin",
+      "state_name": "Saskatchewan"
+    },
+    {
+      "lake_name": "Lake Diefenbaker",
+      "state_name": "Saskatchewan"
+    },
+    {
+      "lake_name": "Lake Athabasca",
+      "state_name": "Alberta"
+    },
+    {
+      "lake_name": "Lake Lenore",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Manitoba",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Winnipegosis",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Riviere-aux-Prairies",
+      "state_name": "Quebec"
+    },
+    {
+      "lake_name": "Lake St. Martin",
+      "state_name": "Manitoba"
+    },
+    {
+      "lake_name": "Lake Oahe",
+      "state_name": "South Dakota"
+    },
+    {
+      "lake_name": "Lake Sakakawea",
+      "state_name": "North Dakota"
+    },
+    {
+      "lake_name": "Lake Mendota",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake Monona",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake Waubesa",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake Kegonsa",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "state_name": "Illinois"
+    },
+    {
+      "lake_name": "Lake Geneva",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Delaware Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Cayuga Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Seneca Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Canandaigua Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Keuka Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Skaneateles Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Owasco Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Crooked Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Honeoye Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Canadice Lake",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Hemlock Lake"
+    }
+  ],
+  "tokens": 1546,
+  "time": 8.785569429397583
+}

@@ -1,60 +1,69 @@
 {
   "result_set": [
     {
-      "region": "Australia and New Zealand"
-    },
-    {
-      "region": "British Islands"
-    },
-    {
       "region": "Caribbean"
-    },
-    {
-      "region": "Central Africa"
-    },
-    {
-      "region": "Central America"
-    },
-    {
-      "region": "Eastern Africa"
-    },
-    {
-      "region": "Eastern Asia"
-    },
-    {
-      "region": "Melanesia"
-    },
-    {
-      "region": "Micronesia/Polynesia"
     },
     {
       "region": "North America"
     },
     {
+      "region": "British Islands"
+    },
+    {
+      "region": "Western Europe"
+    },
+    {
+      "region": "Southern Europe"
+    },
+    {
+      "region": "Eastern Europe"
+    },
+    {
+      "region": "Western Africa"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Eastern Africa"
+    },
+    {
+      "region": "Middle Africa"
+    },
+    {
       "region": "Northern Africa"
+    },
+    {
+      "region": "South-Eastern Asia"
+    },
+    {
+      "region": "Southern Asia"
+    },
+    {
+      "region": "Western Asia"
+    },
+    {
+      "region": "Central Asia"
+    },
+    {
+      "region": "Eastern Asia"
+    },
+    {
+      "region": "Australia and New Zealand"
+    },
+    {
+      "region": "Melanesia"
+    },
+    {
+      "region": "Micronesia"
     },
     {
       "region": "Polynesia"
     },
     {
       "region": "South America"
-    },
-    {
-      "region": "Southeast Asia"
-    },
-    {
-      "region": "Southern Africa"
-    },
-    {
-      "region": "Southern Europe"
-    },
-    {
-      "region": "Western Africa"
-    },
-    {
-      "region": "Western Europe"
     }
   ],
-  "tokens": 1546,
-  "time": 3.6751885414123535
+  "tokens": 569,
+  "time": 5.663496017456055
 }

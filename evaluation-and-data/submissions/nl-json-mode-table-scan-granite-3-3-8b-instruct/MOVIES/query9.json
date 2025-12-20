@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Max Ophuls",
+      "birthyear": 1897
+    },
+    {
+      "primarytitle": "Ingmar Bergman",
+      "birthyear": 1918
+    },
+    {
+      "primarytitle": "Federico Fellini",
+      "birthyear": 1920
+    },
+    {
+      "primarytitle": "Akira Kurosawa",
+      "birthyear": 1910
+    },
+    {
+      "primarytitle": "Satyajit Ray",
+      "birthyear": 1921
+    }
+  ],
+  "tokens": 889,
+  "time": 1.7453606128692627
+}

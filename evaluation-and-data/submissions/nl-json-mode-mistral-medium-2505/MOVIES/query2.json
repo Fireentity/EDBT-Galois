@@ -13,64 +13,19 @@
       "primarytitle": "E.T. the Extra-Terrestrial"
     },
     {
-      "primarytitle": "Indiana Jones and the Temple of Doom"
-    },
-    {
-      "primarytitle": "The Color Purple"
-    },
-    {
-      "primarytitle": "Empire of the Sun"
-    },
-    {
-      "primarytitle": "Indiana Jones and the Last Crusade"
-    },
-    {
-      "primarytitle": "Always"
-    },
-    {
-      "primarytitle": "Hook"
-    },
-    {
       "primarytitle": "Jurassic Park"
     },
     {
       "primarytitle": "Schindler's List"
     },
     {
-      "primarytitle": "The Lost World: Jurassic Park"
-    },
-    {
-      "primarytitle": "Amistad"
-    },
-    {
       "primarytitle": "Saving Private Ryan"
-    },
-    {
-      "primarytitle": "A.I. Artificial Intelligence"
-    },
-    {
-      "primarytitle": "Minority Report"
     },
     {
       "primarytitle": "Catch Me If You Can"
     },
     {
-      "primarytitle": "The Terminal"
-    },
-    {
       "primarytitle": "War of the Worlds"
-    },
-    {
-      "primarytitle": "Munich"
-    },
-    {
-      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull"
-    },
-    {
-      "primarytitle": "The Adventures of Tintin"
-    },
-    {
-      "primarytitle": "War Horse"
     },
     {
       "primarytitle": "Lincoln"
@@ -79,15 +34,18 @@
       "primarytitle": "Bridge of Spies"
     },
     {
-      "primarytitle": "The BFG"
-    },
-    {
       "primarytitle": "The Post"
     },
     {
       "primarytitle": "Ready Player One"
+    },
+    {
+      "primarytitle": "West Side Story"
+    },
+    {
+      "primarytitle": "The Fabelmans"
     }
   ],
-  "tokens": 746,
-  "time": 6.6499292850494385
+  "tokens": 437,
+  "time": 3.639362335205078
 }

@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Chavez",
+      "start_year": 1999,
+      "end_year": 2013,
+      "cardinal_number": "1st",
+      "party": "Socialist Party of Venezuela",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Nicolas Maduro",
+      "start_year": 2013,
+      "end_year": null,
+      "cardinal_number": "1st",
+      "party": "United Socialist Party of Venezuela",
+      "country": "Venezuela"
+    }
+  ],
+  "tokens": 460,
+  "time": 1.7237162590026855
+}

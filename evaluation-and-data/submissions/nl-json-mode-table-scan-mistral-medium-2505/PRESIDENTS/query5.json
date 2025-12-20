@@ -1,0 +1,204 @@
+{
+  "result_set": [
+    {
+      "name": "Juan Cris\u00f3stomo Falc\u00f3n"
+    },
+    {
+      "name": "Juli\u00e1n Castro"
+    },
+    {
+      "name": "Jos\u00e9 Tadeo Monagas"
+    },
+    {
+      "name": "Jos\u00e9 Gregorio Valera"
+    },
+    {
+      "name": "Jos\u00e9 Ruperto Monagas"
+    },
+    {
+      "name": "Francisco Linares Alc\u00e1ntara"
+    },
+    {
+      "name": "Joaqu\u00edn Crespo"
+    },
+    {
+      "name": "Herm\u00f3genes L\u00f3pez"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\u00fal"
+    },
+    {
+      "name": "Raimundo Andueza Palacio"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "start_year": 1870,
+      "end_year": 1877,
+      "cardinal_number": "20th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "start_year": 1879,
+      "end_year": 1884,
+      "cardinal_number": "22nd",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "start_year": 1886,
+      "end_year": 1887,
+      "cardinal_number": "24th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Jos\u00e9 Mar\u00eda Vargas",
+      "start_year": 1835,
+      "end_year": 1836,
+      "cardinal_number": "7th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Carlos Soublette",
+      "start_year": 1837,
+      "end_year": 1839,
+      "cardinal_number": "8th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Carlos Soublette",
+      "start_year": 1843,
+      "end_year": 1847,
+      "cardinal_number": "11th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Jos\u00e9 Tadeo Monagas",
+      "start_year": 1847,
+      "end_year": 1851,
+      "cardinal_number": "12th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Jos\u00e9 Gregorio Monagas",
+      "start_year": 1851,
+      "end_year": 1855,
+      "cardinal_number": "13th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Jos\u00e9 Tadeo Monagas",
+      "start_year": 1855,
+      "end_year": 1858,
+      "cardinal_number": "15th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Manuel Felipe de Tovar",
+      "start_year": 1859,
+      "end_year": 1861,
+      "cardinal_number": "16th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Juan Cris\u00f3stomo Falc\u00f3n",
+      "start_year": 1863,
+      "end_year": 1868,
+      "cardinal_number": "17th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Guillermo Tell Villegas",
+      "start_year": 1868,
+      "end_year": 1869,
+      "cardinal_number": "18th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Guillermo Tell Villegas",
+      "start_year": 1870,
+      "end_year": 1870,
+      "cardinal_number": "19th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Francisco Linares Alc\u00e1ntara",
+      "start_year": 1877,
+      "end_year": 1879,
+      "cardinal_number": "21st",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Guillermo Tell Villegas",
+      "start_year": 1879,
+      "end_year": 1879,
+      "cardinal_number": "23rd",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Herm\u00f3genes L\u00f3pez",
+      "start_year": 1887,
+      "end_year": 1888,
+      "cardinal_number": "25th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Juan Pablo Rojas Pa\u00fal",
+      "start_year": 1888,
+      "end_year": 1890,
+      "cardinal_number": "26th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Raimundo Andueza Palacio",
+      "start_year": 1890,
+      "end_year": 1892,
+      "cardinal_number": "27th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Joaqu\u00edn Crespo",
+      "start_year": 1892,
+      "end_year": 1898,
+      "cardinal_number": "28th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "name": "Juli\u00e1n Castro",
+      "start_year": 1858,
+      "end_year": 1859,
+      "cardinal_number": "14th",
+      "party": "Liberal",
+      "country": "Venezuela"
+    },
+    {
+      "cardinal_number": "10th",
+      "country": "Venezuela",
+      "end_year": 1843,
+      "name": "Jos\u00e9 Antonio P\u00e1ez",
+      "party": "Liberal",
+      "start_year": 1839
+    }
+  ],
+  "tokens": 5482,
+  "time": 27.501304388046265
+}

@@ -1,0 +1,637 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82100,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59600,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58000,
+      "country_name": "USA",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25700,
+      "country_name": "USA",
+      "state_name": "Ohio"
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": 19000,
+      "country_name": "USA",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Great Salt Lake",
+      "area_squared_km": 4400,
+      "country_name": "USA",
+      "state_name": "Utah"
+    },
+    {
+      "lake_name": "Lake of the Woods",
+      "area_squared_km": 4350,
+      "country_name": "USA",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Iliamna Lake",
+      "area_squared_km": 2620,
+      "country_name": "USA",
+      "state_name": "Alaska"
+    },
+    {
+      "lake_name": "Lake Okeechobee",
+      "area_squared_km": 1900,
+      "country_name": "USA",
+      "state_name": "Florida"
+    },
+    {
+      "lake_name": "Lake Pontchartrain",
+      "area_squared_km": 1630,
+      "country_name": "USA",
+      "state_name": "Louisiana"
+    },
+    {
+      "lake_name": "Red Lake",
+      "area_squared_km": 1150,
+      "country_name": "USA",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Lake Champlain",
+      "area_squared_km": 1130,
+      "country_name": "USA",
+      "state_name": "Vermont"
+    },
+    {
+      "lake_name": "Devils Lake",
+      "area_squared_km": 1040,
+      "country_name": "USA",
+      "state_name": "North Dakota"
+    },
+    {
+      "lake_name": "Pyramid Lake",
+      "area_squared_km": 487,
+      "country_name": "USA",
+      "state_name": "Nevada"
+    },
+    {
+      "lake_name": "Salton Sea",
+      "area_squared_km": 970,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 496,
+      "country_name": "USA",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Crater Lake",
+      "area_squared_km": 53,
+      "country_name": "USA",
+      "state_name": "Oregon"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake St. Clair",
+      "state_name": "Michigan"
+    },
+    {
+      "area_squared_km": 1270,
+      "country_name": "USA",
+      "lake_name": "Becharof Lake",
+      "state_name": "Alaska"
+    },
+    {
+      "area_squared_km": 1170,
+      "country_name": "USA",
+      "lake_name": "Lake Winnebago",
+      "state_name": "Wisconsin"
+    },
+    {
+      "area_squared_km": 1160,
+      "country_name": "USA",
+      "lake_name": "Lake Pepin",
+      "state_name": "Minnesota"
+    },
+    {
+      "area_squared_km": 1100,
+      "country_name": "USA",
+      "lake_name": "Lake Sakakawea",
+      "state_name": "North Dakota"
+    },
+    {
+      "area_squared_km": 1080,
+      "country_name": "USA",
+      "lake_name": "Lake Oahe",
+      "state_name": "South Dakota"
+    },
+    {
+      "area_squared_km": 1050,
+      "country_name": "USA",
+      "lake_name": "Fort Peck Lake",
+      "state_name": "Montana"
+    },
+    {
+      "area_squared_km": 1030,
+      "country_name": "USA",
+      "lake_name": "Lake Sharpe",
+      "state_name": "South Dakota"
+    },
+    {
+      "area_squared_km": 1020,
+      "country_name": "USA",
+      "lake_name": "Lake Francis Case",
+      "state_name": "South Dakota"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake of the Ozarks",
+      "state_name": "Missouri"
+    },
+    {
+      "area_squared_km": 1000,
+      "country_name": "USA",
+      "lake_name": "Lake Texoma",
+      "state_name": "Oklahoma"
+    },
+    {
+      "area_squared_km": 990,
+      "country_name": "USA",
+      "lake_name": "Lake Tahoma",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 980,
+      "country_name": "USA",
+      "lake_name": "Lake Wylie",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 970,
+      "country_name": "USA",
+      "lake_name": "Lake Norman",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 960,
+      "country_name": "USA",
+      "lake_name": "Lake Hartwell",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 950,
+      "country_name": "USA",
+      "lake_name": "Lake Murray",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 940,
+      "country_name": "USA",
+      "lake_name": "Lake Marion",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 930,
+      "country_name": "USA",
+      "lake_name": "Lake Strom Thurmond",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 920,
+      "country_name": "USA",
+      "lake_name": "Lake Allatoona",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 910,
+      "country_name": "USA",
+      "lake_name": "Lake Lanier",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 900,
+      "country_name": "USA",
+      "lake_name": "Lake Seminole",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 890,
+      "country_name": "USA",
+      "lake_name": "Lake Eufaula",
+      "state_name": "Alabama"
+    },
+    {
+      "area_squared_km": 880,
+      "country_name": "USA",
+      "lake_name": "Lake Weiss",
+      "state_name": "Alabama"
+    },
+    {
+      "area_squared_km": 870,
+      "country_name": "USA",
+      "lake_name": "Lake Martin",
+      "state_name": "Alabama"
+    },
+    {
+      "area_squared_km": 860,
+      "country_name": "USA",
+      "lake_name": "Lake Guntersville",
+      "state_name": "Alabama"
+    },
+    {
+      "area_squared_km": 850,
+      "country_name": "USA",
+      "lake_name": "Lake Wheeler",
+      "state_name": "Alabama"
+    },
+    {
+      "area_squared_km": 840,
+      "country_name": ""
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Kentucky Lake",
+      "state_name": "Kentucky"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Barkley",
+      "state_name": "Kentucky"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Cumberland",
+      "state_name": "Kentucky"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Nottely",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Blue Ridge",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Chatuge",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Burton",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Rabun",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Sinclair",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Blackshear",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Jackson",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Oconee",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Russell",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Seed",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Varner",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake West Point",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Harding",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Oliver",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Spivey",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Horton",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Acworth",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Allatoona",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Rabun"
+    },
+    {
+      "area_squared_km": 5960,
+      "country_name": "USA",
+      "lake_name": "Lake Michigan",
+      "state_name": "Illinois"
+    },
+    {
+      "area_squared_km": 53000,
+      "country_name": "USA",
+      "lake_name": "Lake Huron",
+      "state_name": "Michigan"
+    },
+    {
+      "area_squared_km": 64700,
+      "country_name": "USA",
+      "lake_name": "Lake Michigan",
+      "state_name": "Michigan"
+    },
+    {
+      "area_squared_km": 1200,
+      "country_name": "USA",
+      "lake_name": "Great Salt Lake",
+      "state_name": "Utah"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Hartwell",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Eufaula",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Walter F. George",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Sidney Lanier",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Goergia",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Juliet",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Keg Creek",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Tobesofkee",
+      "state_name": "Georgia"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Eufaula",
+      "state_name": "Oklahoma"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Wylie",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Marion",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Moultrie",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Jocassee",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Keowee",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Wateree",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Greenwood",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Hartwell",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Russell",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Secession",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Thurmond",
+      "state_name": "South Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Wylie",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Norman",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake James",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Gaston",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Mattamuskeet",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Waccamaw",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Pungo",
+      "state_name": "North Carolina"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Michigan",
+      "state_name": "Indiana"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Monroe",
+      "state_name": "Indiana"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Patoka",
+      "state_name": "Indiana"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Freeman",
+      "state_name": "Indiana"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Shafer",
+      "state_name": "Indiana"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Wawasee",
+      "state_name": "Indiana"
+    },
+    {
+      "area_squared_km": 1010,
+      "country_name": "USA",
+      "lake_name": "Lake Tippecanoe",
+      "state_name": "Indiana"
+    }
+  ],
+  "tokens": 13315,
+  "time": 90.82597756385803
+}

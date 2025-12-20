@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "population": 4700000,
+      "area": 56153
+    }
+  ],
+  "tokens": 1163,
+  "time": 1.7361738681793213
+}

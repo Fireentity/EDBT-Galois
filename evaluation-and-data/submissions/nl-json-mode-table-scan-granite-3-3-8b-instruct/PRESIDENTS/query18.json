@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "name": "Ronald Reagan",
+      "party": "Republican"
+    },
+    {
+      "name": "George H. W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "George W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "Donald Trump",
+      "party": "Republican"
+    }
+  ],
+  "tokens": 839,
+  "time": 1.4868667125701904
+}

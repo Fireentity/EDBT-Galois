@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "primarytitle": "Saving Private Ryan",
+      "year": 1998,
+      "genres": "Drama, War",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Catch Me If You Can",
+      "year": 2002,
+      "genres": "Biography, Crime, Drama",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Munich",
+      "year": 2005,
+      "genres": "Drama, History, Thriller",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "War of the Worlds",
+      "year": 2005,
+      "genres": "Action, Horror, Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "year": 2008,
+      "genres": "Action, Adventure, Fantasy",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "The Adventures of Tintin",
+      "year": 2011,
+      "genres": "Action, Adventure, Animation",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Lincoln",
+      "year": 2012,
+      "genres": "Biography, Drama, History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Bridge of Spies",
+      "year": 2015,
+      "genres": "Biography, Drama, History",
+      "birthyear": 1946
+    },
+    {
+      "primarytitle": "Ready Player One",
+      "year": 2018,
+      "genres": "Action, Adventure, Sci-Fi",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 1541,
+  "time": 4.953778982162476
+}

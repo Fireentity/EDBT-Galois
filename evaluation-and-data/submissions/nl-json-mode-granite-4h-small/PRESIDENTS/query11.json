@@ -1,0 +1,13 @@
+{
+  "result_set": [
+    {
+      "name": "William McKinley",
+      "party": "Republican",
+      "start_year": 1897,
+      "end_year": 1901,
+      "cardinal_number": "25th"
+    }
+  ],
+  "tokens": 316,
+  "time": 1.4617164134979248
+}

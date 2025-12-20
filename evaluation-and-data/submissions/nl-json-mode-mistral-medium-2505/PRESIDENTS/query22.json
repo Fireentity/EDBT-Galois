@@ -1,9 +1,10 @@
 {
   "result_set": [
     {
-      "name": "Millard Fillmore"
+      "name": "Millard Fillmore",
+      "country": "USA"
     }
   ],
-  "tokens": 371,
-  "time": 1.3605003356933594
+  "tokens": 269,
+  "time": 0.7244458198547363
 }

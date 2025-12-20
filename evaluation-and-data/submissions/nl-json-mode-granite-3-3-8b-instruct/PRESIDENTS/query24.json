@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "name": "Franklin Pierce",
+      "country": "USA",
+      "party": "Democratic",
+      "start_year": 1853,
+      "end_year": 1857,
+      "cardinal_number": "14th"
+    }
+  ],
+  "tokens": 389,
+  "time": 1.0843369960784912
+}

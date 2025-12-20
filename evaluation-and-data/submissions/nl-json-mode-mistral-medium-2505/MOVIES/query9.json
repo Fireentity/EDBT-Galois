@@ -1,10 +1,11 @@
 {
   "result_set": [
     {
-      "director": "Oscar Micheaux",
-      "birthyear": 1884
+      "primarytitle": "The Story of the Kelly Gang",
+      "director": "Charles Tait",
+      "birthyear": 1868
     }
   ],
-  "tokens": 432,
-  "time": 0.8337552547454834
+  "tokens": 301,
+  "time": 1.2683861255645752
 }

@@ -1,0 +1,105 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Okeechobee",
+      "area_squared_km": 1800,
+      "country_name": "United States",
+      "state_name": "Florida"
+    },
+    {
+      "lake_name": "Lake of the Woods",
+      "area_squared_km": 3600,
+      "country_name": "United States",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Lake Champlain",
+      "area_squared_km": 1200,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Lake Michigan",
+      "area_squared_km": 58000,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Superior",
+      "area_squared_km": 82000,
+      "country_name": "United States",
+      "state_name": "Minnesota"
+    },
+    {
+      "lake_name": "Lake Huron",
+      "area_squared_km": 59000,
+      "country_name": "United States",
+      "state_name": "Michigan"
+    },
+    {
+      "lake_name": "Lake Erie",
+      "area_squared_km": 25000,
+      "country_name": "United States",
+      "state_name": "Ohio"
+    },
+    {
+      "lake_name": "Lake Ontario",
+      "area_squared_km": 19000,
+      "country_name": "United States",
+      "state_name": "New York"
+    },
+    {
+      "lake_name": "Lake of the Ozarks",
+      "area_squared_km": 2100,
+      "country_name": "United States",
+      "state_name": "Missouri"
+    },
+    {
+      "lake_name": "Lake Tahoe",
+      "area_squared_km": 490,
+      "country_name": "United States",
+      "state_name": "California"
+    },
+    {
+      "lake_name": "Flathead Lake",
+      "area_squared_km": 500,
+      "country_name": "United States",
+      "state_name": "Montana"
+    },
+    {
+      "lake_name": "Crater Lake",
+      "area_squared_km": 53,
+      "country_name": "United States",
+      "state_name": "Oregon"
+    },
+    {
+      "lake_name": "Lake Powell",
+      "area_squared_km": 650,
+      "country_name": "United States",
+      "state_name": "Utah"
+    },
+    {
+      "lake_name": "Lake Mead",
+      "area_squared_km": 640,
+      "country_name": "United States",
+      "state_name": "Nevada"
+    },
+    {
+      "lake_name": "Lake Winnebago",
+      "area_squared_km": 550,
+      "country_name": "United States",
+      "state_name": "Wisconsin"
+    },
+    {
+      "lake_name": "Lake of the Woods",
+      "area_squared_km": 360
+    },
+    {
+      "lake_name": "Lake of the Woods",
+      "area_squared_km": 3600,
+      "state_name": "Minnesota"
+    }
+  ],
+  "tokens": 4290,
+  "time": 35.66360545158386
+}

@@ -11,8 +11,26 @@
     },
     {
       "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Houghton Lake"
+    },
+    {
+      "lake_name": "Higgins Lake"
+    },
+    {
+      "lake_name": "Torch Lake"
+    },
+    {
+      "lake_name": "Burt Lake"
+    },
+    {
+      "lake_name": "Mullet Lake"
+    },
+    {
+      "lake_name": "Gull Lake"
     }
   ],
-  "tokens": 1076,
-  "time": 1.8799808025360107
+  "tokens": 583,
+  "time": 2.3667519092559814
 }

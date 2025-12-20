@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party": "PRI",
+      "count": 4
+    },
+    {
+      "party": "PSUV",
+      "count": 5
+    },
+    {
+      "party": "AD",
+      "count": 6
+    }
+  ],
+  "tokens": 1374,
+  "time": 2.4923791885375977
+}

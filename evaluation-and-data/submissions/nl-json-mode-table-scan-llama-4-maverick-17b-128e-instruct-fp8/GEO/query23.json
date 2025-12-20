@@ -1,0 +1,271 @@
+{
+  "result_set": [
+    {
+      "capital": "Montgomery",
+      "city_name": "Birmingham",
+      "is_major_city": false
+    },
+    {
+      "capital": "Salem",
+      "city_name": "Portland",
+      "is_major_city": false
+    },
+    {
+      "capital": "Montpelier",
+      "city_name": "Burlington",
+      "is_major_city": false
+    },
+    {
+      "capital": "Olympia",
+      "city_name": "Seattle",
+      "is_major_city": false
+    },
+    {
+      "capital": "Sacramento",
+      "city_name": "Los Angeles",
+      "is_major_city": false
+    },
+    {
+      "capital": "Denver",
+      "city_name": "Denver",
+      "is_major_city": false
+    },
+    {
+      "capital": "Atlanta",
+      "city_name": "Atlanta",
+      "is_major_city": true
+    },
+    {
+      "capital": "Cheyenne",
+      "city_name": "Cheyenne",
+      "is_major_city": false
+    },
+    {
+      "capital": "Boise",
+      "city_name": "Boise",
+      "is_major_city": false
+    },
+    {
+      "capital": "Springfield",
+      "city_name": "Chicago",
+      "is_major_city": false
+    },
+    {
+      "capital": "Indianapolis",
+      "city_name": "Indianapolis",
+      "is_major_city": true
+    },
+    {
+      "capital": "Des Moines",
+      "city_name": "Des Moines",
+      "is_major_city": false
+    },
+    {
+      "capital": "Topeka",
+      "city_name": "Wichita",
+      "is_major_city": false
+    },
+    {
+      "capital": "Frankfort",
+      "city_name": "Louisville",
+      "is_major_city": false
+    },
+    {
+      "capital": "Baton Rouge",
+      "city_name": "New Orleans",
+      "is_major_city": false
+    },
+    {
+      "capital": "Augusta",
+      "city_name": "Portland",
+      "is_major_city": false
+    },
+    {
+      "capital": "Annapolis",
+      "city_name": "Baltimore",
+      "is_major_city": false
+    },
+    {
+      "capital": "Boston",
+      "city_name": "Boston",
+      "is_major_city": true
+    },
+    {
+      "capital": "Lansing",
+      "city_name": "Detroit",
+      "is_major_city": false
+    },
+    {
+      "capital": "St. Paul",
+      "city_name": "Minneapolis",
+      "is_major_city": false
+    },
+    {
+      "capital": "Jackson",
+      "city_name": "Jackson",
+      "is_major_city": false
+    },
+    {
+      "capital": "Jefferson City",
+      "city_name": "Kansas City",
+      "is_major_city": false
+    },
+    {
+      "capital": "Helena",
+      "city_name": "Billings",
+      "is_major_city": false
+    },
+    {
+      "capital": "Lincoln",
+      "city_name": "Omaha",
+      "is_major_city": false
+    },
+    {
+      "capital": "Carson City",
+      "city_name": "Las Vegas",
+      "is_major_city": false
+    },
+    {
+      "capital": "Concord",
+      "city_name": "Manchester",
+      "is_major_city": false
+    },
+    {
+      "capital": "Trenton",
+      "city_name": "Newark",
+      "is_major_city": false
+    },
+    {
+      "capital": "Santa Fe",
+      "city_name": "Albuquerque",
+      "is_major_city": false
+    },
+    {
+      "capital": "Albany",
+      "city_name": "New York City",
+      "is_major_city": false
+    },
+    {
+      "capital": "Raleigh",
+      "city_name": "Charlotte",
+      "is_major_city": false
+    },
+    {
+      "capital": "Bismarck",
+      "city_name": "Fargo",
+      "is_major_city": false
+    },
+    {
+      "capital": "Columbus",
+      "city_name": "Columbus",
+      "is_major_city": true
+    },
+    {
+      "capital": "Oklahoma City",
+      "city_name": "Oklahoma City",
+      "is_major_city": true
+    },
+    {
+      "capital": "Salem",
+      "city_name": "Salem",
+      "is_major_city": false
+    },
+    {
+      "capital": "Harrisburg",
+      "city_name": "Philadelphia",
+      "is_major_city": false
+    },
+    {
+      "capital": "Providence",
+      "city_name": "Providence",
+      "is_major_city": false
+    },
+    {
+      "capital": "Columbia",
+      "city_name": "Columbia",
+      "is_major_city": false
+    },
+    {
+      "capital": "Pierre",
+      "city_name": "Sioux Falls",
+      "is_major_city": false
+    },
+    {
+      "capital": "Nashville",
+      "city_name": "Nashville",
+      "is_major_city": true
+    },
+    {
+      "capital": "Austin",
+      "city_name": "Austin",
+      "is_major_city": true
+    },
+    {
+      "capital": "Salt Lake City",
+      "city_name": "Salt Lake City",
+      "is_major_city": false
+    },
+    {
+      "capital": "Montpelier",
+      "city_name": "Montpelier",
+      "is_major_city": false
+    },
+    {
+      "capital": "Richmond",
+      "city_name": "Virginia Beach",
+      "is_major_city": false
+    },
+    {
+      "capital": "Olympia",
+      "city_name": "Olympia",
+      "is_major_city": false
+    },
+    {
+      "capital": "Charleston",
+      "city_name": "Charleston",
+      "is_major_city": false
+    },
+    {
+      "capital": "Madison",
+      "city_name": "Milwaukee",
+      "is_major_city": false
+    },
+    {
+      "capital": "Cheyenne",
+      "city_name": "Casper",
+      "is_major_city": false
+    },
+    {
+      "capital": "Juneau",
+      "city_name": "Juneau",
+      "is_major_city": "False"
+    },
+    {
+      "capital": "Little Rock",
+      "city_name": "Little Rock",
+      "is_major_city": "False"
+    },
+    {
+      "capital": "Phoenix",
+      "city_name": "Phoenix",
+      "is_major_city": "True"
+    },
+    {
+      "capital": "Tallahassee",
+      "city_name": "Tallahassee",
+      "is_major_city": "False"
+    },
+    {
+      "capital": "Dover",
+      "city_name": "Wilmington",
+      "is_major_city": "False"
+    },
+    {
+      "capital": "Hartford",
+      "city_name": "Bridgeport",
+      "is_major_city": "False"
+    }
+  ],
+  "tokens": 7195,
+  "time": 14.313406229019165
+}

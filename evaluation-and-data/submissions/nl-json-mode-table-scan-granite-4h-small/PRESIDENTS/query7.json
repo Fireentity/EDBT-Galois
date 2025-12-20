@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "Social Democratic Party",
+      "president_count": 2
+    },
+    {
+      "party": "United Socialist Party of Venezuela",
+      "president_count": 3
+    }
+  ],
+  "tokens": 965,
+  "time": 3.1677794456481934
+}

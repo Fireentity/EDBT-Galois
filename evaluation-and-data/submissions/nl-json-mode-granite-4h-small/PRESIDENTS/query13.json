@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "party": "AD",
+      "count": 5
+    },
+    {
+      "party": "COPEI",
+      "count": 4
+    }
+  ],
+  "tokens": 304,
+  "time": 1.3278155326843262
+}

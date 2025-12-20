@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "airline": "United Airlines"
+    },
+    {
+      "airline": "United Airlines Shuttle"
+    },
+    {
+      "airline": "United Airlines Inc."
+    },
+    {
+      "airline": "United Air Lines Inc."
+    },
+    {
+      "airline": "United Air Lines"
+    }
+  ],
+  "tokens": 1894,
+  "time": 2.317613363265991
+}

@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "party": "AD",
+      "number_of_presidents": 2
+    },
+    {
+      "number_of_presidents": 3,
+      "party": "COPEI"
+    },
+    {
+      "number_of_presidents": "4",
+      "party": "PSUV"
+    },
+    {
+      "number_of_presidents": 1,
+      "party": "Militar"
+    },
+    {
+      "number_of_presidents": "1",
+      "party": "Acci\u00f3n Democr\u00e1tica"
+    }
+  ],
+  "tokens": 1760,
+  "time": 4.706531524658203
+}

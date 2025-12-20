@@ -1,9 +1,0 @@
-{
-  "result_set": [
-    {
-      "count(DISTINCT government_form)": 3
-    }
-  ],
-  "tokens": 1410,
-  "time": 23.58767795562744
-}
