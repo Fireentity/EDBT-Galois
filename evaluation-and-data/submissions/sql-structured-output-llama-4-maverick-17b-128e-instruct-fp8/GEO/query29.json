@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 239.1,
+      "population": 39512223
+    }
+  ],
+  "tokens": 704,
+  "time": 0.8159618377685547
+}

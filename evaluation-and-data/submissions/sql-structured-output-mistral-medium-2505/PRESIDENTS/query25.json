@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic",
+      "count_star()": 10
+    },
+    {
+      "party": "Republican",
+      "count_star()": 8
+    },
+    {
+      "party": "Democratic-Republican",
+      "count_star()": 4
+    },
+    {
+      "party": "Whig",
+      "count_star()": 4
+    },
+    {
+      "party": "National Union",
+      "count_star()": 1
+    }
+  ],
+  "tokens": 551,
+  "time": 2.5947179794311523
+}

@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "60th",
+      "party": "COPEI"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 1999,
+      "end_year": 2002,
+      "cardinal_number": "61st",
+      "party": "MVR"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez",
+      "start_year": 2002,
+      "end_year": 2013,
+      "cardinal_number": "62nd",
+      "party": "PSUV"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013,
+      "end_year": 2013,
+      "cardinal_number": "63rd",
+      "party": "PSUV"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2013,
+      "end_year": 2019,
+      "cardinal_number": "64th",
+      "party": "PSUV"
+    },
+    {
+      "name": "Nicol\u00e1s Maduro",
+      "start_year": 2019,
+      "end_year": 2025,
+      "cardinal_number": "65th",
+      "party": "PSUV"
+    }
+  ],
+  "tokens": 814,
+  "time": 6.6108784675598145
+}

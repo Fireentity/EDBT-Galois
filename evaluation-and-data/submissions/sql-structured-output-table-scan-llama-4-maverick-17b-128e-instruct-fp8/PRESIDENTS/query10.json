@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "name": "Wolfgang Larraz\u00e1bal",
+      "party": "Democratic Action",
+      "start_year": 1958,
+      "end_year": 1958,
+      "cardinal_number": "42"
+    },
+    {
+      "name": "Edgar Sanabria",
+      "party": "Democratic Action",
+      "start_year": 1958,
+      "end_year": 1959,
+      "cardinal_number": "43"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "party": "Democratic Action",
+      "start_year": 1964,
+      "end_year": 1964,
+      "cardinal_number": "45"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "party": "Democratic Action",
+      "start_year": 1959,
+      "end_year": 1964,
+      "cardinal_number": "44"
+    }
+  ],
+  "tokens": 1407,
+  "time": 2.380882978439331
+}

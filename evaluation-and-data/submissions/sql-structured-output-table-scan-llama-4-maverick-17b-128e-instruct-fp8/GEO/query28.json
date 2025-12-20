@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta"
+    }
+  ],
+  "tokens": 3468,
+  "time": 2.322896718978882
+}

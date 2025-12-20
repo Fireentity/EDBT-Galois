@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "count_star()": 2
+    },
+    {
+      "count_star()": 1
+    }
+  ],
+  "tokens": 1516,
+  "time": 1.3225679397583008
+}

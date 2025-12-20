@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "state_name": "Kansas",
+      "capital": "Topeka",
+      "population": 4700000,
+      "area_squared_miles": 56153.0
+    }
+  ],
+  "tokens": 700,
+  "time": 1.3597042560577393
+}

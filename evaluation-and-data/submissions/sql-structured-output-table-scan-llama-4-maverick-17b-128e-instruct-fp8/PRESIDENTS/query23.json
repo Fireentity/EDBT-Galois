@@ -1,0 +1,41 @@
+{
+  "result_set": [
+    {
+      "name": "James A. Garfield",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1881,
+      "cardinal_number": "17"
+    },
+    {
+      "name": "Chester A. Arthur",
+      "party": "Republican",
+      "start_year": 1881,
+      "end_year": 1885,
+      "cardinal_number": "18"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1889,
+      "cardinal_number": "21"
+    },
+    {
+      "name": "Benjamin Harrison",
+      "party": "Republican",
+      "start_year": 1889,
+      "end_year": 1893,
+      "cardinal_number": "22"
+    },
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": "23"
+    }
+  ],
+  "tokens": 1462,
+  "time": 2.6396586894989014
+}

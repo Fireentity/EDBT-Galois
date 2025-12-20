@@ -1,0 +1,97 @@
+{
+  "result_set": [
+    {
+      "name": "Romulo Betancourt",
+      "party": "Democratic Action",
+      "start_year": 1945,
+      "end_year": 1941,
+      "cardinal_number": "1"
+    },
+    {
+      "name": "Isa\u00edas Medina Angarita",
+      "party": "Democratic Action",
+      "start_year": 1941,
+      "end_year": 1945,
+      "cardinal_number": "2"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Democratic Action",
+      "start_year": 1945,
+      "end_year": 1948,
+      "cardinal_number": "3"
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "party": "Democratic Action",
+      "start_year": 1948,
+      "end_year": 1950,
+      "cardinal_number": "4"
+    },
+    {
+      "name": "Marcos P\u00e9rez Jim\u00e9nez",
+      "party": "Democratic Action",
+      "start_year": 1952,
+      "end_year": 1953,
+      "cardinal_number": "5"
+    },
+    {
+      "name": "Wolfgang Larraz\u00e1bal",
+      "party": "Democratic Action",
+      "start_year": 1958,
+      "end_year": 1958,
+      "cardinal_number": "6"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "party": "Democratic Action",
+      "start_year": 1964,
+      "end_year": 1964,
+      "cardinal_number": "7"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action",
+      "start_year": 1973,
+      "end_year": 1974,
+      "cardinal_number": "8"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "party": "Democratic Action",
+      "start_year": 1979,
+      "end_year": 1979,
+      "cardinal_number": "9"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "party": "Democratic Action",
+      "start_year": 1984,
+      "end_year": 1984,
+      "cardinal_number": "10"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "party": "Democratic Action",
+      "start_year": 1989,
+      "end_year": 1989,
+      "cardinal_number": "11"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "Democratic Action",
+      "start_year": 1994,
+      "end_year": 1993,
+      "cardinal_number": "12"
+    },
+    {
+      "name": "Rafael Caldera",
+      "party": "Democratic Action",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "13"
+    }
+  ],
+  "tokens": 1159,
+  "time": 12.796159029006958
+}

@@ -1,0 +1,181 @@
+{
+  "result_set": [
+    {
+      "name": "Cipriano Castro",
+      "start_year": 1899,
+      "end_year": 1908,
+      "cardinal_number": "19",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "start_year": 1908,
+      "end_year": 1914,
+      "cardinal_number": "20",
+      "party": "Liberal"
+    },
+    {
+      "name": "Victorino M\u00e1rquez Bustillos",
+      "start_year": 1914,
+      "end_year": 1922,
+      "cardinal_number": "22",
+      "party": "Non-party"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "start_year": 1922,
+      "end_year": 1929,
+      "cardinal_number": "23",
+      "party": "Non-party"
+    },
+    {
+      "name": "Juan Bautista P\u00e9rez",
+      "start_year": 1929,
+      "end_year": 1931,
+      "cardinal_number": "24",
+      "party": "Non-party"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "start_year": 1931,
+      "end_year": 1935,
+      "cardinal_number": "25",
+      "party": "Non-party"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "start_year": 1935,
+      "end_year": 1936,
+      "cardinal_number": "26",
+      "party": "Non-party"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "start_year": 1936,
+      "end_year": 1941,
+      "cardinal_number": "27",
+      "party": "Non-party"
+    },
+    {
+      "name": "Isaias Medina Angarita",
+      "start_year": 1941,
+      "end_year": 1945,
+      "cardinal_number": "28",
+      "party": "Democratic Venezuelan Party"
+    },
+    {
+      "name": "Romulo Betancourt",
+      "start_year": 1945,
+      "end_year": 1945,
+      "cardinal_number": "29",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Romulo Gallegos",
+      "start_year": 1947,
+      "end_year": 1948,
+      "cardinal_number": "30",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "start_year": 1948,
+      "end_year": 1950,
+      "cardinal_number": "31",
+      "party": "Military"
+    },
+    {
+      "name": "Germ\u00e1n Su\u00e1rez Flamerich",
+      "start_year": 1950,
+      "end_year": 1952,
+      "cardinal_number": "32",
+      "party": "Non-party"
+    },
+    {
+      "name": "Marcos P\u00e9rez Jim\u00e9nez",
+      "start_year": 1952,
+      "end_year": 1958,
+      "cardinal_number": "33",
+      "party": "Independent Electoral Front"
+    },
+    {
+      "name": "Wolfgang Larraz\u00e1bal",
+      "start_year": 1958,
+      "end_year": 1958,
+      "cardinal_number": "34",
+      "party": "Military"
+    },
+    {
+      "name": "Edgar Sanabria",
+      "start_year": 1958,
+      "end_year": 1959,
+      "cardinal_number": "35",
+      "party": "Non-party"
+    },
+    {
+      "name": "Romulo Betancourt",
+      "start_year": 1959,
+      "end_year": 1964,
+      "cardinal_number": "36",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Raul Leoni",
+      "start_year": 1964,
+      "end_year": 1969,
+      "cardinal_number": "37",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1969,
+      "end_year": 1974,
+      "cardinal_number": "38",
+      "party": "COPEI"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1974,
+      "end_year": 1979,
+      "cardinal_number": "39",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "start_year": 1979,
+      "end_year": 1984,
+      "cardinal_number": "40",
+      "party": "COPEI"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "start_year": 1984,
+      "end_year": 1989,
+      "cardinal_number": "41",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1989,
+      "end_year": 1993,
+      "cardinal_number": "42",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Octavio Lepage",
+      "start_year": 1993,
+      "end_year": 1994,
+      "cardinal_number": "43",
+      "party": "Democratic Action"
+    },
+    {
+      "name": null,
+      "start_year": null,
+      "end_year": 1994,
+      "cardinal_number": "44",
+      "party": null
+    }
+  ],
+  "tokens": 3036,
+  "time": 10.788137674331665
+}

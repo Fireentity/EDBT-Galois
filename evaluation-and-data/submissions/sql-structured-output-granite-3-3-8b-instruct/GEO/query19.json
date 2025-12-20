@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Anchorage"
+    },
+    {
+      "capital": "Atlanta"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Baton Rouge"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Cheyenne"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Denver"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Honolulu"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Phoenix"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Raleigh"
+    },
+    {
+      "capital": "Richmond"
+    },
+    {
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Washington"
+    }
+  ],
+  "tokens": 944,
+  "time": 2.9070796966552734
+}

@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Schindler's List",
+      "startyear": 1993,
+      "genres": "Adventure, Drama, History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 195
+    },
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Adventure, Drama, History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 169
+    },
+    {
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Adventure, Drama, History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 107
+    },
+    {
+      "originaltitle": "Jaws",
+      "startyear": 1975,
+      "genres": "Adventure, Drama, History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 124
+    },
+    {
+      "originaltitle": "The Color Purple",
+      "startyear": 1985,
+      "genres": "Adventure, Drama, History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 152
+    },
+    {
+      "originaltitle": "Always",
+      "startyear": 1989,
+      "genres": "Adventure, Drama, History",
+      "birthyear": 1946,
+      "deathyear": 0,
+      "runtimeminutes": 107
+    }
+  ],
+  "tokens": 4270,
+  "time": 5.126768589019775
+}

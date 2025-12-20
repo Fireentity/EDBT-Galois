@@ -1,0 +1,168 @@
+{
+  "result_set": [
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 879.4,
+      "population": 6892503
+    },
+    {
+      "state_name": "New York",
+      "capital": "New York",
+      "density": 421.3,
+      "population": 19453561
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Pennsylvania",
+      "density": 284.3,
+      "population": 12802503
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Illinois",
+      "density": 230.5,
+      "population": 12812508
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Ohio",
+      "density": 287.2,
+      "population": 11799448
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Michigan",
+      "density": 176.1,
+      "population": 9986857
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Georgia",
+      "density": 179.1,
+      "population": 10711908
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "New Jersey",
+      "density": 1201.4,
+      "population": 9288994
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Virginia",
+      "density": 215.7,
+      "population": 8535519
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Washington",
+      "density": 116.4,
+      "population": 7614893
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Maryland",
+      "density": 593.1,
+      "population": 6187673
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indiana",
+      "density": 187.1,
+      "population": 6785528
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Missouri",
+      "density": 89.5,
+      "population": 6154913
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Wisconsin",
+      "density": 108.6,
+      "population": 5893718
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Colorado",
+      "density": 56.6,
+      "population": 5773714
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Minnesota",
+      "density": 70.3,
+      "population": 5639632
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Tennessee",
+      "density": 166.6,
+      "population": 6829174
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Arizona",
+      "density": 64.9,
+      "population": 7278717
+    },
+    {
+      "state_name": "Mississippi",
+      "capital": "Mississippi",
+      "density": 63.3,
+      "population": 2967292
+    },
+    {
+      "state_name": "Arkansas",
+      "capital": "Arkansas",
+      "density": 58.9,
+      "population": 3101789
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Alabama",
+      "density": 97.1,
+      "population": 5024279
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "South Carolina",
+      "density": 170.1,
+      "population": 5148714
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Louisiana",
+      "density": 108.4,
+      "population": 4657757
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Kentucky",
+      "density": 113.8,
+      "population": 4505836
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma",
+      "density": 57.9,
+      "population": 3959353
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Utah",
+      "density": 39.6,
+      "population": 3271616
+    },
+    {
+      "state_name": null,
+      "capital": "Connecticut",
+      "density": 742.6,
+      "population": null
+    }
+  ],
+  "tokens": 3199,
+  "time": 19.604832887649536
+}

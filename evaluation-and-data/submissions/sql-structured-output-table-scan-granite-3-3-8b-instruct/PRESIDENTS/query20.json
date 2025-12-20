@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "party": "Democratic",
+      "party)": 16
+    },
+    {
+      "party": "Republican",
+      "party)": 18
+    },
+    {
+      "party": "Independent",
+      "party)": 1
+    }
+  ],
+  "tokens": 2176,
+  "time": 1.7245850563049316
+}

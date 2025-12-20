@@ -1,0 +1,144 @@
+{
+  "result_set": [
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Anchorage"
+    },
+    {
+      "capital": "Atlanta"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Baton Rouge"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Cheyenne"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Denver"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Honolulu"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Phoenix"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Raleigh"
+    },
+    {
+      "capital": "Richmond"
+    },
+    {
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Washington"
+    },
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Boston"
+    },
+    {
+      "capital": "Salem"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Columbus"
+    },
+    {
+      "capital": "Indianapolis"
+    },
+    {
+      "capital": "Jefferson City"
+    },
+    {
+      "capital": "Lansing"
+    },
+    {
+      "capital": "Austin"
+    },
+    {
+      "capital": "Baltimore"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Des Moines"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Oklahoma City"
+    },
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "West Palm Beach"
+    }
+  ],
+  "tokens": 4513,
+  "time": 8.367030143737793
+}

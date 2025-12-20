@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "British Islands"
+    },
+    {
+      "region": "Western Europe"
+    },
+    {
+      "region": "Southern Europe"
+    },
+    {
+      "region": "Australia and New Zealand"
+    },
+    {
+      "region": "Eastern Africa"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Western Africa"
+    },
+    {
+      "region": "Southeast Asia"
+    },
+    {
+      "region": "Southern Asia"
+    }
+  ],
+  "tokens": 672,
+  "time": 3.011657953262329
+}

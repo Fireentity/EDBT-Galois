@@ -1,0 +1,72 @@
+{
+  "result_set": [
+    {
+      "name": "LaGuardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "John F Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 39
+    },
+    {
+      "name": "New York Skyports Seaplane Base",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 21
+    },
+    {
+      "name": "New York Stewart International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 132
+    },
+    {
+      "name": "West 30th St. Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 138
+    },
+    {
+      "name": "Downtown Manhattan Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "East 34th Street Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "East 60th Street Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "Wall Street Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "Westchester County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "Newark Liberty International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    }
+  ],
+  "tokens": 4033,
+  "time": 13.218109369277954
+}

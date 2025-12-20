@@ -1,0 +1,168 @@
+{
+  "result_set": [
+    {
+      "name": "Amsterdam Airport"
+    },
+    {
+      "name": "Baltimore/Washington International Thurgood Marshall Airport"
+    },
+    {
+      "name": "Baton Rouge Metropolitan Airport"
+    },
+    {
+      "name": "Bellingham International Airport"
+    },
+    {
+      "name": "Burbank Bob Hope Airport"
+    },
+    {
+      "name": "Chicago Midway International Airport"
+    },
+    {
+      "name": "Chicago O'Hare International Airport"
+    },
+    {
+      "name": "Cincinnati/Northern Kentucky International Airport"
+    },
+    {
+      "name": "Cleveland Hopkins International Airport"
+    },
+    {
+      "name": "Dallas/Fort Worth International Airport"
+    },
+    {
+      "name": "Denver International Airport"
+    },
+    {
+      "name": "Detroit Metropolitan Wayne County Airport"
+    },
+    {
+      "name": "Dulles International Airport"
+    },
+    {
+      "name": "Edmonton International Airport"
+    },
+    {
+      "name": "Fort Lauderdale-Hollywood International Airport"
+    },
+    {
+      "name": "General Edward Lawrence Logan International Airport"
+    },
+    {
+      "name": "George Bush Intercontinental Airport"
+    },
+    {
+      "name": "Hartsfield-Jackson Atlanta International Airport"
+    },
+    {
+      "name": "Honolulu International Airport"
+    },
+    {
+      "name": "Indianapolis International Airport"
+    },
+    {
+      "name": "Jacksonville International Airport"
+    },
+    {
+      "name": "John F. Kennedy International Airport"
+    },
+    {
+      "name": "John Wayne Airport"
+    },
+    {
+      "name": "Kansas City International Airport"
+    },
+    {
+      "name": "LaGuardia Airport"
+    },
+    {
+      "name": "Long Beach Airport"
+    },
+    {
+      "name": "Los Angeles International Airport"
+    },
+    {
+      "name": "Louis Armstrong New Orleans International Airport"
+    },
+    {
+      "name": "Memphis International Airport"
+    },
+    {
+      "name": "Metropolitan Oakland International Airport"
+    },
+    {
+      "name": "Miami International Airport"
+    },
+    {
+      "name": "Minneapolis-St Paul International Airport"
+    },
+    {
+      "name": "Nashville International Airport"
+    },
+    {
+      "name": "Newark Liberty International Airport"
+    },
+    {
+      "name": "Ontario International Airport"
+    },
+    {
+      "name": "Orlando International Airport"
+    },
+    {
+      "name": "Philadelphia International Airport"
+    },
+    {
+      "name": "Phoenix Sky Harbor International Airport"
+    },
+    {
+      "name": "Pittsburgh International Airport"
+    },
+    {
+      "name": "Port Columbus International Airport"
+    },
+    {
+      "name": "Portland International Airport"
+    },
+    {
+      "name": "Raleigh-Durham International Airport"
+    },
+    {
+      "name": "Ronald Reagan Washington National Airport"
+    },
+    {
+      "name": "Sacramento International Airport"
+    },
+    {
+      "name": "Salt Lake City International Airport"
+    },
+    {
+      "name": "San Antonio International Airport"
+    },
+    {
+      "name": "San Diego International Airport"
+    },
+    {
+      "name": "San Francisco International Airport"
+    },
+    {
+      "name": "Seattle-Tacoma International Airport"
+    },
+    {
+      "name": "St. Louis Lambert International Airport"
+    },
+    {
+      "name": "Tampa International Airport"
+    },
+    {
+      "name": "Toronto Pearson International Airport"
+    },
+    {
+      "name": "Vancouver International Airport"
+    },
+    {
+      "name": "William P. Hobby Airport"
+    }
+  ],
+  "tokens": 1308,
+  "time": 16.21169638633728
+}

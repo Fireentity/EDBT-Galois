@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Lake Champlain"
+    },
+    {
+      "lake_name": "Lake Ouareau"
+    }
+  ],
+  "tokens": 3996,
+  "time": 2.731632947921753
+}

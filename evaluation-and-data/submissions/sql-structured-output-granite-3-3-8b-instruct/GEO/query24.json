@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39516000,
+      "area_squared_miles": 589600.0
+    },
+    {
+      "state_name": "Texas",
+      "population": 28025000,
+      "area_squared_miles": 565940.0
+    },
+    {
+      "state_name": "New York",
+      "population": 12671821,
+      "area_squared_miles": 379670.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 8535519,
+      "area_squared_miles": 310840.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 6785528,
+      "area_squared_miles": 270590.0
+    }
+  ],
+  "tokens": 938,
+  "time": 2.24583101272583
+}

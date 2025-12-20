@@ -1,0 +1,96 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake of the Woods"
+    },
+    {
+      "lake_name": "Lake Winnipeg"
+    },
+    {
+      "lake_name": "Great Bear Lake"
+    },
+    {
+      "lake_name": "Great Slave Lake"
+    },
+    {
+      "lake_name": "Lake Baikal"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Lake Champlain"
+    },
+    {
+      "lake_name": "Lake Chelan"
+    },
+    {
+      "lake_name": "Lake Okeechobee"
+    },
+    {
+      "lake_name": "Lake Pontchartrain"
+    },
+    {
+      "lake_name": "Lake Victoria"
+    },
+    {
+      "lake_name": "Lake Tanganyika"
+    },
+    {
+      "lake_name": "Lake Malawi"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Athabasca"
+    },
+    {
+      "lake_name": "Lake Winnipegosis"
+    },
+    {
+      "lake_name": "Lake Reindeer"
+    },
+    {
+      "lake_name": "Lake Titicaca"
+    },
+    {
+      "lake_name": "Lake Nicaragua"
+    },
+    {
+      "lake_name": "Lake Maracaibo"
+    },
+    {
+      "lake_name": "Lake Urmia"
+    },
+    {
+      "lake_name": "Lake Van"
+    },
+    {
+      "lake_name": "Lake Chad"
+    },
+    {
+      "lake_name": "Lake Nyasa"
+    },
+    {
+      "lake_name": "Lake Turkana"
+    },
+    {
+      "lake_name": "Lake Poopo"
+    }
+  ],
+  "tokens": 6199,
+  "time": 16.956127166748047
+}

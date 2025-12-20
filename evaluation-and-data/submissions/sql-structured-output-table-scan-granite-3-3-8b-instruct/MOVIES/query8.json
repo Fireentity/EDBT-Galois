@@ -1,0 +1,26 @@
+{
+  "result_set": [
+    {
+      "startyear": 1985,
+      "count_star()": 10
+    },
+    {
+      "startyear": 1992,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1991,
+      "count_star()": 12
+    },
+    {
+      "startyear": 1994,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1993,
+      "count_star()": 1
+    }
+  ],
+  "tokens": 2803,
+  "time": 2.313015937805176
+}

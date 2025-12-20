@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "state_name": "Vermont",
+      "capital": "Montpelier",
+      "population": 4700000,
+      "area_squared_miles": 56153.0
+    }
+  ],
+  "tokens": 760,
+  "time": 1.5581328868865967
+}

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Junction 88",
+      "startyear": 1955
+    },
+    {
+      "originaltitle": "The Woman on the Beach",
+      "startyear": 1955
+    },
+    {
+      "originaltitle": "The Bold and the Brave",
+      "startyear": 1956
+    },
+    {
+      "originaltitle": "The Barretts of Wimpole Street",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The Brothers Karamazov",
+      "startyear": 1958
+    },
+    {
+      "originaltitle": "The Young Land",
+      "startyear": 1959
+    }
+  ],
+  "tokens": 534,
+  "time": 1.5157594680786133
+}

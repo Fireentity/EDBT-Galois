@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Baikal"
+    },
+    {
+      "lake_name": "Lake Victoria"
+    },
+    {
+      "lake_name": "Lake Tanganyika"
+    }
+  ],
+  "tokens": 3984,
+  "time": 2.7078282833099365
+}

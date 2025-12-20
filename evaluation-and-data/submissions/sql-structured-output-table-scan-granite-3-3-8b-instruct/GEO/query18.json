@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed)": 10
+    },
+    {
+      "usa_state_traversed)": 11
+    },
+    {
+      "usa_state_traversed)": 12
+    },
+    {
+      "usa_state_traversed)": 13
+    },
+    {
+      "usa_state_traversed)": 9
+    },
+    {
+      "usa_state_traversed)": 8
+    },
+    {
+      "usa_state_traversed)": 7
+    },
+    {
+      "usa_state_traversed)": 6
+    },
+    {
+      "usa_state_traversed)": 5
+    },
+    {
+      "usa_state_traversed)": 4
+    },
+    {
+      "usa_state_traversed)": 3
+    },
+    {
+      "usa_state_traversed)": 2
+    }
+  ],
+  "tokens": 3960,
+  "time": 3.427886962890625
+}

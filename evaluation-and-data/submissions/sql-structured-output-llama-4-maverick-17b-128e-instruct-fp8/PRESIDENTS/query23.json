@@ -1,0 +1,13 @@
+{
+  "result_set": [
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1885,
+      "end_year": 1885,
+      "cardinal_number": "17"
+    }
+  ],
+  "tokens": 544,
+  "time": 0.763901948928833
+}

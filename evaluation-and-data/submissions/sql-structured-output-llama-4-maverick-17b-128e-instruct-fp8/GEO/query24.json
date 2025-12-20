@@ -1,0 +1,201 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 29760000,
+      "area_squared_miles": 66300.0
+    },
+    {
+      "state_name": "Oregon",
+      "population": 6100000,
+      "area_squared_miles": 54084.0
+    },
+    {
+      "state_name": "Texas",
+      "population": 21110000,
+      "area_squared_miles": 66455.0
+    },
+    {
+      "state_name": "Oklahoma",
+      "population": 3900000,
+      "area_squared_miles": 58600.0
+    },
+    {
+      "state_name": "Louisiana",
+      "population": 12820000,
+      "area_squared_miles": 46914.0
+    },
+    {
+      "state_name": "Florida",
+      "population": 18550000,
+      "area_squared_miles": 77348.0
+    },
+    {
+      "state_name": "Alabama",
+      "population": 5900000,
+      "area_squared_miles": 48400.0
+    },
+    {
+      "state_name": "Georgia",
+      "population": 19450000,
+      "area_squared_miles": 87276.0
+    },
+    {
+      "state_name": "Utah",
+      "population": 5600000,
+      "area_squared_miles": 82000.0
+    },
+    {
+      "state_name": "New Mexico",
+      "population": 7398000,
+      "area_squared_miles": 147040.0
+    },
+    {
+      "state_name": "New York",
+      "population": 28990000,
+      "area_squared_miles": 110567.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 12700000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 6300000,
+      "area_squared_miles": 50967.0
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5980000,
+      "area_squared_miles": 96981.0
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 10610000,
+      "area_squared_miles": 56200.0
+    },
+    {
+      "state_name": "Missouri",
+      "population": 4500000,
+      "area_squared_miles": 64500.0
+    },
+    {
+      "state_name": "Virginia",
+      "population": 13390000,
+      "area_squared_miles": 42344.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 9000000,
+      "area_squared_miles": 78000.0
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 5800000,
+      "area_squared_miles": 45000.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6000000,
+      "area_squared_miles": 34900.0
+    },
+    {
+      "state_name": "Indiana",
+      "population": 12800000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 8900000,
+      "area_squared_miles": 44000.0
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 4500000,
+      "area_squared_miles": 56290.0
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 3500000,
+      "area_squared_miles": 41290.0
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11680000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "Alaska",
+      "population": 6000000,
+      "area_squared_miles": 45000.0
+    },
+    {
+      "state_name": "Montana",
+      "population": 2900000,
+      "area_squared_miles": 78000.0
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 2900000,
+      "area_squared_miles": 48400.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 8800000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": 2900000,
+      "area_squared_miles": 54000.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 5700000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 8800000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "Wyoming",
+      "population": 1800000,
+      "area_squared_miles": 77000.0
+    },
+    {
+      "state_name": "Idaho",
+      "population": 1800000,
+      "area_squared_miles": 82000.0
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 4900000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 2500000,
+      "area_squared_miles": 48400.0
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 5600000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": "New Hampshire",
+      "population": 4900000,
+      "area_squared_miles": 93000.0
+    },
+    {
+      "state_name": null,
+      "population": null,
+      "area_squared_miles": null
+    }
+  ],
+  "tokens": 1638,
+  "time": 10.433738708496094
+}

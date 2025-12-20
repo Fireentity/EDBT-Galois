@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake of the Woods"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Lake Gogebic"
+    },
+    {
+      "lake_name": "Burt Lake"
+    },
+    {
+      "lake_name": "Houghton Lake"
+    },
+    {
+      "lake_name": "Mullett Lake"
+    },
+    {
+      "lake_name": "Clam Lake"
+    },
+    {
+      "lake_name": "Lake Charlevoix"
+    },
+    {
+      "lake_name": "Lake of the Clouds"
+    },
+    {
+      "lake_name": "Lake Independence"
+    },
+    {
+      "lake_name": "Lake Margrethe"
+    },
+    {
+      "lake_name": "Lake Bellaire"
+    },
+    {
+      "lake_name": "Lake Ann"
+    },
+    {
+      "lake_name": "Lake Cadillac"
+    },
+    {
+      "lake_name": "Lake Mitchell"
+    },
+    {
+      "lake_name": "Lake Wazee"
+    },
+    {
+      "lake_name": "Lake Skegemog"
+    },
+    {
+      "lake_name": "Lake Fife"
+    },
+    {
+      "lake_name": null
+    }
+  ],
+  "tokens": 4427,
+  "time": 25.695403575897217
+}

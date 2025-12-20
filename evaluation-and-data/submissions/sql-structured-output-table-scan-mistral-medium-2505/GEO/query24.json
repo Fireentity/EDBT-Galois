@@ -1,0 +1,276 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alaska",
+      "population": 731545,
+      "area_squared_miles": 665384.0
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7171646,
+      "area_squared_miles": 113539.0
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 3011299,
+      "area_squared_miles": 52035.0
+    },
+    {
+      "state_name": "California",
+      "population": 39538223,
+      "area_squared_miles": 155779.0
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5758736,
+      "area_squared_miles": 103642.0
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 3605944,
+      "area_squared_miles": 4842.0
+    },
+    {
+      "state_name": "Delaware",
+      "population": 989948,
+      "area_squared_miles": 1949.0
+    },
+    {
+      "state_name": "Florida",
+      "population": 21538187,
+      "area_squared_miles": 58560.0
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10711908,
+      "area_squared_miles": 57513.0
+    },
+    {
+      "state_name": "Hawaii",
+      "population": 1455271,
+      "area_squared_miles": 6423.0
+    },
+    {
+      "state_name": "Idaho",
+      "population": 1839106,
+      "area_squared_miles": 82643.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12812508,
+      "area_squared_miles": 55519.0
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6785588,
+      "area_squared_miles": 35826.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": 3190369,
+      "area_squared_miles": 55857.0
+    },
+    {
+      "state_name": "Kansas",
+      "population": 2937880,
+      "area_squared_miles": 81815.0
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 4505836,
+      "area_squared_miles": 39486.0
+    },
+    {
+      "state_name": "Louisiana",
+      "population": 4648794,
+      "area_squared_miles": 43204.0
+    },
+    {
+      "state_name": "Maine",
+      "population": 1344212,
+      "area_squared_miles": 30843.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6177224,
+      "area_squared_miles": 9707.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 7029917,
+      "area_squared_miles": 7800.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077331,
+      "area_squared_miles": 56539.0
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5706494,
+      "area_squared_miles": 86936.0
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 2967297,
+      "area_squared_miles": 46923.0
+    },
+    {
+      "state_name": "Missouri",
+      "population": 6154913,
+      "area_squared_miles": 68886.0
+    },
+    {
+      "state_name": null,
+      "population": 1084225,
+      "area_squared_miles": 145546.0
+    },
+    {
+      "state_name": "Nevada",
+      "population": 2915918,
+      "area_squared_miles": 110567.0
+    },
+    {
+      "state_name": "New Hampshire",
+      "population": 1359711,
+      "area_squared_miles": 10931.0
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 8908520,
+      "area_squared_miles": 8227.0
+    },
+    {
+      "state_name": "New Mexico",
+      "population": 2101944,
+      "area_squared_miles": 121356.0
+    },
+    {
+      "state_name": "New York",
+      "population": 19849399,
+      "area_squared_miles": 54475.0
+    },
+    {
+      "state_name": "North Dakota",
+      "population": 1071161,
+      "area_squared_miles": 135385.0
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11799452,
+      "area_squared_miles": 44814.0
+    },
+    {
+      "state_name": "Oklahoma",
+      "population": 3959353,
+      "area_squared_miles": 69899.0
+    },
+    {
+      "state_name": "Oregon",
+      "population": 4237256,
+      "area_squared_miles": 95988.0
+    },
+    {
+      "state_name": "Rhode Island",
+      "population": 1052567,
+      "area_squared_miles": 4599.0
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5118425,
+      "area_squared_miles": 30989.0
+    },
+    {
+      "state_name": "South Dakota",
+      "population": 886667,
+      "area_squared_miles": 76873.0
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6910840,
+      "area_squared_miles": 42146.0
+    },
+    {
+      "state_name": "Texas",
+      "population": 29145505,
+      "area_squared_miles": 261232.0
+    },
+    {
+      "state_name": "Utah",
+      "population": 3205958,
+      "area_squared_miles": 84899.0
+    },
+    {
+      "state_name": "Vermont",
+      "population": 623989,
+      "area_squared_miles": 9249.0
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8631393,
+      "area_squared_miles": 42769.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 7705281,
+      "area_squared_miles": 70665.0
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 1793716,
+      "area_squared_miles": 24038.0
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5822434,
+      "area_squared_miles": 54310.0
+    },
+    {
+      "state_name": "Wyoming",
+      "population": 578759,
+      "area_squared_miles": 97093.0
+    },
+    {
+      "state_name": "District of Columbia",
+      "population": 689548,
+      "area_squared_miles": 1049.0
+    },
+    {
+      "state_name": "Puerto Rico",
+      "population": 1352925,
+      "area_squared_miles": 11968.0
+    },
+    {
+      "state_name": "Montana",
+      "population": 1362359,
+      "area_squared_miles": 50745.0
+    },
+    {
+      "state_name": "Alabama",
+      "population": 1946919,
+      "area_squared_miles": 45333.0
+    },
+    {
+      "state_name": "Nebraska",
+      "population": 1735132,
+      "area_squared_miles": 199729.0
+    },
+    {
+      "state_name": "Idaho",
+      "population": 1071122,
+      "area_squared_miles": 5627.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 2911641,
+      "area_squared_miles": 58975.0
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 1360301,
+      "area_squared_miles": 77047.0
+    }
+  ],
+  "tokens": 11868,
+  "time": 41.83831477165222
+}

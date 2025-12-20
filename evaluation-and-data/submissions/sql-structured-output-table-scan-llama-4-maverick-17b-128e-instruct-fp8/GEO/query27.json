@@ -1,0 +1,126 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39512223,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7278717,
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Florida",
+      "population": 21244317,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10611908,
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6732219,
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Iowa",
+      "population": 6194284,
+      "capital": "Des Moines"
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 6892503,
+      "capital": "Boston"
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077331,
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5673012,
+      "capital": "St. Paul"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11689442,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12802539,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6910844,
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Texas",
+      "population": 28995881,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5773714,
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11799448,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 5972836,
+      "capital": "Jackson"
+    },
+    {
+      "state_name": "Oklahoma",
+      "population": 3943079,
+      "capital": "Oklahoma City"
+    },
+    {
+      "state_name": "Alabama",
+      "population": 4887681,
+      "capital": "Montgomery"
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 3009733,
+      "capital": "Little Rock"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12671821,
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 8882190,
+      "capital": "Trenton"
+    },
+    {
+      "state_name": "New Mexico",
+      "population": 2129531,
+      "capital": "Santa Fe"
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8539933,
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10488084,
+      "capital": "Raleigh"
+    }
+  ],
+  "tokens": 4150,
+  "time": 7.6696014404296875
+}

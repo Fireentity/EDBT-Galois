@@ -1,0 +1,86 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Washington D.C.",
+      "population": 6137477
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "population": 7903979
+    },
+    {
+      "state_name": "New York",
+      "capital": "Sacramento",
+      "population": 5862290
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5758736
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 6626883
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 688857
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "population": 461142
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "population": 905748
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 887642
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "population": 252834
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "population": 694583
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "population": 121645
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "population": 972795
+    },
+    {
+      "state_name": "New Hampshire",
+      "capital": "Concord",
+      "population": 131772
+    },
+    {
+      "state_name": "Maine",
+      "capital": "Augusta",
+      "population": 190470
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "population": 5862290
+    }
+  ],
+  "tokens": 4924,
+  "time": 7.027882099151611
+}

@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Washington D.C.",
+      "density": 70.7,
+      "population": 6891574
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "density": 103.8,
+      "population": 2914550
+    },
+    {
+      "state_name": "New York",
+      "capital": "Sacramento",
+      "density": 70.5,
+      "population": 5862290
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Albany",
+      "density": 100.2,
+      "population": 953551
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "density": 106.1,
+      "population": 454272
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "density": 10.7,
+      "population": 6931071
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 682.5,
+      "population": 688855
+    },
+    {
+      "state_name": "England",
+      "capital": "London",
+      "density": 5560.0,
+      "population": 8908081
+    }
+  ],
+  "tokens": 4509,
+  "time": 6.034063100814819
+}

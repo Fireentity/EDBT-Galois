@@ -1,0 +1,167 @@
+{
+  "result_set": [
+    {
+      "name": "Crist\u00f3bal Mendoza",
+      "party": "Conservative",
+      "start_year": 1811,
+      "end_year": 1812,
+      "cardinal_number": "1st"
+    },
+    {
+      "name": "Francisco Espejo",
+      "party": "Conservative",
+      "start_year": 1812,
+      "end_year": 1813,
+      "cardinal_number": "2nd"
+    },
+    {
+      "name": "Sim\u00f3n Bol\u00edvar",
+      "party": "Conservative",
+      "start_year": 1813,
+      "end_year": 1814,
+      "cardinal_number": "3rd"
+    },
+    {
+      "name": "Jos\u00e9 F\u00e9lix Ribas",
+      "party": "Conservative",
+      "start_year": 1814,
+      "end_year": 1816,
+      "cardinal_number": "4th"
+    },
+    {
+      "name": "Sim\u00f3n Bol\u00edvar",
+      "party": "Conservative",
+      "start_year": 1816,
+      "end_year": 1819,
+      "cardinal_number": "5th"
+    },
+    {
+      "name": "Juan Bautista Arismendi",
+      "party": "Conservative",
+      "start_year": 1819,
+      "end_year": 1821,
+      "cardinal_number": "6th"
+    },
+    {
+      "name": "Jos\u00e9 Antonio P\u00e1ez",
+      "party": "Conservative",
+      "start_year": 1821,
+      "end_year": 1822,
+      "cardinal_number": "7th"
+    },
+    {
+      "name": "Sim\u00f3n Bol\u00edvar",
+      "party": "Conservative",
+      "start_year": 1822,
+      "end_year": 1830,
+      "cardinal_number": "8th"
+    },
+    {
+      "name": "Jos\u00e9 Mar\u00eda Vargas",
+      "party": "Conservative",
+      "start_year": 1830,
+      "end_year": 1835,
+      "cardinal_number": "9th"
+    },
+    {
+      "name": "Jos\u00e9 Mar\u00eda Carre\u00f1o",
+      "party": "Conservative",
+      "start_year": 1835,
+      "end_year": 1836,
+      "cardinal_number": "10th"
+    },
+    {
+      "name": "Jos\u00e9 Mar\u00eda Vargas",
+      "party": "Conservative",
+      "start_year": 1836,
+      "end_year": 1837,
+      "cardinal_number": "11th"
+    },
+    {
+      "name": "Carlos Soublette",
+      "party": "Conservative",
+      "start_year": 1837,
+      "end_year": 1839,
+      "cardinal_number": "12th"
+    },
+    {
+      "name": "Jos\u00e9 Antonio P\u00e1ez",
+      "party": "Conservative",
+      "start_year": 1839,
+      "end_year": 1843,
+      "cardinal_number": "13th"
+    },
+    {
+      "name": "Carlos Soublette",
+      "party": "Conservative",
+      "start_year": 1843,
+      "end_year": 1847,
+      "cardinal_number": "14th"
+    },
+    {
+      "name": "Jos\u00e9 Tadeo Monagas",
+      "party": "Conservative",
+      "start_year": 1847,
+      "end_year": 1848,
+      "cardinal_number": "15th"
+    },
+    {
+      "name": "Jos\u00e9 Gregorio Monagas",
+      "party": "Conservative",
+      "start_year": 1848,
+      "end_year": 1851,
+      "cardinal_number": "16th"
+    },
+    {
+      "name": "Jos\u00e9 Tadeo Monagas",
+      "party": "Conservative",
+      "start_year": 1851,
+      "end_year": 1855,
+      "cardinal_number": "17th"
+    },
+    {
+      "name": "Pedro Gual",
+      "party": "Conservative",
+      "start_year": 1855,
+      "end_year": 1858,
+      "cardinal_number": "18th"
+    },
+    {
+      "name": "Manuel Felipe de Tovar",
+      "party": null,
+      "start_year": null,
+      "end_year": 1859,
+      "cardinal_number": "19th"
+    },
+    {
+      "name": "Pedro Gual",
+      "party": "Conservative",
+      "start_year": 1859,
+      "end_year": 1861,
+      "cardinal_number": "20th"
+    },
+    {
+      "name": "Jos\u00e9 Antonio P\u00e1ez",
+      "party": "Conservative",
+      "start_year": 1861,
+      "end_year": 1863,
+      "cardinal_number": "21st"
+    },
+    {
+      "name": "Juan Cris\u00f3stomo Falc\u00f3n",
+      "party": "Conservative",
+      "start_year": 1863,
+      "end_year": 1868,
+      "cardinal_number": "22nd"
+    },
+    {
+      "name": "Manuel Ezequiel Bruzual",
+      "party": "Conservative",
+      "start_year": 1868,
+      "end_year": 1869,
+      "cardinal_number": "23rd"
+    }
+  ],
+  "tokens": 7791,
+  "time": 25.409162044525146
+}

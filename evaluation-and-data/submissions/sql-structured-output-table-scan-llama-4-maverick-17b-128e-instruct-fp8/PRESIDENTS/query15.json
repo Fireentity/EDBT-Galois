@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "name": "George W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "George H. W. Bush",
+      "party": "Republican"
+    },
+    {
+      "name": "Richard Nixon",
+      "party": "Republican"
+    },
+    {
+      "name": "Gerald Ford",
+      "party": "Republican"
+    },
+    {
+      "name": "Dwight D. Eisenhower",
+      "party": "Republican"
+    },
+    {
+      "name": "Donald Trump",
+      "party": "Republican"
+    }
+  ],
+  "tokens": 1055,
+  "time": 2.434988498687744
+}

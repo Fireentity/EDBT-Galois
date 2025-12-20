@@ -1,0 +1,131 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alaska",
+      "population": 731545,
+      "area_squared_miles": 524200.0
+    },
+    {
+      "state_name": "Alabama",
+      "population": 5029196,
+      "area_squared_miles": 113539.0
+    },
+    {
+      "state_name": "Arkansas",
+      "population": 3011359,
+      "area_squared_miles": 53182.0
+    },
+    {
+      "state_name": "Arizona",
+      "population": 3955705,
+      "area_squared_miles": 113642.0
+    },
+    {
+      "state_name": "Colorado",
+      "population": 3959677,
+      "area_squared_miles": 104100.0
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 3605597,
+      "area_squared_miles": 5018.0
+    },
+    {
+      "state_name": "Delaware",
+      "population": 989948,
+      "area_squared_miles": 2057.0
+    },
+    {
+      "state_name": "Florida",
+      "population": 2153818,
+      "area_squared_miles": 58560.0
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10711908,
+      "area_squared_miles": 57914.0
+    },
+    {
+      "state_name": "Hawaii",
+      "population": 1455271,
+      "area_squared_miles": 6423.0
+    },
+    {
+      "state_name": "Idaho",
+      "population": 1787065,
+      "area_squared_miles": 82751.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12830632,
+      "area_squared_miles": 55593.0
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6785588,
+      "area_squared_miles": 35870.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": 3190369,
+      "area_squared_miles": 55875.0
+    },
+    {
+      "state_name": "Kansas",
+      "population": 2937880,
+      "area_squared_miles": 81815.0
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 4505836,
+      "area_squared_miles": 39509.0
+    },
+    {
+      "state_name": "Louisiana",
+      "population": 4648794,
+      "area_squared_miles": 43204.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 1344212,
+      "area_squared_miles": 30865.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6045680,
+      "area_squared_miles": 56539.0
+    },
+    {
+      "state_name": "Maine",
+      "population": 10079985,
+      "area_squared_miles": 35385.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077331,
+      "area_squared_miles": 56539.0
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5706494,
+      "area_squared_miles": 84402.0
+    },
+    {
+      "state_name": "Missouri",
+      "population": 2995981,
+      "area_squared_miles": 46923.0
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 2967297,
+      "area_squared_miles": 46923.0
+    },
+    {
+      "state_name": null,
+      "population": 10842,
+      "area_squared_miles": 145555.0
+    }
+  ],
+  "tokens": 1671,
+  "time": 19.12773299217224
+}

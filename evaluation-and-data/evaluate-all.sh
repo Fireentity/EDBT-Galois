@@ -29,6 +29,16 @@ models=(
   "nl-json-mode-table-scan-granite-4h-small"
   "nl-json-mode-table-scan-llama-4-maverick-17b-128e-instruct-fp8"
   "nl-json-mode-table-scan-mistral-medium-2505"
+  "sql-structured-output-granite-3-3-8b-instruct"
+  "sql-structured-output-granite-4h-small"
+  "sql-structured-output-llama-3-3-70b-instruct"
+  "sql-structured-output-llama-4-maverick-17b-128e-instruct-fp8"
+  "sql-structured-output-mistral-medium-2505"
+  "sql-structured-output-table-scan-granite-3-3-8b-instruct"
+  "sql-structured-output-table-scan-granite-4h-small"
+  "sql-structured-output-table-scan-llama-3-3-70b-instruct"
+  "sql-structured-output-table-scan-llama-4-maverick-17b-128e-instruct-fp8"
+  "sql-structured-output-table-scan-mistral-medium-2505"
 )
 
 for model in "${models[@]}"; do

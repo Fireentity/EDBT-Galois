@@ -1,0 +1,114 @@
+{
+  "result_set": [
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Sacramento"
+    },
+    {
+      "capital": "Phoenix"
+    },
+    {
+      "capital": "Austin"
+    },
+    {
+      "capital": "Baton Rouge"
+    },
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Oklahoma City"
+    },
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Jefferson City"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Boston"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Richmond"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Raleigh"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Indianapolis"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Columbus"
+    },
+    {
+      "capital": "Lansing"
+    },
+    {
+      "capital": "Salem"
+    }
+  ],
+  "tokens": 5956,
+  "time": 10.966013431549072
+}

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Washington D.C.",
+      "density": 70.7,
+      "population": 6891574
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "density": 103.8,
+      "population": 2914550
+    },
+    {
+      "state_name": "New York",
+      "capital": "Sacramento",
+      "density": 70.5,
+      "population": 5862290
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Albany",
+      "density": 100.2,
+      "population": 953551
+    }
+  ],
+  "tokens": 951,
+  "time": 1.9054374694824219
+}

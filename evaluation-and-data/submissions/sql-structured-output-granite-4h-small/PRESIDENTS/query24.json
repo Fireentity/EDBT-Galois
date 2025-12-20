@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": 1963,
+      "cardinal_number": "32nd"
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1963,
+      "end_year": 1969,
+      "cardinal_number": "35th"
+    },
+    {
+      "name": "Richard Nixon",
+      "party": "Republican",
+      "start_year": 1969,
+      "end_year": 1974,
+      "cardinal_number": "36th"
+    },
+    {
+      "name": "Jimmy Carter",
+      "party": "Democratic",
+      "start_year": 1977,
+      "end_year": 1977,
+      "cardinal_number": "37th"
+    },
+    {
+      "name": "George H. W. Bush",
+      "party": "Republican",
+      "start_year": 1989,
+      "end_year": 1993,
+      "cardinal_number": "41st"
+    },
+    {
+      "name": "Bill Clinton",
+      "party": "Democratic",
+      "start_year": 1993,
+      "end_year": 2001,
+      "cardinal_number": "42nd"
+    }
+  ],
+  "tokens": 788,
+  "time": 6.0341386795043945
+}

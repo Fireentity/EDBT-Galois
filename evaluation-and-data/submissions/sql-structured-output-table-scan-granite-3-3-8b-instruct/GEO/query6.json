@@ -1,0 +1,120 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Clear Lake"
+    },
+    {
+      "lake_name": "Mono Lake"
+    },
+    {
+      "lake_name": "Shasta Lake"
+    },
+    {
+      "lake_name": "Tahoe"
+    },
+    {
+      "lake_name": "Lake Isabella"
+    },
+    {
+      "lake_name": "Humboldt Lake"
+    },
+    {
+      "lake_name": "Oroville"
+    },
+    {
+      "lake_name": "New Melones"
+    },
+    {
+      "lake_name": "Don Pedro"
+    },
+    {
+      "lake_name": "Pine Flat"
+    },
+    {
+      "lake_name": "San Luis"
+    },
+    {
+      "lake_name": "McClintock"
+    },
+    {
+      "lake_name": "Berryessa"
+    },
+    {
+      "lake_name": "Lake Berryessa"
+    },
+    {
+      "lake_name": "Lake Almanor"
+    },
+    {
+      "lake_name": "Lake Shasta"
+    },
+    {
+      "lake_name": "Lake Oroville"
+    },
+    {
+      "lake_name": "Lake Mendocino"
+    },
+    {
+      "lake_name": "Lake Pillsbury"
+    },
+    {
+      "lake_name": "Lake Sonoma"
+    },
+    {
+      "lake_name": "Lake Mill"
+    },
+    {
+      "lake_name": "Lake Amador"
+    },
+    {
+      "lake_name": "Lake Camanche"
+    },
+    {
+      "lake_name": "Lake Pardee"
+    },
+    {
+      "lake_name": "Lake Granite Bay"
+    },
+    {
+      "lake_name": "Lake Natoma"
+    },
+    {
+      "lake_name": "Lake Rogers"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Lake Don Pedro"
+    },
+    {
+      "lake_name": "Lake Crowley"
+    },
+    {
+      "lake_name": "Lake Alpine"
+    },
+    {
+      "lake_name": null
+    },
+    {
+      "lake_name": "Lake Tulare"
+    },
+    {
+      "lake_name": "Lake Castaic"
+    },
+    {
+      "lake_name": "Lake Piru"
+    },
+    {
+      "lake_name": "Lake Hughes"
+    },
+    {
+      "lake_name": "Lake Pyramid"
+    },
+    {
+      "lake_name": "Lake Silverwood"
+    }
+  ],
+  "tokens": 6047,
+  "time": 14.246031761169434
+}

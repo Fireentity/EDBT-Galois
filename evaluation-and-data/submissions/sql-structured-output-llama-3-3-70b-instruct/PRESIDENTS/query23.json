@@ -1,0 +1,13 @@
+{
+  "result_set": [
+    {
+      "name": "Grover Cleveland",
+      "party": "Democratic",
+      "start_year": 1893,
+      "end_year": 1897,
+      "cardinal_number": "22nd"
+    }
+  ],
+  "tokens": 555,
+  "time": 1.9941465854644775
+}

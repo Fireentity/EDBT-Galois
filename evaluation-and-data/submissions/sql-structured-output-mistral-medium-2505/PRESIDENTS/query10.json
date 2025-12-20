@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Democratic Action",
+      "start_year": 1948,
+      "end_year": 1948,
+      "cardinal_number": "41st"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "party": "Democratic Action",
+      "start_year": 1948,
+      "end_year": 1952,
+      "cardinal_number": "44th"
+    }
+  ],
+  "tokens": 635,
+  "time": 2.5491225719451904
+}

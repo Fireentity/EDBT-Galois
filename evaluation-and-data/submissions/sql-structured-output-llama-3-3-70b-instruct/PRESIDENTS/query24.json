@@ -1,0 +1,34 @@
+{
+  "result_set": [
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": 1963,
+      "cardinal_number": "32nd"
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1963,
+      "end_year": 1969,
+      "cardinal_number": "35th"
+    },
+    {
+      "name": "Jimmy Carter is not in this range, but Lyndon Johnson's successor was not a democrat so the next one is",
+      "party": "Democratic",
+      "start_year": 1977,
+      "end_year": 1974,
+      "cardinal_number": "36th"
+    },
+    {
+      "name": "Bill Clinton",
+      "party": "Democratic",
+      "start_year": 1993,
+      "end_year": 2001,
+      "cardinal_number": "42nd"
+    }
+  ],
+  "tokens": 701,
+  "time": 5.3677990436553955
+}

@@ -1,0 +1,181 @@
+{
+  "result_set": [
+    {
+      "name": "Cipriano Castro",
+      "start_year": 1899,
+      "end_year": 1908,
+      "cardinal_number": "19",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "start_year": 1908,
+      "end_year": 1914,
+      "cardinal_number": "20",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Bautista P\u00e9rez",
+      "start_year": 1929,
+      "end_year": 1929,
+      "cardinal_number": "22",
+      "party": "Nationalist"
+    },
+    {
+      "name": "Victorino M\u00e1rquez Bustillos",
+      "start_year": 1914,
+      "end_year": 1922,
+      "cardinal_number": "21",
+      "party": "Liberal"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "start_year": 1931,
+      "end_year": 1931,
+      "cardinal_number": "23",
+      "party": "Nationalist"
+    },
+    {
+      "name": "Juan Vicente G\u00f3mez",
+      "start_year": 1935,
+      "end_year": 1935,
+      "cardinal_number": "24",
+      "party": "Nationalist"
+    },
+    {
+      "name": "Eleazar L\u00f3pez Contreras",
+      "start_year": 1935,
+      "end_year": 1941,
+      "cardinal_number": "25",
+      "party": "Nationalist"
+    },
+    {
+      "name": "Isaias Medina Angarita",
+      "start_year": 1941,
+      "end_year": 1945,
+      "cardinal_number": "26",
+      "party": "Nationalist"
+    },
+    {
+      "name": "R\u00f3mulo Gallegos",
+      "start_year": 1948,
+      "end_year": 1948,
+      "cardinal_number": "27",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Delgado Chalbaud",
+      "start_year": 1948,
+      "end_year": 1950,
+      "cardinal_number": "28",
+      "party": "Military"
+    },
+    {
+      "name": "Germ\u00e1n Su\u00e1rez Flamerich",
+      "start_year": 1950,
+      "end_year": 1952,
+      "cardinal_number": "29",
+      "party": "Military"
+    },
+    {
+      "name": "Marcos P\u00e9rez Jim\u00e9nez",
+      "start_year": 1952,
+      "end_year": 1958,
+      "cardinal_number": "30",
+      "party": "Military"
+    },
+    {
+      "name": "Wolfgang Larraz\u00e1bal",
+      "start_year": 1958,
+      "end_year": 1958,
+      "cardinal_number": "31",
+      "party": "Military"
+    },
+    {
+      "name": "Edgar Sanabria",
+      "start_year": 1958,
+      "end_year": 1959,
+      "cardinal_number": "32",
+      "party": "Independent"
+    },
+    {
+      "name": "R\u00f3mulo Betancourt",
+      "start_year": 1959,
+      "end_year": 1964,
+      "cardinal_number": "33",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Ra\u00fal Leoni",
+      "start_year": 1964,
+      "end_year": 1969,
+      "cardinal_number": "34",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1969,
+      "end_year": 1974,
+      "cardinal_number": "35",
+      "party": "Copei"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1974,
+      "end_year": 1979,
+      "cardinal_number": "36",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Luis Herrera Campins",
+      "start_year": 1979,
+      "end_year": 1984,
+      "cardinal_number": "37",
+      "party": "Copei"
+    },
+    {
+      "name": "Jaime Lusinchi",
+      "start_year": 1984,
+      "end_year": 1989,
+      "cardinal_number": "38",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Carlos Andr\u00e9s P\u00e9rez",
+      "start_year": 1989,
+      "end_year": 1993,
+      "cardinal_number": "39",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Ram\u00f3n Jos\u00e9 Vel\u00e1squez",
+      "start_year": 1993,
+      "end_year": 1994,
+      "cardinal_number": "40",
+      "party": "Democratic Action"
+    },
+    {
+      "name": "Rafael Caldera",
+      "start_year": 1994,
+      "end_year": 1999,
+      "cardinal_number": "41",
+      "party": "National Convergence"
+    },
+    {
+      "name": "Hugo Ch\u00e1vez Fr\u00edas",
+      "start_year": 1999,
+      "end_year": 2002,
+      "cardinal_number": "42",
+      "party": "Fifth Republic Movement"
+    },
+    {
+      "name": null,
+      "start_year": null,
+      "end_year": 2007,
+      "cardinal_number": "43",
+      "party": null
+    }
+  ],
+  "tokens": 1491,
+  "time": 10.486122131347656
+}

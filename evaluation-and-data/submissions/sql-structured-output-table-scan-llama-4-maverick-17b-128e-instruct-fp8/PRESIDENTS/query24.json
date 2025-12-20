@@ -1,0 +1,62 @@
+{
+  "result_set": [
+    {
+      "name": "Franklin D. Roosevelt",
+      "party": "Democratic",
+      "start_year": 1933,
+      "end_year": 1945,
+      "cardinal_number": "32"
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1945,
+      "end_year": 1945,
+      "cardinal_number": "33"
+    },
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": 1961,
+      "cardinal_number": "35"
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1963,
+      "end_year": 1969,
+      "cardinal_number": "36"
+    },
+    {
+      "name": "Richard Nixon",
+      "party": "Republican",
+      "start_year": 1969,
+      "end_year": 1974,
+      "cardinal_number": "37"
+    },
+    {
+      "name": "Gerald Ford",
+      "party": "Republican",
+      "start_year": 1974,
+      "end_year": 1977,
+      "cardinal_number": "38"
+    },
+    {
+      "name": "Jimmy Carter",
+      "party": "Democratic",
+      "start_year": 1977,
+      "end_year": 1981,
+      "cardinal_number": "39"
+    },
+    {
+      "name": "Bill Clinton",
+      "party": "Democratic",
+      "start_year": 1993,
+      "end_year": 1993,
+      "cardinal_number": "42"
+    }
+  ],
+  "tokens": 3261,
+  "time": 4.597149610519409
+}

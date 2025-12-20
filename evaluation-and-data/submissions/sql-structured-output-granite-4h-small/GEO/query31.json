@@ -1,0 +1,16 @@
+{
+  "result_set": [
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "population": 2892077
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7278717
+    }
+  ],
+  "tokens": 695,
+  "time": 1.4970171451568604
+}

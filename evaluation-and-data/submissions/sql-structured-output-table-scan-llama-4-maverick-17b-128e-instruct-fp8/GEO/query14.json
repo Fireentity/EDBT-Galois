@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Great Slave"
+    },
+    {
+      "lake_name": "Oahe"
+    }
+  ],
+  "tokens": 3272,
+  "time": 2.077848196029663
+}

@@ -1,0 +1,101 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39516000,
+      "area_squared_miles": 589600.0
+    },
+    {
+      "state_name": "Texas",
+      "population": 28025000,
+      "area_squared_miles": 565940.0
+    },
+    {
+      "state_name": "New York",
+      "population": 12671821,
+      "area_squared_miles": 379670.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 8535519,
+      "area_squared_miles": 310840.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 6785528,
+      "area_squared_miles": 270590.0
+    },
+    {
+      "state_name": "Florida",
+      "population": 2513914,
+      "area_squared_miles": 110567.0
+    },
+    {
+      "state_name": "Georgia",
+      "population": 29145561,
+      "area_squared_miles": 121298.0
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10687785,
+      "area_squared_miles": 170389.0
+    },
+    {
+      "state_name": "Virginia",
+      "population": 12801989,
+      "area_squared_miles": 114747.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10617423,
+      "area_squared_miles": 122517.0
+    },
+    {
+      "state_name": "Arizona",
+      "population": 20968299,
+      "area_squared_miles": 173795.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 9737649,
+      "area_squared_miles": 113512.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 19453029,
+      "area_squared_miles": 122461.0
+    },
+    {
+      "state_name": "Ohio",
+      "population": 19512797,
+      "area_squared_miles": 110567.0
+    },
+    {
+      "state_name": "Oregon",
+      "population": 2976149,
+      "area_squared_miles": 171235.0
+    },
+    {
+      "state_name": "Alabama",
+      "population": 6979727,
+      "area_squared_miles": 52101.0
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5894105,
+      "area_squared_miles": 137267.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12671821,
+      "area_squared_miles": 122453.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 7043196,
+      "area_squared_miles": 563725.0
+    }
+  ],
+  "tokens": 9000,
+  "time": 25.39990997314453
+}

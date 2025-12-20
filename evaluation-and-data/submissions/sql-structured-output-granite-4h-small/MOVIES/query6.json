@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Saving Private Ryan",
+      "startyear": 1998,
+      "genres": "Adventure, Drama, Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": 2011,
+      "runtimeminutes": 169
+    },
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Action, Adventure, Sci-Fi",
+      "birthyear": 1946,
+      "deathyear": 2011,
+      "runtimeminutes": 146
+    }
+  ],
+  "tokens": 654,
+  "time": 3.034027099609375
+}

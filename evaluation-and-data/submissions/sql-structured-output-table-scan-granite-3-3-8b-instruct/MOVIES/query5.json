@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Adventure, Drama, History",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Drama, Romance",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005,
+      "genres": "Drama, Romance",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005,
+      "genres": "Drama, History",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "The Terminal",
+      "startyear": 2004,
+      "genres": "Drama, History",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 3320,
+  "time": 7.04015326499939
+}

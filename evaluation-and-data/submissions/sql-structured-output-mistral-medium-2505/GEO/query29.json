@@ -1,0 +1,138 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "density": 63.86,
+      "population": 7151502
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "density": 55.37,
+      "population": 5773714
+    },
+    {
+      "state_name": "Idaho",
+      "capital": "Boise",
+      "density": 22.61,
+      "population": 1839106
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "density": 232.03,
+      "population": 12671821
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 186.72,
+      "population": 6785528
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "density": 56.85,
+      "population": 3192788
+    },
+    {
+      "state_name": "Kansas",
+      "capital": "Topeka",
+      "density": 36.17,
+      "population": 2937880
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "density": 114.08,
+      "population": 4505836
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "density": 104.9,
+      "population": 4648794
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 177.01,
+      "population": 10077331
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "density": 70.52,
+      "population": 5706494
+    },
+    {
+      "state_name": "Mississippi",
+      "capital": "Jackson",
+      "density": 63.51,
+      "population": 2967297
+    },
+    {
+      "state_name": "Montana",
+      "capital": "Helena",
+      "density": 7.43,
+      "population": 1084225
+    },
+    {
+      "state_name": "Nebraska",
+      "capital": "Lincoln",
+      "density": 25.87,
+      "population": 1961504
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "density": 27.36,
+      "population": 3104614
+    },
+    {
+      "state_name": "New Hampshire",
+      "capital": "Concord",
+      "density": 153.61,
+      "population": 1377529
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Santa Fe",
+      "density": 17.45,
+      "population": 2117522
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 412.31,
+      "population": 19453561
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 217.22,
+      "population": 10488084
+    },
+    {
+      "state_name": "North Dakota",
+      "capital": "Bismarck",
+      "density": 11.02,
+      "population": 779094
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 287.18,
+      "population": 11799448
+    },
+    {
+      "state_name": null,
+      "capital": "Oklahoma City",
+      "density": 57.28,
+      "population": 3959
+    }
+  ],
+  "tokens": 1722,
+  "time": 19.188690662384033
+}

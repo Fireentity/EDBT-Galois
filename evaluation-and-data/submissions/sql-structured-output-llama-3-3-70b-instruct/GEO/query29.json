@@ -1,0 +1,96 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "density": 253.9,
+      "population": 39461588
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "density": 116.4,
+      "population": 7594933
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "density": 63.9,
+      "population": 7278717
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "density": 214.6,
+      "population": 10511131
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 287.4,
+      "population": 11689453
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 174.7,
+      "population": 6829171
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 873.9,
+      "population": 6892503
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 643.4,
+      "population": 6045834
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "density": 72.0,
+      "population": 5694284
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "density": 420.1,
+      "population": 19453561
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 233.9,
+      "population": 10420000
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 284.9,
+      "population": 12802023
+    },
+    {
+      "state_name": "Rhode Island",
+      "capital": "Providence",
+      "density": 1091.8,
+      "population": 1097379
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 157.0,
+      "population": 5086476
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 106.7,
+      "population": 5822564
+    }
+  ],
+  "tokens": 1154,
+  "time": 14.846134662628174
+}

@@ -1,0 +1,98 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "California",
+      "capital": "California"
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Colorado"
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Florida"
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Georgia"
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Illinois"
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indiana"
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Louisiana"
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Maryland"
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Massachusetts"
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Michigan"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Minnesota"
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Missouri"
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "New Jersey"
+    },
+    {
+      "state_name": "New York",
+      "capital": "New York"
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "North Carolina"
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Ohio"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Pennsylvania"
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Tennessee"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Texas"
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Virginia"
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Washington"
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Wisconsin"
+    }
+  ],
+  "tokens": 1060,
+  "time": 10.751457929611206
+}

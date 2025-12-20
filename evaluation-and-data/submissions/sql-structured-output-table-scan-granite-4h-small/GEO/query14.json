@@ -1,0 +1,63 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake of the Woods"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Okeechobee"
+    },
+    {
+      "lake_name": "Lake Pontchartrain"
+    },
+    {
+      "lake_name": "Lake Champlain"
+    },
+    {
+      "lake_name": "Lake Winnebago"
+    },
+    {
+      "lake_name": "Lake of the Ozarks"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Lake Baikal"
+    },
+    {
+      "lake_name": "Lake Victoria"
+    },
+    {
+      "lake_name": "Lake Tanganyika"
+    },
+    {
+      "lake_name": "Lake Malawi"
+    },
+    {
+      "lake_name": "Lake Winnipeg"
+    }
+  ],
+  "tokens": 4947,
+  "time": 36.977375745773315
+}

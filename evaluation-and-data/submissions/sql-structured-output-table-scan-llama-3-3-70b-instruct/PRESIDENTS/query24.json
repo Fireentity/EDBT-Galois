@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "name": "John F. Kennedy",
+      "party": "Democratic",
+      "start_year": 1961,
+      "end_year": 1963,
+      "cardinal_number": "32nd"
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "party": "Democratic",
+      "start_year": 1963,
+      "end_year": 1969,
+      "cardinal_number": "35th"
+    },
+    {
+      "name": "Harry S. Truman",
+      "party": "Democratic",
+      "start_year": 1945,
+      "end_year": 1961,
+      "cardinal_number": "33rd"
+    }
+  ],
+  "tokens": 1336,
+  "time": 5.503929853439331
+}

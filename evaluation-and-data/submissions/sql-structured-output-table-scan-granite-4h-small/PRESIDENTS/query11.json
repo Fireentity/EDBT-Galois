@@ -1,0 +1,76 @@
+{
+  "result_set": [
+    {
+      "name": "Jos\u00e9 Tadeo Monagas",
+      "party": "Conservative",
+      "start_year": 1847,
+      "end_year": 1868,
+      "cardinal_number": "1st"
+    },
+    {
+      "name": "Jos\u00e9 Gregorio Monagas",
+      "party": "Conservative",
+      "start_year": 1855,
+      "end_year": 1858,
+      "cardinal_number": "2nd"
+    },
+    {
+      "name": "Pedro Gual",
+      "party": "Conservative",
+      "start_year": 1861,
+      "end_year": 1861,
+      "cardinal_number": "3rd"
+    },
+    {
+      "name": "Juan Cris\u00f3stomo Falc\u00f3n",
+      "party": "Conservative",
+      "start_year": 1863,
+      "end_year": 1863,
+      "cardinal_number": "4th"
+    },
+    {
+      "name": "Jos\u00e9 Ruperto Monagas",
+      "party": "Conservative",
+      "start_year": 1868,
+      "end_year": 1868,
+      "cardinal_number": "5th"
+    },
+    {
+      "name": "Antonio Guzm\u00e1n Blanco",
+      "party": "Conservative",
+      "start_year": 1870,
+      "end_year": 1870,
+      "cardinal_number": "6th"
+    },
+    {
+      "name": "Luis Juan Jos\u00e9 Mar\u00eda Ignacio Urdaneta",
+      "party": "Conservative",
+      "start_year": 1877,
+      "end_year": 1877,
+      "cardinal_number": "7th"
+    },
+    {
+      "name": "Jos\u00e9 Mar\u00eda Vargas",
+      "party": "Conservative",
+      "start_year": 1884,
+      "end_year": 1884,
+      "cardinal_number": "8th"
+    },
+    {
+      "name": "Cipriano Castro",
+      "party": "Conservative",
+      "start_year": 1886,
+      "end_year": 1886,
+      "cardinal_number": "9th"
+    },
+    {
+      "name": "Ignacio Andrade",
+      "party": "Conservative",
+      "start_year": 1899,
+      "end_year": 1899,
+      "cardinal_number": "10th"
+    }
+  ],
+  "tokens": 2009,
+  "time": 11.06359577178955
+}

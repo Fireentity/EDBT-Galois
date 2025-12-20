@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "director": "Alan J. Pakula",
+      "birthyear)": 80
+    },
+    {
+      "director": "Lourdes Portillo",
+      "birthyear)": 83
+    },
+    {
+      "director": "Clint Eastwood",
+      "birthyear)": 87
+    },
+    {
+      "director": "Alan J. Pakula",
+      "birthyear)": 89
+    }
+  ],
+  "tokens": 2640,
+  "time": 2.408159017562866
+}

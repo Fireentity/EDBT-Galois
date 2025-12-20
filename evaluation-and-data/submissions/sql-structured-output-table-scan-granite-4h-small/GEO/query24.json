@@ -1,0 +1,76 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39538223,
+      "area_squared_miles": 663267.52
+    },
+    {
+      "state_name": "Texas",
+      "population": 29761493,
+      "area_squared_miles": 423967.0
+    },
+    {
+      "state_name": "Delaware",
+      "population": 1316479,
+      "area_squared_miles": 99893.0
+    },
+    {
+      "state_name": "Vermont",
+      "population": 576259,
+      "area_squared_miles": 5669.0
+    },
+    {
+      "state_name": null,
+      "population": null,
+      "area_squared_miles": null
+    },
+    {
+      "state_name": "Rhode Island",
+      "population": 1283068,
+      "area_squared_miles": 123867.0
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 412381,
+      "area_squared_miles": 147159.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 10617423,
+      "area_squared_miles": 695662.0
+    },
+    {
+      "state_name": "Oregon",
+      "population": 1059361,
+      "area_squared_miles": 69786.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 1007737,
+      "area_squared_miles": 110885.0
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 1008965,
+      "area_squared_miles": 104656.0
+    },
+    {
+      "state_name": "Virginia",
+      "population": 12802503,
+      "area_squared_miles": 141295.0
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 1059361,
+      "area_squared_miles": 96005.0
+    },
+    {
+      "state_name": "Virginia",
+      "population": 12802503,
+      "area_squared_miles": 141297.0
+    }
+  ],
+  "tokens": 5961,
+  "time": 57.54896306991577
+}

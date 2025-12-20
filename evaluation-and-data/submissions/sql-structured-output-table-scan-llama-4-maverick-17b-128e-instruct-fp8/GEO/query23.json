@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Salem"
+    },
+    {
+      "capital": "Frankfort"
+    },
+    {
+      "capital": "Boston"
+    }
+  ],
+  "tokens": 3253,
+  "time": 2.031080484390259
+}

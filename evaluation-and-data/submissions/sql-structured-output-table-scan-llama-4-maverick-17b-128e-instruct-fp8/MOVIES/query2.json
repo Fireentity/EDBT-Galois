@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Jaws"
+    },
+    {
+      "originaltitle": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "originaltitle": "Jurassic Park"
+    },
+    {
+      "originaltitle": "Catch Me If You Can"
+    },
+    {
+      "originaltitle": "Saving Private Ryan"
+    },
+    {
+      "originaltitle": "Indiana Jones and the Raiders of the Lost Ark"
+    },
+    {
+      "originaltitle": "Indiana Jones and the Temple of Doom"
+    },
+    {
+      "originaltitle": "Indiana Jones and the Last Crusade"
+    },
+    {
+      "originaltitle": "War of the Worlds"
+    },
+    {
+      "originaltitle": "Close Encounters of the Third Kind"
+    },
+    {
+      "originaltitle": "Minority Report"
+    },
+    {
+      "originaltitle": "A.I. Artificial Intelligence"
+    },
+    {
+      "originaltitle": "Munich"
+    },
+    {
+      "originaltitle": "Bridge of Spies"
+    },
+    {
+      "originaltitle": "Lincoln"
+    },
+    {
+      "originaltitle": "The Sugarland Express"
+    }
+  ],
+  "tokens": 2877,
+  "time": 3.4300830364227295
+}

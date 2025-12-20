@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Washington, D.C.",
+      "population": 6917073
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "population": 7903979
+    },
+    {
+      "state_name": "New York",
+      "capital": "Sacramento",
+      "population": 5862290
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5758736
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 6626883
+    }
+  ],
+  "tokens": 931,
+  "time": 2.0751845836639404
+}

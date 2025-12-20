@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Alaska",
+      "capital": "Juneau"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery"
+    },
+    {
+      "state_name": "Montana",
+      "capital": "Helena"
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City"
+    }
+  ],
+  "tokens": 1617,
+  "time": 5.102871417999268
+}

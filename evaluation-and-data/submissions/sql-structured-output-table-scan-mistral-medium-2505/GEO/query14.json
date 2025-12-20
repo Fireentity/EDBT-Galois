@@ -1,0 +1,162 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake of the Woods"
+    },
+    {
+      "lake_name": "Iliamna Lake"
+    },
+    {
+      "lake_name": "Lake Okeechobee"
+    },
+    {
+      "lake_name": "Red Lake"
+    },
+    {
+      "lake_name": "Lake Champlain"
+    },
+    {
+      "lake_name": "Devils Lake"
+    },
+    {
+      "lake_name": "Pyramid Lake"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Becharof Lake"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Teshekpuk Lake"
+    },
+    {
+      "lake_name": "Rainy Lake"
+    },
+    {
+      "lake_name": "Lake Winnebago"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Pontchartrain"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Lake Iliamna"
+    },
+    {
+      "lake_name": "Lake Clark"
+    },
+    {
+      "lake_name": "Lake Aleknagik"
+    },
+    {
+      "lake_name": "Lake Naknek"
+    },
+    {
+      "lake_name": "Lake Selawik"
+    },
+    {
+      "lake_name": "Lake Becharof"
+    },
+    {
+      "lake_name": "Lake Chignik"
+    },
+    {
+      "lake_name": "Lake Ugashik"
+    },
+    {
+      "lake_name": "Lake Tustumena"
+    },
+    {
+      "lake_name": "Lake Skilak"
+    },
+    {
+      "lake_name": "Lake Kenai"
+    },
+    {
+      "lake_name": "Lake Harding"
+    },
+    {
+      "lake_name": "Lake Louise"
+    },
+    {
+      "lake_name": "Lake Minchumina"
+    },
+    {
+      "lake_name": "Lake Nerka"
+    },
+    {
+      "lake_name": "Lake Kvichak"
+    },
+    {
+      "lake_name": "Lake Nonvianuk"
+    },
+    {
+      "lake_name": "Lake Portage"
+    },
+    {
+      "lake_name": "Lake Puntilla"
+    },
+    {
+      "lake_name": "Lake Tazimina"
+    },
+    {
+      "lake_name": "Lake Telaquina"
+    },
+    {
+      "lake_name": "Lake Togiak"
+    },
+    {
+      "lake_name": "Lake Uganik"
+    },
+    {
+      "lake_name": "Lake Upper Talarik"
+    },
+    {
+      "lake_name": "Lake Upper Ugashik"
+    },
+    {
+      "lake_name": "Lake Vank"
+    },
+    {
+      "lake_name": "Lake Yakataga"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Powell"
+    }
+  ],
+  "tokens": 6307,
+  "time": 36.437968015670776
+}

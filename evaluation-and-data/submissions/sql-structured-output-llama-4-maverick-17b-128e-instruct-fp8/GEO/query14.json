@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Mead"
+    },
+    {
+      "lake_name": "Superior"
+    }
+  ],
+  "tokens": 623,
+  "time": 0.8815224170684814
+}

@@ -1,0 +1,50 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Alaska",
+      "capital": "Juneau"
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Santa Fe"
+    },
+    {
+      "state_name": "Wyoming",
+      "capital": "Cheyenne"
+    },
+    {
+      "state_name": "Montana",
+      "capital": "Helena"
+    },
+    {
+      "state_name": "South Dakota",
+      "capital": "Pierre"
+    },
+    {
+      "state_name": "North Dakota",
+      "capital": "Bismarck"
+    }
+  ],
+  "tokens": 803,
+  "time": 5.387155771255493
+}

@@ -1,0 +1,41 @@
+{
+  "result_set": [
+    {
+      "name": "Hugo Chavez",
+      "start_year": 1999,
+      "end_year": 1999,
+      "cardinal_number": "1st",
+      "party": "MVR"
+    },
+    {
+      "name": "Pedro Carmona",
+      "start_year": 2002,
+      "end_year": 2002,
+      "cardinal_number": "2nd",
+      "party": "Independent"
+    },
+    {
+      "name": "Hugo Chavez",
+      "start_year": 2002,
+      "end_year": 2013,
+      "cardinal_number": "3rd",
+      "party": "PSUV"
+    },
+    {
+      "name": "Nicolas Maduro",
+      "start_year": 2013,
+      "end_year": 2018,
+      "cardinal_number": "4th",
+      "party": "PSUV"
+    },
+    {
+      "name": "Nicolas Maduro",
+      "start_year": 2018,
+      "end_year": 2023,
+      "cardinal_number": "5th",
+      "party": "PSUV"
+    }
+  ],
+  "tokens": 1442,
+  "time": 6.284416198730469
+}

@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002,
+      "genres": "Adventure, Drama, Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002,
+      "genres": "Adventure, Drama, Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005,
+      "genres": "Action, Adventure, Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Action, Adventure, Sci-Fi",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "The Adventures of Tintin",
+      "startyear": 2011,
+      "genres": "Action, Adventure, Drama",
+      "birthyear": 1946
+    }
+  ],
+  "tokens": 1387,
+  "time": 5.3411877155303955
+}

@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Mississippi",
+      "capital": "Jackson"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    }
+  ],
+  "tokens": 728,
+  "time": 2.62933087348938
+}

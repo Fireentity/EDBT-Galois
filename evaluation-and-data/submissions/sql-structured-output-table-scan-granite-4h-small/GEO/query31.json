@@ -1,0 +1,81 @@
+{
+  "result_set": [
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "population": 2892077
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7278717
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5774258
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "population": 6820180
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "population": 6910840
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "population": 10378445
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Chicago",
+      "population": 12812508
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Houston",
+      "population": 2914555
+    },
+    {
+      "state_name": "California",
+      "capital": "Los Angeles",
+      "population": 10042235
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Philadelphia",
+      "population": 1584064
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "population": 12447552
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3956971
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Portland",
+      "population": 4237256
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "population": 3205958
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Albuquerque",
+      "population": 2111897
+    }
+  ],
+  "tokens": 4710,
+  "time": 15.590585470199585
+}

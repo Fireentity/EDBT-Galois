@@ -1,0 +1,131 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": "Albany",
+      "area_squared_miles": 58.959
+    },
+    {
+      "state_name": "Alaska",
+      "capital": "Montgomery",
+      "area_squared_miles": 67.354
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "area_squared_miles": 37.967
+    },
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "area_squared_miles": 95.639
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "area_squared_miles": 107.359
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "area_squared_miles": 35.178
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "area_squared_miles": 49.972
+    },
+    {
+      "state_name": "Delaware",
+      "capital": "Dover",
+      "area_squared_miles": 53.923
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "area_squared_miles": 63.762
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "area_squared_miles": 57.514
+    },
+    {
+      "state_name": "Hawaii",
+      "capital": "Honolulu",
+      "area_squared_miles": 137.197
+    },
+    {
+      "state_name": "Idaho",
+      "capital": "Boise",
+      "area_squared_miles": 82.199
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "area_squared_miles": 56.364
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "area_squared_miles": 35.801
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "area_squared_miles": 31.817
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "area_squared_miles": 57.814
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "area_squared_miles": 41.206
+    },
+    {
+      "state_name": "Maine",
+      "capital": "Augusta",
+      "area_squared_miles": 96.777
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "area_squared_miles": 110.74
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "area_squared_miles": 96.779
+    },
+    {
+      "state_name": "Montana",
+      "capital": "Helena",
+      "area_squared_miles": 82.14
+    },
+    {
+      "state_name": "Nebraska",
+      "capital": "Lincoln",
+      "area_squared_miles": 70.548
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "area_squared_miles": 107.359
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton",
+      "area_squared_miles": 97.054
+    },
+    {
+      "state_name": null,
+      "capital": "Santa Fe",
+      "area_squared_miles": 78.395
+    }
+  ],
+  "tokens": 1726,
+  "time": 8.67606520652771
+}

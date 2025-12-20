@@ -1,0 +1,50 @@
+{
+  "result_set": [
+    {
+      "startyear": 1971,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1975,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1977,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1981,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1982,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1983,
+      "count_star()": 2
+    },
+    {
+      "startyear": 1984,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1985,
+      "count_star()": 1
+    },
+    {
+      "startyear": 1993,
+      "count_star()": 2
+    },
+    {
+      "startyear": 1997,
+      "count_star()": 1
+    },
+    {
+      "startyear": 2005,
+      "count_star()": 1
+    }
+  ],
+  "tokens": 606,
+  "time": 2.158351182937622
+}

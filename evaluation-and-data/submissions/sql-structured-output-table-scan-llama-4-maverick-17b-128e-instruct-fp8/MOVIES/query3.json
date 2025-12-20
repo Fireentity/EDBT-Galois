@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "The Great Adventure",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The Jailbreakers",
+      "startyear": 1960
+    },
+    {
+      "originaltitle": "The Strange Affair",
+      "startyear": 1968
+    },
+    {
+      "originaltitle": "The Great Rupert",
+      "startyear": 1950
+    },
+    {
+      "originaltitle": "The Student Prince",
+      "startyear": 1954
+    },
+    {
+      "originaltitle": "The Adventures of Quentin Durward",
+      "startyear": 1955
+    },
+    {
+      "originaltitle": "Tip on a Dead Jockey",
+      "startyear": 1957
+    },
+    {
+      "originaltitle": "The Last Challenge",
+      "startyear": 1967
+    }
+  ],
+  "tokens": 1700,
+  "time": 2.5409445762634277
+}

@@ -1,0 +1,38 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Catch Me If You Can",
+      "startyear": 2002
+    },
+    {
+      "originaltitle": "Minority Report",
+      "startyear": 2002
+    },
+    {
+      "originaltitle": "A.I. Artificial Intelligence",
+      "startyear": 2001
+    },
+    {
+      "originaltitle": "The Terminal",
+      "startyear": 2004
+    },
+    {
+      "originaltitle": "War of the Worlds",
+      "startyear": 2005
+    },
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008
+    },
+    {
+      "originaltitle": "Munich",
+      "startyear": 2005
+    },
+    {
+      "originaltitle": "Empire of the Sun",
+      "startyear": 1987
+    }
+  ],
+  "tokens": 2084,
+  "time": 3.4788014888763428
+}

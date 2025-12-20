@@ -1,0 +1,201 @@
+{
+  "result_set": [
+    {
+      "city_name": "San Diego"
+    },
+    {
+      "city_name": "Dallas"
+    },
+    {
+      "city_name": "San Jose"
+    },
+    {
+      "city_name": "Austin"
+    },
+    {
+      "city_name": "Jacksonville"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Charlotte"
+    },
+    {
+      "city_name": "Memphis"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "El Paso"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Nashville"
+    },
+    {
+      "city_name": "Portland"
+    },
+    {
+      "city_name": "Oklahoma City"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Louisville"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Albuquerque"
+    },
+    {
+      "city_name": "Tucson"
+    },
+    {
+      "city_name": "Long Beach"
+    },
+    {
+      "city_name": "Colorado Springs"
+    },
+    {
+      "city_name": "Santa Ana"
+    },
+    {
+      "city_name": "Anaheim"
+    },
+    {
+      "city_name": "Tampa"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Cincinnati"
+    },
+    {
+      "city_name": "St. Louis"
+    },
+    {
+      "city_name": "Raleigh"
+    },
+    {
+      "city_name": "Kansas City"
+    },
+    {
+      "city_name": "Virginia Beach"
+    },
+    {
+      "city_name": "Omaha"
+    },
+    {
+      "city_name": "Miami"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Tulsa"
+    },
+    {
+      "city_name": "Bakersfield"
+    },
+    {
+      "city_name": "Wichita"
+    },
+    {
+      "city_name": "Arlington"
+    },
+    {
+      "city_name": "Aurora"
+    },
+    {
+      "city_name": "Riverside"
+    },
+    {
+      "city_name": "Stockton"
+    },
+    {
+      "city_name": "Corpus Christi"
+    },
+    {
+      "city_name": "Newark"
+    },
+    {
+      "city_name": "St. Paul"
+    },
+    {
+      "city_name": "Anchorage"
+    },
+    {
+      "city_name": "Lexington"
+    },
+    {
+      "city_name": "Henderson"
+    },
+    {
+      "city_name": "Fresno"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Plano"
+    },
+    {
+      "city_name": "Norfolk"
+    },
+    {
+      "city_name": "St. Petersburg"
+    },
+    {
+      "city_name": "Lubbock"
+    },
+    {
+      "city_name": "Gilbert"
+    },
+    {
+      "city_name": "Lincoln"
+    },
+    {
+      "city_name": "Chandler"
+    },
+    {
+      "city_name": "Durham"
+    },
+    {
+      "city_name": "Akron"
+    },
+    {
+      "city_name": "Irvine"
+    },
+    {
+      "city_name": "Montgomery"
+    },
+    {
+      "city_name": "Fremont"
+    },
+    {
+      "city_name": "Glendale"
+    },
+    {
+      "city_name": "San Bernardino"
+    }
+  ],
+  "tokens": 2229,
+  "time": 6.647857904434204
+}

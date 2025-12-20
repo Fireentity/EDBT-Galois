@@ -1,0 +1,13 @@
+{
+  "result_set": [
+    {
+      "name": "Woodrow Wilson",
+      "party": "Democratic",
+      "start_year": 1913,
+      "end_year": 1913,
+      "cardinal_number": "29"
+    }
+  ],
+  "tokens": 637,
+  "time": 0.9545454978942871
+}

@@ -1,0 +1,20 @@
+{
+  "result_set": [
+    {
+      "name": "Andrew Johnson",
+      "party": "Democratic",
+      "start_year": 1865,
+      "end_year": 1869,
+      "cardinal_number": "22"
+    },
+    {
+      "name": "Ulysses S. Grant",
+      "party": "Republican",
+      "start_year": 1869,
+      "end_year": 1877,
+      "cardinal_number": "24"
+    }
+  ],
+  "tokens": 1435,
+  "time": 1.6506433486938477
+}

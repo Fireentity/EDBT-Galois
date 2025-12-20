@@ -1,0 +1,14 @@
+{
+  "result_set": [
+    {
+      "startyear": 1990,
+      "count_star()": 5
+    },
+    {
+      "startyear": 1993,
+      "count_star()": 3
+    }
+  ],
+  "tokens": 1470,
+  "time": 3.833042860031128
+}

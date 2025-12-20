@@ -1,0 +1,31 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 689759,
+      "capital": "Washington D.C."
+    },
+    {
+      "state_name": "Texas",
+      "population": 3951222,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Florida",
+      "population": 961875,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "New York",
+      "population": 1953187,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 1211048,
+      "capital": "Albany"
+    }
+  ],
+  "tokens": 888,
+  "time": 1.7939720153808594
+}
