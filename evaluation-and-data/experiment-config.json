@@ -1,42 +1,181 @@
 {
-  "sql-structured-output-table-scan-llama-3-3-70b-instruct": {
+  "galois-f-llama-3-3-70b-instruct-tau-0": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-1": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-2": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-3": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-4": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-5": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-6": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-7": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-8": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-9": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-3-3-70b-instruct-tau-99": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
   },
-  "sql-structured-output-table-scan-llama-4-maverick-17b-128e-instruct-fp8": {
+
+
+  "galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-0": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-1": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-2": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-3": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-4": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-5": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-6": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-7": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-8": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-9": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-llama-4-maverick-17b-128e-instruct-fp8-tau-99": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
   },
-  "sql-structured-output-table-scan-granite-3-3-8b-instruct": {
+
+
+  "galois-f-granite-3-3-8b-instruct-tau-0": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-1": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-2": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-3": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-4": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-5": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-6": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-7": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-8": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-9": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-3-3-8b-instruct-tau-99": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
   },
-  "sql-structured-output-table-scan-granite-4h-small": {
+
+
+
+  "galois-f-granite-4h-small-tau-0": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-1": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-2": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-3": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-4": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-5": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-6": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-7": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-8": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-9": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-granite-4h-small-tau-99": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
   },
-  "sql-structured-output-table-scan-mistral-medium-2505": {
+
+
+  "galois-f-mistral-medium-2505-tau-0": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-llama-3-3-70b-instruct": {
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-1": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-llama-4-maverick-17b-128e-instruct-fp8": {
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-2": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-granite-3-3-8b-instruct": {
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-3": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-granite-4h-small": {
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-4": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
-  },
-  "sql-structured-output-mistral-medium-2505": {
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-5": {
     "kind": "sql",
-    "query_file": "queries_*.sql"
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-6": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-7": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-8": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-9": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
+  },"galois-f-mistral-medium-2505-tau-99": {
+    "kind": "sql",
+    "query_file": "queries_geo.sql"
   }
 }
