@@ -1,0 +1,33 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Baikal"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Winnipeg"
+    },
+    {
+      "lake_name": "Crater Lake"
+    },
+    {
+      "lake_name": "Great Bear Lake"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Erie"
+    }
+  ],
+  "tokens": 9570,
+  "time": 9.569675922393799
+}

@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Albany"
+    }
+  ],
+  "tokens": 53717,
+  "time": 128.84108185768127
+}
