@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "North Dakota"
+    },
+    {
+      "usa_state_traversed": "Nebraska"
+    },
+    {
+      "usa_state_traversed": "Iowa"
+    },
+    {
+      "usa_state_traversed": "Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, Louisiana"
+    },
+    {
+      "usa_state_traversed": "Montana"
+    },
+    {
+      "usa_state_traversed": "South Dakota"
+    },
+    {
+      "usa_state_traversed": "Missouri"
+    },
+    {
+      "usa_state_traversed": "New Mexico, Texas"
+    },
+    {
+      "usa_state_traversed": "Kansas"
+    },
+    {
+      "usa_state_traversed": "Canada"
+    },
+    {
+      "usa_state_traversed": "Alaska"
+    }
+  ],
+  "tokens": 4330,
+  "time": 22.039339542388916
+}
