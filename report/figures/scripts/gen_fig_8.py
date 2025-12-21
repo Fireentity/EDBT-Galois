@@ -158,11 +158,6 @@ def load_table_from_file(path: Path) -> List[List[Any]]:
     return []
 
 
-
-# ==========================================
-# PART 3: METRICS
-# ==========================================
-
 def calculate_metrics(gt_rows: List[List[Any]], sub_rows: List[List[Any]]) -> float:
     """Calculates AVG-Score: (F1 + Cardinality + TupleConstraint) / 3"""
 
