@@ -1,7 +1,7 @@
 \section{Future Work and Improvements}
 \label{sec:planned-improvements}
 
-Future work on the Galois reproduction and its extensions will proceed along four main directions: expanding the range of evaluated LLM back ends, reducing token cost via more compact database descriptions, exploring finer control over generation parameters to tune the quality--cost trade-off, and implementing the remaining components of the Galois system.
+Future work on the Galois reproduction and its extensions will proceed along four main directions: expanding the range of evaluated LLM back ends, reducing token cost via more compact database descriptions, exploring finer control over generation parameters to tune the quality--cost trade-off.
 
 \subsection{Enhancements to the Experimental Baseline}
 A first line of future work is to expand the set of evaluated LLM back ends to include the exact models used in the original Galois paper, namely Llama-3.1-8B and Llama-3.1-70B, to enable a more faithful comparison between our baselines and the published results.
@@ -17,19 +17,8 @@ Beyond treating the LLM as a purely parametric storage layer, the project will e
 Palimpzest offers a declarative way to describe multi-step AI pipelines which can be used to express  workflows that are closer in spirit to Galois RAG pipeline.
 
 
-\subsection{Implementation of the Galois System Architecture}
-
-In the next stage of this project, we will move beyond baselines and implement the logical and physical optimization pipeline introduced by Galois in all system variants (Galois-WO, Galois-S, Galois-A, and Galois-F).
-The objective is to reconstruct the full stack of relational algebra logical planning, specialized LLM scan operators (Table-Scan and Key-Scan), and the joint logical/physical optimizer.
-
-At the logical level, we will implement a planner that generates multiple alternatives by varying which \texttt{WHERE} predicates are pushed into the LLM. Concretely, we will introduce a logical intermediate representation to describe plans that systematically generates the no-pushdown, single-predicate-pushdown, and all-predicates-pushdown variants used by the optimizer. These will then be used in Galois-WO, Galois-S, Galois-A, and Galois-F, allowing us to study how the presence or absence of specific optimizations affect quality and cost.
-
-On the physical side, we will implement the two Galois scan operators over LLMs, \emph{Table-Scan} and \emph{Key-Scan}, as implementations of \texttt{LLMScan} and \texttt{Filter-LLMScan}.
-In the Table-Scan implementation, the system will repeatedly prompt the model to return complete tuples, merging partial results and stopping when no new rows are produced or when the maximum number of iterations is reached.
-In the Key-Scan implementation, the system will first collect key values and then, for each key, issue a separate prompt of the form ``give the remaining attributes for this key'', approximating an index scan with more LLM calls but typically higher precision.
-
-In our Python implementation, the scan operators will be called from some dedicated query executor classes.
-We will integrate these executors with the existing output pipelines, and we will expose configuration options so that Galois-WO, Galois-S, Galois-A, and Galois-F can each select either operator.
+%% TODO: explain more what we mean by alternative optimization (that doesnt rely on directly askign the llm)
+\subsection{Implementation of Alternative Physical and Logical Optimization Strategies}
 
 We will also implement the Galois optimization layer that jointly reasons about logical and physical choices.
 Given a SQL query and schema, this optimizer will generate many candidate logical plans using different predicate pushdown strategies and, for each logical \texttt{LLMScan}, choose between Table-Scan and Key-Scan based on an LLM-derived confidence estimate.
