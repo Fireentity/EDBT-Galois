@@ -1,0 +1,91 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "population": 4887681,
+      "area_squared_miles": 52420.0
+    },
+    {
+      "state_name": "Alaska",
+      "population": 739795,
+      "area_squared_miles": 663268.0
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 3571520,
+      "area_squared_miles": 5544.0
+    },
+    {
+      "state_name": "Hawaii",
+      "population": 1420593,
+      "area_squared_miles": 10932.0
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6732219,
+      "area_squared_miles": 36420.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": 3155070,
+      "area_squared_miles": 58557.0
+    },
+    {
+      "state_name": "Louisiana",
+      "population": 4648794,
+      "area_squared_miles": 51843.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 6892503,
+      "area_squared_miles": 10577.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077331,
+      "area_squared_miles": 96716.0
+    },
+    {
+      "state_name": "Montana",
+      "population": 1068778,
+      "area_squared_miles": 147040.0
+    },
+    {
+      "state_name": "North Dakota",
+      "population": 760077,
+      "area_squared_miles": 70704.0
+    },
+    {
+      "state_name": "Rhode Island",
+      "population": 1097379,
+      "area_squared_miles": 1545.0
+    },
+    {
+      "state_name": "South Dakota",
+      "population": 892508,
+      "area_squared_miles": 77116.0
+    },
+    {
+      "state_name": "Texas",
+      "population": 28995881,
+      "area_squared_miles": 268597.0
+    },
+    {
+      "state_name": "Vermont",
+      "population": 643077,
+      "area_squared_miles": 9615.0
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 1793487,
+      "area_squared_miles": 24230.0
+    },
+    {
+      "state_name": "Wyoming",
+      "population": 579315,
+      "area_squared_miles": 97818.0
+    }
+  ],
+  "tokens": 29877,
+  "time": 97.99809551239014
+}

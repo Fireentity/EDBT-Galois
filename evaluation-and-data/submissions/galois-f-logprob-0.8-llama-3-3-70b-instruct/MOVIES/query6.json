@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Hook",
+      "startyear": 1991,
+      "genres": "Adventure,Family,Fantasy",
+      "birthyear": 1940,
+      "deathyear": 1991,
+      "runtimeminutes": 142
+    },
+    {
+      "originaltitle": "Jurassic Park",
+      "startyear": 1993,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1954,
+      "deathyear": 2015,
+      "runtimeminutes": 127
+    }
+  ],
+  "tokens": 2844,
+  "time": 12.593757390975952
+}

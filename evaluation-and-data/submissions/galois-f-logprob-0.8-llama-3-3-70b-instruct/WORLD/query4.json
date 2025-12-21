@@ -1,0 +1,60 @@
+{
+  "result_set": [
+    {
+      "region": "Southern Europe"
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Northern Europe"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Southeast Asia"
+    },
+    {
+      "region": "Asia"
+    },
+    {
+      "region": "Europe"
+    },
+    {
+      "region": "Middle East"
+    },
+    {
+      "region": "South America"
+    },
+    {
+      "region": "Oceania"
+    },
+    {
+      "region": "British Islands"
+    },
+    {
+      "region": "Western Europe"
+    },
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Southern and Central Asia"
+    },
+    {
+      "region": "Africa"
+    },
+    {
+      "region": "Eastern Africa"
+    },
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Polynesia"
+    }
+  ],
+  "tokens": 96570,
+  "time": 522.1210227012634
+}

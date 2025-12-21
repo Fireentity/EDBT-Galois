@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008
+    },
+    {
+      "originaltitle": "The Adventures of Tintin: The Secret of the Unicorn",
+      "startyear": 2011
+    },
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012
+    }
+  ],
+  "tokens": 2974,
+  "time": 13.562349557876587
+}
