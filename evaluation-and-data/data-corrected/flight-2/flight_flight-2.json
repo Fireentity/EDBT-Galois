@@ -1,0 +1,33 @@
+{
+  "usa_airline_companies": {
+    "keys": [
+      "airline"
+    ],
+    "columns": {
+      "airline": "STRING",
+      "call_sign": "STRING"
+    }
+  },
+  "usa_airports": {
+    "keys": [
+      "airport_code"
+    ],
+    "columns": {
+      "city": "STRING",
+      "airport_code": "STRING",
+      "airport_name": "STRING"
+    }
+  },
+  "usa_flights": {
+    "keys": [
+      "airline",
+      "departure_airport",
+      "destination_airport"
+    ],
+    "columns": {
+      "airline": "STRING",
+      "departure_airport": "STRING",
+      "destination_airport": "STRING"
+    }
+  }
+}

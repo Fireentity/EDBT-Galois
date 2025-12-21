@@ -1,0 +1,35 @@
+{
+  "airlines": {
+    "keys": ["iata"],
+    "columns": {
+      "name": "STRING",
+      "iata": "STRING",
+      "icao": "STRING",
+      "call_sign": "STRING",
+      "country": "STRING",
+      "active": "BOOLEAN"
+    }
+  },
+  "airports": {
+    "keys": ["iata"],
+    "columns": {
+      "name": "STRING",
+      "city": "STRING",
+      "country": "STRING",
+      "x": "NUMBER",
+      "y": "NUMBER",
+      "elevation_in_ft": "INTEGER",
+      "iata": "STRING",
+      "icao": "STRING"
+    }
+  },
+  "routes": {
+    "keys": ["airline_iata", "departure_airport", "destination_airport"],
+    "columns": {
+      "departure_airport": "STRING",
+      "destination_airport": "STRING",
+      "airline_iata": "STRING",
+      "has_codeshare": "BOOLEAN"
+    }
+  }
+}

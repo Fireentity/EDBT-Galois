@@ -1,0 +1,35 @@
+{
+  "directors": {
+    "keys": [
+      "director"
+    ],
+    "columns": {
+      "director": "STRING",
+      "birth_year": "INTEGER",
+      "death_year": "INTEGER"
+    }
+  },
+  "movies": {
+    "keys": [
+      "primary_title"
+    ],
+    "columns": {
+      "primary_title": "STRING",
+      "original_title": "STRING",
+      "start_year": "INTEGER",
+      "end_year": "INTEGER",
+      "runtime_minutes": "INTEGER",
+      "director": "STRING"
+    }
+  },
+  "movie_genres": {
+    "keys": [
+      "primary_title",
+      "genre"
+    ],
+    "columns": {
+      "primary_title": "STRING",
+      "genre": "STRING"
+    }
+  }
+}
