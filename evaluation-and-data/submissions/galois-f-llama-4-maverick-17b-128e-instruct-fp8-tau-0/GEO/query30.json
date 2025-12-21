@@ -1,0 +1,50 @@
+{
+  "result_set": [
+    {
+      "state_name": "New York",
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City"
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem"
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul"
+    }
+  ],
+  "tokens": 12090,
+  "time": 12.633646488189697
+}

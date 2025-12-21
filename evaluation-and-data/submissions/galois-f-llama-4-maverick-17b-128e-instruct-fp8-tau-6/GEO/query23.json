@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Madison"
+    }
+  ],
+  "tokens": 112002,
+  "time": 189.99654960632324
+}

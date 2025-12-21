@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Tahoe"
+    },
+    {
+      "lake_name": "Powell"
+    },
+    {
+      "lake_name": "Fort Peck"
+    },
+    {
+      "lake_name": "Okeechobee"
+    },
+    {
+      "lake_name": "Athabasca"
+    },
+    {
+      "lake_name": "Vermilion"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Mead"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Oahe"
+    }
+  ],
+  "tokens": 13684,
+  "time": 13.182669878005981
+}

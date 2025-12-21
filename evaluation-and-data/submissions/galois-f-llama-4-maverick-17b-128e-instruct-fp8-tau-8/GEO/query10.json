@@ -1,0 +1,48 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Iliamna"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Okeechobee"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Mead"
+    },
+    {
+      "lake_name": "Tahoe"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Powell"
+    }
+  ],
+  "tokens": 10916,
+  "time": 11.974303483963013
+}

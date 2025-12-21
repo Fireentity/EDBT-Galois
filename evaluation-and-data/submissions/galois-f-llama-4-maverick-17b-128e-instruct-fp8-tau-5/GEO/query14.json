@@ -1,0 +1,81 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Rainy Lake"
+    },
+    {
+      "lake_name": "Lake Saint Clair"
+    },
+    {
+      "lake_name": "Lake Okeechobee"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Red Lake"
+    },
+    {
+      "lake_name": "Lake Iliamna"
+    },
+    {
+      "lake_name": "Lake of the Woods"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Okeechobee"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Lake Winnipegosis"
+    },
+    {
+      "lake_name": "Lake Champlain"
+    }
+  ],
+  "tokens": 29441,
+  "time": 34.63955473899841
+}

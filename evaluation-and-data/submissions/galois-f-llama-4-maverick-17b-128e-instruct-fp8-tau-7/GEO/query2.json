@@ -1,0 +1,1569 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York City"
+    },
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Houston"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "Philadelphia"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "San Diego"
+    },
+    {
+      "city_name": "Dallas"
+    },
+    {
+      "city_name": "San Jose"
+    },
+    {
+      "city_name": "Austin"
+    },
+    {
+      "city_name": "Jacksonville"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Charlotte"
+    },
+    {
+      "city_name": "Memphis"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "El Paso"
+    },
+    {
+      "city_name": "Seattle"
+    },
+    {
+      "city_name": "Denver"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Portland"
+    },
+    {
+      "city_name": "Oklahoma City"
+    },
+    {
+      "city_name": "Nashville"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Kansas City"
+    },
+    {
+      "city_name": "Kansas City"
+    },
+    {
+      "city_name": "Long Beach"
+    },
+    {
+      "city_name": "Colorado Springs"
+    },
+    {
+      "city_name": "Virginia Beach"
+    },
+    {
+      "city_name": "Raleigh"
+    },
+    {
+      "city_name": "Miami"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Tulsa"
+    },
+    {
+      "city_name": "Albuquerque"
+    },
+    {
+      "city_name": "Tucson"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Kansas City"
+    },
+    {
+      "city_name": "Omaha"
+    },
+    {
+      "city_name": "Cleveland"
+    },
+    {
+      "city_name": "Cleveland"
+    },
+    {
+      "city_name": "Honolulu"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Fresno"
+    },
+    {
+      "city_name": "Wichita"
+    },
+    {
+      "city_name": "Cincinnati"
+    },
+    {
+      "city_name": "Anaheim"
+    },
+    {
+      "city_name": "Tampa"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "St. Louis"
+    },
+    {
+      "city_name": "Louisville"
+    },
+    {
+      "city_name": "Indianapolis"
+    },
+    {
+      "city_name": "Bakersfield"
+    },
+    {
+      "city_name": "Norfolk"
+    },
+    {
+      "city_name": "Oxnard"
+    }
+  ],
+  "tokens": 42925,
+  "time": 138.64184522628784
+}

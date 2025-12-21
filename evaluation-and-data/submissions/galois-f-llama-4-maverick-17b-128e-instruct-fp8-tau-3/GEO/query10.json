@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Powell"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Mead"
+    },
+    {
+      "lake_name": "Tahoe"
+    }
+  ],
+  "tokens": 9260,
+  "time": 9.154794216156006
+}

@@ -1,0 +1,141 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39512223,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Florida",
+      "population": 21244317,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10511945,
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6732219,
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11689100,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12802500,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Texas",
+      "population": 28995881,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7278717,
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5758736,
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077331,
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "New York",
+      "population": 19453561,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12671821,
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6910844,
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 6892503,
+      "capital": "Boston"
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 9288994,
+      "capital": "Trenton"
+    },
+    {
+      "state_name": "Alabama",
+      "population": 5940685,
+      "capital": "Montgomery"
+    },
+    {
+      "state_name": "Mississippi",
+      "population": 5968106,
+      "capital": "Jackson"
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5148714,
+      "capital": "Columbia"
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8531751,
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10488084,
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Oregon",
+      "population": 7627911,
+      "capital": "Salem"
+    },
+    {
+      "state_name": "Washington",
+      "population": 7535401,
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5679326,
+      "capital": "Saint Paul"
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5893811,
+      "capital": "Madison"
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6041251,
+      "capital": "Annapolis"
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 5084127,
+      "capital": "Charleston"
+    },
+    {
+      "state_name": "Missouri",
+      "population": 6137428,
+      "capital": "Saint Louis"
+    }
+  ],
+  "tokens": 7826,
+  "time": 24.536253213882446
+}

@@ -1,0 +1,183 @@
+{
+  "result_set": [
+    {
+      "city_name": "Austin"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "Jacksonville"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "San Diego"
+    },
+    {
+      "city_name": "Dallas"
+    },
+    {
+      "city_name": "San Jose"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Indianapolis"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Houston"
+    },
+    {
+      "city_name": "Philadelphia"
+    },
+    {
+      "city_name": "Seattle"
+    },
+    {
+      "city_name": "Denver"
+    },
+    {
+      "city_name": "Portland"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Mesa"
+    },
+    {
+      "city_name": "Virginia Beach"
+    },
+    {
+      "city_name": "Oklahoma City"
+    },
+    {
+      "city_name": "Albuquerque"
+    },
+    {
+      "city_name": "Tucson"
+    },
+    {
+      "city_name": "Aurora"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Charlotte"
+    },
+    {
+      "city_name": "Cincinnati"
+    },
+    {
+      "city_name": "Cleveland"
+    },
+    {
+      "city_name": "Colorado Springs"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "El Paso"
+    },
+    {
+      "city_name": "Fort Wayne"
+    },
+    {
+      "city_name": "Fresno"
+    },
+    {
+      "city_name": "Glendale"
+    },
+    {
+      "city_name": "Hialeah"
+    },
+    {
+      "city_name": "Jersey City"
+    },
+    {
+      "city_name": "Louisville"
+    },
+    {
+      "city_name": "Long Beach"
+    },
+    {
+      "city_name": "Madison"
+    },
+    {
+      "city_name": "Memphis"
+    },
+    {
+      "city_name": "Miami"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Modesto"
+    },
+    {
+      "city_name": "Nashville"
+    },
+    {
+      "city_name": "Newark"
+    },
+    {
+      "city_name": "New Orleans"
+    },
+    {
+      "city_name": "New York"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Omaha"
+    },
+    {
+      "city_name": "Orlando"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "Providence"
+    },
+    {
+      "city_name": "Raleigh"
+    },
+    {
+      "city_name": "Reno"
+    },
+    {
+      "city_name": "Richmond"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Salt Lake City"
+    },
+    {
+      "city_name": "San Antonio"
+    }
+  ],
+  "tokens": 41418,
+  "time": 50.41628170013428
+}

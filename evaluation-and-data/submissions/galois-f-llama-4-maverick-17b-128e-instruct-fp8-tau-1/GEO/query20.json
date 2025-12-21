@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "count(usa_river.river_name)": 28
+    }
+  ],
+  "tokens": 21633,
+  "time": 37.16774797439575
+}

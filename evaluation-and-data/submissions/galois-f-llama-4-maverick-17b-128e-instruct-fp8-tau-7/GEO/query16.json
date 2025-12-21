@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "count(DISTINCT usa_city.state_name)": 33
+    }
+  ],
+  "tokens": 5171,
+  "time": 13.825425624847412
+}

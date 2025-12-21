@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "population": 3009733
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3943079
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "population": 3943079
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "population": 4217737
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "population": 5758736
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "population": 6126452
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7278717
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7535591
+    }
+  ],
+  "tokens": 5931,
+  "time": 15.352880716323853
+}

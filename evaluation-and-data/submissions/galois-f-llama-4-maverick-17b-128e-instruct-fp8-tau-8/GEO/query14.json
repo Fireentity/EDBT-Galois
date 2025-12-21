@@ -1,0 +1,51 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Iliamna"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Athabaska"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Vermilion"
+    },
+    {
+      "lake_name": "Okeechobee"
+    },
+    {
+      "lake_name": "Red Lake"
+    },
+    {
+      "lake_name": "Rainy Lake"
+    }
+  ],
+  "tokens": 15696,
+  "time": 15.603620529174805
+}

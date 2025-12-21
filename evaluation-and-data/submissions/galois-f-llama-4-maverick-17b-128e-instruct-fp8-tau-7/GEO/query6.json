@@ -1,0 +1,12 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Salton Sea"
+    }
+  ],
+  "tokens": 7882,
+  "time": 7.4790873527526855
+}
