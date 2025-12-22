@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Iliamna"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Okeechobee"
+    }
+  ],
+  "tokens": 10368,
+  "time": 10.232381343841553
+}

@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 285.3,
+      "population": 12800987
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.0,
+      "population": 11689400
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 644.0,
+      "population": 6042768
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.1,
+      "population": 8531677
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 859.6,
+      "population": 6892503
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 181.7,
+      "population": 6616800
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 173.0,
+      "population": 6910844
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 164.6,
+      "population": 5021982
+    }
+  ],
+  "tokens": 27254,
+  "time": 32.909655809402466
+}

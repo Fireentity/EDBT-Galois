@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    }
+  ],
+  "tokens": 2450,
+  "time": 5.864007234573364
+}

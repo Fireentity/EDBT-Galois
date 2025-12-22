@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Charleston"
+    }
+  ],
+  "tokens": 169894,
+  "time": 327.34022331237793
+}

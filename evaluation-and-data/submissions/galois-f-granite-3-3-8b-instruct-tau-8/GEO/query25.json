@@ -1,0 +1,256 @@
+{
+  "result_set": [
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "area_squared_miles": 52420.0
+    },
+    {
+      "state_name": "Alaska",
+      "capital": "Juneau",
+      "area_squared_miles": 663268.0
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "area_squared_miles": 113998.3
+    },
+    {
+      "state_name": "Arkansas",
+      "capital": "Little Rock",
+      "area_squared_miles": 53965.0
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento",
+      "area_squared_miles": 163695.5
+    },
+    {
+      "state_name": "Colorado",
+      "capital": "Denver",
+      "area_squared_miles": 104094.2
+    },
+    {
+      "state_name": "Connecticut",
+      "capital": "Hartford",
+      "area_squared_miles": 5544.0
+    },
+    {
+      "state_name": "Delaware",
+      "capital": "Dover",
+      "area_squared_miles": 1980.0
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee",
+      "area_squared_miles": 57715.0
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "area_squared_miles": 57513.0
+    },
+    {
+      "state_name": "Hawaii",
+      "capital": "Honolulu",
+      "area_squared_miles": 10978.14
+    },
+    {
+      "state_name": "Idaho",
+      "capital": "Boise",
+      "area_squared_miles": 86417.297
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "area_squared_miles": 55992.0
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "area_squared_miles": 36.2
+    },
+    {
+      "state_name": "Iowa",
+      "capital": "Des Moines",
+      "area_squared_miles": 56383.0
+    },
+    {
+      "state_name": "Kansas",
+      "capital": "Topeka",
+      "area_squared_miles": 82279.8
+    },
+    {
+      "state_name": "Kentucky",
+      "capital": "Frankfort",
+      "area_squared_miles": 39490.0
+    },
+    {
+      "state_name": "Louisiana",
+      "capital": "Baton Rouge",
+      "area_squared_miles": 51843.0
+    },
+    {
+      "state_name": "Maine",
+      "capital": "Augusta",
+      "area_squared_miles": 33045.21
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "area_squared_miles": 12408.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "area_squared_miles": 10555.0
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "area_squared_miles": 96792.0
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "area_squared_miles": 86018.0
+    },
+    {
+      "state_name": "Mississippi",
+      "capital": "Jackson",
+      "area_squared_miles": 46922.0
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "area_squared_miles": 69704.0
+    },
+    {
+      "state_name": "Montana",
+      "capital": "Helena",
+      "area_squared_miles": 147063.7
+    },
+    {
+      "state_name": "Nebraska",
+      "capital": "Lincoln",
+      "area_squared_miles": 77334.0
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City",
+      "area_squared_miles": 109781.4
+    },
+    {
+      "state_name": "New Hampshire",
+      "capital": "Concord",
+      "area_squared_miles": 8974.5
+    },
+    {
+      "state_name": "New Jersey",
+      "capital": "Trenton",
+      "area_squared_miles": 7419.0
+    },
+    {
+      "state_name": "New Mexico",
+      "capital": "Santa Fe",
+      "area_squared_miles": 121590.9
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany",
+      "area_squared_miles": 54555.0
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "area_squared_miles": 53121.0
+    },
+    {
+      "state_name": "North Dakota",
+      "capital": "Bismarck",
+      "area_squared_miles": 70565.5
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "area_squared_miles": 39490.0
+    },
+    {
+      "state_name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "area_squared_miles": 69566.0
+    },
+    {
+      "state_name": "Oregon",
+      "capital": "Salem",
+      "area_squared_miles": 98000.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "area_squared_miles": 44816.0
+    },
+    {
+      "state_name": "Rhode Island",
+      "capital": "Providence",
+      "area_squared_miles": 1214.0
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "area_squared_miles": 32000.0
+    },
+    {
+      "state_name": "South Dakota",
+      "capital": "Pierre",
+      "area_squared_miles": 77357.0
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "area_squared_miles": 41239.0
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin",
+      "area_squared_miles": 268596.2
+    },
+    {
+      "state_name": "Utah",
+      "capital": "Salt Lake City",
+      "area_squared_miles": 84899.0
+    },
+    {
+      "state_name": "Vermont",
+      "capital": "Montpelier",
+      "area_squared_miles": 9614.0
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "area_squared_miles": 39900.0
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "area_squared_miles": 96138.2
+    },
+    {
+      "state_name": "West Virginia",
+      "capital": "Charleston",
+      "area_squared_miles": 24061.3
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "area_squared_miles": 64037.76
+    },
+    {
+      "state_name": "Wyoming",
+      "capital": "Cheyenne",
+      "area_squared_miles": 97093.6
+    }
+  ],
+  "tokens": 37007,
+  "time": 55.548250675201416
+}

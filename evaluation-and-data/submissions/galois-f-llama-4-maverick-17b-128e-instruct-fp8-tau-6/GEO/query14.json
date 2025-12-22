@@ -1,0 +1,111 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Nipigon"
+    },
+    {
+      "lake_name": "Okeechobee Lake"
+    },
+    {
+      "lake_name": "Iliamna"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Red Lake"
+    },
+    {
+      "lake_name": "Becharof Lake"
+    },
+    {
+      "lake_name": "Okeechobee"
+    },
+    {
+      "lake_name": "Athabasca"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Michigan Lake"
+    },
+    {
+      "lake_name": "Great Bear Lake"
+    },
+    {
+      "lake_name": "Erie Lake"
+    },
+    {
+      "lake_name": "Oahe Lake"
+    },
+    {
+      "lake_name": "Athabasca Lake"
+    },
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Kasba Lake"
+    },
+    {
+      "lake_name": "Winnipegosis"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Iliamna Lake"
+    },
+    {
+      "lake_name": "Huron Lake"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Salton Sea Lake"
+    },
+    {
+      "lake_name": "Nueltin Lake"
+    },
+    {
+      "lake_name": "Reindeer Lake"
+    },
+    {
+      "lake_name": "Rainy Lake"
+    },
+    {
+      "lake_name": "Ontario Lake"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Lake Winnipeg"
+    },
+    {
+      "lake_name": "Superior Lake"
+    },
+    {
+      "lake_name": "Wollaston Lake"
+    },
+    {
+      "lake_name": "Great Slave Lake"
+    },
+    {
+      "lake_name": "Lake of the Woods"
+    }
+  ],
+  "tokens": 32505,
+  "time": 37.637147426605225
+}

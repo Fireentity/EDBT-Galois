@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Winnipegosis"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Lac la Martre"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Great Slave"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Reindeer"
+    },
+    {
+      "lake_name": "Iliamna"
+    },
+    {
+      "lake_name": "Great Bear"
+    },
+    {
+      "lake_name": "Okeechobee"
+    },
+    {
+      "lake_name": "Athabasca"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Great Bear Lake is actually located in Canada, not the USA, so no data is available for it in the usa_lake table."
+    },
+    {
+      "lake_name": "Vermilion"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Manitoba"
+    }
+  ],
+  "tokens": 17365,
+  "time": 24.753310441970825
+}

@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "state_name": "Illinois"
+    },
+    {
+      "state_name": "Missouri"
+    },
+    {
+      "state_name": "Massachusetts"
+    },
+    {
+      "state_name": "Ohio"
+    },
+    {
+      "state_name": "Oregon"
+    },
+    {
+      "state_name": "Tennessee"
+    },
+    {
+      "state_name": "Minnesota"
+    },
+    {
+      "state_name": "Virginia"
+    },
+    {
+      "state_name": "Missouri"
+    },
+    {
+      "state_name": "Illinois"
+    },
+    {
+      "state_name": "Massachusetts"
+    },
+    {
+      "state_name": "Illinois"
+    }
+  ],
+  "tokens": 4113,
+  "time": 9.575681686401367
+}

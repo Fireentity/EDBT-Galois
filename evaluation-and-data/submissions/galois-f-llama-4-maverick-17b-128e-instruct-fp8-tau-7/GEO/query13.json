@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Saint Clair"
+    },
+    {
+      "lake_name": "Lake Charlevoix"
+    }
+  ],
+  "tokens": 12765,
+  "time": 17.12887406349182
+}

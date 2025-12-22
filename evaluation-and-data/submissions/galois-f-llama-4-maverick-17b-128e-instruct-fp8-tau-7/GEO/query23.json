@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Madison"
+    }
+  ],
+  "tokens": 100803,
+  "time": 167.5279188156128
+}

@@ -1,0 +1,54 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Red Lake"
+    },
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Okeechobee"
+    },
+    {
+      "lake_name": "Tahoe"
+    },
+    {
+      "lake_name": "Rainy Lake"
+    },
+    {
+      "lake_name": "Mead"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Powell"
+    },
+    {
+      "lake_name": "Mille Lacs Lake"
+    },
+    {
+      "lake_name": "Superior"
+    }
+  ],
+  "tokens": 13672,
+  "time": 14.310873985290527
+}
