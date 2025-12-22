@@ -8,10 +8,10 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 
 SYSTEM_MAPPING = {
-    "GALOIS A": ["galois-a-llama"],
-    "GALOIS F": ["galois-f-llama"],
-    "GALOIS S": ["galois-s-llama"],
-    "GALOIS WO": ["galois-wo-llama"],
+    "GALOIS A": ["galois-a-granite-4h"],
+    "GALOIS F": ["galois-f-granite-4h"],
+    "GALOIS S": ["galois-s-granite-4h"],
+    "GALOIS WO": ["galois-wo-granite-4h"],
     "NL": ["nl"],
     "SQL": ["sql"]
 }
