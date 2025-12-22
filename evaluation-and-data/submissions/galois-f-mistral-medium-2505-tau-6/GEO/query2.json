@@ -1,0 +1,144 @@
+{
+  "result_set": [
+    {
+      "city_name": "New York"
+    },
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Chicago"
+    },
+    {
+      "city_name": "Houston"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "Philadelphia"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "San Diego"
+    },
+    {
+      "city_name": "Dallas"
+    },
+    {
+      "city_name": "San Jose"
+    },
+    {
+      "city_name": "Austin"
+    },
+    {
+      "city_name": "Jacksonville"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Columbus"
+    },
+    {
+      "city_name": "Charlotte"
+    },
+    {
+      "city_name": "San Francisco"
+    },
+    {
+      "city_name": "Indianapolis"
+    },
+    {
+      "city_name": "Seattle"
+    },
+    {
+      "city_name": "Denver"
+    },
+    {
+      "city_name": "Washington"
+    },
+    {
+      "city_name": "Boston"
+    },
+    {
+      "city_name": "El Paso"
+    },
+    {
+      "city_name": "Nashville"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "Oklahoma City"
+    },
+    {
+      "city_name": "Portland"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Memphis"
+    },
+    {
+      "city_name": "Louisville"
+    },
+    {
+      "city_name": "Baltimore"
+    },
+    {
+      "city_name": "Milwaukee"
+    },
+    {
+      "city_name": "Albuquerque"
+    },
+    {
+      "city_name": "Tucson"
+    },
+    {
+      "city_name": "Fresno"
+    },
+    {
+      "city_name": "Mesa"
+    },
+    {
+      "city_name": "Sacramento"
+    },
+    {
+      "city_name": "Atlanta"
+    },
+    {
+      "city_name": "Kansas City"
+    },
+    {
+      "city_name": "Colorado Springs"
+    },
+    {
+      "city_name": "Raleigh"
+    },
+    {
+      "city_name": "Omaha"
+    },
+    {
+      "city_name": "Miami"
+    },
+    {
+      "city_name": "Long Beach"
+    },
+    {
+      "city_name": "Virginia Beach"
+    },
+    {
+      "city_name": "Oakland"
+    },
+    {
+      "city_name": "Minneapolis"
+    }
+  ],
+  "tokens": 29062,
+  "time": 62.047158002853394
+}
