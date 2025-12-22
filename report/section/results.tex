@@ -248,3 +248,27 @@ the direction of the effects highlighted by the Nemenyi post-hoc test and to sho
     \label{fig:f1-tokens-side}
 \end{figure}
 
+\subsection{Ablation Study}
+
+[we noticed problems with how the datasets were structured and aimed to improve them in order to meaningfully also improve the sytem performance. below are the datasets and the results of the experiments for each ]
+
+\paragraph*{Movies Dataset}
+The original dataset mixes conceptually distinct entities (movie facts, director facts, and multi-valued genres) into a single \texttt{movies} table.
+in the Galois settings, this denormalization and ambiguous attribute semantics increase the likelihood of incomplete or incorrect extractions.
+To yield a clearer relational structure that better matches the semantics expected by the system and reduces confusion for the LLM during tuple generation, we normalized the schema by separating director attributes into \texttt{target.directors(director, birthyear, deathyear)} and representing the many-to-many relationship between movies and genres as \texttt{target.moviegenres(primarytitle, genre)}, while keeping \texttt{target.movies} focused on movie-level attributes and the director identifier (the name) only.
+Consecutively, we also updated the queries and the data required for the generation of the ground truth accordingly.
+
+
+\paragraph*{Flight-2 Dataset}
+Here the original schema introduced an artificial identifier \texttt{uid} as the key of \texttt{usa\_airline\_companies}, even though the table is naturally keyed by meaningful attributes (e.g., airline name and callsign), making the relational structure harder to interpret and therefore confusing for LLM-based extraction and query execution.
+surrogate keys that are not semantically grounded (and may not be referenced consistently elsewhere) provide no usable anchor for prompting and can degrade correctness.
+Accordingly, we removed \texttt{uid} and normalized the keys toward natural identifiers by defining \texttt{usa\_airline\_companies} with \texttt{airline} as the key (and retaining \texttt{callsign} as an attribute), while also aligning attribute types by storing \texttt{airline} as a string rather than an integer-coded value. Another chnage was the removal of \texttt{country} from \texttt{usa\_airports} since all entries are in the USA, making the attribute redundant.
+In the same spirit, we fixed other key/identifier choices that were semantically implausible for this scenario (e.g., using \texttt{city} as the key of \texttt{usa\_airports}) by switching to \texttt{airport\_code} as the key, and we revised \texttt{usa\_flights} to use string-based identifiers and a composite key (\texttt{airline}, \texttt{departure\_airport}, \texttt{destination\_airport}).
+
+
+
+\paragraph*{Flight-4 Dataset}
+The original schema relied on several artificial identifiers (e.g., \texttt{alid}, \texttt{apid}, and \texttt{rid}) and type inconsistencies (e.g., modeling \texttt{routes.alid} as \texttt{DOUBLE}) that are not semantically meaningful in our scenario and tend to confuse LLMs during schema-driven tuple extraction.
+Similar to the previous dataset, aritificial keys and ill-typed identifiers provide weak anchors for the model and can lead to brittle or hallucinated joins and records.
+Accordingly, we removed these surrogate IDs from the tables, retained the natural identifiers already present in the data (notably \texttt{iata}/\texttt{icao} codes for airlines and airports), and simplified the routes relation to a semantically meaningful representation \texttt{departure\_airport, destination\_airport, airline\_iata, hascode\_share)} whose composite key matches the real-world notion of a route rather than an arbitrary \texttt{rid}.
+Finally, we aligned attribute domains with their intended meaning (e.g., modeling \texttt{active} and \texttt{has\_codeshare} as booleans instead of free-form strings, and removing redundant airport code fields such as \texttt{dst\_ap}/\texttt{src\_ap} that duplicate the same identifier in two representations).
