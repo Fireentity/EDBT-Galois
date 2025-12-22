@@ -172,24 +172,20 @@ The original Galois system also supports in-context querying over document colle
     \item \textbf{SQL (structured output)}: this baseline uses the same SQL queries and schema descriptions, but instead of free-form JSON it attaches a JSON Schema derived from the query (via DuckDB and Pydantic), and the LLM is called through a structured-output interface that enforces this schema.
 \end{itemize}
 
+
 \paragraph*{System variants}
 %% TODO: need figures for this part. ascii art works
 The system variants implemented in this project follow the same four variants described in the Galois paper; here, the focus is on how each variant is instantiated using the project's operator components.
 In the codebase, these variants appear as distinct \texttt{profiles} that the API layer loads at startup.
 
 \begin{itemize}
-\item \textbf{Galois$_{WO}$ (Without Optimizations).} The \texttt{GaloisWOQueryExecutor} constructs its pipeline as a nested operator chain with \texttt{NoPushdownOperator} as the logical layer and then applies \texttt{JoinBreakerOperator}, while the physical retrieval is handled by \texttt{KeyScanOperator} using \texttt{StructuredOutputOperator} both for key extraction and tuple materialization (multi-round for keys, then tuple retrieval for each collected key).
+\item \textbf{Galois$_{WO}$ (Without Optimizations).} This pipeline is a nested operator chain with \texttt{NoPushdownOperator} as the logical layer and then \texttt{JoinBreakerOperator}, while the physical retrieval is handled by \texttt{KeyScanOperator} using \texttt{StructuredOutputOperator} both for key extraction and tuple materialization.
 
-\item \textbf{Galois$_S$ (Selective condition push-down + Table-Scan).} The \texttt{GaloisSQueryExecutor} builds the following chain:
+\item \textbf{Galois$_S$ (Selective condition push-down + Table-Scan).} \texttt{ConditionalPushdownOperator} is the logical node that decides what to push down using the configured logical confidence prompts and a \texttt{threshold}, and the resulting (possibly rewritten) query is executed via \texttt{TableScanOperator} backed by \texttt{StructuredOutputOperator} for iterative tuple retrieval.
 
-Here, \texttt{ConditionalPushdownOperator} is the logical node that decides what to push down using the configured confidence/selectivity prompts (passed as \texttt{filterconfidencesystemprompt} and \texttt{filterconfidenceuserprompt}) and a \texttt{threshold}, and the resulting (possibly rewritten) query is executed via \texttt{TableScanOperator} backed by \texttt{StructuredOutputOperator} for iterative tuple retrieval.
+\item \textbf{Galois$_A$ (All attributes push-down + Table-Scan).} The \texttt{GaloisAQueryExecutor} uses a simpler scan-oriented composition: \texttt{JoinBreakerOperator} splits join structure, the executor relies on \texttt{TableScanOperator} (with \texttt{StructuredOutputOperator} as its tuple extraction backend) to perform multi-round tuple collection up to \texttt{max\_scan\_iterations} using the configured initial/continuation prompts.
 
-\item \textbf{Galois$_A$ (All attributes push-down + Table-Scan).} The \texttt{GaloisAQueryExecutor} uses a simpler scan-oriented composition:
-Concretely, after \texttt{JoinBreakerOperator} splits join structure, the executor relies on \texttt{TableScanOperator} (with \texttt{StructuredOutputOperator} as its tuple extraction backend) to perform multi-round tuple collection up to \texttt{maxscaniterations} using the configured initial/continuation prompts.
-
-\item \textbf{Galois$_F$ (Full system).} The \texttt{GaloisFQueryExecutor} assembles a routed pipeline where logical push-down and physical access strategy are selected based on LLM-estimated confidence:
-
-At a high level, \texttt{ConditionalPushdownOperator} first uses the filter-confidence prompts (and \texttt{threshold}) to decide which predicates to push down, and then \texttt{ConditionalScannerOperator} uses scan-confidence prompting to route execution either to \texttt{KeyScanOperator} (high confidence: key-first then tuple fill) or to \texttt{TableScanOperator} (low confidence: scan-style iterative tuple retrieval), with both branches ultimately extracting structured tuples through \texttt{StructuredOutputOperator}.
+\item \textbf{Galois$_F$ (Full system).} The \texttt{GaloisFQueryExecutor} assembles a routed pipeline where \texttt{ConditionalPushdownOperator} first uses the filter-confidence prompts (and \texttt{threshold}) to decide which predicates to push down, and then \texttt{ConditionalScannerOperator} uses scan-confidence prompting to route execution either to \texttt{KeyScanOperator} (high confidence: key-first then tuple fill) or to \texttt{TableScanOperator} (low confidence: scan-style iterative tuple retrieval), with both branches ultimately extracting structured tuples through \texttt{StructuredOutputOperator}.
 \end{itemize}
 
 

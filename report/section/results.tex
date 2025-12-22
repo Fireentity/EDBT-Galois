@@ -9,6 +9,7 @@ different LLMs and compare the overall performance of NL versus SQL strategies
 \subsection{Quality of Results}
 \label{subsec:quality-of-results}
 
+\paragraph*{Exp-1. Overall Evaluation.}
 To evaluate the impact of model selection on query performance, we tested eight different LLMs ranging from lightweight
 models (e.g., Granite 8B) to large models (e.g., Llama 3.3 70B).
 It is important to note that the specific model versions used in this reproduction differ slightly from the original Galois paper.
@@ -112,6 +113,31 @@ This divergence is consistent with our statistical analysis: unlike the sharp se
 and \ref{tab:galois-table3-ref}, our Friedman and Nemenyi results indicate no significant advantage for SQL over NL on overall quality
 metrics, reinforcing that the strong SQL lead in the GALOIS paper does not generalize once multiple LLMs are considered rather than a
 single best performer.
+
+
+\paragraph*{Exp-2. Effectiveness of the Optimizations.}
+
+[table four. IMPORTANT because the galois F in it has its physical optimization fixed to tablescan]
+
+\paragraph*{Exp-3. Impact of LLMs parameters.}
+
+
+[avg score per model, logprob graph]
+
+\paragraph*{Exp-4. Impact of retrieved values.}
+
+[presidents, temporal]
+
+\paragraph*{Exp-5. Impact of Complexity in the Query.}
+
+\paragraph*{Exp-6. Evolution of Prompt Size.}
+
+\paragraph*{Exp-7. Threshold Setup.}
+
+[tau experiments]
+
+
+\paragraph*{Exp-8. Errors w.r.t. the optimal plan.}
 
 \subsection{Statistical Analysis}
 \label{subsec:statistical-analysis}

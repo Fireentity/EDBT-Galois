@@ -6,7 +6,11 @@ This section defines our system architecture and key design choices. We begin by
 
 \subsection{System Architecture}
 
-The system follows an \emph{API-first} design centered on a FastAPI service (\texttt{app}) implemented in \texttt{pygalois\_server.py}, which exposes \texttt{POST /query/sql} and \texttt{POST /query/nl} to execute queries plus \texttt{GET /health} for readiness checks. On each request, the API layer initializes an in-memory DuckDB instance (schema and tables), applies SQL normalization (such as column qualification and alias removal), selects the configured execution profile from \texttt{config.json}, and dispatches execution to the corresponding \texttt{QueryExecutor} pipeline (e.g., \texttt{GaloisWOQueryExecutor}, \texttt{GaloisSQueryExecutor}, \texttt{GaloisAQueryExecutor}, \texttt{GaloisFQueryExecutor}). Each pipeline is built as a composable operator tree under \texttt{galois/operators}, where logical operators rewrite or decompose plans (e.g., \texttt{JoinBreakerOperator}, \texttt{NoPushdownOperator}, \texttt{ConditionalPushdownOperator}) and physical operators implement concrete retrieval and scanning strategies (e.g., \texttt{KeyScanOperator}, \texttt{TableScanOperator}, \texttt{ConditionalScannerOperator}). The API then normalizes the executor output into a list of dictionaries and returns it through Pydantic response models (e.g., \texttt{QueryResponse} with result rows, token statistics, and an error string). For deployment and reproducibility, the stack is fully containerized with Docker and orchestrated via Docker Compose, creating a clean separation between the application service and the evaluation environment.
+The system follows an \emph{API-first} design centered on a FastAPI service (\texttt{app}) implemented in \texttt{pygalois\_server.py}, which exposes \texttt{POST /query/sql} and \texttt{POST /query/nl} to execute queries plus \texttt{GET /health} for readiness checks. On each request, the API layer initializes an in-memory DuckDB instance (schema and tables), applies SQL normalization (such as column qualification and alias removal), selects the configured execution profile from \texttt{config.json}, and dispatches execution to the corresponding \texttt{QueryExecutor} pipeline (e.g., \texttt{GaloisWOQueryExecutor}, \texttt{GaloisSQueryExecutor}, \texttt{GaloisAQueryExecutor}, \texttt{GaloisFQueryExecutor}).
+
+Each pipeline is built as a composable operator tree under \texttt{galois/operators}, where logical operators rewrite or decompose plans (e.g., \texttt{JoinBreakerOperator}, \texttt{NoPushdownOperator}, \texttt{ConditionalPushdownOperator}) and physical operators implement concrete retrieval and scanning strategies (e.g., \texttt{KeyScanOperator}, \texttt{TableScanOperator}, \texttt{ConditionalScannerOperator}). The API then normalizes the executor output into a list of dictionaries and returns it through Pydantic response models (e.g., \texttt{QueryResponse} with result rows, token statistics, and an error string).
+
+For deployment and reproducibility, the stack is fully containerized with Docker and orchestrated via Docker Compose, creating a clean separation between the application service and the evaluation environment.
 A dedicated \texttt{eval} service mounts the tutor-provided \texttt{evaluation-and-data} repository and executes \texttt{run\_batch\_export.py} to send batched requests and validate results against the ground truth.
 This entire workflow is managed by the \texttt{run-galois.sh} script, which handles stack initialization, health check waiting and final system teardown.
 
@@ -31,53 +35,56 @@ The configuration layer is split between a global system configuration file \tex
 At the global system configuration file, \texttt{config.json} defines a set of named profiles under a single \texttt{"profiles"} object.
 Each profile corresponds to one concrete pipeline, identified by a self-describing string that encodes the query language, output mode, and LLM back end.
 
+Each profile is a self-contained specification of which pipeline kind to instantiate, the LLM configuration (provider, model, credentials, hyperparameters), and all prompt templates and iteration/threshold parameters required by the operators in that pipeline.
+
+
 \begin{verbatim}
-    "profiles": {
-        "galois-s-llama-3-3-70b-instruct": {...},
-        "sql-structured-output-watsonx-granite-3-3-8B-instruct": {...},
-        "nl-json-mode-gpt-4o-mini":{...},
-        ...
-    }
+  "profiles": {
+    "galois-s-llama-3-3-70b-instruct": {...},
+    "sql-structured-output-watsonx-granite-3-3-8B-instruct": {...},
+    "nl-json-mode-gpt-4o-mini":{...},
+    ...
+  }
 \end{verbatim}
 
 
-To keep configurations systematic and self-describing, profile/experiment names follow the pattern:
+To keep configurations systematic and self-describing, profile names in the Galois-variant configurations follow the pattern:
 \begin{verbatim}
-    [galois-[wo/a/s/f]]-[provider and model name]
+[galois-[wo/a/s/f]]-[provider and model name]
 \end{verbatim}
 
 while the baselines profiles use:
 \begin{verbatim}
-    [sql/nl]-[json-mode/structured-output]-[provider and model name]
+[sql/nl]-[json-mode/structured-output]-[provider and model name]
 \end{verbatim}
 
 
-A single profile specifies which query execution strategy and LLM configuration should be combined into a pipeline.
-An LLM block specifies the provider kind, authentication credentials, system and user prompt templates, and the chosen model identifier.
-The LLM block also encodes connection details (service URL and project identifier) together with generation hyperparameters such as temperature, maximum number of output tokens, and a repetition-penalty setting.
+ach profile's \texttt{pipeline} block specifies the \texttt{kind} discriminator which determines which query executor class to instantiate along with kind-specific parameters.
+For example, to instantiate a \texttt{galois-wo} pipeline, we need to include maximum iterations of the key-scan and prompt templates for initial/continuation key extraction and tuple retrieval, while a \texttt{galois-f} pipeline additionally requires thresholds for the confidence optimizers, low-confidence and high-confidence prompt sets, and scan/filter confidence estimation prompts.
+A block within each profile specifies the LLM backend kind , provider credentials, model identifier, and generation hyperparameters.
+
 A list of the exact values used in the configurations can be found in the \href{https://github.com/Graph-Databases-2025-26/BASETTE/blob/main/README.md}{readme} in the project repository.
 
-
-At startup, \texttt{app/py\_galois.py} loads \texttt{config.json} into a \texttt{ProfileSystemConfig} object.
-Each profile entry describes which concrete implementations to instantiate for the abstract interfaces in the core modules (\texttt{llm}, \texttt{query\_executors}).
+At statup, Pydantic build and loads the profiles in \texttt{config.json}, so that when a query arrives, the API handler simply looks up the pipeline and invokes its \texttt{execute} method.
 
 The second configuration file, \texttt{experiment-config.json} (located under the \texttt{evaluation-and-data} tree), defines which experiments to run during batch evaluation and how they map to server-side profiles, models, and input query files.
 As shown in the JSON snippet below, each experiment entry specifies a profile/experiment name and a regex that selects the input query files for that experiment (typically \texttt{queries\_*.sql} for SQL baselines and \texttt{queries\_*.txt} for NL baselines).
 
 \begin{verbatim}
-    {
-        "galois-s-llama-3-3-70b-instruct": {
-            "query_file": "queries_*.sql"
-        },
-        "sql-structured-output-watsonx-granite-3-3-8B-instruct": {
-            "query_file": "queries_*.sql"
-        },
-        "nl-json-mode-gpt-4o-mini":{
-            "query_file": "queries_*.txt"
-        },
-        ...
-    }
+  {
+    "galois-s-llama-3-3-70b-instruct": {
+      "query_file": "queries_*.sql"
+    },
+    "sql-structured-output-watsonx-granite-3-3-8B-instruct": {
+      "query_file": "queries_*.sql"
+    },
+    "nl-json-mode-gpt-4o-mini":{
+      "query_file": "queries_*.txt"
+    },
+    ...
+  }
 \end{verbatim}
+
 
 
 \subsection{Dependency Management}
@@ -100,19 +107,26 @@ The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-w
 The LLM orchestration layer is responsible for turning query requests into typed Python objects that can be evaluated.
 It is built around an abstract \texttt{LargeLanguageModel} interface, and around query executors that decide the operators inside the pipeline.
 
-To implement the different Galois variants from a software-engineering perspective, a tree-shaped execution structure was designed ~\ref{fix:galois-f-query-management}. This structure makes it possible to dynamically compose a pipeline by chaining building blocks that are treated as “operators”.
+To implement the different Galois variants from a software-engineering perspective, a tree-shaped execution structure was designed.
+This structure makes it possible to dynamically compose a pipeline by chaining building blocks that are treated as "operators".
 
-Assume the goal is to implement the Galois-F variant. The first required step is to remove JOINs from the original SQL and derive separate queries that can be executed independently on each involved table. This transformation is handled by the Join-Breaker node, which splits and redistributes the WHERE filters accordingly. After the query has been decomposed, each filter condition must be classified to decide which conditions should be pushed down to the LLM, and this decision is performed by the Conditional Pushdown node. Once the pushdown strategy is fixed, the execution must decide how to retrieve the data, choosing between a table scan strategy and a key-based strategy, and this choice is handled by the Conditional Scanner node. The final node is the Structured Output operator, which produces a JSON result that is already validated against a predefined schema. This overall operator pipeline is the one illustrated in the figure referenced in the project documentation
+Assume the goal is to implement the Galois-F variant: as can be deduced from Figure ~\ref{fig:galois-f-query-management},
+the first required step is to remove JOINs from the original SQL and derive separate queries that can be executed independently on each involved table.
+This transformation is handled by the Join-Breaker node, which splits and redistributes the WHERE filters accordingly. After the query has been decomposed, each filter condition must be classified to decide which conditions should be pushed down to the LLM, and this decision is performed by the Conditional Pushdown node.
+Once the pushdown strategy is fixed, the execution must decide how to retrieve the data, choosing between a table scan strategy and a key-based strategy, and this choice is handled by the Conditional Scanner node.
+The final node is the Structured Output operator, which produces a JSON result that is already validated against a predefined schema.
 As for the output, we decided to explain it in a dedicated subsection in this report so that we can explain the different approaches of our system in detail.
 
 
 \paragraph{SQL Pre-processing Layer}
-As soon as the server receives a \texttt{QueryRequest}, it applies a sequence of SQL-oriented transformations using shared mixin utilities. The request query is normalized through operations such as column qualification and removal of aliases (both table and column), which reduces ambiguity and makes downstream operators and executors less sensitive to syntactic variation.
+As soon as the server receives a \texttt{QueryRequest}, it applies a sequence of SQL-oriented transformations using shared mixin utilities.
+The request query is normalized through operations such as column qualification and removal of aliases (both table and column), which reduces ambiguity and makes downstream operators and executors less sensitive to syntactic variation.
 
-Since we rely on large language models as part of the retrieval layer, there is an inherent variability in the responses. For example, a model might return "George W. Bush" in one case and "George Bush" in another, both referring to the same entity but differing textually. To handle such inconsistencies, the system introduces fuzzy matching strategies that relax otherwise strict equality constraints.
+Since we rely on LLMs as part of the retrieval layer, there is an inherent variability in the responses. For example, a model might return "George W. Bush" in one case and "George Bush" in another, both referring to the same entity but differing textually. To handle such inconsistencies, the system introduces fuzzy matching strategies that relax otherwise strict equality constraints.
 
-At runtime, fuzzy functions are registered to deliberately soften ``brittle'' SQL predicates that would otherwise miss relevant tuples due to spelling variation, formatting differences, or measurement noise. This relaxed equality for strings and numbers ensures that semantically equivalent records are preserved during query evaluation, even when their representations differ slightly.
-Two complementary fuzzy capabilities are supported: (i) string fuzzy matching, which leverages an external fuzzy-matching library (the project depends on RapidFuzz) to compute similarity between text values and therefore tolerate typos, formatting differences, or minor lexical variation; and (ii) a numeric tolerance mechanism that replaces brittle numerical equality with an interval-based check, so a predicate that would otherwise be expressed as strict equality can be treated as ``close enough'' by rewriting it into a bounded range (conceptually, an equality-to-\texttt{BETWEEN} relaxation).
+At runtime, fuzzy functions are registered to deliberately soften ``brittle'' SQL predicates that would otherwise miss relevant tuples due to spelling variation, formatting differences, or measurement noise.
+Two complementary fuzzy capabilities are supported: (i) string fuzzy matching, which leverages an external fuzzy-matching library (the project depends on RapidFuzz) to compute similarity between text values and therefore tolerate typos, formatting differences, or minor lexical variation; and (ii) a numeric tolerance mechanism that replaces brittle numerical equality with an interval-based check, an equality-to-\texttt{BETWEEN} relaxation.
+
 It is important to note that, to avoid confusing the LLM with extra non-standard SQL semantics, fuzzy matching is treated as a \emph{database-side postprocessing} capability: the LLM is primarily asked to return structured JSON results (keys/tuples) under a clean, conventional query that was preprocessed, as mentioned, before the execution pipeline is invoked.
 
 
@@ -129,12 +143,11 @@ In practice, the logical layer is embedded directly into each executor's operato
 \label{tab:logical-operators}
 \begin{tabular}{cll}
 \hline
-\textbf{Symbol} & \textbf{Operator} & \textbf{Description} \\
+\textbf{Operator} & \textbf{Description} \\
 \hline
-$\bot$ & \texttt{NoPushdownOperator} & Removes \texttt{WHERE} clausees and passes the query to child operator \\
-$\bowtie$ & \texttt{JoinBreakerOperator} & Decomposes JOIN queries into sub-queries executed separately \\
-$\sigma$? & \texttt{ConditionalPushdownOperator} & Evaluates \texttt{WHERE} clause confidence; high-confidence conditions pushed \\
-& & to LLM, low-confidence is handled in DuckDB \\
+\texttt{NoPushdownOperator} & Removes \texttt{WHERE} clausees and passes the query to child operator \\
+\texttt{JoinBreakerOperator} & Decomposes JOIN queries into sub-queries executed separately \\
+\texttt{ConditionalPushdownOperator} & Evaluates \texttt{WHERE} clause confidence \\
 \hline
 \end{tabular}
 \end{table}
@@ -147,14 +160,13 @@ $\sigma$? & \texttt{ConditionalPushdownOperator} & Evaluates \texttt{WHERE} clau
 \label{tab:physical-operators}
 \begin{tabular}{cll}
 \hline
-\textbf{Symbol} & \textbf{Operator} & \textbf{Description} \\
+\textbf{Operator} & \textbf{Description} \\
 \hline
-$S^{K\rightarrow T}$ & \texttt{KeyScanOperator} & Iterative extraction of primary keys first, then fetch \\
-& & complete tuples using keys \\
-$S^{\infty}$ & \texttt{TableScanOperator} & Iterative full-tuple retrieval \\
-$S^{?}$ & \texttt{ConditionalScannerOperator} & Routes to the high confidence or the low confidence operator \\
-$\Psi_s$ & \texttt{StructuredOutputOperator} & LLM wrapper with Pydantic schema validation and type enforcement \\
-$\Psi_j$ & \texttt{JsonModeOperator} & LLM wrapper with JSON mode output \\
+\texttt{KeyScanOperator} & Iteratively extracts primary keys, then fetches complete tuples using keys \\
+\texttt{TableScanOperator} & Iterative full-tuple retrieval \\
+\texttt{ConditionalScannerOperator} & Routes to the high confidence or the low confidence operator \\
+\texttt{StructuredOutputOperator} & LLM wrapper with Pydantic schema validation and type enforcement \\
+\texttt{JsonModeOperator} & LLM wrapper with JSON mode output \\
 \hline
 \end{tabular}
 \end{table}
@@ -165,7 +177,8 @@ These strategies are implemented as physical operator nodes.
 Concretely, \texttt{TableScanOperator} executes multi-round tuple extraction with initial/continuation prompts and deduplicates results across iterations, while \texttt{KeyScanOperator} rewrites the input SQL into a key-only query and then synthesizes per-key tuple queries to retrieve full records. 
 
 \paragraph{Optimization Layer: Logical and Physical}
-The optimization layer in the Galois framework balances the trade-off between token consumption and system accuracy by deciding how many tokens to consume based on the confidence of the llm on the requested information. It selectively apply the more token consuming KeyScan only when the model is likely to behave reliably, reducing prompt size and LLM effort when uncertainty is high.
+The optimization layer in the Galois framework balances the trade-off between token consumption and system accuracy by deciding how many tokens to consume based on the confidence of the LLM on the requested information
+It selectively apply the more token consuming KeyScan only when the model is likely to behave reliably, reducing prompt size and LLM effort when uncertainty is high.
 
 Logical optimization in the Galois framework centers on the problem of \emph{predicate pushdown}, where the system must decide which \texttt{WHERE} conditions to include in the prompt sent to the LLM versus which to evaluate afterward in the database engine.
 To manage this trade-off, the system uses LLM-driven confidence estimation: before constructing the final query, a \texttt{ConditionalPushdownOperator} prompts the LLM to assess each condition's confidence (a score from 0 to 100 indicating how reliably the model can filter on that condition), and only conditions exceeding a configured threshold are pushed down.
