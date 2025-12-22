@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "max(airports.elevation_in_ft)": 171
+    }
+  ],
+  "tokens": 4490,
+  "time": 15.422585010528564
+}

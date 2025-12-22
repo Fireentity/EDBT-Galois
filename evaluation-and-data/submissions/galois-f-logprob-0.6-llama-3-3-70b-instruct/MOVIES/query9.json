@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "director": "Steven Soderbergh",
+      "(movies.startyear - movies.birthyear)": 38
+    }
+  ],
+  "tokens": 1173,
+  "time": 5.912290811538696
+}

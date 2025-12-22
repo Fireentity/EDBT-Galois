@@ -1,0 +1,10 @@
+{
+  "result_set": [
+    {
+      "party": "COPEI",
+      "count(world_presidents.party)": 1
+    }
+  ],
+  "tokens": 1215,
+  "time": 5.856241226196289
+}

@@ -1,0 +1,156 @@
+{
+  "result_set": [
+    {
+      "capital": "Boston"
+    },
+    {
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Denver"
+    },
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Lansing"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Madison"
+    },
+    {
+      "capital": "Indianapolis"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Providence"
+    },
+    {
+      "capital": "Sacramento"
+    },
+    {
+      "capital": "Atlanta"
+    },
+    {
+      "capital": "Topeka"
+    },
+    {
+      "capital": "Saint Paul"
+    },
+    {
+      "capital": "Salem"
+    },
+    {
+      "capital": "Nashville"
+    },
+    {
+      "capital": "Austin"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Des Moines"
+    },
+    {
+      "capital": "Baton Rouge"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Raleigh"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Frankfort"
+    },
+    {
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Columbus"
+    },
+    {
+      "capital": "Oklahoma City"
+    },
+    {
+      "capital": "Salt Lake City"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Cheyenne"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Montgomery"
+    },
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Jefferson City"
+    },
+    {
+      "capital": "Phoenix"
+    },
+    {
+      "capital": "Honolulu"
+    },
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Richmond"
+    }
+  ],
+  "tokens": 26153,
+  "time": 80.55205464363098
+}

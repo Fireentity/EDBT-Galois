@@ -8,10 +8,10 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 
 SYSTEM_MAPPING = {
-    "GALOIS A": ["galois-a-granite"],
-    "GALOIS F": ["galois-f-granite"],
-    "GALOIS S": ["galois-s-granite"],
-    "GALOIS WO": ["galois-wo"],
+    "GALOIS A": ["galois-a-llama"],
+    "GALOIS F": ["galois-f-llama"],
+    "GALOIS S": ["galois-s-llama"],
+    "GALOIS WO": ["galois-wo-llama"],
     "NL": ["nl"],
     "SQL": ["sql"]
 }
@@ -68,13 +68,18 @@ def parse_sql_file(path: Path) -> Dict[str, str]:
 
 
 def build_complexity_map(root: Path) -> Dict[str, Dict[str, str]]:
+    print(f"[SCAN] SQL data root: {root.resolve()}")
     complexity_map = {}
-    for d in root.iterdir():
+
+    for d in sorted(root.iterdir()):
         if not d.is_dir():
             continue
         files = sorted(list(d.glob("queries_*.sql")) + list(d.glob("queries_*.txt")))
-        if files:
-            complexity_map[d.name.upper()] = parse_sql_file(files[0])
+        if not files:
+            continue
+        print(f"  [DATASET] {d.name}")
+        complexity_map[d.name.upper()] = parse_sql_file(files[0])
+
     return complexity_map
 
 
@@ -101,41 +106,55 @@ def main():
     parser.add_argument("--out", default="fig_9_costs.png", type=Path)
     args = parser.parse_args()
 
+    print(f"[SCAN] submissions root: {args.submissions.resolve()}")
+    print(f"[SCAN] ground root:      {args.ground.resolve()}")
+
     complexity_map = build_complexity_map(args.data)
     records = []
 
-    for sys_dir in args.submissions.iterdir():
+    for sys_dir in sorted(args.submissions.iterdir()):
         if not sys_dir.is_dir():
             continue
 
         sys_name = get_system_name(sys_dir.name)
         if not sys_name:
+            print(f"[SKIP] system folder: {sys_dir.name}")
             continue
 
-        for ds_dir in sys_dir.iterdir():
+        print(f"[SYSTEM] {sys_name}  <- {sys_dir.name}")
+
+        for ds_dir in sorted(sys_dir.iterdir()):
             if not ds_dir.is_dir():
                 continue
 
             dname = ds_dir.name.upper()
-            gt_ds = next((p for p in args.ground.iterdir() if p.name.upper() == dname), None)
+            gt_ds = next((p for p in args.ground.iterdir()
+                          if p.is_dir() and p.name.upper() == dname), None)
             if not gt_ds:
                 continue
 
+            print(f"  [DATASET] {dname}")
+
             comp_map = complexity_map.get(dname, {})
 
-            for pred in ds_dir.glob("*.json"):
+            for pred in sorted(ds_dir.glob("*.json")):
                 qid = pred.stem
-                if not ((gt_ds / f"{qid}.json").exists() or (gt_ds / f"{qid}.csv").exists()):
+                if not ((gt_ds / f"{qid}.json").exists() or
+                        (gt_ds / f"{qid}.csv").exists()):
                     continue
+
+                tokens = get_token_count(pred)
+                #print(f"    [QUERY] {qid}  tokens={tokens}")
 
                 records.append({
                     "System": sys_name,
                     "Complexity": comp_map.get(qid, "SP2"),
-                    "Tokens": get_token_count(pred)
+                    "Tokens": tokens
                 })
 
     df = pd.DataFrame(records)
     if df.empty:
+        print("[ERROR] No data found to plot.")
         return
 
     df["Complexity"] = pd.Categorical(df["Complexity"], COMPLEXITY_ORDER, ordered=True)
@@ -159,15 +178,16 @@ def main():
 
     y_min = df_grouped["Tokens"].min()
     y_max = df_grouped["Tokens"].max()
-
     margin = 0.10 * (y_max - y_min)
-    plt.ylim(y_min - margin, y_max + margin)
 
+    plt.ylim(y_min - margin, y_max + margin)
     plt.ylabel("Average Tokens")
     plt.title("Fig 9: Cost (Tokens) vs Query Complexity")
     plt.legend(bbox_to_anchor=(1.02, 1), loc="upper left")
     plt.tight_layout()
     plt.savefig(args.out, dpi=300)
+
+    print(f"\n[OK] Plot saved to {args.out.resolve()}")
 
 
 if __name__ == "__main__":

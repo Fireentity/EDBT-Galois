@@ -106,30 +106,56 @@ def main():
     ap.add_argument("--out", type=Path, default="fig_10_tau.png")
     args = ap.parse_args()
 
-    gt_root = next((d for d in args.ground.iterdir() if d.name.upper() == TARGET_DATASET), None)
+    print(f"[SCAN] submissions root: {args.submissions.resolve()}")
+    print(f"[SCAN] ground root:      {args.ground.resolve()}")
+
+    gt_root = next((d for d in args.ground.iterdir()
+                    if d.is_dir() and d.name.upper() == TARGET_DATASET), None)
     if not gt_root:
+        print(f"[ERROR] Ground dataset {TARGET_DATASET} not found")
         return
 
+    print(f"[GROUND] Using dataset: {gt_root.name}")
+
     rows = []
-    for sys_dir in args.submissions.iterdir():
+
+    for sys_dir in sorted(args.submissions.iterdir()):
         if not sys_dir.is_dir():
             continue
+
         model, tau = parse_folder(sys_dir.name)
         if not model:
+            print(f"[SKIP] folder (no match): {sys_dir.name}")
             continue
-        ds_dir = next((d for d in sys_dir.iterdir() if d.name.upper() == TARGET_DATASET), None)
+
+        print(f"[MODEL] {model}  tau={tau:.2f}  <- {sys_dir.name}")
+
+        ds_dir = next((d for d in sys_dir.iterdir()
+                       if d.is_dir() and d.name.upper() == TARGET_DATASET), None)
         if not ds_dir:
+            print(f"  [SKIP] dataset {TARGET_DATASET} not found")
             continue
-        for pred in ds_dir.glob("*.json"):
+
+        print(f"  [DATASET] {TARGET_DATASET}")
+
+        for pred in sorted(ds_dir.glob("*.json")):
             gt = gt_root / f"{pred.stem}.json"
             if not gt.exists():
                 gt = gt_root / f"{pred.stem}.csv"
             if not gt.exists():
                 continue
+
             score = calculate_avg_score(load_table(gt), load_table(pred))
-            rows.append({"Model": model, "Tau": tau, "Score": score})
+            #print(f"    [QUERY] {pred.stem}  score={score:.4f}")
+
+            rows.append({
+                "Model": model,
+                "Tau": tau,
+                "Score": score
+            })
 
     if not rows:
+        print("[ERROR] No data collected")
         return
 
     df = pd.DataFrame(rows).groupby(["Model", "Tau"], as_index=False)["Score"].mean()
@@ -151,19 +177,21 @@ def main():
     plt.title(f"Fig 10. $\\tau$ ({TARGET_DATASET})")
     plt.xlabel("$\\tau$")
     plt.ylabel("AVG-Score")
-    plt.xlim(0.0, 1.0)
+    plt.xlim(-0.05, 1.05)
+
     y_min = df["Score"].min()
     y_max = df["Score"].max()
-
     plt.ylim(max(0, y_min - 0.1), min(1.05, y_max + 0.1))
     plt.gca().invert_xaxis()
 
     h, l = plt.gca().get_legend_handles_labels()
     uniq = dict(zip(l, h))
-    plt.legend(uniq.values(), uniq.keys(), bbox_to_anchor=(1.02, 1), loc="upper left")
+    plt.legend(uniq.values(), uniq.keys(),
+               bbox_to_anchor=(1.02, 1), loc="upper left")
 
     plt.tight_layout()
     plt.savefig(args.out, dpi=300)
+    print(f"\n[OK] Plot saved to {args.out.resolve()}")
 
 if __name__ == "__main__":
     main()
