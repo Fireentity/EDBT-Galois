@@ -237,15 +237,61 @@ the direction of the effects highlighted by the Nemenyi post-hoc test and to sho
     \label{fig:f1-tokens-side}
 \end{figure}
 
+
+
 \subsection{Ablation Study}
 
-[we noticed problems with how the datasets were structured and aimed to improve them in order to meaningfully also improve the sytem performance. below are the datasets and the results of the experiments for each ]
+During development, we found that some benchmark schemas contained ambiguous design choices that could hinder reliable extraction; we therefore introduced corrected versions of the datasets and reran the evaluation, reporting the results for each dataset below.
+
+All reported scores are averaged over the full set of LLMs used in our experiments (listed in the experimental setup), so each dataset result reflects mean performance across models rather than a single-model outcome.
 
 \paragraph*{Movies Dataset}
 The original dataset mixes conceptually distinct entities (movie facts, director facts, and multi-valued genres) into a single \texttt{movies} table.
 in the Galois settings, this denormalization and ambiguous attribute semantics increase the likelihood of incomplete or incorrect extractions.
 To yield a clearer relational structure that better matches the semantics expected by the system and reduces confusion for the LLM during tuple generation, we normalized the schema by separating director attributes into \texttt{target.directors(director, birthyear, deathyear)} and representing the many-to-many relationship between movies and genres as \texttt{target.moviegenres(primarytitle, genre)}, while keeping \texttt{target.movies} focused on movie-level attributes and the director identifier (the name) only.
 Consecutively, we also updated the queries and the data required for the generation of the ground truth accordingly.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+\textsc{Metric}
+& \multicolumn{2}{c}{Galois$_S$}
+& \multicolumn{2}{c}{Galois$_A$}
+& \multicolumn{2}{c}{Galois$_F$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& Org. & Corr. & Org. & Corr. & Org. & Corr. \\
+\midrule
+F1-Cell
+& 0.344 & 0.298
+& 0.377 & 0.307
+& 0.389 & 0.384 \\
+Cardinality
+& 0.536 & 0.428
+& 0.617 & 0.461
+& 0.566 & 0.473 \\
+Tuple Constr.
+& 0.219 & 0.189
+& 0.232 & 0.218
+& 0.205 & 0.188 \\
+AVG-Score
+& 0.366 & 0.305
+& 0.409 & 0.329
+& 0.387 & 0.348 \\
+\#Tokens (K)
+& 23.69 & 40.72
+& 22.04 & 43.19
+& 82.79 & 246.69 \\
+Avg Time
+& 10.20 & 16.68
+& 12.66 & 24.65
+& 37.57 & 79.34 \\
+\bottomrule
+\end{tabular}
+\caption{Results on the MOVIES dataset for original and corrected Galois variants.}
+\label{tab:galois-ab-movies}
+\end{table}
+
 
 
 \paragraph*{Flight-2 Dataset}
@@ -254,6 +300,46 @@ surrogate keys that are not semantically grounded (and may not be referenced con
 Accordingly, we removed \texttt{uid} and normalized the keys toward natural identifiers by defining \texttt{usa\_airline\_companies} with \texttt{airline} as the key (and retaining \texttt{callsign} as an attribute), while also aligning attribute types by storing \texttt{airline} as a string rather than an integer-coded value. Another chnage was the removal of \texttt{country} from \texttt{usa\_airports} since all entries are in the USA, making the attribute redundant.
 In the same spirit, we fixed other key/identifier choices that were semantically implausible for this scenario (e.g., using \texttt{city} as the key of \texttt{usa\_airports}) by switching to \texttt{airport\_code} as the key, and we revised \texttt{usa\_flights} to use string-based identifiers and a composite key (\texttt{airline}, \texttt{departure\_airport}, \texttt{destination\_airport}).
 
+\begin{table}[t]
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+\textsc{Metric}
+& \multicolumn{2}{c}{Galois$_S$}
+& \multicolumn{2}{c}{Galois$_A$}
+& \multicolumn{2}{c}{Galois$_F$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& Org. & Corr. & Org. & Corr. & Org. & Corr. \\
+\midrule
+F1-Cell
+& 0.583 & 0.500
+& 0.533 & 0.467
+& 0.267 & 0.200 \\
+Cardinality
+& 1.000 & 1.000
+& 1.000 & 1.000
+& 0.600 & 0.733 \\
+Tuple Constr.
+& 0.583 & 0.500
+& 0.533 & 0.467
+& 0.267 & 0.200 \\
+AVG-Score
+& 0.722 & 0.667
+& 0.689 & 0.644
+& 0.378 & 0.378 \\
+\#Tokens (K)
+& 4.53 & 4.45
+& 3.91 & 3.72
+& 65.26 & 11.34 \\
+Avg Time
+& 3.51 & 3.99
+& 4.18 & 3.95
+& 83.62 & 11.23 \\
+\bottomrule
+\end{tabular}
+\caption{Results on the FLIGHT-2 dataset for original and ablation Galois variants.}
+\label{tab:galois-ab-flight2}
+\end{table}
 
 
 \paragraph*{Flight-4 Dataset}
@@ -261,3 +347,49 @@ The original schema relied on several artificial identifiers (e.g., \texttt{alid
 Similar to the previous dataset, aritificial keys and ill-typed identifiers provide weak anchors for the model and can lead to brittle or hallucinated joins and records.
 Accordingly, we removed these surrogate IDs from the tables, retained the natural identifiers already present in the data (notably \texttt{iata}/\texttt{icao} codes for airlines and airports), and simplified the routes relation to a semantically meaningful representation \texttt{departure\_airport, destination\_airport, airline\_iata, hascode\_share)} whose composite key matches the real-world notion of a route rather than an arbitrary \texttt{rid}.
 Finally, we aligned attribute domains with their intended meaning (e.g., modeling \texttt{active} and \texttt{has\_codeshare} as booleans instead of free-form strings, and removing redundant airport code fields such as \texttt{dst\_ap}/\texttt{src\_ap} that duplicate the same identifier in two representations).
+
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+\textsc{Metric}
+& \multicolumn{2}{c}{Galois$_S$}
+& \multicolumn{2}{c}{Galois$_A$}
+& \multicolumn{2}{c}{Galois$_F$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& Org. & Corr. & Org. & Corr. & Org. & Corr. \\
+\midrule
+F1-Cell
+& 0.127 & 0.078
+& 0.143 & 0.098
+& 0.191 & 0.156 \\
+Cardinality
+& 0.514 & 0.479
+& 0.532 & 0.500
+& 0.528 & 0.408 \\
+Tuple Constr.
+& 0.083 & 0.064
+& 0.068 & 0.018
+& 0.069 & 0.052 \\
+AVG-Score
+& 0.242 & 0.207
+& 0.248 & 0.205
+& 0.263 & 0.205 \\
+\#Tokens (K)
+& 11.29 & 10.48
+& 9.66 & 9.50
+& 78.59 & 60.99 \\
+Avg Time
+& 15.28 & 14.88
+& 17.10 & 16.50
+& 57.79 & 42.85 \\
+\bottomrule
+\end{tabular}
+\caption{Results on the FLIGHT-4 dataset for original and ablation Galois variants.}
+\label{tab:galois-ab-flight4}
+\end{table}
+
+Across Tables~\ref{tab:galois-ab-movies},~\ref{tab:galois-ab-flight2}, and~\ref{tab:galois-ab-flight4}, the corrected/ablated schemas generally lead to worse quality than the original versions, i.e., the intended cleanup did not improve the extracted results in our current setup.
+This degradation may be caused by issues in our reproduction (e.g., implementation details, prompt/schema handling, or pipeline interactions with the modified databases), but it may also be explained by other factors unrelated to the schema changes themselves.
+To reduce speculation, a natural next step is to repeat the same analysis on an unseen database (new schema and queries, ideally with newly built ground truth), so we can better rule out overtraining assumptions.
