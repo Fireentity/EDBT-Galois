@@ -1,0 +1,51 @@
+{
+  "result_set": [
+    {
+      "original_title": "Jaws"
+    },
+    {
+      "original_title": "Close Encounters of the Third Kind"
+    },
+    {
+      "original_title": "Raiders of the Lost Ark"
+    },
+    {
+      "original_title": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "original_title": "Jurassic Park"
+    },
+    {
+      "original_title": "Schindler's List"
+    },
+    {
+      "original_title": "Saving Private Ryan"
+    },
+    {
+      "original_title": "Catch Me If You Can"
+    },
+    {
+      "original_title": "Minority Report"
+    },
+    {
+      "original_title": "War Horse"
+    },
+    {
+      "original_title": "Lincoln"
+    },
+    {
+      "original_title": "Bridge of Spies"
+    },
+    {
+      "original_title": "The Post"
+    },
+    {
+      "original_title": "Ready Player One"
+    },
+    {
+      "original_title": "West Side Story"
+    }
+  ],
+  "tokens": 1553,
+  "time": 8.187437057495117
+}

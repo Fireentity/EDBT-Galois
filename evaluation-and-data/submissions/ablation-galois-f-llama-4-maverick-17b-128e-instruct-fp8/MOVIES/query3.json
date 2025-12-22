@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "original_title": "The Student Prince",
+      "start_year": 1954
+    },
+    {
+      "original_title": "The Great Caruso",
+      "start_year": 1951
+    },
+    {
+      "original_title": "Ivanhoe",
+      "start_year": 1952
+    },
+    {
+      "original_title": "Knights of the Round Table",
+      "start_year": 1953
+    },
+    {
+      "original_title": "The Honeymoon Machine",
+      "start_year": 1961
+    },
+    {
+      "original_title": "The Adventures of Quentin Durward",
+      "start_year": 1955
+    },
+    {
+      "original_title": "Tip on a Dead Jockey",
+      "start_year": 1957
+    },
+    {
+      "original_title": "Athena",
+      "start_year": 1954
+    },
+    {
+      "original_title": "Ten Thousand Bedrooms",
+      "start_year": 1957
+    },
+    {
+      "original_title": "Fun in Acapulco",
+      "start_year": 1963
+    }
+  ],
+  "tokens": 39504,
+  "time": 143.23369479179382
+}

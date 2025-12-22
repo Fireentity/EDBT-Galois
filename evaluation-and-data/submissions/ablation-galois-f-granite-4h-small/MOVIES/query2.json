@@ -1,0 +1,81 @@
+{
+  "result_set": [
+    {
+      "original_title": "Jaws"
+    },
+    {
+      "original_title": "Close Encounters of the Third Kind"
+    },
+    {
+      "original_title": "Raiders of the Lost Ark"
+    },
+    {
+      "original_title": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "original_title": "Indiana Jones and the Temple of Doom"
+    },
+    {
+      "original_title": "The Color Purple"
+    },
+    {
+      "original_title": "Empire of the Sun"
+    },
+    {
+      "original_title": "Indiana Jones and the Last Crusade"
+    },
+    {
+      "original_title": "Hook"
+    },
+    {
+      "original_title": "Jurassic Park"
+    },
+    {
+      "original_title": "Schindler's List"
+    },
+    {
+      "original_title": "The Lost World: Jurassic Park"
+    },
+    {
+      "original_title": "Amistad"
+    },
+    {
+      "original_title": "Saving Private Ryan"
+    },
+    {
+      "original_title": "A.I. Artificial Intelligence"
+    },
+    {
+      "original_title": "Catch Me If You Can"
+    },
+    {
+      "original_title": "Minority Report"
+    },
+    {
+      "original_title": "War of the Worlds"
+    },
+    {
+      "original_title": "Munich"
+    },
+    {
+      "original_title": "Indiana Jones and the Kingdom of the Crystal Skull"
+    },
+    {
+      "original_title": "The Adventures of Tintin"
+    },
+    {
+      "original_title": "Bridge of Spies"
+    },
+    {
+      "original_title": "The Post"
+    },
+    {
+      "original_title": "Ready Player One"
+    },
+    {
+      "original_title": "The Fabelmans"
+    }
+  ],
+  "tokens": 10780,
+  "time": 36.03284001350403
+}

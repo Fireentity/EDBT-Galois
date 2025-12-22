@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "original_title": "Schindler's List",
+      "start_year": 1993,
+      "genre": null,
+      "birth_year": 1933,
+      "death_year": 2019,
+      "runtime_minutes": 195
+    },
+    {
+      "original_title": "Jurassic Park",
+      "start_year": 1993,
+      "genre": null,
+      "birth_year": 1933,
+      "death_year": 2019,
+      "runtime_minutes": 127
+    },
+    {
+      "original_title": "Saving Private Ryan",
+      "start_year": 1998,
+      "genre": null,
+      "birth_year": 1933,
+      "death_year": 2019,
+      "runtime_minutes": 169
+    }
+  ],
+  "tokens": 12375,
+  "time": 26.448920726776123
+}

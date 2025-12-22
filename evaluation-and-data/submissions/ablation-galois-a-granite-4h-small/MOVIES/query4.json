@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "original_title": "Catch Me If You Can",
+      "start_year": 2002
+    },
+    {
+      "original_title": "Minority Report",
+      "start_year": 2002
+    },
+    {
+      "original_title": "War Horse",
+      "start_year": 2011
+    },
+    {
+      "original_title": "The Adventures of Tintin",
+      "start_year": 2011
+    },
+    {
+      "original_title": "Bridge of Spies",
+      "start_year": 2015
+    },
+    {
+      "original_title": "Ready Player One",
+      "start_year": 2018
+    }
+  ],
+  "tokens": 1087,
+  "time": 4.71994161605835
+}

@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "name": "Amsterdam Airport"
+    },
+    {
+      "name": "Schiphol Airport"
+    },
+    {
+      "name": "Luchthaven Schiphol"
+    },
+    {
+      "name": "Amsterdam-Schiphol Airport"
+    },
+    {
+      "name": "Schiphol"
+    },
+    {
+      "name": "Luchthaven Schiphol"
+    },
+    {
+      "name": "Amsterdam Schiphol Airport"
+    },
+    {
+      "name": "Schiphol International Airport"
+    },
+    {
+      "name": "Schiphol International"
+    },
+    {
+      "name": null
+    }
+  ],
+  "tokens": 2078,
+  "time": 19.774451732635498
+}

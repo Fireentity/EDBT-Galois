@@ -26,8 +26,8 @@ services:
     healthcheck:
       test: [ "CMD-SHELL", "python -c 'import urllib.request; urllib.request.urlopen(\"http://${HOST}:${PORT}/health\")' || exit 1" ]
       interval: 10s
-      timeout: 5s
-      retries: 5
+      timeout: 200s
+      retries: 10
       start_period: 30s
     networks:
       galois:
@@ -58,7 +58,7 @@ services:
         python run_batch_export.py \
           --api_url http://${APP_IP:-172.200.0.10}:${PORT}/query \
           --ground ./ground \
-          --data_root ./data
+          --data_root ./data-ablation
     depends_on:
       app:
         condition: service_healthy

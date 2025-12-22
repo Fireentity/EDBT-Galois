@@ -1,0 +1,84 @@
+{
+  "result_set": [
+    {
+      "original_title": "A.I. Artificial Intelligence",
+      "start_year": 2001,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "Catch Me If You Can",
+      "start_year": 2002,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "Minority Report",
+      "start_year": 2002,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "The Terminal",
+      "start_year": 2004,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "Munich",
+      "start_year": 2005,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "War of the Worlds",
+      "start_year": 2005,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "start_year": 2008,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "Lincoln",
+      "start_year": 2012,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "Bridge of Spies",
+      "start_year": 2015,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "The Post",
+      "start_year": 2017,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "Ready Player One",
+      "start_year": 2018,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "The Adventures of Tintin",
+      "start_year": 2011,
+      "genre": null,
+      "birth_year": 1946
+    },
+    {
+      "original_title": "The BFG",
+      "start_year": 2016,
+      "genre": null,
+      "birth_year": 1946
+    }
+  ],
+  "tokens": 9979,
+  "time": 18.210794925689697
+}
