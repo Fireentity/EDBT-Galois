@@ -10,19 +10,28 @@ from galois_metrics_optimized import (
 )
 
 # --- CONFIGURAZIONE SISTEMI (Colonne Tabella) ---
-SYSTEMS_ORDER = ["NL", "SQL", "GALOIS WO", "GALOIS A", "GALOIS F"]
+# Aggiunto GALOIS S
+SYSTEM_MAPPING = {
+    "NL": "nl",
+    "SQL": "sql",
+    "GALOIS WO": "galois-wo",
+    "GALOIS A": "galois-a",
+    "GALOIS S": "galois-s",
+    "GALOIS F": "galois-f"
+}
+
+# Ordine di visualizzazione nelle colonne
+SYSTEMS_ORDER = ["NL", "SQL", "GALOIS WO", "GALOIS A", "GALOIS S", "GALOIS F"]
 
 # --- CONFIGURAZIONE MODELLI (Righe Tabella) ---
-# Mappa: sottostringa nel nome cartella -> Nome visualizzato nella tabella
-# Ordine: dal più specifico al più generico per evitare match parziali errati
 MODEL_MAPPING = {
     "llama-4-maverick": "LLaMa 4 Maverick",
     "llama-3-3-70b": "LLaMa 3.3 70B",
     "granite-3-3-8b": "Granite 3.3 8B",
     "granite-4h": "Granite 4H",
     "mistral-medium": "Mistral Medium",
-    # Aggiungi qui altri modelli se compaiono in futuro
 }
+
 
 def identify_metadata(folder_name):
     """Estrae (Nome Modello, Nome Sistema) dal nome della cartella."""
@@ -34,18 +43,27 @@ def identify_metadata(folder_name):
         if k in name:
             model_label = v
             break
-    if not model_label: return None, None # Ignora cartelle di modelli sconosciuti
+    if not model_label: return None, None
 
     # 2. Identifica Sistema
-    # Ordine importante: controlla prima le varianti più lunghe
-    if "galois-f" in name: sys_label = "GALOIS F"
-    elif "galois-a" in name: sys_label = "GALOIS A"
-    elif "galois-wo" in name: sys_label = "GALOIS WO"
-    elif "sql-structured" in name: sys_label = "SQL"
-    elif "nl-json" in name: sys_label = "NL"
-    else: return None, None # Ignora sistemi non pertinenti (es. galois-s se non richiesto)
+    # Ordine importante: match stringhe più specifiche prima
+    if "galois-f" in name:
+        sys_label = "GALOIS F"
+    elif "galois-s" in name:
+        sys_label = "GALOIS S"  # Aggiunto
+    elif "galois-a" in name:
+        sys_label = "GALOIS A"
+    elif "galois-wo" in name:
+        sys_label = "GALOIS WO"
+    elif "sql-structured" in name:
+        sys_label = "SQL"
+    elif "nl-json" in name:
+        sys_label = "NL"
+    else:
+        return None, None
 
     return model_label, sys_label
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -53,21 +71,16 @@ def main():
     ap.add_argument("--ground", required=True, type=Path)
     args = ap.parse_args()
 
-    # Mappa veloce per i Ground Truth
     gt_roots = {d.name.lower(): d for d in args.ground.iterdir() if d.is_dir()}
-
     records = []
     print("[INFO] Processing submissions for Table 5...")
 
-    # Itera su tutte le cartelle delle submission
     for sys_dir in args.submissions.iterdir():
         if not sys_dir.is_dir(): continue
 
-        # Identifica cosa stiamo processando
         model, system = identify_metadata(sys_dir.name)
         if not model or not system: continue
 
-        # Itera sui dataset all'interno della cartella (Flight, Geo, ecc.)
         for ds_dir in sys_dir.iterdir():
             if not ds_dir.is_dir(): continue
             dname = ds_dir.name.lower()
@@ -84,10 +97,10 @@ def main():
                 gt_c, gt_r = read_table_file(gt)
                 pr_c, pr_r, _, _ = read_submission_file(pred)
 
-                # Formula AVG-Score standard
                 f1 = f1_cell_similarity(gt_c, gt_r, pr_c, pr_r)
                 card = cardinality(gt_r, pr_r)
                 tcon = tuple_constraint(gt_r, pr_r)
+
                 score = (f1 + card + tcon) / 3.0
 
                 records.append({
@@ -102,8 +115,7 @@ def main():
 
     # --- AGGREGAZIONE ---
     df = pd.DataFrame(records)
-    # Calcola la media per (Modello, Sistema).
-    # Questo gestisce automaticamente le multiple run (es. diversi tau per Galois F) facendone la media.
+    # Media su tutte le query per coppia (Model, System)
     pivot = df.groupby(["Model", "System"])["Score"].mean().unstack()
 
     # --- STAMPA TABELLA LATEX ---
@@ -113,18 +125,17 @@ def main():
     print(r"\begin{adjustwidth}{-1.5cm}{-1.5cm}")
     print(r"\centering")
 
-    # Header
     col_def = "|l|" + "c|" * len(SYSTEMS_ORDER)
     print(rf"\begin{{tabular}}{{{col_def}}}")
     print(r"\hline")
     print("LLM & " + " & ".join(SYSTEMS_ORDER) + r" \\")
     print(r"\hline")
 
-    # Righe
     for model in pivot.index:
         row_values = []
-        # Estrai valori per trovare il massimo (per il grassetto)
         numeric_values = []
+
+        # Recupera valori numerici per calcolare il max
         for sys in SYSTEMS_ORDER:
             val = pivot.loc[model].get(sys)
             if pd.notna(val): numeric_values.append(val)
@@ -137,7 +148,6 @@ def main():
                 row_values.append("N/A")
             else:
                 s_val = f"{val:.3f}"
-                # Applica grassetto se è il migliore (con tolleranza float)
                 if abs(val - max_val) < 1e-9:
                     s_val = rf"\textbf{{{s_val}}}"
                 row_values.append(s_val)
@@ -147,6 +157,7 @@ def main():
     print(r"\end{tabular}")
     print(r"\end{adjustwidth}")
     print(r"\end{table}")
+
 
 if __name__ == "__main__":
     main()
