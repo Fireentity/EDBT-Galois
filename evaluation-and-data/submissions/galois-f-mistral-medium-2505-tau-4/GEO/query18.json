@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "count(DISTINCT usa_river.usa_state_traversed)": 15
+    }
+  ],
+  "tokens": 8030,
+  "time": 18.56415629386902
+}

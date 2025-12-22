@@ -1,0 +1,41 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39538223,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Florida",
+      "population": 21477737,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12802023,
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "New York",
+      "population": 19378102,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11799457,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12702379,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Texas",
+      "population": 29145505,
+      "capital": "Austin"
+    }
+  ],
+  "tokens": 6069,
+  "time": 11.407213926315308
+}

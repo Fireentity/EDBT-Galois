@@ -1,0 +1,84 @@
+{
+  "result_set": [
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 285.2,
+      "population": 11756058
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 184.4,
+      "population": 6732219
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 162.7,
+      "population": 6910840
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 210.3,
+      "population": 10488084
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "density": 181.6,
+      "population": 10711908
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 884.4,
+      "population": 7029917
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.3,
+      "population": 8631393
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 174.9,
+      "population": 10077331
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery",
+      "density": 96.3,
+      "population": 5024279
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 286.4,
+      "population": 12801989
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia",
+      "density": 162.2,
+      "population": 5118425
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 209.8,
+      "population": 10488084
+    },
+    {
+      "state_name": "Wisconsin",
+      "capital": "Madison",
+      "density": 108.1,
+      "population": 5893718
+    }
+  ],
+  "tokens": 8743,
+  "time": 42.172056674957275
+}

@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Florida",
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "New York",
+      "capital": "Albany"
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Alabama",
+      "capital": "Montgomery"
+    },
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City"
+    },
+    {
+      "state_name": "South Carolina",
+      "capital": "Columbia"
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville"
+    }
+  ],
+  "tokens": 17353,
+  "time": 41.5156352519989
+}

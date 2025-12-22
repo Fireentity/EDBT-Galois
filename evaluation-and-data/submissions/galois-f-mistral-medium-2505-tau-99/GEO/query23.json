@@ -1,0 +1,78 @@
+{
+  "result_set": [
+    {
+      "capital": "Montpelier"
+    },
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Concord"
+    },
+    {
+      "capital": "Trenton"
+    },
+    {
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Albany"
+    },
+    {
+      "capital": "Bismarck"
+    },
+    {
+      "capital": "Harrisburg"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Hartford"
+    },
+    {
+      "capital": "Dover"
+    },
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Frankfort"
+    },
+    {
+      "capital": "Augusta"
+    },
+    {
+      "capital": "Annapolis"
+    },
+    {
+      "capital": "Lansing"
+    },
+    {
+      "capital": "Jefferson City"
+    },
+    {
+      "capital": "Cheyenne"
+    },
+    {
+      "capital": "Charleston"
+    },
+    {
+      "capital": "Olympia"
+    },
+    {
+      "capital": "Topeka"
+    },
+    {
+      "capital": "Columbia"
+    }
+  ],
+  "tokens": 8717,
+  "time": 52.4436776638031
+}
