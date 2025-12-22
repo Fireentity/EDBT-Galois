@@ -1,0 +1,252 @@
+{
+  "result_set": [
+    {
+      "name": "John F Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 13
+    },
+    {
+      "name": "La Guardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 21
+    },
+    {
+      "name": "Stewart International Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 178
+    },
+    {
+      "name": "New York Skyports Seaplane Base",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1004
+    },
+    {
+      "name": "New York Downtown Manhattan H/P",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 6
+    },
+    {
+      "name": "West 30th St Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 87
+    },
+    {
+      "name": "East 34th St Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 7
+    },
+    {
+      "name": "Pier 6 Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 198
+    },
+    {
+      "name": "Teterboro Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 134
+    },
+    {
+      "name": "Republic Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 180
+    },
+    {
+      "name": "Long Island Mac Arthur Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 22
+    },
+    {
+      "name": "Francis S Gabreski Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 125
+    },
+    {
+      "name": "Brookhaven Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 24
+    },
+    {
+      "name": "Islip Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 99
+    },
+    {
+      "name": "Calverton Executive Airpark",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 27
+    },
+    {
+      "name": "Suffolk County Vanderbilt Museum Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 84
+    },
+    {
+      "name": "Schofield Barracks Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 3
+    },
+    {
+      "name": "Orange County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 195
+    },
+    {
+      "name": "Randall Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 142
+    },
+    {
+      "name": "Dutchess County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 208
+    },
+    {
+      "name": "Hudson Valley Regional Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 214
+    },
+    {
+      "name": "Grafton Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 245
+    },
+    {
+      "name": "Westerlo Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1730
+    },
+    {
+      "name": "Columbia County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 702
+    },
+    {
+      "name": "Harter Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 715
+    },
+    {
+      "name": "Plattekill Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 526
+    },
+    {
+      "name": "Sky Park Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1768
+    },
+    {
+      "name": "Adirondack Regional Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1704
+    },
+    {
+      "name": "Floyd Bennett Memorial Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1660
+    },
+    {
+      "name": "Warren County Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1595
+    },
+    {
+      "name": "Lake Placid Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1493
+    },
+    {
+      "name": "MacKenzie Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1454
+    },
+    {
+      "name": "Saranac Lake Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1437
+    },
+    {
+      "name": "Gore Mountain Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1401
+    },
+    {
+      "name": "Mt. Morris Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1399
+    },
+    {
+      "name": "Barton Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1360
+    },
+    {
+      "name": "Airpark East Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1342
+    },
+    {
+      "name": "Whiteface Mountain Heliport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1334
+    },
+    {
+      "name": "Lake Clear Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1284
+    },
+    {
+      "name": "Willsboro Airport",
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1249
+    },
+    {
+      "name": null,
+      "city": "New York",
+      "country": "United States",
+      "elevation_in_ft": 1198
+    }
+  ],
+  "tokens": 4776,
+  "time": 16.32335615158081
+}

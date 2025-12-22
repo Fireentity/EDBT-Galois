@@ -1,0 +1,45 @@
+{
+  "result_set": [
+    {
+      "name": "Baker Lake Airport"
+    },
+    {
+      "name": "Churchill Airport"
+    },
+    {
+      "name": "Barrow/Wainwright Airport"
+    },
+    {
+      "name": "Nome Airport"
+    },
+    {
+      "name": "Deadhorse Airport"
+    },
+    {
+      "name": "Barter Island LRRS Airport"
+    },
+    {
+      "name": "Kotzebue Airport"
+    },
+    {
+      "name": "Wainwright Airport"
+    },
+    {
+      "name": "Kaktovik Airport"
+    },
+    {
+      "name": "Point Hope Airport"
+    },
+    {
+      "name": "Kivalina Airport"
+    },
+    {
+      "name": "Noatak Airport"
+    },
+    {
+      "name": "Selawik Airport"
+    }
+  ],
+  "tokens": 1351,
+  "time": 7.061058759689331
+}

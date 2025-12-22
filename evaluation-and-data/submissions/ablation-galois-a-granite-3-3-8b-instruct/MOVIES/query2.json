@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "original_title": "Schindler's List"
+    },
+    {
+      "original_title": "Saving Private Ryan"
+    },
+    {
+      "original_title": "Jaws"
+    },
+    {
+      "original_title": "E.T. the Extra-Terrestrial"
+    },
+    {
+      "original_title": "Raiders of the Lost Ark"
+    },
+    {
+      "original_title": "Jurassic Park"
+    },
+    {
+      "original_title": "Catch Me If You Can"
+    },
+    {
+      "original_title": "The Color Purple"
+    },
+    {
+      "original_title": "Munich"
+    },
+    {
+      "original_title": "Lincoln"
+    }
+  ],
+  "tokens": 1191,
+  "time": 2.6209614276885986
+}

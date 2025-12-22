@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "original_title": "Jailhouse Rock",
+      "start_year": 1957
+    },
+    {
+      "original_title": "The House of the Seven Hawks",
+      "start_year": 1959
+    },
+    {
+      "original_title": "Knights of the Round Table",
+      "start_year": 1953
+    },
+    {
+      "original_title": "The Prisoner of Zenda",
+      "start_year": 1952
+    },
+    {
+      "original_title": "The Adventures of Quentin Durward",
+      "start_year": 1955
+    },
+    {
+      "original_title": "Ten Thousand Bedrooms",
+      "start_year": 1957
+    },
+    {
+      "original_title": "Carbine Williams",
+      "start_year": 1952
+    },
+    {
+      "original_title": "The Great Caruso",
+      "start_year": 1951
+    },
+    {
+      "original_title": "The Last Challenge",
+      "start_year": 1967
+    }
+  ],
+  "tokens": 28799,
+  "time": 104.41198086738586
+}

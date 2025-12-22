@@ -19,4 +19,4 @@ services:
     volumes:
       - ./evaluation-and-data:/evaluation-and-data
     command: >
-      sh -c "python build_ground_truth.py --data-root ./data --ground-root ./ground"
+      sh -c "python build_ground_truth.py --data-root ./data-ablation --ground-root ./ground-ablation"

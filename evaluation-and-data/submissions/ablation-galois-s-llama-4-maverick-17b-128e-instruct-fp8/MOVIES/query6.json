@@ -1,0 +1,94 @@
+{
+  "result_set": [
+    {
+      "original_title": "Jurassic Park",
+      "start_year": 1993,
+      "genre": null,
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 127
+    },
+    {
+      "original_title": "Schindler's List",
+      "start_year": 1993,
+      "genre": "Drama",
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 195
+    },
+    {
+      "original_title": "Schindler's List",
+      "start_year": 1993,
+      "genre": "Biography",
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 195
+    },
+    {
+      "original_title": "The Lost World: Jurassic Park",
+      "start_year": 1997,
+      "genre": null,
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 129
+    },
+    {
+      "original_title": "Amistad",
+      "start_year": 1997,
+      "genre": null,
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 152
+    },
+    {
+      "original_title": "Saving Private Ryan",
+      "start_year": 1998,
+      "genre": "History",
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 169
+    },
+    {
+      "original_title": "A.I. Artificial Intelligence",
+      "start_year": 1999,
+      "genre": null,
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 146
+    },
+    {
+      "original_title": "Catch Me If You Can",
+      "start_year": 1999,
+      "genre": null,
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 141
+    },
+    {
+      "original_title": "Hook",
+      "start_year": 1991,
+      "genre": null,
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 142
+    },
+    {
+      "original_title": "Jurassic Park III",
+      "start_year": 1999,
+      "genre": null,
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 124
+    },
+    {
+      "original_title": "Minority Report",
+      "start_year": 1998,
+      "genre": null,
+      "birth_year": 1946,
+      "death_year": 2018,
+      "runtime_minutes": 145
+    }
+  ],
+  "tokens": 17245,
+  "time": 49.5260910987854
+}

@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "start_year": 1975,
+      "count_star()": 1
+    },
+    {
+      "start_year": 1981,
+      "count_star()": 1
+    },
+    {
+      "start_year": 1982,
+      "count_star()": 1
+    },
+    {
+      "start_year": 1993,
+      "count_star()": 1
+    },
+    {
+      "start_year": 1998,
+      "count_star()": 1
+    },
+    {
+      "start_year": 2002,
+      "count_star()": 2
+    },
+    {
+      "start_year": 2011,
+      "count_star()": 1
+    },
+    {
+      "start_year": 2012,
+      "count_star()": 1
+    },
+    {
+      "start_year": 2015,
+      "count_star()": 1
+    }
+  ],
+  "tokens": 4962,
+  "time": 33.8829071521759
+}

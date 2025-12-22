@@ -1,0 +1,74 @@
+{
+  "result_set": [
+    {
+      "original_title": "Catch Me If You Can",
+      "start_year": 2002
+    },
+    {
+      "original_title": "The Terminal",
+      "start_year": 2004
+    },
+    {
+      "original_title": "War of the Worlds",
+      "start_year": 2005
+    },
+    {
+      "original_title": "Munich",
+      "start_year": 2005
+    },
+    {
+      "original_title": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "start_year": 2008
+    },
+    {
+      "original_title": "War Horse",
+      "start_year": 2011
+    },
+    {
+      "original_title": "Lincoln",
+      "start_year": 2012
+    },
+    {
+      "original_title": "Bridge of Spies",
+      "start_year": 2015
+    },
+    {
+      "original_title": "The Post",
+      "start_year": 2017
+    },
+    {
+      "original_title": "Ready Player One",
+      "start_year": 2018
+    },
+    {
+      "original_title": "West Side Story",
+      "start_year": 2021
+    },
+    {
+      "original_title": "The Fabelmans",
+      "start_year": 2022
+    },
+    {
+      "original_title": "Minority Report",
+      "start_year": 2002
+    },
+    {
+      "original_title": "A.I. Artificial Intelligence",
+      "start_year": 2001
+    },
+    {
+      "original_title": "The Adventures of Tintin",
+      "start_year": 2011
+    },
+    {
+      "original_title": "Super 8",
+      "start_year": 2011
+    },
+    {
+      "original_title": "Jurassic Park III",
+      "start_year": 2001
+    }
+  ],
+  "tokens": 5514,
+  "time": 21.069852113723755
+}
