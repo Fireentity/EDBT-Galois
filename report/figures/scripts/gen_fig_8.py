@@ -2,13 +2,13 @@ import argparse
 import csv
 import json
 import re
-from pathlib import Path
 from collections import Counter
+from pathlib import Path
 from typing import Any, Dict, List, Optional, Union, Tuple
 
+import matplotlib.pyplot as plt
 import pandas as pd
 import seaborn as sns
-import matplotlib.pyplot as plt
 
 SYSTEM_MAPPING = {
     "GALOIS A": ["galois-a-llama"],
@@ -220,7 +220,7 @@ def main():
                 if not gt_file.exists():
                     continue
 
-                #print(f"    [QUERY] {qid}")
+                # print(f"    [QUERY] {qid}")
 
                 gt_data = load_table_from_file(gt_file)
                 sub_data = load_table_from_file(pred_file)

@@ -1,14 +1,14 @@
 import argparse
-import json
-import re
 import csv
+import json
+import math
+import re
 from pathlib import Path
 from typing import Any, Set, Tuple, List
-import math
 
+import matplotlib.pyplot as plt
 import pandas as pd
 import seaborn as sns
-import matplotlib.pyplot as plt
 
 # =========================
 # CONFIG
@@ -22,6 +22,7 @@ SUFFIX_MULTIPLIERS = {
     'm': 1e6, 'million': 1e6,
     'b': 1e9, 'billion': 1e9
 }
+
 
 def normalize_cell(x: Any) -> str:
     s = str(x).replace(",", "").strip().lower()
@@ -39,6 +40,7 @@ def normalize_cell(x: Any) -> str:
         return f"{f:.2f}" if "." in s else f"{f:.0f}"
     except Exception:
         return s
+
 
 # =========================
 # LOAD CELLS
@@ -72,6 +74,7 @@ def load_cells(path: Path) -> Set[str]:
 
     return {normalize_cell(c) for r in rows for c in r}
 
+
 # =========================
 # GALOIS CELL SIMILARITY
 # =========================
@@ -104,6 +107,7 @@ def cells_similar(a: str, b: str) -> bool:
             prev = cur
     return dp[-1] <= k
 
+
 # =========================
 # PRECISION / RECALL (FIG.7)
 # =========================
@@ -121,6 +125,7 @@ def precision_recall_galois(gt: Set[str], pr: Set[str]) -> Tuple[float, float]:
 
     return p_count / len(pr), r_count / len(gt)
 
+
 # =========================
 # MAIN
 # =========================
@@ -128,6 +133,7 @@ def precision_recall_galois(gt: Set[str], pr: Set[str]) -> Tuple[float, float]:
 def get_threshold(name: str) -> float:
     m = FOLDER_PATTERN.search(name)
     return float(m.group(1)) if m else -1.0
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -218,6 +224,7 @@ def main():
     plt.savefig(args.out, dpi=300)
 
     print(f"\n[OK] Plot saved to {args.out.resolve()}")
+
 
 if __name__ == "__main__":
     main()

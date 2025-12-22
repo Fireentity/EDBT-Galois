@@ -3,9 +3,10 @@ import json
 import re
 from pathlib import Path
 from typing import Dict, Optional
+
+import matplotlib.pyplot as plt
 import pandas as pd
 import seaborn as sns
-import matplotlib.pyplot as plt
 
 SYSTEM_MAPPING = {
     "GALOIS A": ["galois-a-llama"],
@@ -144,7 +145,7 @@ def main():
                     continue
 
                 tokens = get_token_count(pred)
-                #print(f"    [QUERY] {qid}  tokens={tokens}")
+                # print(f"    [QUERY] {qid}  tokens={tokens}")
 
                 records.append({
                     "System": sys_name,

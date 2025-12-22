@@ -1,14 +1,14 @@
 import argparse
+import csv
 import json
 import re
-import csv
-from pathlib import Path
 from collections import Counter
+from pathlib import Path
 from typing import Any, List, Tuple
 
+import matplotlib.pyplot as plt
 import pandas as pd
 import seaborn as sns
-import matplotlib.pyplot as plt
 
 FOLDER_PATTERN = re.compile(r"galois-f-(.+)-tau-(\d+)$")
 TARGET_DATASET = "GEO"
@@ -18,6 +18,7 @@ SUFFIX_MULTIPLIERS = {
     "m": 1e6, "million": 1e6,
     "b": 1e9, "billion": 1e9,
 }
+
 
 def normalize_cell(x: Any) -> str:
     s = str(x).strip().lower().replace(",", "")
@@ -36,6 +37,7 @@ def normalize_cell(x: Any) -> str:
         except ValueError:
             pass
     return s
+
 
 def load_table(path: Path) -> List[List[str]]:
     if not path.exists():
@@ -61,6 +63,7 @@ def load_table(path: Path) -> List[List[str]]:
 
     return [[normalize_cell(c) for c in r] for r in rows]
 
+
 def calculate_avg_score(gt: List[List[str]], sub: List[List[str]]) -> float:
     if not gt and not sub:
         return 1.0
@@ -84,6 +87,7 @@ def calculate_avg_score(gt: List[List[str]], sub: List[List[str]]) -> float:
 
     return (f1 + card + tcon) / 3.0
 
+
 def parse_folder(name: str) -> Tuple[str, float] | Tuple[None, None]:
     m = FOLDER_PATTERN.search(name)
     if not m:
@@ -98,6 +102,7 @@ def parse_folder(name: str) -> Tuple[str, float] | Tuple[None, None]:
     elif "MISTRAL" in mod:
         mod = "MISTRAL"
     return mod, tau
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -146,7 +151,7 @@ def main():
                 continue
 
             score = calculate_avg_score(load_table(gt), load_table(pred))
-            #print(f"    [QUERY] {pred.stem}  score={score:.4f}")
+            # print(f"    [QUERY] {pred.stem}  score={score:.4f}")
 
             rows.append({
                 "Model": model,
@@ -192,6 +197,7 @@ def main():
     plt.tight_layout()
     plt.savefig(args.out, dpi=300)
     print(f"\n[OK] Plot saved to {args.out.resolve()}")
+
 
 if __name__ == "__main__":
     main()
