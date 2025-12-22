@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "capital": "Boise"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Nashville"
+    }
+  ],
+  "tokens": 167655,
+  "time": 246.74236178398132
+}

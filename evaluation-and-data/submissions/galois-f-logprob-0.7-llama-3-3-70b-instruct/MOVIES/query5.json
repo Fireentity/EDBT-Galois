@@ -1,0 +1,30 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "startyear": 2008,
+      "genres": "Action,Adventure,Fantasy",
+      "birthyear": 1944
+    },
+    {
+      "originaltitle": "The Adventures of Tintin",
+      "startyear": 2011,
+      "genres": "Animation,Action,Adventure",
+      "birthyear": 1962
+    },
+    {
+      "originaltitle": "War Horse",
+      "startyear": 2011,
+      "genres": "Drama,War",
+      "birthyear": 1946
+    },
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1957
+    }
+  ],
+  "tokens": 3231,
+  "time": 15.992441177368164
+}

@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Tallahassee"
+    },
+    {
+      "capital": "Springfield"
+    },
+    {
+      "capital": "Santa Fe"
+    },
+    {
+      "capital": "Madison"
+    }
+  ],
+  "tokens": 108187,
+  "time": 140.53655314445496
+}

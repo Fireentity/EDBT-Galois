@@ -1,0 +1,39 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Iliamna"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Great Bear Lake"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Great Slave Lake"
+    },
+    {
+      "lake_name": "Oahe"
+    }
+  ],
+  "tokens": 10939,
+  "time": 10.26069974899292
+}

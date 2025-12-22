@@ -1,0 +1,66 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Becharof Lake"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Red Lake"
+    },
+    {
+      "lake_name": "Lake of the Ozarks"
+    },
+    {
+      "lake_name": "Iliamna Lake"
+    },
+    {
+      "lake_name": "Lake Okeechobee"
+    },
+    {
+      "lake_name": "Rainy Lake"
+    },
+    {
+      "lake_name": "Lake of the Woods"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Teshekpuk Lake"
+    },
+    {
+      "lake_name": "Selawik Lake"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Winnebago"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Lake Champlain"
+    }
+  ],
+  "tokens": 3811,
+  "time": 12.250067710876465
+}

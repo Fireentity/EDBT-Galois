@@ -1,0 +1,121 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39461588,
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Texas",
+      "population": 28995881,
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Florida",
+      "population": 21244317,
+      "capital": "Tallahassee"
+    },
+    {
+      "state_name": "New York",
+      "population": 19453561,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12802015,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Illinois",
+      "population": 12880632,
+      "capital": "Springfield"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11650661,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Georgia",
+      "population": 10511131,
+      "capital": "Atlanta"
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 10688901,
+      "capital": "Raleigh"
+    },
+    {
+      "state_name": "Michigan",
+      "population": 10077331,
+      "capital": "Lansing"
+    },
+    {
+      "state_name": "Washington",
+      "population": 7593630,
+      "capital": "Olympia"
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7158024,
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 8938177,
+      "capital": "Trenton"
+    },
+    {
+      "state_name": "Virginia",
+      "population": 8599059,
+      "capital": "Richmond"
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 6892503,
+      "capital": "Boston"
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6732219,
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6892500,
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Missouri",
+      "population": 5988927,
+      "capital": "Jefferson City"
+    },
+    {
+      "state_name": "Maryland",
+      "population": 6042717,
+      "capital": "Annapolis"
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 5590270,
+      "capital": "Saint Paul"
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5758741,
+      "capital": "Denver"
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5027416,
+      "capital": "Columbia"
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 5822564,
+      "capital": "Madison"
+    }
+  ],
+  "tokens": 30616,
+  "time": 98.27925848960876
+}

@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "count(usa_state.capital)": 1
+    }
+  ],
+  "tokens": 2502,
+  "time": 2.938467025756836
+}

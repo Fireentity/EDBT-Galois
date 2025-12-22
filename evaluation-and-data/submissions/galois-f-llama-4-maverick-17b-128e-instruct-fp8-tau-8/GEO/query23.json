@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "capital": "Little Rock"
+    },
+    {
+      "capital": "Denver"
+    },
+    {
+      "capital": "Boise"
+    }
+  ],
+  "tokens": 35829,
+  "time": 69.31175208091736
+}

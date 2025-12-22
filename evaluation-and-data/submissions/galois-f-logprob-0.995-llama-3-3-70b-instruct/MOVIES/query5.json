@@ -1,0 +1,18 @@
+{
+  "result_set": [
+    {
+      "originaltitle": "Lincoln",
+      "startyear": 2012,
+      "genres": "Biography,Drama,History",
+      "birthyear": 1957
+    },
+    {
+      "originaltitle": "Ready Player One",
+      "startyear": 2018,
+      "genres": "Action,Adventure,Sci-Fi",
+      "birthyear": 1971
+    }
+  ],
+  "tokens": 4095,
+  "time": 20.966060876846313
+}

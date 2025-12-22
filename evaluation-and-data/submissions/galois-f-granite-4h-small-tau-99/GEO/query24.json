@@ -1,0 +1,181 @@
+{
+  "result_set": [
+    {
+      "state_name": "California",
+      "population": 39538223,
+      "area_squared_miles": 663267.0
+    },
+    {
+      "state_name": null,
+      "population": 39538223,
+      "area_squared_miles": 663267.0
+    },
+    {
+      "state_name": "Alaska",
+      "population": 582000,
+      "area_squared_miles": 590.0
+    },
+    {
+      "state_name": "Delaware",
+      "population": 563500,
+      "area_squared_miles": 141.0
+    },
+    {
+      "state_name": "Rhode Island",
+      "population": 563500,
+      "area_squared_miles": 98.0
+    },
+    {
+      "state_name": "Vermont",
+      "population": 563500,
+      "area_squared_miles": 69.0
+    },
+    {
+      "state_name": "New Jersey",
+      "population": 563500,
+      "area_squared_miles": 69.0
+    },
+    {
+      "state_name": "Connecticut",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Massachusetts",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Maryland",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Hawaii",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "New Hampshire",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "West Virginia",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Maine",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Indiana",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Kentucky",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Virginia",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "North Carolina",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Ohio",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Missouri",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Wisconsin",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Michigan",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Minnesota",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Iowa",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Illinois",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Kansas",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Nebraska",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "South Dakota",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "North Dakota",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Montana",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Idaho",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    },
+    {
+      "state_name": "Washington",
+      "population": 563500,
+      "area_squared_miles": 56.0
+    }
+  ],
+  "tokens": 5009,
+  "time": 40.66459250450134
+}

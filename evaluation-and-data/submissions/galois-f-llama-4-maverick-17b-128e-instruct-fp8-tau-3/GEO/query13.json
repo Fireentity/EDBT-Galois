@@ -1,0 +1,21 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Saint Clair"
+    },
+    {
+      "lake_name": "St Clair Lake"
+    }
+  ],
+  "tokens": 36212,
+  "time": 59.20116400718689
+}

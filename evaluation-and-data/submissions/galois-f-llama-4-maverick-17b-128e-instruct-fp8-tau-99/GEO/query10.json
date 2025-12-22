@@ -1,0 +1,102 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Wallula"
+    },
+    {
+      "lake_name": "Lake Chelan"
+    },
+    {
+      "lake_name": "Lake Mille Lacs"
+    },
+    {
+      "lake_name": "Lake Winnibigoshish"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Lake Winnebago"
+    },
+    {
+      "lake_name": "Fort Peck Lake"
+    },
+    {
+      "lake_name": "Lake Erie"
+    },
+    {
+      "lake_name": "Lake Oahe"
+    },
+    {
+      "lake_name": "Lake Sharpe"
+    },
+    {
+      "lake_name": "Lake Ozette"
+    },
+    {
+      "lake_name": "Lake Tahoe"
+    },
+    {
+      "lake_name": "Lake Red"
+    },
+    {
+      "lake_name": "Lake Coeur d'Alene"
+    },
+    {
+      "lake_name": "Lake Othello is not valid, using Lake Rainy instead"
+    },
+    {
+      "lake_name": "Lake Leelanau"
+    },
+    {
+      "lake_name": "Lake Francis Case"
+    },
+    {
+      "lake_name": "Lake Guntersville"
+    },
+    {
+      "lake_name": "Lake Ontario"
+    },
+    {
+      "lake_name": "Lake Mead"
+    },
+    {
+      "lake_name": "Lake Athabasca"
+    },
+    {
+      "lake_name": "Rainy Lake"
+    },
+    {
+      "lake_name": "Lake Pend Oreille"
+    },
+    {
+      "lake_name": "Lake Powell"
+    },
+    {
+      "lake_name": "Lake Superior"
+    },
+    {
+      "lake_name": "Lake Michigan"
+    },
+    {
+      "lake_name": "Lake Huron"
+    },
+    {
+      "lake_name": "Lake Sakakawea"
+    },
+    {
+      "lake_name": "Lake Fort Peck"
+    },
+    {
+      "lake_name": "Lake Texoma"
+    },
+    {
+      "lake_name": "Lake Iliamna"
+    },
+    {
+      "lake_name": "Flathead Lake"
+    }
+  ],
+  "tokens": 6203,
+  "time": 15.524354696273804
+}

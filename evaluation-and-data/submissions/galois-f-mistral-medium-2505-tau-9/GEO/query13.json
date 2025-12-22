@@ -1,0 +1,24 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Lake Gogebic"
+    },
+    {
+      "lake_name": "Lake Charlevoix"
+    },
+    {
+      "lake_name": "Lake St. Clair"
+    },
+    {
+      "lake_name": "Houghton Lake"
+    },
+    {
+      "lake_name": "Burt Lake"
+    },
+    {
+      "lake_name": "Mullet Lake"
+    }
+  ],
+  "tokens": 3065,
+  "time": 6.454993963241577
+}

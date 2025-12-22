@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "avg(usa_state.population)": 6521277.48
+    }
+  ],
+  "tokens": 26174,
+  "time": 83.07684516906738
+}

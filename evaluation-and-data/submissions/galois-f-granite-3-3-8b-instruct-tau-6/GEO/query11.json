@@ -1,0 +1,42 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "Nebraska"
+    },
+    {
+      "usa_state_traversed": "Venezuela"
+    },
+    {
+      "usa_state_traversed": "Anzoategui"
+    },
+    {
+      "usa_state_traversed": "Minnesota"
+    },
+    {
+      "usa_state_traversed": "Colorado, Utah, Wyoming"
+    },
+    {
+      "usa_state_traversed": "Alaska"
+    },
+    {
+      "usa_state_traversed": "Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi"
+    },
+    {
+      "usa_state_traversed": "Amazonas (Brazil)"
+    },
+    {
+      "usa_state_traversed": "null"
+    },
+    {
+      "usa_state_traversed": "Arizona"
+    },
+    {
+      "usa_state_traversed": "Montana"
+    },
+    {
+      "usa_state_traversed": "None"
+    }
+  ],
+  "tokens": 23702,
+  "time": 23.869274616241455
+}

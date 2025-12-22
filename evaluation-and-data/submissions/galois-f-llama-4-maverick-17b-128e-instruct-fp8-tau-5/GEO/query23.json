@@ -1,0 +1,27 @@
+{
+  "result_set": [
+    {
+      "capital": "Jackson"
+    },
+    {
+      "capital": "Helena"
+    },
+    {
+      "capital": "Lincoln"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Columbia"
+    },
+    {
+      "capital": "Pierre"
+    },
+    {
+      "capital": "Richmond"
+    }
+  ],
+  "tokens": 158941,
+  "time": 240.85305523872375
+}

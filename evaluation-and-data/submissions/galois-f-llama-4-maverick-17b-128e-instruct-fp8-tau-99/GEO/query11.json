@@ -1,0 +1,45 @@
+{
+  "result_set": [
+    {
+      "usa_state_traversed": "Colorado, Utah, Arizona, Nevada, California"
+    },
+    {
+      "usa_state_traversed": "New York, Pennsylvania, New Jersey, Delaware, Maryland, Washington D.C., Virginia, North Carolina, South Carolina, Georgia, Alabama, Mississippi, Tennessee, Kentucky, Illinois, Indiana, Ohio, West Virginia"
+    },
+    {
+      "usa_state_traversed": "New Mexico, Texas"
+    },
+    {
+      "usa_state_traversed": "Wisconsin, Minnesota, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Louisiana"
+    },
+    {
+      "usa_state_traversed": "Montana, North Dakota, South Dakota, Nebraska, Iowa, Kansas, Missouri"
+    },
+    {
+      "usa_state_traversed": "Oregon, Washington"
+    },
+    {
+      "usa_state_traversed": "Wyoming, Montana, North Dakota, South Dakota, Nebraska, Iowa, Kansas, Missouri"
+    },
+    {
+      "usa_state_traversed": "Montana, Idaho, Washington"
+    },
+    {
+      "usa_state_traversed": "Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi"
+    },
+    {
+      "usa_state_traversed": "Wyoming, Montana, Idaho"
+    },
+    {
+      "usa_state_traversed": "Pennsylvania, Ohio, West Virginia, Kentucky, Indiana, Illinois"
+    },
+    {
+      "usa_state_traversed": "Colorado, Kansas, Missouri, Arkansas, Oklahoma, Texas"
+    },
+    {
+      "usa_state_traversed": "British Columbia, Washington, Oregon"
+    }
+  ],
+  "tokens": 4569,
+  "time": 6.563830614089966
+}

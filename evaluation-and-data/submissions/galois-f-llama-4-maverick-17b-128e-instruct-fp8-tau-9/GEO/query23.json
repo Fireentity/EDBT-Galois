@@ -1,0 +1,15 @@
+{
+  "result_set": [
+    {
+      "capital": "Juneau"
+    },
+    {
+      "capital": "Carson City"
+    },
+    {
+      "capital": "Salem"
+    }
+  ],
+  "tokens": 36103,
+  "time": 67.96067976951599
+}

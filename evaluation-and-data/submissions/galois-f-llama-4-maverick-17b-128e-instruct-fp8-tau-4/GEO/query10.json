@@ -1,0 +1,63 @@
+{
+  "result_set": [
+    {
+      "lake_name": "Tahoe"
+    },
+    {
+      "lake_name": "Erie"
+    },
+    {
+      "lake_name": "Huron"
+    },
+    {
+      "lake_name": "Salton Sea"
+    },
+    {
+      "lake_name": "Okeechobee"
+    },
+    {
+      "lake_name": "Athabasca"
+    },
+    {
+      "lake_name": "Oahe"
+    },
+    {
+      "lake_name": "Superior"
+    },
+    {
+      "lake_name": "Winnipeg"
+    },
+    {
+      "lake_name": "Mead"
+    },
+    {
+      "lake_name": "Ontario"
+    },
+    {
+      "lake_name": "Great Salt Lake"
+    },
+    {
+      "lake_name": "Naknek"
+    },
+    {
+      "lake_name": "Red Lake (Beltrami County, Minnesota)"
+    },
+    {
+      "lake_name": "Red Lake (Minnesota)"
+    },
+    {
+      "lake_name": "Becharof"
+    },
+    {
+      "lake_name": "Michigan"
+    },
+    {
+      "lake_name": "Ilamna"
+    },
+    {
+      "lake_name": "Powell"
+    }
+  ],
+  "tokens": 13617,
+  "time": 14.227721214294434
+}

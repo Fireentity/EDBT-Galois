@@ -1,0 +1,22 @@
+{
+  "result_set": [
+    {
+      "state_name": "Texas",
+      "capital": "Austin"
+    },
+    {
+      "state_name": "Nevada",
+      "capital": "Carson City"
+    },
+    {
+      "state_name": "California",
+      "capital": "Sacramento"
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "St. Paul"
+    }
+  ],
+  "tokens": 8042,
+  "time": 7.486308336257935
+}

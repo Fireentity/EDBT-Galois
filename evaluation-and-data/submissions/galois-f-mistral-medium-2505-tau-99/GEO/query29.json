@@ -1,0 +1,108 @@
+{
+  "result_set": [
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.3,
+      "population": 11536504
+    },
+    {
+      "state_name": "Indiana",
+      "capital": "Indianapolis",
+      "density": 181.0,
+      "population": 6483802
+    },
+    {
+      "state_name": "Tennessee",
+      "capital": "Nashville",
+      "density": 153.9,
+      "population": 6549352
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 203.0,
+      "population": 9535483
+    },
+    {
+      "state_name": "Georgia",
+      "capital": "Atlanta",
+      "density": 169.5,
+      "population": 9687653
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 840.2,
+      "population": 6547629
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 202.6,
+      "population": 8001024
+    },
+    {
+      "state_name": "Michigan",
+      "capital": "Lansing",
+      "density": 174.8,
+      "population": 9883640
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 596.3,
+      "population": 5773552
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 284.3,
+      "population": 12702379
+    },
+    {
+      "state_name": "Illinois",
+      "capital": "Springfield",
+      "density": 231.1,
+      "population": 12830632
+    },
+    {
+      "state_name": "Minnesota",
+      "capital": "Saint Paul",
+      "density": 67.1,
+      "population": 5303925
+    },
+    {
+      "state_name": "Missouri",
+      "capital": "Jefferson City",
+      "density": 87.9,
+      "population": 5988927
+    },
+    {
+      "state_name": "North Carolina",
+      "capital": "Raleigh",
+      "density": 196.0,
+      "population": 9535483
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "density": 103.0,
+      "population": 6724540
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.3,
+      "population": 11536504
+    },
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 202.6,
+      "population": 8001024
+    }
+  ],
+  "tokens": 12233,
+  "time": 63.81722927093506
+}

@@ -1,0 +1,46 @@
+{
+  "result_set": [
+    {
+      "state_name": "New York",
+      "population": 19453560,
+      "capital": "Albany"
+    },
+    {
+      "state_name": "Pennsylvania",
+      "population": 12802833,
+      "capital": "Harrisburg"
+    },
+    {
+      "state_name": "Ohio",
+      "population": 11799448,
+      "capital": "Columbus"
+    },
+    {
+      "state_name": "Arizona",
+      "population": 7151502,
+      "capital": "Phoenix"
+    },
+    {
+      "state_name": "Colorado",
+      "population": 5758736,
+      "capital": "Denver"
+    },
+    {
+      "state_name": "Tennessee",
+      "population": 6829127,
+      "capital": "Nashville"
+    },
+    {
+      "state_name": "Indiana",
+      "population": 6732219,
+      "capital": "Indianapolis"
+    },
+    {
+      "state_name": "South Carolina",
+      "population": 5118442,
+      "capital": "Columbia"
+    }
+  ],
+  "tokens": 33770,
+  "time": 37.03875207901001
+}

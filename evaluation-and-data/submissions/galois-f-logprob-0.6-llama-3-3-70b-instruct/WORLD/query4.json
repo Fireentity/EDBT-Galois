@@ -1,0 +1,69 @@
+{
+  "result_set": [
+    {
+      "region": "Polynesia"
+    },
+    {
+      "region": "Europe"
+    },
+    {
+      "region": "British Islands"
+    },
+    {
+      "region": "North America"
+    },
+    {
+      "region": "Northern Europe"
+    },
+    {
+      "region": "Asia"
+    },
+    {
+      "region": "Caribbean"
+    },
+    {
+      "region": "Central Africa"
+    },
+    {
+      "region": "Southern Africa"
+    },
+    {
+      "region": "Eastern Africa"
+    },
+    {
+      "region": "Africa"
+    },
+    {
+      "region": "Middle East"
+    },
+    {
+      "region": "Oceania"
+    },
+    {
+      "region": "South America"
+    },
+    {
+      "region": "Eastern Asia"
+    },
+    {
+      "region": "Southern Europe"
+    },
+    {
+      "region": "Western Europe"
+    },
+    {
+      "region": "Central America"
+    },
+    {
+      "region": "Southern and Central Asia"
+    },
+    {
+      "region": "Western Africa"
+    },
+    {
+      "region": "Southeast Asia"
+    }
+  ],
+  "tokens": 96561,
+  "time": 395.10954761505127
+}

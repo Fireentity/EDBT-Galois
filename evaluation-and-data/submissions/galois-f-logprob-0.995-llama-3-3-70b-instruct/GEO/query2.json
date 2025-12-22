@@ -1,0 +1,72 @@
+{
+  "result_set": [
+    {
+      "city_name": "Los Angeles"
+    },
+    {
+      "city_name": "Phoenix"
+    },
+    {
+      "city_name": "San Antonio"
+    },
+    {
+      "city_name": "Austin"
+    },
+    {
+      "city_name": "Fort Worth"
+    },
+    {
+      "city_name": "Charlotte"
+    },
+    {
+      "city_name": "Memphis"
+    },
+    {
+      "city_name": "Detroit"
+    },
+    {
+      "city_name": "El Paso"
+    },
+    {
+      "city_name": "Seattle"
+    },
+    {
+      "city_name": "Denver"
+    },
+    {
+      "city_name": "Nashville"
+    },
+    {
+      "city_name": "Portland"
+    },
+    {
+      "city_name": "Las Vegas"
+    },
+    {
+      "city_name": "Louisville"
+    },
+    {
+      "city_name": "Albuquerque"
+    },
+    {
+      "city_name": "Tucson"
+    },
+    {
+      "city_name": "New Orleans"
+    },
+    {
+      "city_name": "Pittsburgh"
+    },
+    {
+      "city_name": "St. Louis"
+    },
+    {
+      "city_name": "Minneapolis"
+    },
+    {
+      "city_name": "Tulsa"
+    }
+  ],
+  "tokens": 23789,
+  "time": 112.79777836799622
+}

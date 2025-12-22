@@ -1,0 +1,36 @@
+{
+  "result_set": [
+    {
+      "state_name": "Virginia",
+      "capital": "Richmond",
+      "density": 214.1,
+      "population": 8531758
+    },
+    {
+      "state_name": "Maryland",
+      "capital": "Annapolis",
+      "density": 596.0,
+      "population": 6042768
+    },
+    {
+      "state_name": "Massachusetts",
+      "capital": "Boston",
+      "density": 840.0,
+      "population": 6892503
+    },
+    {
+      "state_name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "density": 285.3,
+      "population": 12800987
+    },
+    {
+      "state_name": "Ohio",
+      "capital": "Columbus",
+      "density": 282.5,
+      "population": 11689400
+    }
+  ],
+  "tokens": 11842,
+  "time": 12.37818455696106
+}

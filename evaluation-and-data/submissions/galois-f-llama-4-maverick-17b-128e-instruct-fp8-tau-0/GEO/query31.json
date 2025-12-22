@@ -1,0 +1,16 @@
+{
+  "result_set": [
+    {
+      "state_name": "Arizona",
+      "capital": "Phoenix",
+      "population": 7278717
+    },
+    {
+      "state_name": "Washington",
+      "capital": "Olympia",
+      "population": 7535401
+    }
+  ],
+  "tokens": 12681,
+  "time": 13.73204755783081
+}

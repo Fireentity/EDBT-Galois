@@ -1,0 +1,9 @@
+{
+  "result_set": [
+    {
+      "count(DISTINCT country.government_form)": 1
+    }
+  ],
+  "tokens": 2133,
+  "time": 19.644746780395508
+}
