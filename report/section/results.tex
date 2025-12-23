@@ -16,7 +16,7 @@ different LLMs and compare the overall performance of NL versus SQL strategies
 
 \paragraph*{Exp-2. Impact of retrieved values.}
 
-[presidents, temporal]
+Table~\ref{tab:temporal-results} shows that our experiments confirm the qualitative trend observed in the original work: queries about more \emph{recent} presidents attain higher AVG-Scores than those about \emph{past} presidents, and splitting the evaluation into \emph{Recent}, \emph{Past}, and \emph{All-Time} makes this temporal effect evident. At a high level, the NL interface benefits the most in our setting, yielding systematically higher quality than what is reported in the original table, whereas the SQL interface becomes noticeably weaker, suggesting that enforcing a structured query format can be detrimental when the model already encodes popular entities reasonably well. In contrast, all Galois variants in Table~\ref{tab:temporal-results} perform consistently worse than their counterparts in the original paper and lose a substantial fraction of their claimed advantage over the baselines, which indicates that the gains attributed to Galois are sensitive to implementation details and dataset differences, especially when queries target less popular or older presidential data. Overall, the gap between recent and past queries remains visible but is smaller than originally reported, hinting that the temporal bias of current LLMs---while still present in Table~\ref{tab:temporal-results}---is less pronounced in our reproduction and may strongly depend on the particular presidents and time ranges used for evaluation.
 
 \paragraph*{Exp-3. Impact of Complexity in the Query.}
 
@@ -102,8 +102,25 @@ A clear behavioral correlation also emerges within the same model families: the 
 Moreover, the weak performance of Galois WO can be traced back to its "no pushdown" behavior: by design, the pipeline removes (or fails to include) WHERE predicates before the LLM call and relies on deterministic filtering later in DuckDB, which often strips the prompt of the very constraints that make the query semantically meaningful and "searchable" for the model (see Figures~\ref{fig:costs-granite-4h-small}--\ref{fig:costs-granite-3-3-8b} in the \texttt{figures} folder). As a result, the LLM is frequently asked to solve an underconstrained enumeration task (e.g., "list all movies") rather than a targeted retrieval task (e.g., "list movies directed by Steven Spielberg"), which inflates token usage and still does not guarantee that the relevant subset will be covered before the model stops producing new items. This implicit assumption—"if we enumerate enough, the desired tuples will eventually appear and will then be filtered afterward"—only holds sporadically in practice and tends to work mainly for highly salient entities, while for less famous facts partial enumeration yields both higher cost and systematic recall loss. In addition, WO relies on a KeyScan-style retrieval strategy, which is inherently token-expensive because it performs a two-phase process: it first iteratively extracts many candidate primary keys (often requiring multiple rounds), and then issues additional per-key prompts to materialize full tuples, multiplying the number and length of LLM interactions. This can generate a large volume of individually high-quality tuples (i.e., internally coherent and factually plausible records), but in the absence of pushed-down predicates most of these tuples do not satisfy the original conditions and are therefore discarded during post-filtering, meaning the extra tokens buy coverage over a broad space rather than useful matched results. Consequently, while KeyScan can increase the chance of eventually retrieving a specific target tuple, in WO it often worsens the overall trade-off by dramatically increasing token consumption without reliably improving the final set of tuples that survive filtering, as illustrated by the steep token growth for Galois WO across models in Figures~\ref{fig:costs-granite-4h-small}, \ref{fig:costs-llama-3-3-70b}, \ref{fig:costs-llama-4-maverick}, and \ref{fig:costs-granite-3-3-8b}.
 
 \paragraph*{Exp-4. Impact of LLMs parameters.}
+Figure~\ref{fig:precision-recall-logprob} reports the average Precision and Recall of our Galois implementation when varying the logprob threshold $p$ used to filter generated tuples.
+In line with the reference paper, increasing $p$ systematically improves precision while degrading recall, confirming that more conservative thresholds discard many low-confidence but sometimes correct tuples.
+For instance, as $p$ moves from $0.6$ to $1.0$, precision increases from roughly $0.74$ to $0.80$, whereas recall drops from about $0.37$ to $0.20$, yielding a markedly more selective but less complete result set.
+
+Quantitatively, our reproduction shows that precision is relatively stable in the intermediate range ($p \in [0.7,0.9]$), fluctuating only between $0.76$ and $0.78$, while recall remains close to $0.37$ in the same interval, suggesting that moderate thresholds already filter most clearly wrong tuples without severely harming coverage.
+The steep recall loss at $p = 1.0$ indicates that extremely strict filtering is detrimental for downstream metrics such as F1-Cell, and it suggests that the best trade-off for our setup lies around $p = 0.8$--$0.9$, where precision gains are marginal compared to the substantial recall sacrifice at $p = 1.0$.
 
 \paragraph*{Exp-5. Evolution of Prompt Size.}
+
+Table~\ref{tab:prompt-size-comparison} reports the results for all queries from Exp-1 across the three Galois variants.
+Our reproduction confirms that push-down optimizations significantly reduce the size of the prompt across iterations.
+Both Galois A and Galois F require a much smaller context compared to the unoptimized Galois $\emptyset$.
+Specifically, we observe that the average total input tokens across all iterations drops from 60,000 in Galois $\emptyset$ to 5,200 in Galois A and 3,100 in Galois F.
+These figures closely track the original paper's findings ($63{,}405 \to 5{,}137 \to 2{,}930$), although our unoptimized variant consumes slightly fewer tokens overall ($-5.37\%$) while our optimized variants consume marginally more ($+1.23\%$ and $+5.80\%$ respectively).
+
+Regarding convergence, our results show a consistently lower average number of iterations per query compared to the reference values across all variants (e.g., $6.1$ vs.\ $6.82$ for Galois $\emptyset$), suggesting a slightly faster convergence in our environment.
+Notably, the optimized versions of Galois reach the maximum iteration limit ($maxIter=10$) for only five queries total (2 for Galois A, 3 for Galois F), exactly matching the aggregate count of five queries reported in the original work (1 for Galois A, 4 for Galois F).
+In contrast, the unoptimized Galois $\emptyset$ frequently exceeds this limit, hitting it for 25 queries in our experiments compared to 37 in the original study.
+
 
 \paragraph*{Exp-6. Threshold Setup.}
 
@@ -237,15 +254,61 @@ the direction of the effects highlighted by the Nemenyi post-hoc test and to sho
     \label{fig:f1-tokens-side}
 \end{figure}
 
+
+
 \subsection{Ablation Study}
 
-[we noticed problems with how the datasets were structured and aimed to improve them in order to meaningfully also improve the sytem performance. below are the datasets and the results of the experiments for each ]
+During development, we found that some benchmark schemas contained ambiguous design choices that could hinder reliable extraction; we therefore introduced corrected versions of the datasets and reran the evaluation, reporting the results for each dataset below.
+
+All reported scores are averaged over the full set of LLMs used in our experiments (listed in the experimental setup), so each dataset result reflects mean performance across models rather than a single-model outcome.
 
 \paragraph*{Movies Dataset}
 The original dataset mixes conceptually distinct entities (movie facts, director facts, and multi-valued genres) into a single \texttt{movies} table.
 in the Galois settings, this denormalization and ambiguous attribute semantics increase the likelihood of incomplete or incorrect extractions.
 To yield a clearer relational structure that better matches the semantics expected by the system and reduces confusion for the LLM during tuple generation, we normalized the schema by separating director attributes into \texttt{target.directors(director, birthyear, deathyear)} and representing the many-to-many relationship between movies and genres as \texttt{target.moviegenres(primarytitle, genre)}, while keeping \texttt{target.movies} focused on movie-level attributes and the director identifier (the name) only.
 Consecutively, we also updated the queries and the data required for the generation of the ground truth accordingly.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+\textsc{Metric}
+& \multicolumn{2}{c}{Galois$_S$}
+& \multicolumn{2}{c}{Galois$_A$}
+& \multicolumn{2}{c}{Galois$_F$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& Org. & Corr. & Org. & Corr. & Org. & Corr. \\
+\midrule
+F1-Cell
+& 0.344 & 0.298
+& 0.377 & 0.307
+& 0.389 & 0.384 \\
+Cardinality
+& 0.536 & 0.428
+& 0.617 & 0.461
+& 0.566 & 0.473 \\
+Tuple Constr.
+& 0.219 & 0.189
+& 0.232 & 0.218
+& 0.205 & 0.188 \\
+AVG-Score
+& 0.366 & 0.305
+& 0.409 & 0.329
+& 0.387 & 0.348 \\
+\#Tokens (K)
+& 23.69 & 40.72
+& 22.04 & 43.19
+& 82.79 & 246.69 \\
+Avg Time
+& 10.20 & 16.68
+& 12.66 & 24.65
+& 37.57 & 79.34 \\
+\bottomrule
+\end{tabular}
+\caption{Results on the MOVIES dataset for original and corrected Galois variants.}
+\label{tab:galois-ab-movies}
+\end{table}
+
 
 
 \paragraph*{Flight-2 Dataset}
@@ -254,6 +317,46 @@ surrogate keys that are not semantically grounded (and may not be referenced con
 Accordingly, we removed \texttt{uid} and normalized the keys toward natural identifiers by defining \texttt{usa\_airline\_companies} with \texttt{airline} as the key (and retaining \texttt{callsign} as an attribute), while also aligning attribute types by storing \texttt{airline} as a string rather than an integer-coded value. Another chnage was the removal of \texttt{country} from \texttt{usa\_airports} since all entries are in the USA, making the attribute redundant.
 In the same spirit, we fixed other key/identifier choices that were semantically implausible for this scenario (e.g., using \texttt{city} as the key of \texttt{usa\_airports}) by switching to \texttt{airport\_code} as the key, and we revised \texttt{usa\_flights} to use string-based identifiers and a composite key (\texttt{airline}, \texttt{departure\_airport}, \texttt{destination\_airport}).
 
+\begin{table}[t]
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+\textsc{Metric}
+& \multicolumn{2}{c}{Galois$_S$}
+& \multicolumn{2}{c}{Galois$_A$}
+& \multicolumn{2}{c}{Galois$_F$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& Org. & Corr. & Org. & Corr. & Org. & Corr. \\
+\midrule
+F1-Cell
+& 0.583 & 0.500
+& 0.533 & 0.467
+& 0.267 & 0.200 \\
+Cardinality
+& 1.000 & 1.000
+& 1.000 & 1.000
+& 0.600 & 0.733 \\
+Tuple Constr.
+& 0.583 & 0.500
+& 0.533 & 0.467
+& 0.267 & 0.200 \\
+AVG-Score
+& 0.722 & 0.667
+& 0.689 & 0.644
+& 0.378 & 0.378 \\
+\#Tokens (K)
+& 4.53 & 4.45
+& 3.91 & 3.72
+& 65.26 & 11.34 \\
+Avg Time
+& 3.51 & 3.99
+& 4.18 & 3.95
+& 83.62 & 11.23 \\
+\bottomrule
+\end{tabular}
+\caption{Results on the FLIGHT-2 dataset for original and ablation Galois variants.}
+\label{tab:galois-ab-flight2}
+\end{table}
 
 
 \paragraph*{Flight-4 Dataset}
@@ -261,3 +364,49 @@ The original schema relied on several artificial identifiers (e.g., \texttt{alid
 Similar to the previous dataset, aritificial keys and ill-typed identifiers provide weak anchors for the model and can lead to brittle or hallucinated joins and records.
 Accordingly, we removed these surrogate IDs from the tables, retained the natural identifiers already present in the data (notably \texttt{iata}/\texttt{icao} codes for airlines and airports), and simplified the routes relation to a semantically meaningful representation \texttt{departure\_airport, destination\_airport, airline\_iata, hascode\_share)} whose composite key matches the real-world notion of a route rather than an arbitrary \texttt{rid}.
 Finally, we aligned attribute domains with their intended meaning (e.g., modeling \texttt{active} and \texttt{has\_codeshare} as booleans instead of free-form strings, and removing redundant airport code fields such as \texttt{dst\_ap}/\texttt{src\_ap} that duplicate the same identifier in two representations).
+
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lcccccc}
+\toprule
+\textsc{Metric}
+& \multicolumn{2}{c}{Galois$_S$}
+& \multicolumn{2}{c}{Galois$_A$}
+& \multicolumn{2}{c}{Galois$_F$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& Org. & Corr. & Org. & Corr. & Org. & Corr. \\
+\midrule
+F1-Cell
+& 0.127 & 0.078
+& 0.143 & 0.098
+& 0.191 & 0.156 \\
+Cardinality
+& 0.514 & 0.479
+& 0.532 & 0.500
+& 0.528 & 0.408 \\
+Tuple Constr.
+& 0.083 & 0.064
+& 0.068 & 0.018
+& 0.069 & 0.052 \\
+AVG-Score
+& 0.242 & 0.207
+& 0.248 & 0.205
+& 0.263 & 0.205 \\
+\#Tokens (K)
+& 11.29 & 10.48
+& 9.66 & 9.50
+& 78.59 & 60.99 \\
+Avg Time
+& 15.28 & 14.88
+& 17.10 & 16.50
+& 57.79 & 42.85 \\
+\bottomrule
+\end{tabular}
+\caption{Results on the FLIGHT-4 dataset for original and ablation Galois variants.}
+\label{tab:galois-ab-flight4}
+\end{table}
+
+Across Tables~\ref{tab:galois-ab-movies},~\ref{tab:galois-ab-flight2}, and~\ref{tab:galois-ab-flight4}, the corrected/ablated schemas generally lead to worse quality than the original versions, i.e., the intended cleanup did not improve the extracted results in our current setup.
+This degradation may be caused by issues in our reproduction (e.g., implementation details, prompt/schema handling, or pipeline interactions with the modified databases), but it may also be explained by other factors unrelated to the schema changes themselves.
+To reduce speculation, a natural next step is to repeat the same analysis on an unseen database (new schema and queries, ideally with newly built ground truth), so we can better rule out overtraining assumptions.
