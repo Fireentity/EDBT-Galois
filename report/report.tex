@@ -72,7 +72,10 @@
 %% Abstract & keywords
 %% -------------------------------------------------
   \begin{abstract}
-    This report describes the system developed by Team BASETTE for the Main Path project of the Graph Databases course: Reproducibility of Galois.
+    This work presents a reproducibility study of Galois, a system that treats large language models (LLMs) as a storage layer queried through SQL and natural language (NL) to obtain fully structured result tables. The study reimplements and extends the baselines and systems variants of Galois in a fully containerized Python stack.
+The reproduced system is evaluated on the official internal-knowledge benchmarks using the same metrics as the original work, including F1-Cell, cardinality, and tuple-level correctness, and is tested across a broader set of modern foundation models than those originally reported.
+Quantitative results show that, while SQL-based strategies do not consistently dominate NL prompting as strongly as in the original paper, the overall quality--cost trends remain comparable and highlight similar trade-offs between completeness and token usage. Beyond reproducing the baseline behavior, the implementation is designed as a modular platform that already anticipates logical and physical optimization hooks, structured schema derivation via DuckDB, and a study on the normalizaing of the evaluation datasets.
+
   \end{abstract}
 
   \begin{keywords}
