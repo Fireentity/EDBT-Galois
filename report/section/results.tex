@@ -51,26 +51,26 @@ Avg Time & 11.9 & 120.0 & 6.61 & 61.4 & 38.0 & 1460.0 & 8.81 & 120.5 & 10.8 & 13
 
 
 \begin{table}[h]
+    \centering
     \caption{AVG-Score of different LLMs. In bold the best results.}
     \label{tab:llms}
-    \begin{adjustwidth}{-1.5cm}{-1.5cm}
-        \centering
-        \begin{tabular}{|l|c|c|c|c|c|c|}
-        \hline
-        LLM & NL & SQL & GALOIS WO & GALOIS A & GALOIS S & GALOIS F \\
-        \hline
-        Granite 3.3 8B & 0.263 & 0.365 & N/A & 0.348 & 0.354 & \textbf{0.374} \\ \hline
-        Granite 4H & 0.431 & 0.425 & N/A & 0.415 & 0.419 & \textbf{0.462} \\ \hline
-        LLaMa 3.3 70B & 0.445 & \textbf{0.491} & 0.227 & 0.465 & 0.460 & 0.393 \\ \hline
-        LLaMa 4 Maverick & 0.433 & 0.410 & 0.313 & 0.518 & \textbf{0.520} & 0.485 \\ \hline
-        Mistral Medium & 0.515 & 0.504 & N/A & \textbf{0.544} & 0.529 & 0.540 \\ \hline
+        \begin{tabular}{lcccccc}
+            \toprule
+            \textbf{LLM} & \textbf{NL} & \textbf{SQL} & \textbf{GALOIS WO} & \textbf{GALOIS A} & \textbf{GALOIS S} & \textbf{GALOIS F} \\
+            \midrule
+            Granite 3.3 8B      & 0.263 & 0.365 & N/A   & 0.348 & 0.354 & \textbf{0.374} \\
+            Granite 4H          & 0.431 & 0.425 & N/A   & 0.415 & 0.419 & \textbf{0.462} \\
+            LLaMa 3.3 70B       & 0.408 & 0.422 & 0.206 & \textbf{0.430} & 0.420 & 0.355 \\
+            LLaMa 4 Maverick    & 0.433 & 0.410 & 0.313 & 0.518 & \textbf{0.520} & 0.485 \\
+            Mistral Medium      & 0.515 & 0.504 & N/A   & \textbf{0.544} & 0.529 & 0.540 \\
+            \bottomrule
         \end{tabular}
-    \end{adjustwidth}
 \end{table}
+
 
 The quantitative results, summarized in Table \ref{tab:llms}, confirm the central thesis of the original work: employing database-style optimizations enhances the quality of structured data extraction compared to standard prompting methods. The \textit{Galois} framework generally outperforms both the NL and SQL baselines. For instance, with the Granite 3.3 8B model, the fully optimized \textit{Galois F} configuration achieved an AVG-Score of 0.374, representing a substantial improvement over the NL baseline (0.263) and direct SQL execution (0.365). This aligns with the expectation that \textit{Galois} successfully mitigates the quality challenges inherent in LLM-based query execution by balancing cost and contextual understanding. Similarly, the Granite 4H model demonstrated a clear preference for the \textit{Galois F} strategy (0.462), surpassing its NL (0.431) and SQL (0.425) counterparts.
 
-A critical finding from our reproducibility, highlighted in Table \ref{tab:llms}, is the severe performance penalty associated with unoptimized execution. The \textit{Galois WO} configuration consistently yielded the lowest scores among all tested methods. For LLaMa 3.3 70B, \textit{Galois WO} dropped to a score of 0.227, far below the SQL baseline of 0.491. This stark contrast confirms that adhering strictly to conventional execution without LLM-specific logical planning—such as operator pushdowns—fails to generate high-quality results. However, our experiments also revealed nuances that diverge from the generalization that \textit{Galois F} is invariably the optimal strategy. While \textit{Galois F} was indeed superior for the Granite family, other models exhibited different preferences. For Mistral Medium, the \textit{Galois A} configuration yielded the highest score of 0.544, marginally outperforming \textit{Galois F} (0.540). Finally, LLaMa 3.3 70B presented an anomaly where direct SQL execution (0.491) outperformed all \textit{Galois} variants, indicating that highly capable models may sometimes bypass the need for external plan optimization.
+A critical finding from our reproducibility, highlighted in Table \ref{tab:llms}, is the severe performance penalty associated with unoptimized execution. The \textit{Galois WO} configuration consistently yielded the lowest scores among all tested methods. For LLaMa 3.3 70B, \textit{Galois WO} dropped to a score of 0.206, far below the SQL baseline of 0.422. This stark contrast confirms that adhering strictly to conventional execution without LLM-specific logical planning—such as operator pushdowns—fails to generate high-quality results. However, our experiments also revealed nuances that diverge from the generalization that \textit{Galois F} is invariably the optimal strategy. While \textit{Galois F} was indeed superior for the Granite family, other models exhibited different preferences. For Mistral Medium, the \textit{Galois A} configuration yielded the highest score of 0.544, marginally outperforming \textit{Galois F} (0.540).
 
 %TODO read here
 The weak performance of Galois WO can be traced back to its "no pushdown" behavior: by design, the pipeline removes WHERE predicates before the LLM call and relies on deterministic filtering later in DuckDB, which often strips the prompt of the very constraints that make the query semantically meaningful and "searchable" for the model (see Figures~\ref{fig:costs-granite-4h-small}--\ref{fig:costs-granite-3-3-8b}). As a result, the LLM is frequently asked to solve an underconstrained enumeration task (e.g., "list all movies") rather than a targeted retrieval task (e.g., "list movies directed by Steven Spielberg"), which inflates token usage and still does not guarantee that the relevant subset will be covered before the model stops producing new items. This implicit assumption—"if we enumerate enough, the desired tuples will eventually appear and will then be filtered afterward"—only holds sporadically in practice and tends to work mainly for highly salient entities, while for less famous facts partial enumeration yields both higher cost and systematic recall loss. In addition, WO relies on a KeyScan-style retrieval strategy, which is inherently token-expensive because it performs a two-phase process: it first iteratively extracts many candidate primary keys (often requiring multiple rounds), and then issues additional per-key prompts to materialize full tuples, multiplying the number and length of LLM interactions. This can generate a large volume of individually high-quality tuples (i.e., internally coherent and factually plausible records), but in the absence of pushed-down predicates most of these tuples do not satisfy the original conditions and are therefore discarded during post-filtering, meaning the extra tokens buy coverage over a broad space rather than useful matched results. Consequently, while KeyScan can increase the chance of eventually retrieving a specific target tuple, in WO it often worsens the overall trade-off by dramatically increasing token consumption without reliably improving the final set of tuples that survive filtering, as illustrated by the steep token growth for Galois WO across models in Figures~\ref{fig:costs-granite-4h-small}, \ref{fig:costs-llama-3-3-70b}, \ref{fig:costs-llama-4-maverick}, and \ref{fig:costs-granite-3-3-8b}.
@@ -109,37 +109,39 @@ Table~\ref{tab:temporal-results} shows that our experiments confirm the qualitat
 Similarly, Table~\ref{tab:rarity} corroborates the popularity bias discussed in the original study, as the high-resource "Presidents-Usa" dataset consistently yields higher scores than the low-resource "Presidents-Venezuela" dataset across all methods. However, our system diverges sharply regarding the relative efficacy of the proposed solution; while the original work claims Galois outperforms baselines even on non-popular data, our results show that the Natural Language (NL) baseline actually surpasses all Galois variants on the Venezuela dataset. The fully optimized Galois F drops precipitously to a score of 0.080 compared to the original 0.482 for Venezuela, suggesting that the complexity introduced by the Galois pipeline may be detrimental when retrieving rare information with the specific model version used by us, effectively failing to mitigate the scarcity of training data as originally promised.
 
 \paragraph*{Exp-3. Impact of Complexity in the Query.}
-
 \begin{figure}[h!]
   \centering
-  \begin{minipage}[t]{0.32\linewidth}
+  \begin{minipage}[t]{0.45\linewidth}
     \centering
     \includegraphics[width=\linewidth]{figures/fig_8_granite3}
     \captionof{subfigure}{Granite-3.3-8B}
     \label{fig:exp5-quality-complexity-granite-33-8b}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.32\linewidth}
+  \begin{minipage}[t]{0.45\linewidth}
     \centering
     \includegraphics[width=\linewidth]{figures/fig_8_granite4small}
     \captionof{subfigure}{Granite-4H-Small}
     \label{fig:exp5-quality-complexity-granite-4h-small}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.32\linewidth}
+  \end{minipage}
+
+  \vspace{0.8em}
+
+  \begin{minipage}[t]{0.45\linewidth}
     \centering
     \includegraphics[width=\linewidth]{figures/fig_8_llama3}
     \captionof{subfigure}{Llama-3.3-70B}
     \label{fig:exp5-quality-complexity-llama-33-70b}
-  \end{minipage}
-
-  \vspace{0.6em}
-
-  \begin{minipage}[t]{0.49\linewidth}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.45\linewidth}
     \centering
     \includegraphics[width=\linewidth]{figures/fig_8_llama4}
     \captionof{subfigure}{Llama-4 Maverick}
     \label{fig:exp5-quality-complexity-llama-4-maverick}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.49\linewidth}
+  \end{minipage}
+
+  \vspace{0.8em}
+
+  \begin{minipage}[t]{0.45\linewidth}
     \centering
     \includegraphics[width=\linewidth]{figures/fig_8_mistral}
     \captionof{subfigure}{Mistral-Medium-2505}
@@ -150,36 +152,41 @@ Similarly, Table~\ref{tab:rarity} corroborates the popularity bias discussed in 
   \label{fig:exp5-quality-vs-complexity-all}
 \end{figure}
 
+
 \begin{figure}[h!]
   \centering
-  \begin{minipage}[t]{0.32\linewidth}
+  \begin{minipage}[t]{0.45\linewidth}
     \centering
     \includegraphics[width=\linewidth]{figures/fig_9_granite4small}
     \captionof{subfigure}{IBM Granite 4h Small}
     \label{fig:costs-granite-4h-small}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.32\linewidth}
-    \centering
-    \includegraphics[width=\linewidth]{figures/fig_9_llama3}
-    \captionof{subfigure}{Llama 3.3 70B}
-    \label{fig:costs-llama-3-3-70b}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.32\linewidth}
-    \centering
-    \includegraphics[width=\linewidth]{figures/fig_9_llama4}
-    \captionof{subfigure}{Llama 4 Maverick}
-    \label{fig:costs-llama-4-maverick}
-  \end{minipage}
-
-  \vspace{0.6em}
-
-  \begin{minipage}[t]{0.49\linewidth}
+  \begin{minipage}[t]{0.45\linewidth}
     \centering
     \includegraphics[width=\linewidth]{figures/fig_9_granite3}
     \captionof{subfigure}{IBM Granite 3.3 8B}
     \label{fig:costs-granite-3-3-8b}
+  \end{minipage}
+
+  \vspace{0.8em}
+
+  \begin{minipage}[t]{0.45\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig_9_llama3}
+    \captionof{subfigure}{Llama 3.3 70B}
+    \label{fig:costs-llama-3-3-70b}
+  \end{minipage}
+  \begin{minipage}[t]{0.45\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig_9_llama4}
+    \captionof{subfigure}{Llama 4 Maverick}
+    \label{fig:costs-llama-4-maverick}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.49\linewidth}
+
+
+  \vspace{0.8em}
+
+  \begin{minipage}[t]{0.45\linewidth}
     \centering
     \includegraphics[width=\linewidth]{figures/fig_9_mistral}
     \captionof{subfigure}{Mistral-Medium-2505}
@@ -189,6 +196,7 @@ Similarly, Table~\ref{tab:rarity} corroborates the popularity bias discussed in 
   \caption{Cost (tokens) vs.\ query complexity across models.}
   \label{fig:costs-vs-complexity-all}
 \end{figure}
+
 
 \begin{table}[h!]
 \caption{Quality results regarding Table 8 categories.}
