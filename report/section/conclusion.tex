@@ -1,10 +1,10 @@
 \section{Conclusions}
 \label{sec:conclusion}
 
-This project successfully reproduced and extended the Galois system, reimplementing its core baselines (Natural Language and SQL) and system variants (Galois A, S, and F) within a fully containerized, modular Python architecture. By evaluating the system across a diverse set of modern foundation models—including the IBM watsonx family—we validated the fundamental trade-offs involved in treating Large Language Models as queryable data sources.
+This project successfully reproduced and extended the Galois system, reimplementing its core baselines (Natural Language and SQL) and system variants (Galois WO, A, S, and F) within a fully containerized, modular Python architecture. By evaluating the system across a diverse set of modern foundation models we validated the fundamental trade-offs involved in treating Large Language Models as queryable data sources.
 
 \subsection{Summary of Findings}
-Our experimental results largely corroborate the trends identified in the original Galois study, though with notable distinctions in the magnitude of performance gaps. First, regarding cost-efficiency, the baseline strategies of Natural Language and standard SQL prompting proved to be the most efficient. Statistical analysis confirmed that these baselines significantly outperform the Galois variants in terms of execution time and token consumption.
+Our experimental results corroborate some of the trends identified in the original Galois study, though with notable distinctions in the magnitude of performance gaps. First, regarding cost-efficiency, the baseline strategies of Natural Language and standard SQL prompting proved to be the most efficient. Statistical analysis confirmed that these baselines significantly outperform the Galois variants in terms of execution time and token consumption.
 
 Second, concerning the trade-off between quality and cost, while the complex Galois variants (particularly Galois F) incur substantially higher costs, the expected return in result quality was less decisive than originally reported. Although the omnibus ANOVA indicated a statistically significant effect for the F1-Cell metric, post-hoc pairwise comparisons revealed that no single system consistently dominated the others in quality. This suggests that the "quality lift" provided by sophisticated query decomposition strategies is incremental and highly dependent on the underlying model's capability, rather than being a guaranteed architectural advantage.
 
