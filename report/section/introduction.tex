@@ -24,8 +24,7 @@ The broader problem studied by Galois~\cite{galois2025}, and by this project, is
 This project aims to create a Python application that reproduces the Galois system~\cite{galois2025} and comes up with improvements;
 This report therefore documents how various Galois baselines (NL and SQL) and system variants (namely Galois wo, Galois S, Galois A, and Galois F) have been engineered and how closely their behavior aligns with the ones described in the Galois paper, in particular the trade-off between query result quality and token cost.
 
-The expected outcome of this system and report is a reproduction of the Galois experimental pipeline for its baselines and system variants, enabling quantitative comparison on the official datasets using metrics such as F1-Cell, cardinality, and tuple-level correctness.
+The expected outcome of this system and report is a replication of the Galois experimental pipeline for its baselines and system variants, enabling quantitative comparison on the official datasets using metrics such as F1-Cell, cardinality, and tuple-level correctness.
 For this purpose, the project relies on benchmark datasets and their ground truth, together with the corresponding evaluation metrics and automated scripts that are distributed in the Git repository provided by the teaching assistant.
 
 Beyond raw numbers, the report aims to analyze the changes relative to the original results, focusing on factors such as prompt design, model choice, and implementation details that influence the quality--cost trade-off.
-Ultimately, this work is expected to position the current implementation as a solid baseline platform on top of which future logical and physical optimizations can be added and systematically evaluated.
