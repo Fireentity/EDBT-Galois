@@ -9,8 +9,41 @@ different LLMs and compare the overall performance of NL versus SQL strategies
 \subsection{Quality of Results}
 \label{subsec:quality-of-results}
 
-
 \paragraph*{Exp-1. Effectiveness of the Optimizations.}
+
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{l|rr|rr|rr|rr|rr|rr}
+\hline
+\multirow{2}{*}{\textbf{Metric}} & \multicolumn{2}{c|}{\textbf{NL}} & \multicolumn{2}{c|}{\textbf{SQL}} & \multicolumn{2}{c|}{\textbf{Galois$_{WO}$}} & \multicolumn{2}{c|}{\textbf{Galois$_{A}$}} & \multicolumn{2}{c|}{\textbf{Galois$_{S}$}} & \multicolumn{2}{c}{\textbf{Galois$_{F}$}} \\
+\cline{2-13}
+ & Ours & Paper & Ours & Paper & Ours & Paper & Ours & Paper & Ours & Paper & Ours & Paper \\
+\hline
+F1-Cell & 0.330 & 0.237 & 0.364 & 0.431 & 0.135 & 0.518 & 0.368 & 0.543 & 0.359 & 0.480 & 0.289 & 0.563 \\
+ & +0.093 & +39.2\% & -0.067 & -15.5\% & -0.383 & -73.9\% & -0.175 & -32.2\% & -0.121 & -25.2\% & -0.274 & -48.7\% \\
+\hline
+Cardinality & 0.646 & 0.462 & 0.637 & 0.659 & 0.386 & 0.691 & 0.648 & 0.799 & 0.641 & 0.655 & 0.578 & 0.835 \\
+ & +0.184 & +39.8\% & -0.022 & -3.3\% & -0.305 & -44.1\% & -0.151 & -18.9\% & -0.014 & -2.1\% & -0.257 & -30.8\% \\
+\hline
+Tuple Constr. & 0.247 & 0.065 & 0.265 & 0.351 & 0.097 & 0.389 & 0.274 & 0.448 & 0.261 & 0.365 & 0.199 & 0.464 \\
+ & +0.182 & +280.0\% & -0.086 & -24.5\% & -0.292 & -75.1\% & -0.174 & -38.8\% & -0.104 & -28.5\% & -0.265 & -57.1\% \\
+\hline
+AVG-Score & 0.408 & 0.254 & 0.422 & 0.481 & 0.206 & 0.531 & 0.430 & 0.592 & 0.420 & 0.500 & 0.355 & 0.622 \\
+ & +0.154 & +60.6\% & -0.059 & -12.3\% & -0.325 & -61.2\% & -0.162 & -27.4\% & -0.080 & -16.0\% & -0.267 & -42.9\% \\
+\hline
+\#Tokens (M) & 0.15 & 0.83 & 0.11 & 0.33 & 0.85 & 19.71 & 0.09 & 0.95 & 0.14 & 0.96 & 0.57 & 1.72 \\
+ & -0.68 & -82.2\% & -0.22 & -65.5\% & -18.86 & -95.7\% & -0.86 & -90.2\% & -0.82 & -85.7\% & -1.15 & -66.8\% \\
+\hline
+Avg Time & 11.9 & 120.0 & 6.61 & 61.4 & 38.0 & 1460.0 & 8.81 & 120.5 & 10.8 & 130.0 & 43.8 & 47.4 \\
+ & -108.1 & -90.1\% & -54.8 & -89.2\% & -1422.0 & -97.4\% & -111.7 & -92.7\% & -119.2 & -91.7\% & -3.60 & -7.6\% \\
+\hline
+\end{tabular}
+\caption{Performance comparison between our implementation (Ours) and the original Galois paper (Paper). For each model and metric, the first row shows absolute values, while the second row shows the difference (absolute and relative percentage).}
+\label{tab:galois_comparison}
+\end{table}
+
 
 \begin{table}[h]
     \caption{AVG-Score of different LLMs. In bold the best results.}
