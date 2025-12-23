@@ -213,8 +213,7 @@ To manage this, prompts explicitly instruct the model to "Respond with JSON only
 This constraint is necessary because, unlike a DBMS with predetermined tuples, an LLM generates data dynamically at inference time.
 However, asking in the prompt for strict JSON structure does not eliminate the inherent risk that the LLM outputs invalid, incomplete, or noisy JSON, a behavior arising from the generative nature of language models.
 Even with schema constraints, models may add commentary, mix formats, which requires Galois to perform additional parsing and validation to ensure the extracted data can be incorporated into the result set.
-As a consequence, query filtering may fail or be skipped whenever the produced text does not match the required JSON field layout exactly, forcing Galois to re-parse, clean, or regenerate the output until a structurally valid object is obtained.
-These issues show that output handling in Galois is primarily a problem of turning free-form text into well-typed JSON objects that respect a predefined schema, so that they can be stored and compared like tuples in a traditional database system.
+As a consequence, query filtering with WHERE clause or JOIN may fail. These issues show that output handling in Galois is primarily a problem of turning free-form text into well-typed JSON objects with respect to a predefined schema, so that they can be stored and compared like tuples in a traditional database system.
 
 \paragraph*{Our Approach and Solution}
 Several practical options exist to force the model's textual output into valid JSON, each with clear pros and cons.
@@ -225,7 +224,7 @@ In the original Galois work, output formatting was handled with an algorithmic a
 In our implementation, we instead base entirely on grammar enforcement for constraining the response format. We didn't use any external library since most modern llm's have this built-in feature.
 
 \paragraph*{JSON mode}
-We consider the JSON mode as the default baseline and it is deliberately more disciplined than the approach in the original Galois work, where the JSON is parsed out of the output and is repaired if necessary.
+JSON mode is one of the first built-in features designed to ensure that an LLM produces valid JSON output. All the models used in this project support this feature, which forces the model to generate valid JSON but does not enforce any particular schema. We used it for the NL baseline instead of algorithmically extracting JSON from the response due to time constraints on the schedule of the project.
 
 In our setting, the \texttt{JsonModeLLM} implementation instructs the model to return \emph{only} a JSON object of the form \texttt{\{"results": [\{...\}] \}} that matches the SQL result schema and to use \texttt{null} for unknown values, without any natural-language commentary.
 The corresponding response is then parsed into a Pydantic model and performs minimal structural checks (e.g., presence of the \texttt{results} key).

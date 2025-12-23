@@ -22,6 +22,46 @@ from functools import lru_cache
 from bisect import bisect_left, bisect_right
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
+# ---- Original paper baselines (Table 2) ----
+PAPER_BASELINES = {
+    "nl": {
+        "label": "NL",
+        "F1": 0.237, "Card": 0.462, "TCon": 0.065, "AVG": 0.254,
+        "Tokens": 0.83 * 1_000_000,  # millions -> tokens
+        "AvgTime": 120.0,
+    },
+    "sql": {
+        "label": "SQL",
+        "F1": 0.431, "Card": 0.659, "TCon": 0.351, "AVG": 0.481,
+        "Tokens": 0.33 * 1_000_000,
+        "AvgTime": 61.4,
+    },
+    "galoiswo": {
+        "label": r"Galois wO",
+        "F1": 0.518, "Card": 0.691, "TCon": 0.389, "AVG": 0.531,
+        "Tokens": 19.71 * 1_000_000,
+        "AvgTime": 1460.0,
+    },
+    "galoiss": {
+        "label": r"Galois S",
+        "F1": 0.480, "Card": 0.655, "TCon": 0.365, "AVG": 0.500,
+        "Tokens": 0.96 * 1_000_000,
+        "AvgTime": 130.0,
+    },
+    "galoisa": {
+        "label": r"Galois A",
+        "F1": 0.543, "Card": 0.799, "TCon": 0.448, "AVG": 0.592,
+        "Tokens": 0.95 * 1_000_000,
+        "AvgTime": 120.5,
+    },
+    "galoisf": {
+        "label": r"Galois F",
+        "F1": 0.563, "Card": 0.835, "TCon": 0.464, "AVG": 0.622,
+        "Tokens": 1.72 * 1_000_000,
+        "AvgTime": 47.4,
+    },
+}
+
 
 def _eval_query_once(args):
     # args: (qid, gt_path_str, sub_dir_str_or_none, gt_suffix, cell_mode, tuple_mode)
@@ -31,7 +71,7 @@ def _eval_query_once(args):
 
     pr_path = (sub_dir / (qid + gt_sfx)) if sub_dir else None
     if pr_path and not pr_path.exists():
-        alt = sub_dir / (qid + (".json" if gt_sfx.lower()==".csv" else ".csv"))
+        alt = sub_dir / (qid + (".json" if gt_sfx.lower() == ".csv" else ".csv"))
         pr_path = alt if alt.exists() else None
 
     gt_cols, gt_rows = read_table_file(gt_path)
@@ -55,6 +95,7 @@ def _eval_query_once(args):
     avg = (f1 + card + tcon) / 3.0
     return (f1, card, tcon, avg, q_tokens, q_time)
 
+
 # -------- Optional fast JSON loader --------
 def _json_load_fast(path: Path) -> Any:
     try:
@@ -62,6 +103,7 @@ def _json_load_fast(path: Path) -> Any:
         return orjson.loads(path.read_bytes())
     except Exception:
         return json.load(path.open("r", encoding="utf-8"))
+
 
 # ---------------- I/O ----------------
 def _read_csv(path: Path) -> Tuple[List[str], List[List[Any]]]:
@@ -71,9 +113,10 @@ def _read_csv(path: Path) -> Tuple[List[str], List[List[Any]]]:
     W = len(cols)
     out = []
     for r in rows[1:]:
-        if len(r) < W: r = r + [""]*(W-len(r))
+        if len(r) < W: r = r + [""] * (W - len(r))
         out.append(r[:W])
     return cols, out
+
 
 def _parse_table_from_obj(obj: Any) -> Tuple[List[str], List[List[Any]]]:
     if isinstance(obj, dict):
@@ -99,7 +142,7 @@ def _parse_table_from_obj(obj: Any) -> Tuple[List[str], List[List[Any]]]:
             if arr and isinstance(arr[0], list):
                 maxw = max(len(r) for r in arr)
                 cols = [f"c{i}" for i in range(maxw)]
-                rows = [r + [""]*(maxw-len(r)) for r in arr]
+                rows = [r + [""] * (maxw - len(r)) for r in arr]
                 return cols, rows
         return [], []
     if isinstance(obj, list):
@@ -111,9 +154,10 @@ def _parse_table_from_obj(obj: Any) -> Tuple[List[str], List[List[Any]]]:
         if isinstance(obj[0], list):
             maxw = max(len(r) for r in obj)
             cols = [f"c{i}" for i in range(maxw)]
-            rows = [r + [""]*(maxw-len(r)) for r in obj]
+            rows = [r + [""] * (maxw - len(r)) for r in obj]
             return cols, rows
     return [], []
+
 
 def _read_json_table_only(path: Path) -> Tuple[List[str], List[List[Any]]]:
     obj = _json_load_fast(path)
@@ -121,11 +165,13 @@ def _read_json_table_only(path: Path) -> Tuple[List[str], List[List[Any]]]:
         return _parse_table_from_obj(obj["result_set"])
     return _parse_table_from_obj(obj)
 
+
 def read_table_file(path: Path) -> Tuple[List[str], List[List[Any]]]:
     s = path.suffix.lower()
     if s == ".csv":  return _read_csv(path)
     if s == ".json": return _read_json_table_only(path)
     raise ValueError(f"Unsupported file type: {path}")
+
 
 def _to_float(x: Any) -> Optional[float]:
     if x is None: return None
@@ -139,12 +185,14 @@ def _to_float(x: Any) -> Optional[float]:
             return None
     return None
 
+
 def read_submission_file(path: Optional[Path]) -> Tuple[List[str], List[List[Any]], Optional[float], Optional[float]]:
     if not path or not path.exists():
         return [], [], None, None
     s = path.suffix.lower()
     if s == ".csv":
-        cols, rows = _read_csv(path); return cols, rows, None, None
+        cols, rows = _read_csv(path);
+        return cols, rows, None, None
     if s == ".json":
         obj = _json_load_fast(path)
         if isinstance(obj, dict) and "result_set" in obj:
@@ -156,34 +204,40 @@ def read_submission_file(path: Optional[Path]) -> Tuple[List[str], List[List[Any
         return cols, rows, None, None
     raise ValueError(f"Unsupported file type: {path}")
 
+
 # -------------- Normalization (Java-like) --------------
 _million = re.compile(r'(\d+(?:\.\d+)?)\s*(million|m)\b', re.I)
 _billion = re.compile(r'(\d+(?:\.\d+)?)\s*(billion|b)\b', re.I)
 _thousand = re.compile(r'(\d+(?:\.\d+)?)\s*(thousand|k)\b', re.I)
 _numeric = re.compile(r'^-?\d+(\.\d+)?$')
 
+
 @lru_cache(maxsize=200_000)
 def _normalize_string(cell_as_string: str) -> str:
     s2 = cell_as_string.replace(",", "")
     m = _million.search(s2)
-    if m:  return f"{float(m.group(1))*1_000_000:.0f}"
+    if m:  return f"{float(m.group(1)) * 1_000_000:.0f}"
     m = _billion.search(s2)
-    if m:  return f"{float(m.group(1))*1_000_000_000:.0f}"
+    if m:  return f"{float(m.group(1)) * 1_000_000_000:.0f}"
     m = _thousand.search(s2)
-    if m:  return f"{float(m.group(1))*1_000:.0f}"
+    if m:  return f"{float(m.group(1)) * 1_000:.0f}"
     s3 = s2.strip()
     if _numeric.match(s3):
         v = float(s3)
         return f"{v:.2f}" if "." in s3 else f"{v:.0f}"
     return cell_as_string.replace("\n", "").strip().lower()
 
+
 def norm(v: Any) -> str:
     return _normalize_string(str(v))
+
 
 # -------------- Edit distance + similarity (cached) --------------
 try:
     # optional speedup if installed
     from Levenshtein import distance as _lev_distance  # type: ignore
+
+
     def _edit_distance(a: str, b: str) -> int:
         return _lev_distance(a, b)
 except Exception:
@@ -196,22 +250,24 @@ except Exception:
         if la > lb:
             a, b = b, a
             la, lb = lb, la
-        prev = list(range(la+1))
-        for j in range(1, lb+1):
-            cj = [j] + [0]*la
-            bj = b[j-1]
-            for i in range(1, la+1):
-                cj[i] = min(prev[i] + 1, cj[i-1] + 1, prev[i-1] + (0 if a[i-1]==bj else 1))
+        prev = list(range(la + 1))
+        for j in range(1, lb + 1):
+            cj = [j] + [0] * la
+            bj = b[j - 1]
+            for i in range(1, la + 1):
+                cj[i] = min(prev[i] + 1, cj[i - 1] + 1, prev[i - 1] + (0 if a[i - 1] == bj else 1))
             prev = cj
         return prev[la]
-    
+
 try:
     from rapidfuzz.distance import Levenshtein as RFLev  # pip install rapidfuzz
+
+
     def _lev_leq_k(a: str, b: str, k: int) -> bool:
         if abs(len(a) - len(b)) > k:
             return False
         # score_cutoff ensures we don't compute distance > k
-        d = RFLev.distance(a, b, score_cutoff=k+1)
+        d = RFLev.distance(a, b, score_cutoff=k + 1)
         return d <= k
 except Exception:
     # Fallback: compute full distance (possibly accelerated by python-Levenshtein if present)
@@ -219,6 +275,7 @@ except Exception:
         if abs(len(a) - len(b)) > k:
             return False
         return _edit_distance(a, b) <= k
+
 
 @lru_cache(maxsize=500_000)
 def _cells_similar_default(a: str, b: str) -> bool:
@@ -256,6 +313,7 @@ def cells_similar(expected: str, result: str, threshold_frac: float = 0.1) -> bo
     thr = int(math.floor(len(expected) * threshold_frac))
     return _edit_distance(expected, result) <= thr
 
+
 # -------------- Cell-level metrics --------------
 def cells_set(cols: List[str], rows: List[List[Any]]) -> Set[str]:
     # Set of normalized string values across all cells
@@ -265,6 +323,7 @@ def cells_set(cols: List[str], rows: List[List[Any]]) -> Set[str]:
             out.add(norm(v))
     return out
 
+
 def f1_cell_exact(gt_cols, gt_rows, pr_cols, pr_rows) -> float:
     gt = cells_set(gt_cols, gt_rows)
     pr = cells_set(pr_cols, pr_rows)
@@ -272,9 +331,10 @@ def f1_cell_exact(gt_cols, gt_rows, pr_cols, pr_rows) -> float:
     if not gt or not pr:  return 0.0
     if gt == pr: return 1.0
     inter = len(gt & pr)
-    prec = inter/len(pr)
-    rec  = inter/len(gt)
-    return 0.0 if (prec+rec)==0 else 2*prec*rec/(prec+rec)
+    prec = inter / len(pr)
+    rec = inter / len(gt)
+    return 0.0 if (prec + rec) == 0 else 2 * prec * rec / (prec + rec)
+
 
 def _partition_numeric(strings: Iterable[str]) -> Tuple[List[float], List[str]]:
     nums: List[float] = []
@@ -286,7 +346,8 @@ def _partition_numeric(strings: Iterable[str]) -> Tuple[List[float], List[str]]:
             txts.append(s)
     return nums, txts
 
-def _count_numeric_matches(pr_nums_sorted: List[float], gt_nums_sorted: List[float]) -> Tuple[int,int]:
+
+def _count_numeric_matches(pr_nums_sorted: List[float], gt_nums_sorted: List[float]) -> Tuple[int, int]:
     # Count how many pr numbers have a gt within ±10% (precision count),
     # and how many gt numbers have a pr within ±10% (recall count).
     def has_within(sorted_vals: List[float], x: float) -> bool:
@@ -294,8 +355,8 @@ def _count_numeric_matches(pr_nums_sorted: List[float], gt_nums_sorted: List[flo
             # accept |y| <= 0.1
             lo, hi = -0.1, 0.1
         else:
-            lo = x/1.1
-            hi = x*1.1
+            lo = x / 1.1
+            hi = x * 1.1
         L = bisect_left(sorted_vals, lo)
         R = bisect_right(sorted_vals, hi)
         return R > L
@@ -304,13 +365,15 @@ def _count_numeric_matches(pr_nums_sorted: List[float], gt_nums_sorted: List[flo
     r_count = sum(1 for x in gt_nums_sorted if has_within(pr_nums_sorted, x))
     return p_count, r_count
 
-def _build_string_buckets(values: Iterable[str]) -> Dict[Tuple[str,int], List[str]]:
+
+def _build_string_buckets(values: Iterable[str]) -> Dict[Tuple[str, int], List[str]]:
     # bucket by (first_char_or_empty, length_bin)
-    buckets: Dict[Tuple[str,int], List[str]] = defaultdict(list)
+    buckets: Dict[Tuple[str, int], List[str]] = defaultdict(list)
     for s in values:
         first = s[0] if s else ""
-        buckets[(first, len(s)//2)].append(s)
+        buckets[(first, len(s) // 2)].append(s)
     return buckets
+
 
 def f1_cell_similarity(gt_cols, gt_rows, pr_cols, pr_rows) -> float:
     # Java-faithful semantics (same as your original), but fast via cached _cells_similar_default
@@ -339,15 +402,18 @@ def f1_cell_similarity(gt_cols, gt_rows, pr_cols, pr_rows) -> float:
 # -------------- Tuple metrics --------------
 def cardinality(gt_rows, pr_rows) -> float:
     se, sa = len(gt_rows), len(pr_rows)
-    if se==0 and sa==0: return 1.0
-    if se==0 or  sa==0: return 0.0
+    if se == 0 and sa == 0: return 1.0
+    if se == 0 or sa == 0: return 0.0
     return min(se, sa) / max(se, sa)
+
 
 def _normalize_rows_full(rows: List[List[Any]]) -> List[List[str]]:
     return [[norm(v) for v in r] for r in rows]
 
+
 def _sort_by_second_cell(norm_rows: List[List[str]]) -> List[List[str]]:
     return sorted(norm_rows, key=lambda r: (r[1] if len(r) > 1 else ""))
+
 
 def tuple_constraint(gt_rows, pr_rows) -> float:
     gt_nr = _sort_by_second_cell(_normalize_rows_full(gt_rows))
@@ -360,6 +426,7 @@ def tuple_constraint(gt_rows, pr_rows) -> float:
     for row, c in gt_count.items():
         good += 1 if pr_count.get(row, None) == c else 0
     return good / len(gt_count)
+
 
 def tuple_similarity_constraint(gt_rows, pr_rows) -> float:
     gt_nr = _normalize_rows_full(gt_rows)
@@ -383,7 +450,7 @@ def tuple_similarity_constraint(gt_rows, pr_rows) -> float:
         return True
 
     # bucket by (len(row), multiplicity)
-    buckets: Dict[Tuple[int,int], List[Tuple[str,...]]] = defaultdict(list)
+    buckets: Dict[Tuple[int, int], List[Tuple[str, ...]]] = defaultdict(list)
     for prow, pcnt in pr_count.items():
         buckets[(len(prow), pcnt)].append(prow)
 
@@ -399,28 +466,34 @@ def tuple_similarity_constraint(gt_rows, pr_rows) -> float:
             satisfied += 1
     return satisfied / len(gt_count)
 
+
 # -------------- Aggregation & CLI --------------
 def fmt(x: float) -> str: return f"{x:.3f}"
 
-def fmt_int(x: Optional[float]) -> str:
+
+def fmt_millions(x: Optional[float]) -> str:
     if x is None: return ""
-    try:
-        if abs(x - round(x)) < 1e-9:
-            return str(int(round(x)))
-        return f"{x:.0f}"
-    except Exception:
-        return ""
+    return f"{(x / 1_000_000):.3f}"
+
 
 def print_table(rows: List[List[str]], headers: List[str]) -> None:
     widths = [len(h) for h in headers]
     for r in rows:
         for i, c in enumerate(r):
             widths[i] = max(widths[i], len(c))
-    def line(): print("+" + "+".join("-"*(w+2) for w in widths) + "+")
-    def row(cells): print("| " + " | ".join(c.ljust(widths[i]) for i,c in enumerate(cells)) + " |")
-    line(); row(headers); line()
+
+    def line():
+        print("+" + "+".join("-" * (w + 2) for w in widths) + "+")
+
+    def row(cells):
+        print("| " + " | ".join(c.ljust(widths[i]) for i, c in enumerate(cells)) + " |")
+
+    line();
+    row(headers);
+    line()
     for r in rows: row(r)
     line()
+
 
 def _eval_dataset_once(args):
     # args: (dname, gt_dir, sub_dir, cell_mode, tuple_mode, jobs_queries)
@@ -430,7 +503,7 @@ def _eval_dataset_once(args):
         m = dict(F1=0.0, Card=0.0, TCon=0.0, AVG=0.0, n=0)
         return dname, m, None, None
 
-    gt_files = {p.stem: p for p in gt_dir.glob("*") if p.suffix.lower() in (".csv",".json")}
+    gt_files = {p.stem: p for p in gt_dir.glob("*") if p.suffix.lower() in (".csv", ".json")}
     tasks = []
     for qid, gt_path in sorted(gt_files.items()):
         tasks.append((qid, str(gt_path), str(sub_dir), gt_path.suffix, cell_mode, tuple_mode))
@@ -457,20 +530,20 @@ def _eval_dataset_once(args):
 
     # tokens/time strict policy (only if ALL queries provide it)
     tokens_list = [x[4] for x in results]
-    time_list   = [x[5] for x in results]
+    time_list = [x[5] for x in results]
 
     all_have_tokens = all(t is not None for t in tokens_list)
-    all_have_time   = all(t is not None for t in time_list)
+    all_have_time = all(t is not None for t in time_list)
 
     d_tokens = (sum(tokens_list) if all_have_tokens else None)
-    d_avg_time = ((sum(time_list)/len(time_list)) if all_have_time else None)
+    d_avg_time = ((sum(time_list) / len(time_list)) if all_have_time else None)
 
     metrics = dict(
-        F1   = sF1/n,
-        Card = sCard/n,
-        TCon = sTCon/n,
-        AVG  = sAVG/n,
-        n    = n
+        F1=sF1 / n,
+        Card=sCard / n,
+        TCon=sTCon / n,
+        AVG=sAVG / n,
+        n=n
     )
     return dname, metrics, d_tokens, d_avg_time
 
@@ -484,6 +557,7 @@ def find_dataset_dirs(root: Path, allow: Optional[Set[str]]) -> Dict[str, Path]:
             out[name] = p
     return out
 
+
 # -------- LaTeX output --------
 def _latex_escape(s: str) -> str:
     rep = {
@@ -492,6 +566,7 @@ def _latex_escape(s: str) -> str:
         '^': r'\textasciicircum{}', '\\': r'\textbackslash{}',
     }
     return ''.join(rep.get(ch, ch) for ch in s)
+
 
 def print_latex_table(rows: List[List[str]], headers: List[str],
                       caption: Optional[str] = None,
@@ -528,31 +603,49 @@ def print_latex_table(rows: List[List[str]], headers: List[str],
         out.append(r"\end{table}")
     print("\n".join(out))
 
+
 def main():
     ap = argparse.ArgumentParser(description="GALOIS metrics (Java-faithful), per dataset, optimized.")
     ap.add_argument("--ground", required=True, type=Path)
     ap.add_argument("--submissions", required=True, type=Path)
     ap.add_argument("--datasets", nargs="*", default=None, help="Datasets to evaluate (default: all)")
-    ap.add_argument("--cell-metric", choices=["exact","similarity"], default="exact",
+    ap.add_argument("--cell-metric", choices=["exact", "similarity"], default="exact",
                     help="Cell F1: exact or similarity")
-    ap.add_argument("--tuple-metric", choices=["constraint","similarity"], default="constraint",
+    ap.add_argument("--tuple-metric", choices=["constraint", "similarity"], default="constraint",
                     help="Tuple metric")
-    ap.add_argument("--format", choices=["table","csv","json","tex"], default="table")
+    ap.add_argument("--format", choices=["table", "csv", "json", "tex"], default="table")
     ap.add_argument("--latex-caption", default=None)
     ap.add_argument("--latex-label", default=None)
     ap.add_argument("--latex-booktabs", action="store_true")
-    ap.add_argument("--overall", action="store_true", help="Aggregate across all selected datasets and print a single ALL row")
+    ap.add_argument("--overall", action="store_true",
+                    help="Aggregate across all selected datasets and print a single ALL row")
     ap.add_argument("--jobs", type=int, default=6, help="Parallelize across datasets (processes)")
     ap.add_argument("--jobs-queries", type=int, default=6, help="Parallelize queries within each dataset")
+
+    ap.add_argument(
+        "--run-name",
+        default=None,
+        help="Name of this run (used only for LaTeX comparison output)."
+    )
+    ap.add_argument(
+        "--mode",
+        choices=["nl", "sql", "galoiswo", "galoiss", "galoisa", "galoisf"],
+        default=None,
+        help="Which original-paper mode this run corresponds to "
+             "(nl, sql, galoiswo, galoiss, galoisa, galoisf)."
+    )
+
     args = ap.parse_args()
 
     allow = set(args.datasets) if args.datasets else None
-    gt_dsets  = find_dataset_dirs(args.ground, allow)
+    gt_dsets = find_dataset_dirs(args.ground, allow)
     sub_dsets = find_dataset_dirs(args.submissions, allow)
     if not gt_dsets:
-        print("No datasets found under --ground", file=sys.stderr); sys.exit(2)
+        print("No datasets found under --ground", file=sys.stderr);
+        sys.exit(2)
 
-    headers = ["Dataset","F1-Cell","Cardinality","Tuple Constr.","AVG-Score","#Queries","#Tokens","Avg Time (s)"]
+    headers = ["Dataset", "F1-Cell", "Cardinality", "Tuple Constr.", "AVG-Score", "#Queries", "#Tokens (M)",
+               "Avg Time (s)"]
     rows: List[List[str]] = []
     jout: Dict[str, Dict[str, Any]] = {}
 
@@ -561,7 +654,6 @@ def main():
     for dname, gt_dir in sorted(gt_dsets.items()):
         sub_dir = sub_dsets.get(dname)
         tasks.append((dname, gt_dir, sub_dir, args.cell_metric, args.tuple_metric, args.jobs_queries))
-
 
     results = []
     if args.jobs > 1 and len(tasks) > 1:
@@ -577,17 +669,17 @@ def main():
     tot_q = 0
     sF1 = sCard = sTCon = sAVG = 0.0
     all_datasets_have_tokens = True
-    all_datasets_have_time   = True
+    all_datasets_have_time = True
     overall_tokens_sum: float = 0.0
     overall_time_weighted_sum: float = 0.0
     overall_time_weight_n: int = 0
 
     for dname, m, d_tokens, d_avg_time in sorted(results, key=lambda x: x[0]):
         tot_q += m["n"]
-        sF1   += m["F1"]  * m["n"]
-        sCard += m["Card"]* m["n"]
-        sTCon += m["TCon"]* m["n"]
-        sAVG  += m["AVG"] * m["n"]
+        sF1 += m["F1"] * m["n"]
+        sCard += m["Card"] * m["n"]
+        sTCon += m["TCon"] * m["n"]
+        sAVG += m["AVG"] * m["n"]
 
         if d_tokens is None:
             all_datasets_have_tokens = False
@@ -598,7 +690,7 @@ def main():
             all_datasets_have_time = False
         else:
             overall_time_weighted_sum += d_avg_time * m["n"]
-            overall_time_weight_n     += m["n"]
+            overall_time_weight_n += m["n"]
 
         if not args.overall:
             jout[dname] = {
@@ -609,7 +701,7 @@ def main():
             }
             rows.append([
                 dname, fmt(m["F1"]), fmt(m["Card"]), fmt(m["TCon"]), fmt(m["AVG"]), str(m["n"]),
-                fmt_int(d_tokens), (fmt(d_avg_time) if d_avg_time is not None else "")
+                fmt_millions(d_tokens), (fmt(d_avg_time) if d_avg_time is not None else "")
             ])
 
     # ---- OUTPUT ----
@@ -617,11 +709,11 @@ def main():
         if tot_q == 0:
             overall = dict(F1=0.0, Card=0.0, TCon=0.0, AVG=0.0, n=0)
         else:
-            overall = dict(F1=sF1/tot_q, Card=sCard/tot_q, TCon=sTCon/tot_q, AVG=sAVG/tot_q, n=tot_q)
+            overall = dict(F1=sF1 / tot_q, Card=sCard / tot_q, TCon=sTCon / tot_q, AVG=sAVG / tot_q, n=tot_q)
 
-        overall_tokens = (overall_tokens_sum if all_datasets_have_tokens and tot_q>0 else None)
-        overall_avg_time = ((overall_time_weighted_sum/overall_time_weight_n)
-                            if all_datasets_have_time and overall_time_weight_n>0 else None)
+        overall_tokens = (overall_tokens_sum if all_datasets_have_tokens and tot_q > 0 else None)
+        overall_avg_time = ((overall_time_weighted_sum / overall_time_weight_n)
+                            if all_datasets_have_time and overall_time_weight_n > 0 else None)
 
         if args.format == "json":
             print(json.dumps({
@@ -632,40 +724,99 @@ def main():
                     "#Tokens": overall_tokens,
                     "Avg-Time": overall_avg_time
                 }
-            }, indent=2)); return
+            }, indent=2));
+            return
         elif args.format == "csv":
-            w = csv.writer(sys.stdout); 
+            w = csv.writer(sys.stdout);
             w.writerow(headers)
             w.writerow([
                 "ALL", fmt(overall["F1"]), fmt(overall["Card"]), fmt(overall["TCon"]),
                 fmt(overall["AVG"]), str(overall["n"]),
-                fmt_int(overall_tokens), (fmt(overall_avg_time) if overall_avg_time is not None else "")
-            ]); return
+                fmt_millions(overall_tokens), (fmt(overall_avg_time) if overall_avg_time is not None else "")
+            ]);
+            return
         elif args.format == "tex":
+            # If run-name and mode are provided, emit 2-column comparison table:
+            #   column 1 = original paper (hard-coded)
+            #   column 2 = current evaluated run
+            if args.mode is not None and args.run_name is not None:
+                mode_key = args.mode.lower()
+                paper = PAPER_BASELINES.get(mode_key)
+
+                if paper is not None:
+                    headers = [
+                        "Metric",
+                        "PAPER_" + paper["label"],  # column from original table
+                        args.run_name  # evaluated run name
+                    ]
+
+                    rows = [
+                        ["F1-Cell",
+                         fmt(paper["F1"]),
+                         fmt(overall["F1"])],
+                        ["Cardinality",
+                         fmt(paper["Card"]),
+                         fmt(overall["Card"])],
+                        ["Tuple Constr.",
+                         fmt(paper["TCon"]),
+                         fmt(overall["TCon"])],
+                        ["AVG-Score",
+                         fmt(paper["AVG"]),
+                         fmt(overall["AVG"])],
+                        ["#Tokens (M)",
+                         fmt_millions(paper["Tokens"]),
+                         fmt_millions(overall_tokens)],
+                        ["Avg Time",
+                         fmt(paper["AvgTime"]),
+                         (fmt(overall_avg_time)
+                          if overall_avg_time is not None else "")]
+                    ]
+
+                    print_latex_table(
+                        rows,
+                        headers,
+                        caption=args.latex_caption,
+                        label=args.latex_label,
+                        booktabs=args.latex_booktabs,
+                    )
+                    return
+                # if mode not found, fall through to legacy ALL-row table
+
+            # Legacy behavior (single ALL row) if no mode/run-name provided
             print_latex_table(
                 [[
                     "ALL", fmt(overall["F1"]), fmt(overall["Card"]), fmt(overall["TCon"]),
                     fmt(overall["AVG"]), str(overall["n"]),
-                    fmt_int(overall_tokens), (fmt(overall_avg_time) if overall_avg_time is not None else "")
+                    fmt_millions(overall_tokens),
+                    (fmt(overall_avg_time) if overall_avg_time is not None else "")
                 ]],
-                headers, caption=args.latex_caption, label=args.latex_label, booktabs=args.latex_booktabs
-            ); return
+                headers,
+                caption=args.latex_caption,
+                label=args.latex_label,
+                booktabs=args.latex_booktabs,
+            )
+            return
+
         else:
             print_table([[
                 "ALL", fmt(overall["F1"]), fmt(overall["Card"]), fmt(overall["TCon"]),
                 fmt(overall["AVG"]), str(overall["n"]),
-                fmt_int(overall_tokens), (fmt(overall_avg_time) if overall_avg_time is not None else "")
-            ]], headers); return
+                fmt_millions(overall_tokens), (fmt(overall_avg_time) if overall_avg_time is not None else "")
+            ]], headers);
+            return
     else:
         if args.format == "json":
             print(json.dumps(jout, indent=2))
         elif args.format == "csv":
-            w = csv.writer(sys.stdout); w.writerow(headers)
+            w = csv.writer(sys.stdout);
+            w.writerow(headers)
             for r in rows: w.writerow(r)
         elif args.format == "tex":
-            print_latex_table(rows, headers, caption=args.latex_caption, label=args.latex_label, booktabs=args.latex_booktabs)
+            print_latex_table(rows, headers, caption=args.latex_caption, label=args.latex_label,
+                              booktabs=args.latex_booktabs)
         else:
             print_table(rows, headers)
+
 
 if __name__ == "__main__":
     main()
