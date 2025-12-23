@@ -236,7 +236,7 @@ A clear behavioral correlation also emerges within the same model families: the 
 
 From a comparative perspective, both Natural Language prompting and SQL baselines remain competitive with the GALOIS system across multiple complexity buckets rather than being uniformly dominated.  This competitiveness is especially evident in the higher-complexity region, and particularly for JOIN, where baseline curves often track or surpass parts of the GALOIS family.
 
-Finally, Table~\ref{tab:where} dissects performance based on the data types within the WHERE clause, contrasting sharply with the original paper's assertion that textual conditions are universally easier and that Galois variants dominate in such scenarios. While the original work claims Galois consistently outperforms baselines when textual conditions are present, our reproduction shows that the standard SQL baseline actually achieves the highest quality for single textual conditions (0.600), significantly outperforming the fully optimized Galois F (0.699). Furthermore, we observe a substantial anomaly in mixed queries involving both textual and numerical constraints (">1 text., 1 nr."), where the Natural Language interface achieves a remarkable score of 0.672, surpassing all Galois variants by a wide margin. This contradicts the original finding that Galois F is the robust second-best option for numerical-heavy queries; instead, our results suggest that for specific mixed-type predicates, the direct reasoning capabilities of the LLM via natural language or standard SQL can prove more effective than the structured decomposition imposed by the Galois pipeline.
+Finally, Table~\ref{tab:where} dissects performance based on the data types within the WHERE clause, contrasting sharply with the original paper's assertion that textual conditions are universally easier and that Galois variants dominate in such scenarios. While the original work claims Galois consistently outperforms baselines when textual conditions are present, our reproduction shows that the standard SQL baseline actually achieves the highest quality for single textual conditions (0.551), significantly outperforming the fully optimized Galois F (0.347). Furthermore, we observe a substantial anomaly in mixed queries involving both textual and numerical constraints (">1 text., 1 nr."), where the Natural Language interface achieves a remarkable score of 0.672, surpassing all Galois variants by a wide margin. This contradicts the original finding that Galois F is the robust second-best option for numerical-heavy queries; instead, our results suggest that for specific mixed-type predicates, the direct reasoning capabilities of the LLM via natural language or standard SQL can prove more effective than the structured decomposition imposed by the Galois pipeline.
 
 \begin{figure}[htbp]
     \centering
@@ -283,7 +283,7 @@ In terms of convergence, our runs also show a slightly higher average number of 
   \label{fig:tau-geo}
 \end{figure}
 
-To calibrate the threshold $\tau$ for physical Plan Selection—i.e., deciding when to use the cheaper \textit{Table-Scan} versus the more accurate but costlier \textit{Key-Scan}—we followed the calibration protocol of \citet{satriani2025galois}: we start from the maximum $\tau$ value (thus enforcing Table-Scan), then progressively lower $\tau$ and stop when the AVG-Score no longer improves.
+To calibrate the threshold $\tau$ for physical Plan Selection—i.e., deciding when to use the cheaper \textit{Table-Scan} versus the more accurate but costlier \textit{Key-Scan}—we followed the calibration protocol of Galois \cite{galois2025}: we start from the maximum $\tau$ value (thus enforcing Table-Scan), then progressively lower $\tau$ and stop when the AVG-Score no longer improves.
 The rationale is to activate Key-Scan only when the expected quality gain compensates its additional LLM calls, while otherwise keeping Table-Scan to contain execution costs.
 As in the reference, calibration is performed per LLM on a golden dataset with known answers, using the GEO-Test workload to avoid biasing $\tau$ toward the evaluation datasets.
 Figure~\ref{fig:tau-geo} shows that, also in our experiments, AVG-Score varies non-monotonically with $\tau$, and the optimal region depends on the underlying model, confirming the reference claim that $\tau$ is primarily LLM-dependent rather than dataset-dependent.
@@ -401,7 +401,7 @@ All reported scores are averaged over the full set of LLMs used in our experimen
 The original dataset mixes conceptually distinct entities (movie facts, director facts, and multi-valued genres) into a single \texttt{movies} table.
 in the Galois settings, this denormalization and ambiguous attribute semantics increase the likelihood of incomplete or incorrect extractions.
 To yield a clearer relational structure that better matches the semantics expected by the system and reduces confusion for the LLM during tuple generation, we normalized the schema by separating director attributes into \texttt{directors(director, birthyear, deathyear)} and representing the many-to-many relationship between movies and genres as \texttt{moviegenres(primarytitle, genre)}, while keeping \texttt{movies} focused on movie-level attributes and the director identifier (the name) only.
-Consecutively, we also updated the queries.
+Consequently, we also updated the queries.
 
 \begin{table}[t]
 \centering
@@ -542,6 +542,7 @@ Avg Time
 \label{tab:galois-ab-flight4}
 \end{table}
 
+\paragraph*{Results}
 Across Tables~\ref{tab:galois-ab-movies},~\ref{tab:galois-ab-flight2}, and~\ref{tab:galois-ab-flight4}, the corrected/ablated schemas generally lead to worse quality than the original versions, i.e., the intended cleanup did not improve the extracted results in our current setup.
 This degradation may be caused by issues in our replication (e.g., implementation details, prompt/schema handling, or pipeline interactions with the modified databases), but it may also be explained by other factors unrelated to the schema changes themselves.
 To reduce speculation, a natural next step is to repeat the same analysis on an unseen database (new schema and queries, ideally with newly built ground truth), so we can better rule out overtraining assumptions.

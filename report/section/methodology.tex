@@ -42,7 +42,7 @@ Each profile is a self-contained specification of which pipeline kind to instant
   "profiles": {
     "galois-s-llama-3-3-70b-instruct": {...},
     "sql-structured-output-watsonx-granite-3-3-8B-instruct": {...},
-    "nl-json-mode-gpt-4o-mini":{...},
+    "nl-json-mode-mistral-medium-2505":{...},
     ...
   }
 \end{verbatim}
@@ -65,7 +65,7 @@ A block within each profile specifies the LLM backend kind , provider credential
 
 A list of the exact values used in the configurations can be found in the \href{https://github.com/Graph-Databases-2025-26/BASETTE/blob/main/README.md}{readme} in the project repository.
 
-At startup, Pydantic build and loads the profiles in \texttt{config.json}, so that when a query arrives, the API handler simply looks up the pipeline and invokes its \texttt{execute} method.
+At startup, Pydantic builds and loads the profiles in \texttt{config.json}, so that when a query arrives, the API handler simply looks up the pipeline and invokes its \texttt{execute} method.
 
 The second configuration file, \texttt{experiment-config.json} (located under the \texttt{evaluation-and-data} tree), defines which experiments to run during batch evaluation and how they map to server-side profiles, models, and input query files.
 As shown in the JSON snippet below, each experiment entry specifies a profile/experiment name and a regex that selects the input query files for that experiment (typically \texttt{queries\_*.sql} for SQL baselines and \texttt{queries\_*.txt} for NL baselines).
@@ -80,7 +80,7 @@ As shown in the JSON snippet below, each experiment entry specifies a profile/ex
       "kind": "sql",
       "query_file": "queries_*.sql"
     },
-    "nl-json-mode-gpt-4o-mini":{
+    "nl-json-mode-mistral-medium-2505":{
       "kind": "nl",
       "query_file": "queries_*.txt"
     },
@@ -103,7 +103,7 @@ The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-w
 \begin{figure}[h]
   \centering
   \includegraphics[width=\linewidth]{figures/galois-f-query-management}
-  \caption{High-level overview of how query are handled by galois-f.}
+  \caption{High-level overview of how queries are handled by galois-f.}
   \label{fig:galois-f-query-management}
 \end{figure}
 
@@ -240,7 +240,7 @@ The corresponding response is then parsed into a Pydantic model and performs min
   \label{fig:structured-output}
 \end{figure}
 
-To ensure type-safety in the fields of the response returned by the LLM, our system also implements a \emph{structured-output} pipeline in which the expected result format is automatically derived from the SQL query and enforced using the native structured-output capabilities of the models. The difference with JSON mode is that this built-in feature makes it possible also to enforce the JSON schema and noot only ther generic JSON grammar.
+To ensure type-safety in the fields of the response returned by the LLM, our system also implements a \emph{structured-output} pipeline in which the expected result format is automatically derived from the SQL query and enforced using the native structured-output capabilities of the models. The difference with JSON mode is that this built-in feature makes it possible also to enforce the JSON schema and not only ther generic JSON grammar.
 
 \paragraph*{Output Schema Generation}
 When executing a SQL query over an LLM, the system must always communicate the schema of the result set to the model, either by encoding the expected columns and types in a structured-output definition or by specifying them explicitly in the prompt; in all cases, an explicit output schema is required rather than leaving the model free to choose its own JSON structure.
