@@ -1,5 +1,7 @@
 \section{Experiments and Results}
-\figures/fig_8_llama3tion presents the experimental evaluation of the reproduced baselines and system variants.
+\label{sec:results}
+
+This section presents the experimental evaluation of the reproduced baselines and system variants.
 We analyze the quality of results across
 different LLMs and compare the overall performance of NL versus SQL strategies
 (JSON mode and Structured Output). Finally, we conduct a statistical analysis to determine the significance of the observed differences.
@@ -7,18 +9,103 @@ different LLMs and compare the overall performance of NL versus SQL strategies
 \subsection{Quality of Results}
 \label{subsec:quality-of-results}
 
-
 \paragraph*{Exp-1. Effectiveness of the Optimizations.}
 
-[avg score per model, logprob graph]
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{l|rr|rr|rr|rr|rr|rr}
+\hline
+\multirow{2}{*}{\textbf{Metric}} & \multicolumn{2}{c|}{\textbf{NL}} & \multicolumn{2}{c|}{\textbf{SQL}} & \multicolumn{2}{c|}{\textbf{Galois$_{WO}$}} & \multicolumn{2}{c|}{\textbf{Galois$_{A}$}} & \multicolumn{2}{c|}{\textbf{Galois$_{S}$}} & \multicolumn{2}{c}{\textbf{Galois$_{F}$}} \\
+\cline{2-13}
+ & Ours & Paper & Ours & Paper & Ours & Paper & Ours & Paper & Ours & Paper & Ours & Paper \\
+\hline
+F1-Cell & 0.330 & 0.237 & 0.364 & 0.431 & 0.135 & 0.518 & 0.368 & 0.543 & 0.359 & 0.480 & 0.289 & 0.563 \\
+ & +0.093 & +39.2\% & -0.067 & -15.5\% & -0.383 & -73.9\% & -0.175 & -32.2\% & -0.121 & -25.2\% & -0.274 & -48.7\% \\
+\hline
+Cardinality & 0.646 & 0.462 & 0.637 & 0.659 & 0.386 & 0.691 & 0.648 & 0.799 & 0.641 & 0.655 & 0.578 & 0.835 \\
+ & +0.184 & +39.8\% & -0.022 & -3.3\% & -0.305 & -44.1\% & -0.151 & -18.9\% & -0.014 & -2.1\% & -0.257 & -30.8\% \\
+\hline
+Tuple Constr. & 0.247 & 0.065 & 0.265 & 0.351 & 0.097 & 0.389 & 0.274 & 0.448 & 0.261 & 0.365 & 0.199 & 0.464 \\
+ & +0.182 & +280.0\% & -0.086 & -24.5\% & -0.292 & -75.1\% & -0.174 & -38.8\% & -0.104 & -28.5\% & -0.265 & -57.1\% \\
+\hline
+AVG-Score & 0.408 & 0.254 & 0.422 & 0.481 & 0.206 & 0.531 & 0.430 & 0.592 & 0.420 & 0.500 & 0.355 & 0.622 \\
+ & +0.154 & +60.6\% & -0.059 & -12.3\% & -0.325 & -61.2\% & -0.162 & -27.4\% & -0.080 & -16.0\% & -0.267 & -42.9\% \\
+\hline
+\#Tokens (M) & 0.15 & 0.83 & 0.11 & 0.33 & 0.85 & 19.71 & 0.09 & 0.95 & 0.14 & 0.96 & 0.57 & 1.72 \\
+ & -0.68 & -82.2\% & -0.22 & -65.5\% & -18.86 & -95.7\% & -0.86 & -90.2\% & -0.82 & -85.7\% & -1.15 & -66.8\% \\
+\hline
+Avg Time & 11.9 & 120.0 & 6.61 & 61.4 & 38.0 & 1460.0 & 8.81 & 120.5 & 10.8 & 130.0 & 43.8 & 47.4 \\
+ & -108.1 & -90.1\% & -54.8 & -89.2\% & -1422.0 & -97.4\% & -111.7 & -92.7\% & -119.2 & -91.7\% & -3.60 & -7.6\% \\
+\hline
+\end{tabular}
+\caption{Performance comparison between our implementation (Ours) and the original Galois paper (Paper). For each model and metric, the first row shows absolute values, while the second row shows the difference (absolute and relative percentage).}
+\label{tab:galois_comparison}
+\end{table}
+
+
+\begin{table}[h]
+    \caption{AVG-Score of different LLMs. In bold the best results.}
+    \label{tab:llms}
+    \begin{adjustwidth}{-1.5cm}{-1.5cm}
+        \centering
+        \begin{tabular}{|l|c|c|c|c|c|c|}
+        \hline
+        LLM & NL & SQL & GALOIS WO & GALOIS A & GALOIS S & GALOIS F \\
+        \hline
+        Granite 3.3 8B & 0.263 & 0.365 & N/A & 0.348 & 0.354 & \textbf{0.374} \\ \hline
+        Granite 4H & 0.431 & 0.425 & N/A & 0.415 & 0.419 & \textbf{0.462} \\ \hline
+        LLaMa 3.3 70B & 0.445 & \textbf{0.491} & 0.227 & 0.465 & 0.460 & 0.393 \\ \hline
+        LLaMa 4 Maverick & 0.433 & 0.410 & 0.313 & 0.518 & \textbf{0.520} & 0.485 \\ \hline
+        Mistral Medium & 0.515 & 0.504 & N/A & \textbf{0.544} & 0.529 & 0.540 \\ \hline
+        \end{tabular}
+    \end{adjustwidth}
+\end{table}
+
+The quantitative results, summarized in Table \ref{tab:llms}, largely confirm the central thesis of the original work: employing database-style optimizations significantly enhances the quality of structured data extraction compared to standard prompting methods. The \textit{Galois} framework generally outperforms both the NL and SQL baselines. For instance, with the Granite 3.3 8B model, the fully optimized \textit{Galois F} configuration achieved an AVG-Score of 0.374, representing a substantial improvement over the NL baseline (0.263) and direct SQL execution (0.365). This aligns with the expectation that \textit{Galois} successfully mitigates the quality challenges inherent in LLM-based query execution by balancing cost and contextual understanding. Similarly, the Granite 4H model demonstrated a clear preference for the \textit{Galois F} strategy (0.462), surpassing its NL (0.431) and SQL (0.425) counterparts.
+
+A critical finding from our reproducibility, highlighted in Table \ref{tab:llms}, is the severe performance penalty associated with unoptimized execution. The \textit{Galois WO} configuration consistently yielded the lowest scores among all tested methods. For LLaMa 3.3 70B, \textit{Galois WO} dropped to a score of 0.227, far below the SQL baseline of 0.491. This stark contrast confirms that adhering strictly to conventional execution without LLM-specific logical planning—such as operator pushdowns—fails to generate high-quality results. However, our experiments also revealed nuances that diverge from the generalization that \textit{Galois F} is invariably the optimal strategy. While \textit{Galois F} was indeed superior for the Granite family, other models exhibited different preferences. For Mistral Medium, the \textit{Galois A} configuration yielded the highest score of 0.544, marginally outperforming \textit{Galois F} (0.540). Even more notably, the LLaMa 4 Maverick model achieved its best performance with the \textit{Galois S} configuration (0.520), suggesting that for certain advanced architectures, a more selective optimization strategy may be preferable. Finally, LLaMa 3.3 70B presented an anomaly where direct SQL execution (0.491) outperformed all \textit{Galois} variants, indicating that highly capable models may sometimes bypass the need for external plan optimization.
+
+%TODO read here
+The weak performance of Galois WO can be traced back to its "no pushdown" behavior: by design, the pipeline removes WHERE predicates before the LLM call and relies on deterministic filtering later in DuckDB, which often strips the prompt of the very constraints that make the query semantically meaningful and "searchable" for the model (see Figures~\ref{fig:costs-granite-4h-small}--\ref{fig:costs-granite-3-3-8b}). As a result, the LLM is frequently asked to solve an underconstrained enumeration task (e.g., "list all movies") rather than a targeted retrieval task (e.g., "list movies directed by Steven Spielberg"), which inflates token usage and still does not guarantee that the relevant subset will be covered before the model stops producing new items. This implicit assumption—"if we enumerate enough, the desired tuples will eventually appear and will then be filtered afterward"—only holds sporadically in practice and tends to work mainly for highly salient entities, while for less famous facts partial enumeration yields both higher cost and systematic recall loss. In addition, WO relies on a KeyScan-style retrieval strategy, which is inherently token-expensive because it performs a two-phase process: it first iteratively extracts many candidate primary keys (often requiring multiple rounds), and then issues additional per-key prompts to materialize full tuples, multiplying the number and length of LLM interactions. This can generate a large volume of individually high-quality tuples (i.e., internally coherent and factually plausible records), but in the absence of pushed-down predicates most of these tuples do not satisfy the original conditions and are therefore discarded during post-filtering, meaning the extra tokens buy coverage over a broad space rather than useful matched results. Consequently, while KeyScan can increase the chance of eventually retrieving a specific target tuple, in WO it often worsens the overall trade-off by dramatically increasing token consumption without reliably improving the final set of tuples that survive filtering, as illustrated by the steep token growth for Galois WO across models in Figures~\ref{fig:costs-granite-4h-small}, \ref{fig:costs-llama-3-3-70b}, \ref{fig:costs-llama-4-maverick}, and \ref{fig:costs-granite-3-3-8b}.
 
 \paragraph*{Exp-2. Impact of retrieved values.}
 
+\begin{table}[h]
+\caption{Quality Results (Rarity).}
+\label{tab:rarity}
+\begin{adjustwidth}{-2cm}{-2cm}
+\centering
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline Dataset & NL & SQL & GALOIS WO & GALOIS A & GALOIS S & GALOIS F \\ \hline
+Pres.-Usa & \begin{tabular}{@{}cc@{}} 0.605 & 0.263 \\ +0.342 & +130.2\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.508 & 0.546 \\ -0.038 & -6.9\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.051 & 0.733 \\ -0.682 & -93.0\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.517 & 0.782 \\ -0.265 & -33.9\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.529 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.520 & 0.862 \\ -0.342 & -39.7\% \end{tabular} \\ \hline
+Pres.-Ven. & \begin{tabular}{@{}cc@{}} 0.234 & 0.203 \\ +0.031 & +15.4\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.217 & 0.285 \\ -0.068 & -23.8\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.051 & 0.411 \\ -0.360 & -87.5\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.110 & 0.425 \\ -0.315 & -74.2\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.110 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.080 & 0.482 \\ -0.402 & -83.4\% \end{tabular} \\ \hline
+\end{tabular}
+\end{adjustwidth}
+\end{table}
+
+\begin{table}[h]
+\caption{Quality Results (Temporal).}
+\label{tab:temporal-results}
+\begin{adjustwidth}{-2cm}{-2cm}
+\centering
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline Dataset & NL & SQL & GALOIS WO & GALOIS A & GALOIS S & GALOIS F \\ \hline
+Recent & \begin{tabular}{@{}cc@{}} 0.548 & 0.209 \\ +0.339 & +162.1\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.393 & 0.398 \\ -0.005 & -1.4\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.095 & 0.531 \\ -0.436 & -82.1\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.438 & 0.584 \\ -0.146 & -25.0\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.438 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.421 & 0.623 \\ -0.202 & -32.4\% \end{tabular} \\ \hline
+Past & \begin{tabular}{@{}cc@{}} 0.388 & 0.171 \\ +0.217 & +126.9\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.228 & 0.305 \\ -0.077 & -25.1\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.000 & 0.469 \\ -0.469 & -100.0\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.072 & 0.518 \\ -0.446 & -86.1\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.072 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.108 & 0.548 \\ -0.440 & -80.2\% \end{tabular} \\ \hline
+All-Time & \begin{tabular}{@{}cc@{}} 0.368 & 0.325 \\ +0.043 & +13.4\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.385 & 0.562 \\ -0.177 & -31.5\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.044 & 0.703 \\ -0.659 & -93.7\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.319 & 0.722 \\ -0.403 & -55.8\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.330 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.295 & 0.857 \\ -0.562 & -65.6\% \end{tabular} \\ \hline
+\end{tabular}
+\end{adjustwidth}
+\end{table}
+
 Table~\ref{tab:temporal-results} shows that our experiments confirm the qualitative trend observed in the original work: queries about more \emph{recent} presidents attain higher AVG-Scores than those about \emph{past} presidents, and splitting the evaluation into \emph{Recent}, \emph{Past}, and \emph{All-Time} makes this temporal effect evident. At a high level, the NL interface benefits the most in our setting, yielding systematically higher quality than what is reported in the original table, whereas the SQL interface becomes noticeably weaker. In contrast, all Galois variants in Table~\ref{tab:temporal-results} perform consistently worse than their counterparts in the original paper and lose a substantial fraction of their claimed advantage over the baselines, which indicates that the gains attributed to Galois are sensitive to the model version. Overall, the gap between recent and past queries remains visible but is smaller than originally reported, hinting that the temporal bias of current LLMs---while still present in Table~\ref{tab:temporal-results}---is less pronounced in our experiments.
+
+Similarly, Table~\ref{tab:rarity} corroborates the popularity bias discussed in the original study, as the high-resource "Presidents-Usa" dataset consistently yields higher scores than the low-resource "Presidents-Venezuela" dataset across all methods. However, our system diverges sharply regarding the relative efficacy of the proposed solution; while the original work claims Galois outperforms baselines even on non-popular data, our results show that the Natural Language (NL) baseline actually surpasses all Galois variants on the Venezuela dataset. The fully optimized Galois F drops precipitously to a score of 0.080 compared to the original 0.482 for Venezuela, suggesting that the complexity introduced by the Galois pipeline may be detrimental when retrieving rare information with the specific model version used by us, effectively failing to mitigate the scarcity of training data as originally promised.
 
 \paragraph*{Exp-3. Impact of Complexity in the Query.}
 
-\begin{figure}[h]
+\begin{figure}[h!]
   \centering
   \begin{minipage}[t]{0.32\linewidth}
     \centering
@@ -58,16 +145,7 @@ Table~\ref{tab:temporal-results} shows that our experiments confirm the qualitat
   \label{fig:exp5-quality-vs-complexity-all}
 \end{figure}
 
-
-This section reports the empirical results shown in Fig.~\ref{fig:exp5-quality-complexity-granite-33-8b}, Fig.~\ref{fig:exp5-quality-complexity-granite-4h-small}, Fig.~\ref{fig:exp5-quality-complexity-llama-33-70b} and Fig.~\ref{fig:exp5-quality-complexity-llama-4-maverick}, where Quality, measured as AVG-Score, is plotted against query complexity. The abbreviations on the x-axis denote query categories introduced by the original authors to group SQL statements by increasing difficulty and to assess how complexity impacts the output quality of GALOIS and the other compared approaches.  Specifically, SP2 denotes selection-and-projection queries with at most two predicates in the WHERE clause, while SP2> denotes the same class of queries but with more than two WHERE conditions, which imposes a denser set of constraints to satisfy. DIST corresponds to queries using DISTINCT to remove duplicate rows, AGGR indicates queries that rely on aggregate functions such as SUM, AVG, COUNT, MIN, or MAX, and G/O refers to queries that include GROUP BY and/or ORDER BY and therefore require grouping and/or sorting. Finally, JOIN identifies queries that combine two or more tables through join operations.
-
-In contrast to the monotonic degradation with increasing complexity described in the reference work, our setup reveals a more irregular, non-monotonic pattern.  Across all four panels, the AVG-Score varies substantially across complexity buckets instead of decreasing steadily from simpler to more complex queries, and this behavior is consistently observed across systems, including the GALOIS variants as well as the Natural Language and SQL baselines. The minimum quality is reached in the SP2> setting, which is characterized by multiple conditions, suggesting that handling many predicates can be particularly challenging for the models and for the GALOIS system. Conversely, the maximum scores tend to occur for JOIN queries, where several curves peak and the best AVG-Scores are achieved in the rightmost bucket. These findings motivate a reconsideration of how query complexity should be defined in an LLM-centric evaluation, since joins may not constitute the dominant source of difficulty when compared to dense conditional logic as in SP2>.
-
-A clear behavioral correlation also emerges within the same model families: the Granite variants in Fig.~\ref{fig:exp5-quality-complexity-granite-33-8b} and Fig.~\ref{fig:exp5-quality-complexity-granite-4h-small} exhibit very similar trend shapes across buckets, and the same holds for the Llama variants in Fig.~\ref{fig:exp5-quality-complexity-llama-33-70b} and Fig.~\ref{fig:exp5-quality-complexity-llama-4-maverick}.  This intra-family similarity enforces the experiments results since even different families of models behaved overall in the same way across the query complexity.
-
-From a comparative perspective, both Natural Language prompting and SQL baselines remain competitive with the GALOIS system across multiple complexity buckets rather than being uniformly dominated.  This competitiveness is especially evident in the higher-complexity region, and particularly for JOIN, where baseline curves often track or surpass parts of the GALOIS family.
-
-\begin{figure}[h]
+\begin{figure}[h!]
   \centering
   \begin{minipage}[t]{0.32\linewidth}
     \centering
@@ -107,9 +185,40 @@ From a comparative perspective, both Natural Language prompting and SQL baseline
   \label{fig:costs-vs-complexity-all}
 \end{figure}
 
+\begin{table}[h!]
+\caption{Quality results regarding Table 8 categories.}
+\label{tab:where}
+\begin{adjustwidth}{-2cm}{-2cm}
+\centering
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline Condition(s) & NL & SQL & GALOIS WO & GALOIS A & GALOIS S & GALOIS F \\ \hline
+1 textual & \begin{tabular}{@{}cc@{}} 0.463 & 0.319 \\ +0.144 & +45.0\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.551 & 0.600 \\ -0.049 & -8.2\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.185 & 0.566 \\ -0.381 & -67.3\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.521 & 0.674 \\ -0.153 & -22.7\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.528 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.347 & 0.699 \\ -0.352 & -50.4\% \end{tabular} \\ \hline
+>1 textual & \begin{tabular}{@{}cc@{}} 0.341 & 0.283 \\ +0.058 & +20.4\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.513 & 0.565 \\ -0.052 & -9.3\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.146 & 0.577 \\ -0.431 & -74.8\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.390 & 0.647 \\ -0.257 & -39.7\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.389 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.477 & 0.695 \\ -0.218 & -31.4\% \end{tabular} \\ \hline
+>1 text., 1 nr. & \begin{tabular}{@{}cc@{}} 0.672 & 0.264 \\ +0.408 & +154.7\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.351 & 0.527 \\ -0.176 & -33.4\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.000 & 0.528 \\ -0.528 & -100.0\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.393 & 0.619 \\ -0.226 & -36.5\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.393 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.351 & 0.633 \\ -0.282 & -44.5\% \end{tabular} \\ \hline
+>1 text., >1 nr. & \begin{tabular}{@{}cc@{}} 0.425 & 0.222 \\ +0.203 & +91.5\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.206 & 0.384 \\ -0.178 & -46.5\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.000 & 0.479 \\ -0.479 & -100.0\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.098 & 0.530 \\ -0.432 & -81.6\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.098 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.135 & 0.539 \\ -0.404 & -74.9\% \end{tabular} \\ \hline
+1 numerical & \begin{tabular}{@{}cc@{}} 0.401 & 0.260 \\ +0.141 & +54.4\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.348 & 0.545 \\ -0.197 & -36.1\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.300 & 0.486 \\ -0.186 & -38.2\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.436 & 0.500 \\ -0.064 & -12.8\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.435 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.291 & 0.517 \\ -0.226 & -43.7\% \end{tabular} \\ \hline
+>1 numerical & \begin{tabular}{@{}cc@{}} 0.224 & 0.223 \\ +0.001 & +0.3\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.455 & 0.455 \\ +0.000 & +0.1\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.573 & 0.532 \\ +0.041 & +7.6\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.418 & 0.459 \\ -0.041 & -9.0\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.379 & N/A \\ N/A & N/A \end{tabular} & \begin{tabular}{@{}cc@{}} 0.383 & 0.512 \\ -0.129 & -25.1\% \end{tabular} \\ \hline
+\end{tabular}
+\end{adjustwidth}
+\end{table}
 
 
-The weak performance of Galois WO can be traced back to its "no pushdown" behavior: by design, the pipeline removes WHERE predicates before the LLM call and relies on deterministic filtering later in DuckDB, which often strips the prompt of the very constraints that make the query semantically meaningful and "searchable" for the model (see Figures~\ref{fig:costs-granite-4h-small}--\ref{fig:costs-granite-3-3-8b}). As a result, the LLM is frequently asked to solve an underconstrained enumeration task (e.g., "list all movies") rather than a targeted retrieval task (e.g., "list movies directed by Steven Spielberg"), which inflates token usage and still does not guarantee that the relevant subset will be covered before the model stops producing new items. This implicit assumption, "if we enumerate enough, the desired tuples will eventually appear and will then be filtered afterward", only holds sporadically in practice and tends to work mainly for highly salient entities, while for less famous facts partial enumeration yields both higher cost and systematic recall loss. In addition, WO relies on a KeyScan-style retrieval strategy, which is inherently token-expensive because it performs a two-phase process: it first iteratively extracts many candidate primary keys (often requiring multiple rounds), and then issues additional per-key prompts to materialize full tuples, multiplying the number and length of LLM interactions. This can generate a large volume of individually high-quality tuples (i.e., internally coherent and factually plausible records), but in the absence of pushed-down predicates most of these tuples do not satisfy the original conditions and are therefore discarded during post-filtering, meaning the extra tokens buy coverage over a broad space rather than useful matched results. Consequently, while KeyScan can increase the chance of eventually retrieving a specific target tuple, in WO it often worsens the overall trade-off by dramatically increasing token consumption without reliably improving the final set of tuples that survive filtering, as illustrated by the steep token growth for Galois WO across models in Figures~\ref{fig:costs-granite-4h-small}, \ref{fig:costs-llama-3-3-70b}, \ref{fig:costs-llama-4-maverick}, and \ref{fig:costs-granite-3-3-8b}.
+This section reports the empirical results shown in Fig.~\ref{fig:exp5-quality-complexity-granite-33-8b}, Fig.~\ref{fig:exp5-quality-complexity-granite-4h-small}, Fig.~\ref{fig:exp5-quality-complexity-llama-33-70b} and Fig.~\ref{fig:exp5-quality-complexity-llama-4-maverick}, where Quality, measured as AVG-Score, is plotted against query complexity. The abbreviations on the x-axis denote query categories introduced by the original authors to group SQL statements by increasing difficulty and to assess how complexity impacts the output quality of GALOIS and the other compared approaches.  Specifically, SP2 denotes selection-and-projection queries with at most two predicates in the WHERE clause, while SP2> denotes the same class of queries but with more than two WHERE conditions, which imposes a denser set of constraints to satisfy. DIST corresponds to queries using DISTINCT to remove duplicate rows, AGGR indicates queries that rely on aggregate functions such as SUM, AVG, COUNT, MIN, or MAX, and G/O refers to queries that include GROUP BY and/or ORDER BY and therefore require grouping and/or sorting. Finally, JOIN identifies queries that combine two or more tables through join operations.
+
+In contrast to the monotonic degradation with increasing complexity described in the reference work, our setup reveals a more irregular, non-monotonic pattern.  Across all four panels, the AVG-Score varies substantially across complexity buckets instead of decreasing steadily from simpler to more complex queries, and this behavior is consistently observed across systems, including the GALOIS variants as well as the Natural Language and SQL baselines. The minimum quality is reached in the SP2> setting, which is characterized by multiple conditions, suggesting that handling many predicates can be particularly challenging for the models and for the GALOIS system. Conversely, the maximum scores tend to occur for JOIN queries, where several curves peak and the best AVG-Scores are achieved in the rightmost bucket. These findings motivate a reconsideration of how query complexity should be defined in an LLM-centric evaluation, since joins may not constitute the dominant source of difficulty when compared to dense conditional logic as in SP2>.
+
+A clear behavioral correlation also emerges within the same model families: the Granite variants in Fig.~\ref{fig:exp5-quality-complexity-granite-33-8b} and Fig.~\ref{fig:exp5-quality-complexity-granite-4h-small} exhibit very similar trend shapes across buckets, and the same holds for the Llama variants in Fig.~\ref{fig:exp5-quality-complexity-llama-33-70b} and Fig.~\ref{fig:exp5-quality-complexity-llama-4-maverick}.  This intra-family similarity enforces the experiments results since even different families of models behaved overall in the same way across the query complexity.
+
+From a comparative perspective, both Natural Language prompting and SQL baselines remain competitive with the GALOIS system across multiple complexity buckets rather than being uniformly dominated.  This competitiveness is especially evident in the higher-complexity region, and particularly for JOIN, where baseline curves often track or surpass parts of the GALOIS family.
+
+This competitiveness is especially evident in the higher-complexity region, and particularly for JOIN, where baseline curves often track or surpass parts of the GALOIS family. Finally, Table~\ref{tab:where} dissects performance based on the data types within the WHERE clause, contrasting sharply with the original paper's assertion that textual conditions are universally easier and that Galois variants dominate in such scenarios. While the original work claims Galois consistently outperforms baselines when textual conditions are present, our reproduction shows that the standard SQL baseline actually achieves the highest quality for single textual conditions (0.600), significantly outperforming the fully optimized Galois F (0.699). Furthermore, we observe a substantial anomaly in mixed queries involving both textual and numerical constraints (">1 text., 1 nr."), where the Natural Language interface achieves a remarkable score of 0.672, surpassing all Galois variants by a wide margin. This contradicts the original finding that Galois F is the robust second-best option for numerical-heavy queries; instead, our results suggest that for specific mixed-type predicates, the direct reasoning capabilities of the LLM via natural language or standard SQL can prove more effective than the structured decomposition imposed by the Galois pipeline.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\linewidth]{figures/fig_7_pr.png}
+    \caption{Precision and recall scores at varying confidence thresholds.}
+    \label{fig:precision-recall-logprob}
+\end{figure}
 
 \paragraph*{Exp-4. Impact of LLMs parameters.}
 Figure~\ref{fig:precision-recall-logprob} reports the average Precision and Recall of our Galois implementation when varying the logprob threshold $p$ used to filter generated tuples.
@@ -120,6 +229,20 @@ Quantitatively, our experiments shows that precision is relatively stable in the
 The steep recall loss at $p = 1.0$ indicates that extremely strict filtering is detrimental for downstream metrics such as F1-Cell, and it suggests that the best trade-off for our setup lies around $p = 0.8$--$0.9$, where precision gains are marginal compared to the substantial recall sacrifice at $p = 1.0$.
 
 \paragraph*{Exp-5. Evolution of Prompt Size.}
+\begin{table}[h]
+\centering
+\setlength{\extrarowheight}{8pt}
+\caption{Prompt size without push-down (Galois $\emptyset$) and with Galois’s optimizations. Each cell reports a 2$\times$2 sub-table: our results (top-left), Galois results (top-right), absolute difference (bottom-left), and percentage difference (bottom-right).}
+\label{tab:prompt-size-comparison}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & \textsc{Galois $\emptyset$} & \textsc{Galois A} & \textsc{Galois F} \\
+\hline
+Avg # Input Tokens All Iters & \begin{tabular}{@{}cc@{}}65377 & 63405 \\ 1972.00 & 3.11\% \end{tabular} & \begin{tabular}{@{}cc@{}}4908 & 5137 \\ -229.00 & -4.46\% \end{tabular} & \begin{tabular}{@{}cc@{}}3102 & 2930 \\ 172.00 & 5.87\% \end{tabular} \\ \hline
+Avg # Iters per Query & \begin{tabular}{@{}cc@{}}7.13 & 6.82 \\ 0.31 & 4.55\% \end{tabular} & \begin{tabular}{@{}cc@{}}4.01 & 4.22 \\ -0.21 & -4.98\% \end{tabular} & \begin{tabular}{@{}cc@{}}3.95 & 3.92 \\ 0.03 & 0.77\% \end{tabular} \\ \hline
+# Queries with 10+ Iters & \begin{tabular}{@{}cc@{}}36 & 37 \\ -1.00 & -2.70\% \end{tabular} & \begin{tabular}{@{}cc@{}}2 & 1 \\ 1.00 & 100.00\% \end{tabular} & \begin{tabular}{@{}cc@{}}3 & 4 \\ -1.00 & -25.00\% \end{tabular} \\ \hline
+\end{tabular}
+\end{table}
 
 Table~\ref{tab:prompt-size-comparison} reports the results for all queries from Exp-1 across the three Galois variants.
 Our reproduction confirms that push-down optimizations significantly reduce the size of the prompt across iterations.
@@ -141,7 +264,7 @@ In contrast, the unoptimized Galois $\emptyset$ frequently exceeds this limit, h
   \label{fig:tau-geo}
 \end{figure}
 
-To calibrate the threshold $\tau$ for physical Plan Selection, i.e., deciding when to use the cheaper \textit{Table-Scan} versus the more accurate but costlier \textit{Key-Scan}, we followed the calibration protocol of \citet{satriani2025galois}: we start from the maximum $\tau$ value (thus enforcing Table-Scan), then progressively lower $\tau$ and stop when the AVG-Score no longer improves.
+To calibrate the threshold $\tau$ for physical Plan Selection—i.e., deciding when to use the cheaper \textit{Table-Scan} versus the more accurate but costlier \textit{Key-Scan}—we followed the calibration protocol of \citet{satriani2025galois}: we start from the maximum $\tau$ value (thus enforcing Table-Scan), then progressively lower $\tau$ and stop when the AVG-Score no longer improves.
 The rationale is to activate Key-Scan only when the expected quality gain compensates its additional LLM calls, while otherwise keeping Table-Scan to contain execution costs.
 As in the reference, calibration is performed per LLM on a golden dataset with known answers, using the GEO-Test workload to avoid biasing $\tau$ toward the evaluation datasets.
 Figure~\ref{fig:tau-geo} shows that, also in our experiments, AVG-Score varies non-monotonically with $\tau$, and the optimal region depends on the underlying model, confirming the reference claim that $\tau$ is primarily LLM-dependent rather than dataset-dependent.
