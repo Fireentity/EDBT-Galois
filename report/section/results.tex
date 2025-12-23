@@ -1,10 +1,13 @@
 \section{Experiments and Results}
 \label{sec:results}
 
-This section presents the experimental evaluation of the reproduced baselines and system variants.
-We analyze the quality of results across
-different LLMs and compare the overall performance of NL versus SQL strategies
-(JSON mode and Structured Output). Finally, we conduct a statistical analysis to determine the significance of the observed differences.
+This chapter reports the empirical evaluation of our reproduction of the \textit{Galois} pipeline, focusing on how database-style optimizations (e.g., predicate pushdown and physical plan selection) affect both extraction quality and execution cost across models and datasets.
+While we replicate the main experimental structure of the original work, the study scope is constrained by two practical factors.
+
+First, we do not fully cover the experimental grid for the unoptimized \textit{Galois} configuration without optimizations (\textit{Galois}$_{WO}$).
+In our environment, \textit{Galois}$_{WO}$ was consistently slow and highly token-consuming, and several additional exploratory runs (not included in this manuscript) produced poor or unstable results, making an exhaustive sweep across workloads and hyperparameters impractical and not especially informative.
+
+Second, for this run we did not evaluate OpenAI models because their token-based pricing would have made the full set of experiments prohibitively expensive given the measured token volumes of our pipeline. 
 
 \subsection{Quality of Results}
 \label{subsec:quality-of-results}
@@ -240,7 +243,7 @@ The steep recall loss at $p = 1.0$ indicates that extremely strict filtering is 
 \hline
  & \textsc{Galois $\emptyset$} & \textsc{Galois A} & \textsc{Galois F} \\
 \hline
-Avg # Input Tokens All Iters & \begin{tabular}{@{}cc@{}}65377 & 63405 \\ 1972.00 & 3.11\% \end{tabular} & \begin{tabular}{@{}cc@{}}4908 & 5137 \\ -229.00 & -4.46\% \end{tabular} & \begin{tabular}{@{}cc@{}}3102 & 2930 \\ 172.00 & 5.87\% \end{tabular} \\ \hline
+Avg \# Input Tokens All Iters & \begin{tabular}{@{}cc@{}}65377 & 63405 \\ 1972.00 & 3.11\% \end{tabular} & \begin{tabular}{@{}cc@{}}4908 & 5137 \\ -229.00 & -4.46\% \end{tabular} & \begin{tabular}{@{}cc@{}}3102 & 2930 \\ 172.00 & 5.87\% \end{tabular} \\ \hline
 Avg # Iters per Query & \begin{tabular}{@{}cc@{}}7.13 & 6.82 \\ 0.31 & 4.55\% \end{tabular} & \begin{tabular}{@{}cc@{}}4.01 & 4.22 \\ -0.21 & -4.98\% \end{tabular} & \begin{tabular}{@{}cc@{}}3.95 & 3.92 \\ 0.03 & 0.77\% \end{tabular} \\ \hline
 # Queries with 10+ Iters & \begin{tabular}{@{}cc@{}}36 & 37 \\ -1.00 & -2.70\% \end{tabular} & \begin{tabular}{@{}cc@{}}2 & 1 \\ 1.00 & 100.00\% \end{tabular} & \begin{tabular}{@{}cc@{}}3 & 4 \\ -1.00 & -25.00\% \end{tabular} \\ \hline
 \end{tabular}
@@ -277,8 +280,6 @@ Notably, Granite 3.3 8B appears as an outlier: its AVG-Score remains essentially
 
 Overall, we confirm the reference trend for LLaMA 70B: our optimal $\tau{=}0.8$ is close to the $\tau{=}0.6$ reported in the original study, and the difference is compatible with the expected variability of LLM-based systems.
 Indeed, even with nominally deterministic decoding (e.g., temperature set to $0$), outputs can still be sensitive to small prompt changes and may not be perfectly reproducible across runs or infrastructures, which motivates reporting calibration details alongside the selected $\tau$.
-
-\paragraph*{Exp-8. Errors w.r.t. the optimal plan.}
 
 \subsection{Statistical Analysis}
 \label{subsec:statistical-analysis}
