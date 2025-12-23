@@ -1,7 +1,5 @@
 \section{Experiments and Results}
-\label{sec:results}
-
-This section presents the experimental evaluation of the reproduced baselines and system variants.
+\figures/fig_8_llama3tion presents the experimental evaluation of the reproduced baselines and system variants.
 We analyze the quality of results across
 different LLMs and compare the overall performance of NL versus SQL strategies
 (JSON mode and Structured Output). Finally, we conduct a statistical analysis to determine the significance of the observed differences.
@@ -22,37 +20,44 @@ Table~\ref{tab:temporal-results} shows that our experiments confirm the qualitat
 
 \begin{figure}[h]
   \centering
-  \begin{minipage}[t]{0.49\linewidth}
+  \begin{minipage}[t]{0.32\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{figures/fig_8_complexity_granite-3-3-8b.png}
+    \includegraphics[width=\linewidth]{figures/fig_8_granite3}
     \captionof{subfigure}{Granite-3.3-8B}
     \label{fig:exp5-quality-complexity-granite-33-8b}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.49\linewidth}
+  \begin{minipage}[t]{0.32\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{figures/fig_8_complexity_granite-4h-small.png}
+    \includegraphics[width=\linewidth]{figures/fig_8_granite4small}
     \captionof{subfigure}{Granite-4H-Small}
     \label{fig:exp5-quality-complexity-granite-4h-small}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.32\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig_8_llama3}
+    \captionof{subfigure}{Llama-3.3-70B}
+    \label{fig:exp5-quality-complexity-llama-33-70b}
   \end{minipage}
 
   \vspace{0.6em}
 
   \begin{minipage}[t]{0.49\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{figures/fig_8_complexity_llama-3-3-70b.png}
-    \captionof{subfigure}{Llama-3.3-70B}
-    \label{fig:exp5-quality-complexity-llama-33-70b}
+    \includegraphics[width=\linewidth]{figures/fig_8_llama4}
+    \captionof{subfigure}{Llama-4 Maverick}
+    \label{fig:exp5-quality-complexity-llama-4-maverick}
   \end{minipage}\hfill
   \begin{minipage}[t]{0.49\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{figures/fig_8_complexity_llama-4-maverick.png}
-    \captionof{subfigure}{Llama-4 Maverick}
-    \label{fig:exp5-quality-complexity-llama-4-maverick}
+    \includegraphics[width=\linewidth]{figures/fig_8_mistral}
+    \captionof{subfigure}{Mistral}
+    \label{fig:exp5-quality-complexity-mistral}
   \end{minipage}
 
   \caption{Quality (AVG-Score) vs.\ query complexity across models.}
   \label{fig:exp5-quality-vs-complexity-all}
 \end{figure}
+
 
 
 This section reports the empirical results shown in Fig.~\ref{fig:exp5-quality-complexity-granite-33-8b}, Fig.~\ref{fig:exp5-quality-complexity-granite-4h-small}, Fig.~\ref{fig:exp5-quality-complexity-llama-33-70b} and Fig.~\ref{fig:exp5-quality-complexity-llama-4-maverick}, where Quality, measured as AVG-Score, is plotted against query complexity. The abbreviations on the x-axis denote query categories introduced by the original authors to group SQL statements by increasing difficulty and to assess how complexity impacts the output quality of GALOIS and the other compared approaches.  Specifically, SP2 denotes selection-and-projection queries with at most two predicates in the WHERE clause, while SP2> denotes the same class of queries but with more than two WHERE conditions, which imposes a denser set of constraints to satisfy. DIST corresponds to queries using DISTINCT to remove duplicate rows, AGGR indicates queries that rely on aggregate functions such as SUM, AVG, COUNT, MIN, or MAX, and G/O refers to queries that include GROUP BY and/or ORDER BY and therefore require grouping and/or sorting. Finally, JOIN identifies queries that combine two or more tables through join operations.
@@ -65,37 +70,44 @@ A clear behavioral correlation also emerges within the same model families: the 
 
 \begin{figure}[h]
   \centering
-  \begin{minipage}[t]{0.49\linewidth}
+  \begin{minipage}[t]{0.32\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{figures/fig_9_costs_granite-4h-small.png}
+    \includegraphics[width=\linewidth]{figures/fig_9_granite4small}
     \captionof{subfigure}{IBM Granite 4h Small}
     \label{fig:costs-granite-4h-small}
   \end{minipage}\hfill
-  \begin{minipage}[t]{0.49\linewidth}
+  \begin{minipage}[t]{0.32\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{figures/fig_9_costs_llama-3-3-70b.png}
+    \includegraphics[width=\linewidth]{figures/fig_9_llama3}
     \captionof{subfigure}{Llama 3.3 70B}
     \label{fig:costs-llama-3-3-70b}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.32\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/fig_9_llama4}
+    \captionof{subfigure}{Llama 4 Maverick}
+    \label{fig:costs-llama-4-maverick}
   \end{minipage}
 
   \vspace{0.6em}
 
   \begin{minipage}[t]{0.49\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{figures/fig_9_costs_llama-4-maverick.png}
-    \captionof{subfigure}{Llama 4 Maverick}
-    \label{fig:costs-llama-4-maverick}
+    \includegraphics[width=\linewidth]{figures/fig_9_granite3}
+    \captionof{subfigure}{IBM Granite 3.3 8B}
+    \label{fig:costs-granite-3-3-8b}
   \end{minipage}\hfill
   \begin{minipage}[t]{0.49\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{figures/fig_9_costs_granite-3-3-8b.png}
-    \captionof{subfigure}{IBM Granite 3.3 8B}
-    \label{fig:costs-granite-3-3-8b}
+    \includegraphics[width=\linewidth]{figures/fig_9_mistral}
+    \captionof{subfigure}{Mistral}
+    \label{fig:costs-mistral}
   \end{minipage}
 
   \caption{Cost (tokens) vs.\ query complexity across models.}
   \label{fig:costs-vs-complexity-all}
 \end{figure}
+
 
 
 
