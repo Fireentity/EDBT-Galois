@@ -1,7 +1,7 @@
 \section{Experiments and Results}
 \label{sec:results}
 
-This chapter reports the empirical evaluation of our reproduction of the \textit{Galois} pipeline, focusing on how database-style optimizations (e.g., predicate pushdown and physical plan selection) affect both extraction quality and execution cost across models and datasets.
+This section reports the empirical evaluation of our reproduction of the \textit{Galois} pipeline, focusing on how database-style optimizations (e.g., predicate pushdown and physical plan selection) affect both extraction quality and execution cost across models and datasets.
 While we replicate the main experimental structure of the original work, the study scope is constrained by two practical factors.
 
 First, we do not fully cover the experimental grid for the unoptimized \textit{Galois} configuration without optimizations (\textit{Galois}$_{WO}$).
@@ -68,11 +68,23 @@ Avg Time & 11.9 & 120.0 & 6.61 & 61.4 & 38.0 & 1460.0 & 8.81 & 120.5 & 10.8 & 13
 \end{table}
 
 
+\begin{table}[h]
+\caption{Impact of the Logical Optimization. Each cell reports a 2$\times$2 sub-table: ours (top-left), theirs (top-right), absolute difference (bottom-left), and percentage difference (bottom-right).}
+\label{tab:optimization}
+\begin{adjustwidth}{-1.5cm}{-1.5cm}
+\centering
+\begin{tabular}{|l|c|c|c|}
+\hline Metric & NO-PUSH & Galois A & Galois F \\ \hline
+AVG-Score & \begin{tabular}{@{}cc@{}} 0.418 & 0.637 \\ -0.219 & -34.4\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.681 & 0.598 \\ +0.083 & +13.8\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.588 & 0.708 \\ -0.120 & -16.9\% \end{tabular} \\ \hline
+\# TOKENS in M & \begin{tabular}{@{}cc@{}} 0.190 & 0.175 \\ +0.015 & +8.7\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.017 & 0.097 \\ -0.080 & -82.2\% \end{tabular} & \begin{tabular}{@{}cc@{}} 0.056 & 0.092 \\ -0.036 & -39.3\% \end{tabular} \\ \hline
+\end{tabular}
+\end{adjustwidth}
+\end{table}
+
 The quantitative results, summarized in Table \ref{tab:llms}, confirm the central thesis of the original work: employing database-style optimizations enhances the quality of structured data extraction compared to standard prompting methods. The \textit{Galois} framework generally outperforms both the NL and SQL baselines. For instance, with the Granite 3.3 8B model, the fully optimized \textit{Galois F} configuration achieved an AVG-Score of 0.374, representing a substantial improvement over the NL baseline (0.263) and direct SQL execution (0.365). This aligns with the expectation that \textit{Galois} successfully mitigates the quality challenges inherent in LLM-based query execution by balancing cost and contextual understanding. Similarly, the Granite 4H model demonstrated a clear preference for the \textit{Galois F} strategy (0.462), surpassing its NL (0.431) and SQL (0.425) counterparts.
 
 A critical finding from our reproducibility, highlighted in Table \ref{tab:llms}, is the severe performance penalty associated with unoptimized execution. The \textit{Galois WO} configuration consistently yielded the lowest scores among all tested methods. For LLaMa 3.3 70B, \textit{Galois WO} dropped to a score of 0.206, far below the SQL baseline of 0.422. This stark contrast confirms that adhering strictly to conventional execution without LLM-specific logical planning—such as operator pushdowns—fails to generate high-quality results. However, our experiments also revealed nuances that diverge from the generalization that \textit{Galois F} is invariably the optimal strategy. While \textit{Galois F} was indeed superior for the Granite family, other models exhibited different preferences. For Mistral Medium, the \textit{Galois A} configuration yielded the highest score of 0.544, marginally outperforming \textit{Galois F} (0.540).
 
-%TODO read here
 The weak performance of Galois WO can be traced back to its "no pushdown" behavior: by design, the pipeline removes WHERE predicates before the LLM call and relies on deterministic filtering later in DuckDB, which often strips the prompt of the very constraints that make the query semantically meaningful and "searchable" for the model (see Figures~\ref{fig:costs-granite-4h-small}--\ref{fig:costs-granite-3-3-8b}). As a result, the LLM is frequently asked to solve an underconstrained enumeration task (e.g., "list all movies") rather than a targeted retrieval task (e.g., "list movies directed by Steven Spielberg"), which inflates token usage and still does not guarantee that the relevant subset will be covered before the model stops producing new items. This implicit assumption—"if we enumerate enough, the desired tuples will eventually appear and will then be filtered afterward"—only holds sporadically in practice and tends to work mainly for highly salient entities, while for less famous facts partial enumeration yields both higher cost and systematic recall loss. In addition, WO relies on a KeyScan-style retrieval strategy, which is inherently token-expensive because it performs a two-phase process: it first iteratively extracts many candidate primary keys (often requiring multiple rounds), and then issues additional per-key prompts to materialize full tuples, multiplying the number and length of LLM interactions. This can generate a large volume of individually high-quality tuples (i.e., internally coherent and factually plausible records), but in the absence of pushed-down predicates most of these tuples do not satisfy the original conditions and are therefore discarded during post-filtering, meaning the extra tokens buy coverage over a broad space rather than useful matched results. Consequently, while KeyScan can increase the chance of eventually retrieving a specific target tuple, in WO it often worsens the overall trade-off by dramatically increasing token consumption without reliably improving the final set of tuples that survive filtering, as illustrated by the steep token growth for Galois WO across models in Figures~\ref{fig:costs-granite-4h-small}, \ref{fig:costs-llama-3-3-70b}, \ref{fig:costs-llama-4-maverick}, and \ref{fig:costs-granite-3-3-8b}.
 
 \paragraph*{Exp-2. Impact of retrieved values.}
@@ -257,15 +269,9 @@ Avg # Iters per Query & \begin{tabular}{@{}cc@{}}7.13 & 6.82 \\ 0.31 & 4.55\% \e
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:prompt-size-comparison} reports the results for all queries from Exp-1 across the three Galois variants.
-Our reproduction confirms that push-down optimizations reduce the size of the prompt across iterations.
-Both Galois A and Galois F require a much smaller context compared to the unoptimized Galois $\emptyset$.
-Specifically, we observe that the average total input tokens across all iterations drops from 60,000 in Galois $\emptyset$ to 5,200 in Galois A and 3,100 in Galois F.
-These figures closely track the original paper's findings ($63{,}405 \to 5{,}137 \to 2{,}930$), although our unoptimized variant consumes slightly fewer tokens overall ($-5.37\%$) while our optimized variants consume marginally more ($+1.23\%$ and $+5.80\%$ respectively).
+Table~\ref{tab:prompt-size-comparison} reports the results for all queries from Exp-1 across the three Galois variants. Our reproduction again confirms that push-down optimizations significantly reduce the prompt size over iterations. Both \textsc{Galois~A} and \textsc{Galois~F} require substantially smaller contexts compared to the unoptimized \textsc{Galois~$\emptyset$}. Specifically, the average total input tokens across all iterations drop from 65{,}377 in \textsc{Galois~$\emptyset$} to 4{,}908 in \textsc{Galois~A} and 3{,}102 in \textsc{Galois~F}. These values closely match the reference results (\(63{,}405 \rightarrow 5{,}137 \rightarrow 2{,}930\)), with our unoptimized variant consuming about +3.11\% more tokens, while \textsc{Galois~A} and \textsc{Galois~F} differ by -4.46\% and +5.87\%, respectively.
 
-Regarding convergence, our results show a consistently lower average number of iterations per query compared to the reference values across all variants (e.g., $6.1$ vs.\ $6.82$ for Galois $\emptyset$), suggesting a slightly faster convergence in our environment.
-Notably, the optimized versions of Galois reach the maximum iteration limit ($maxIter=10$) for only five queries total (2 for Galois A, 3 for Galois F), exactly matching the aggregate count of five queries reported in the original work (1 for Galois A, 4 for Galois F).
-In contrast, the unoptimized Galois $\emptyset$ frequently exceeds this limit, hitting it for 25 queries in our experiments compared to 37 in the original study.
+In terms of convergence, our runs also show a slightly higher average number of iterations for \textsc{Galois~$\emptyset$} (7.13 vs.\ 6.82 in the reference), a modest reduction for \textsc{Galois~A} (4.01 vs.\ 4.22), and near parity for \textsc{Galois~F} (3.95 vs.\ 3.92). The number of queries reaching the maximum iteration cap (\(maxIter = 10\)) remains low for the optimized configurations---2 for \textsc{Galois~A} and 3 for \textsc{Galois~F}---compared to 1 and 4 in the original results. The unoptimized \textsc{Galois~$\emptyset$}, in contrast, continues to exhibit more extended convergence tails (36 queries reaching or exceeding 10 iterations vs.\ 37 in the original).
 
 
 \paragraph*{Exp-6. Threshold Setup.}
@@ -283,7 +289,6 @@ As in the reference, calibration is performed per LLM on a golden dataset with k
 Figure~\ref{fig:tau-geo} shows that, also in our experiments, AVG-Score varies non-monotonically with $\tau$, and the optimal region depends on the underlying model, confirming the reference claim that $\tau$ is primarily LLM-dependent rather than dataset-dependent.
 Compared to the reference, where the best $\tau$ is reported as $0.6$ for LLaMa 3.1 70B (and $0.4$/$0.8$ for LLaMa 3.1 8B and GPT-4o mini), our reproduced trends on a different set of LLMs show analogous ``rise-and-plateau'' behaviors but with model-specific optima that can shift, highlighting that the precise switching point is sensitive to the model family.
 
-In our experiments, the selected thresholds are $\tau{=}0.8$ for LLaMA 70B, $\tau{=}0.5$ for LLaMA-Maverick, $\tau{=}0.3$ for Mistral-Medium-2505, $\tau{=}0.0$ for Granite 3.3 8B, and $\tau{=}0.7$ for Granite-4H-Small.
 Notably, Granite 3.3 8B appears as an outlier: its AVG-Score remains essentially flat across $\tau$, suggesting that varying the Table-Scan/Key-Scan switching point has limited impact on result quality for this model.
 
 Overall, we confirm the reference trend for LLaMA 70B: our optimal $\tau{=}0.8$ is close to the $\tau{=}0.6$ reported in the original study, and the difference is compatible with the expected variability of LLM-based systems.
@@ -368,8 +373,6 @@ For \texttt{F1-Cell}, although the omnibus ANOVA indicates a statistically signi
 
 To clarify the direction of these effects, we report the descriptive means of all metrics in Table~\ref{tab:llms}. The averages confirm the trends identified by the statistical tests:  NL and SQL are  more efficient in terms of execution time and token consumption.
 
-%TODO put this or not?
-%As a final note, the mean values in Table~\ref{tab:system_metrics} and the distributions shown in Fig.~\ref{fig:statistical-boxplot} and Fig.~\ref{fig:statistical-barplot} are not statistically significant by themselves. They are reported solely to illustrate the direction and magnitude of the effects identified by the ANOVA and Tukey post-hoc analysis, and should not be interpreted as independent evidence of difference.
 
 \begin{figure}[h!]
     \centering

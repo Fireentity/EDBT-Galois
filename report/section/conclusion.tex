@@ -1,30 +1,16 @@
 \section{Conclusions}
 \label{sec:conclusion}
 
-In this project, we reproduced the baseline architecture of the Galois system
- capable of handling both Natural Language and SQL queries over Large Language Models.
- Expanding the evaluation to eight models from multiple providers allowed us to obtain a broader and more updated picture
-compared to the original study.
-Our results show that the performance gap between Natural Language and SQL prompting is minimal, with the NL baseline slightly
-outperforming SQL variants in terms of result quality.
-In particular, \texttt{nl-json-mode} emerged as the best strategy
-for the F1-Cell metric, indicating that, for information-retrieval tasks, modern models may respond more effectively to
-semantic instructions than to rigid query structures.
+This project successfully reproduced and extended the Galois system, reimplementing its core baselines (Natural Language and SQL) and system variants (Galois A, S, and F) within a fully containerized, modular Python architecture. By evaluating the system across a diverse set of modern foundation models—including the IBM watsonx family—we validated the fundamental trade-offs involved in treating Large Language Models as queryable data sources.
 
-The fact that NL and SQL behave so similarly is likely the result of several combined factors: not only the natural language-centric training of LLMs,
-but also the fact that ambiguity in NL is substantially reduced when the prompt provides a clear and well-described database schema.
-With a sufficiently explicit description, the model can "understand" the database layout and generate precise answers even
-without the structural guidance of SQL. At the same time, this balance could shift in more complex settings: databases with
-repeated column names across multiple tables, or generally more intricate schemas, would maybe introduce ambiguities that NL
-alone may not handle as effectively, possibly making SQL better in those scenarios.
+\subsection{Summary of Findings}
+Our experimental results largely corroborate the trends identified in the original Galois study, though with notable distinctions in the magnitude of performance gaps. First, regarding cost-efficiency, the baseline strategies of Natural Language and standard SQL prompting proved to be the most efficient. Statistical analysis confirmed that these baselines significantly outperform the Galois variants in terms of execution time and token consumption.
 
-From a statistical standpoint, the Friedman and Nemenyi tests confirmed that, for most metrics, including AVG-Score, cardinality,
-and tuple constraints, there is no significant difference between NL and SQL strategies:
-NL shows a slight edge in quality while the SQL Structured Output approach has an advantage in cost efficiency, consuming fewer
-tokens (primarily due to the shorter prompts).
+Second, concerning the trade-off between quality and cost, while the complex Galois variants (particularly Galois F) incur substantially higher costs, the expected return in result quality was less decisive than originally reported. Although the omnibus ANOVA indicated a statistically significant effect for the F1-Cell metric, post-hoc pairwise comparisons revealed that no single system consistently dominated the others in quality. This suggests that the "quality lift" provided by sophisticated query decomposition strategies is incremental and highly dependent on the underlying model's capability, rather than being a guaranteed architectural advantage.
 
-The discrepancies between our results and those reported in the original Galois study can be attributed to the broader
-model set we used, the inclusion of newer model generations, and the limited information regarding hyperparameters in the original
-work, which prevents a perfect reproduction of their setup.
-So overall, while SQL remains appealing for integration into database systems, our findings indicate that well-designed
-Natural Language prompts provide a strong baseline for LLM-driven knowledge retrieval.
+Finally, by extending the evaluation to models such as \texttt{granite-3-3-8b-instruct} and \texttt{llama-3-3-70b-instruct}, we observed that the performance hierarchy of query strategies is not model-agnostic. The effectiveness of structured SQL generation versus direct prompting varies significantly, highlighting that query optimization in this domain must be tuned to the specific reasoning capabilities of the serving LLM.
+
+\subsection{Ablation Study Implications}
+A key contribution of this work was the ablation study focused on schema normalization. We hypothesized that removing semantic ambiguities from benchmark datasets, such as denormalized tables in the Movies dataset or artificial keys in Flight-2, would reduce LLM confusion and improve extraction accuracy.
+
+Contrary to expectation, enforcing stricter Third Normal Form (3NF) structures did not yield higher F1 scores and, in several cases, actually degraded performance or increased token usage. This counter-intuitive result implies a disconnect between traditional database theory and LLM information retrieval. While normalization eliminates logical redundancy, it often necessitates more complex join operations and fragmented prompts that challenge the model's context window and reasoning stability. This finding suggests that "LLM-native" schema designs might look different from traditional relational schemas, favoring semantic clarity over strict normalization.

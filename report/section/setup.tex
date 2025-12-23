@@ -67,7 +67,7 @@ Upon completion, results are saved in \texttt{evaluation-and-data/submissions/[P
 \subsection{Experiment Configurations}
 
 Across all experiments we fixed a small set of generation hyperparameters to keep the behaviour of the models comparable and the runs repeatable. The temperature was always set to $0$, so that all LLMs behave deterministically, eliminating sampling noise and ensuring that repeated executions of the same query with the same configuration yield identical outputs. We also fixed the maximum number of output tokens to $5000$, which is large enough not to truncate most answers while still bounding cost.
-We left untouched the repetition penalty for all the models with the default value $1.0$, which already produced stable, non-repetitive outputs; for \texttt{mistral-medium-2505}, \texttt{llama-4-maverick-17B-128E-instruct-fp8}, \texttt{llama-3-3-70B-instruct}, and \texttt{granite-4-h-small} we used a penalty of $1.05$; for \texttt{granite-3-3-8B-instruct} we adopted a stronger penalty of $1.17$, since it manifested more severe repetition issues. These values were tuned qualitatively and kept fixed for all datasets and baselines.
+We left untouched the repetition penalty for all the models with the default value $1.0$, which already produced stable, non-repetitive outputs. These values were tuned qualitatively and kept fixed for all datasets and baselines.
 
 \subsection{Prompting}
 \label{subsec:prompting}
@@ -238,7 +238,6 @@ The original Galois system also supports in-context querying over document colle
 
 
 \paragraph*{System variants}
-%% TODO: need figures for this part. ascii art works
 The system variants implemented in this project follow the same four variants described in the Galois paper; here, the focus is on how each variant is instantiated using the project's operator components.
 In the codebase, these variants appear as distinct \texttt{profiles} that the API layer loads at startup.
 
