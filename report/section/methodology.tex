@@ -86,7 +86,6 @@ As shown in the JSON snippet below, each experiment entry specifies a profile/ex
 \end{verbatim}
 
 
-
 \subsection{Dependency Management}
 
 To ensure reproducible environments, the project adopts a two-level dependency specification based on a lightweight, \emph{source of truth} file \texttt{requirements.in} and a fully resolved \texttt{requirements.txt} file.
@@ -96,7 +95,7 @@ Both the application image (\texttt{Dockerfile.app}) and the evaluation image (\
 The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-wide parameters such as the Python version and image names,  so that updating the runtime version or renaming images can be done in one place without editing Dockerfiles or scripts.
 
 
-\subsection{Pipeline structure and LLM Orchestration }
+\subsection{Pipeline structure and LLM Orchestration}
 
 \begin{figure}[h]
   \centering
@@ -104,6 +103,8 @@ The \texttt{.env} and \texttt{.env.LOCAL} files further centralize environment-w
   \caption{High-level overview of how query are handled by galois-f.}
   \label{fig:galois-f-query-management}
 \end{figure}
+
+
 The LLM orchestration layer is responsible for turning query requests into typed Python objects that can be evaluated.
 It is built around an abstract \texttt{LargeLanguageModel} interface, and around query executors that decide the operators inside the pipeline.
 

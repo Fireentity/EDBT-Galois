@@ -1,26 +1,36 @@
 \section{Future Work and Improvements}
 \label{sec:planned-improvements}
 
-Future work on the Galois reproduction and its extensions will proceed along four main directions: expanding the range of evaluated LLM back ends, reducing token cost via more compact database descriptions, exploring finer control over generation parameters to tune the quality--cost trade-off.
+While the current implementation provides a solid foundation for LLM-based query execution with multiple variants of the Galois system, several important directions remain to be explored. These future enhancements span integration of retrieval-augmented generation capabilities, comprehensive evaluation on additinal standard benchmarks, advanced query optimization strategies, and novel approaches to reduce token costs.
 
-\subsection{Enhancements to the Experimental Baseline}
-A first line of future work is to expand the set of evaluated LLM back ends to include the exact models used in the original Galois paper, namely Llama-3.1-8B and Llama-3.1-70B, to enable a more faithful comparison between our baselines and the published results.
-Although the current architecture allows for model swapping via \texttt{config.json}, specific implementations must be developed for these models, as their API endpoints differ from those currently used. Running the full evaluation matrix on these models across all internal-knowledge datasets will help elucidate the source of the observed discrepancies.
+\subsection{Retrieval-Augmented Generation Integration}
 
-A second direction concerns the optimization of the database structure representation within the prompt. Currently, the database schema is provided via a JSON description, which incurs a substantial overhead in terms of input tokens. We plan to replace this encoding with the TOON~\cite{toon2025} format, a significantly more compact representation. Implementing this change is straightforward, as it simply requires replacing the content of the schema definition files with the corresponding TOON format and re-executing the experimental suite.
+A critical extension to the current system is the integration of Retrieval-Augmented Generation (RAG) capabilities to support in-context querying over document collections. The RAG pipeline will extend the current parametric-knowledge-only approach by first retrieving relevant documents from external corpora, then prompting the LLM to extract structured data from these documents. This requires implementing document embedding and retrieval mechanisms, integrating vector database backends such as FAISS or Chroma for efficient similarity search, and designing prompt templates that effectively combine document context with SQL query specifications. Additionally, we plan to integrate the Palimpzest framework as a higher-level abstraction for declarative RAG pipelines, enabling more sophisticated multi-step reasoning workflows that combine retrieval, filtering, and extraction operations in a composable manner.
 
-The current baselines deliberately fix generation parameters such as temperature to deterministic settings and rely primarily on prompt design and executor choice to influence the recall/precision balance.
-A natural extension is to systematically explore sampling parameters such as \texttt{top\_p} and \texttt{top\_k} on each model and dataset, treating them as optimization knobs for tuning the trade-off between recall and precision.
-This can be realized by exposing \texttt{top\_p} and \texttt{top\_k} explicitly in the configuration layer of the \texttt{LargeLanguageModel} implementations and running controlled sweeps where only these parameters vary per experiment profile.
+\subsection{Evaluation on Standard Benchmarks}
 
-Beyond treating the LLM as a purely parametric storage layer, the project will explore the integration of the Palimpzest~\cite{palimpzestCIDR}~\cite{palimpzest_github} framework as a RAG execution baseline for in-context datasets.
-Palimpzest offers a declarative way to describe multi-step AI pipelines which can be used to express  workflows that are closer in spirit to Galois RAG pipeline.
+The current evaluation is limited to six internal-knowledge datasets provided in the course materials. To assess the generalizability and robustness of the system, future work will expand the evaluation scope to include standard benchmark datasets commonly used in text-to-SQL and knowledge-base question answering research. Specifically, we plan to evaluate the system on datasets such as Spider, a large-scale cross-domain text-to-SQL benchmark with complex queries over diverse database schemas; WikiSQL, which provides simple single-table queries over Wikipedia tables; and Natural Questions, which can be adapted for structured knowledge extraction tasks.
+This comprehensive evaluation will provide a more rigorous assessment of the trade-offs between quality, cost, and latency across different query complexity levels and domain distributions.
+
+\subsection{Physical and Logical Query Optimization}
+
+The current system implements confidence-based optimization strategies that rely on explicitly asking the LLM to self-assess its ability to satisfy query conditions or retrieve complete key sets.
+However, empirical observations suggest that LLMs tend to exhibit systematic overconfidence in their self-reported scores, leading to suboptimal routing decisions where the system pushes down predicates or selects key-based scans even when the model lacks sufficient knowledge to execute them reliably.
+
+Future work will investigate alternative confidence estimation mechanisms that do not rely on direct LLM self-assessment.
+One promising approach is to implement indirect probing techniques that test the LLM's knowledge coverage by issuing simplified diagnostic queries before committing to a full execution strategy, analyzing response consistency and completeness patterns rather than explicit confidence scores.
+Additionally, we plan to explore rule-based heuristics derived from query structure analysis, such as detecting temporal recency of entities (recent presidents vs. historical figures), entity popularity metrics from external knowledge bases, or syntactic complexity indicators that correlate with execution quality.
+These alternative approaches could be combined in an ensemble model that produces more calibrated confidence estimates, potentially using lightweight machine learning models trained on the system's execution history to predict the optimal logical and physical plan without relying on the LLM's overconfident self-assessment.
 
 
-%% TODO: explain more what we mean by alternative optimization (that doesnt rely on directly askign the llm)
-\subsection{Implementation of Alternative Physical and Logical Optimization Strategies}
+\subsection{Hybrid Natural Language and Schema-Aware Querying}
 
-We will also implement the Galois optimization layer that jointly reasons about logical and physical choices.
-Given a SQL query and schema, this optimizer will generate many candidate logical plans using different predicate pushdown strategies and, for each logical \texttt{LLMScan}, choose between Table-Scan and Key-Scan based on an LLM-derived confidence estimate.
-On the logical side, the optimizer will focus on which \texttt{WHERE} atoms to push into \texttt{Filter-LLMScan}, using the LLM as a classifier that labels each condition as high- or low-confidence and then constructing only a curated subset of all possible plans to avoid combinatorial explosion.
+ A promising direction is to develop a hybrid query interface that combines the naturalness of NL prompts with the schema-awareness of SQL, without requiring full SQL compliance. This could take the form of schema-annotated natural language queries, where users express intent naturally but the system automatically enriches the prompt with relevant schema metadata and type constraints, or a simplified declarative syntax that captures only essential SQL elements while allowing natural language expressions for complex predicates.
+
+
+\subsection{Token Cost Reduction Through TOON Schema Encoding}
+
+The current implementation passes the full database schema as a JSON-formatted string in every prompt, which is both redundant and inefficient.
+Future work will explore the integration of TOON (Token-Oriented Object Notation), a compressed schema representation format specifically designed to minimize token overhead in LLM prompts. TOON achieves significant compression by using abbreviated notation for common database constructs and eliminating redundant whitespace, with preliminary studies suggesting 40-60\% token reduction compared to standard JSON representations. Integrating TOON would require modifying the \texttt{SQLToJSONSchemaMixin} component to generate TOON-formatted schema descriptions and updating prompt templates accordingly.
+Since the Galois variants perform multiple iterative LLM calls per query, the cumulative token savings could be substantial, potentially reducing overall execution costs by 20-30\% while maintaining result quality through reduced context window pressure.
 

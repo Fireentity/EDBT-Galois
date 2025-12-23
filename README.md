@@ -255,7 +255,6 @@ app/
 ├── py_galois_server.py          # FastAPI server implementation
 ├── py_galois.py                 # CLI entry point
 ├── config.json                  # Primary configuration file
-├── all-config.json              # Extended configuration
 └── requirements.in              # Python dependencies
 ```
 
