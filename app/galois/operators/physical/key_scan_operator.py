@@ -96,7 +96,6 @@ class KeyScanOperator(Operator, SQLToJSONSchemaMixin):
 
         return parsed.sql()
 
-    #TODO fix here
     def create_tuple_query_with_keys(self, sql_statement: str, key_values: dict) -> str:
         parsed = parse_one(sql_statement)
 

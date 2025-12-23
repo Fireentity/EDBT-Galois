@@ -73,12 +73,15 @@ As shown in the JSON snippet below, each experiment entry specifies a profile/ex
 \begin{verbatim}
   {
     "galois-s-llama-3-3-70b-instruct": {
+      "kind": "sql",
       "query_file": "queries_*.sql"
     },
     "sql-structured-output-watsonx-granite-3-3-8B-instruct": {
+      "kind": "sql",
       "query_file": "queries_*.sql"
     },
     "nl-json-mode-gpt-4o-mini":{
+      "kind": "nl",
       "query_file": "queries_*.txt"
     },
     ...
@@ -224,7 +227,7 @@ In the original Galois work, output formatting was handled with an algorithmic a
 In our implementation, we instead base entirely on grammar enforcement for constraining the response format. We didn't use any external library since most modern LLMs have this built-in feature.
 
 \paragraph*{JSON mode}
-JSON mode is one of the first built-in features designed to ensure that an LLM produces valid JSON output. All the models used in this project support this feature, which forces the model to generate valid JSON but does not enforce any particular schema. We used it for the NL baseline instead of algorithmically extracting JSON from the response due to time constraints on the schedule of the project.
+JSON mode was one of the first built-in features released by model vendors to ensure that an LLM produces valid JSON output. All the models used in this project support this feature, which forces the model to generate valid JSON but does not enforce any particular schema \cite{openai-json-mode}. We used it for the NL baseline instead of algorithmically extracting JSON from the response due to time constraints on the schedule of the project.
 
 In our setting, the \texttt{JsonModeLLM} implementation instructs the model to return \emph{only} a JSON object of the form \texttt{\{"results": [\{...\}] \}} that matches the SQL result schema and to use \texttt{null} for unknown values, without any natural-language commentary.
 The corresponding response is then parsed into a Pydantic model and performs minimal structural checks (e.g., presence of the \texttt{results} key).
@@ -237,8 +240,7 @@ The corresponding response is then parsed into a Pydantic model and performs min
   \label{fig:structured-output}
 \end{figure}
 
-To ensure type-safety in the fields of the response returned by the LLM, our system also implements a \emph{structured-output} pipeline in which the expected result format is automatically derived from the SQL query and enforced using the native structured-output capabilities of the models.
-This has two important consequences: (i) token-level constraint enforcement happens on the server side, so the FastAPI application no longer needs to run client-side finite-state machines or logit masking; and (ii) schema definitions do not count as input tokens, which is beneficial when running large batches of structurally similar queries.
+To ensure type-safety in the fields of the response returned by the LLM, our system also implements a \emph{structured-output} pipeline in which the expected result format is automatically derived from the SQL query and enforced using the native structured-output capabilities of the models. The difference with JSON mode is that this built-in feature makes it possible also to enforce the JSON schema and noot only ther generic JSON grammar.
 
 \paragraph*{Output Schema Generation}
 When executing a SQL query over an LLM, the system must always communicate the schema of the result set to the model, either by encoding the expected columns and types in a structured-output definition or by specifying them explicitly in the prompt; in all cases, an explicit output schema is required rather than leaving the model free to choose its own JSON structure.
