@@ -12,7 +12,7 @@ Direct declarative prompting in natural language or even in SQL often leads to m
 At the same time, naïvely improving quality by decomposing queries into many simpler prompts increases token consumption and latency, creating a non-trivial trade-off between result quality and execution cost.
 Traditional query optimization techniques, which focus almost exclusively on reducing runtime and I/O, do not directly apply in this setting because they ignore LLM-specific quality effects (for example, that simpler prompts may yield better recall) and because there is no catalogue with statistics or indexes available inside the model~\cite{galois2025}.
 
-The broader problem studied by Galois~\cite{galois2025}, and by this project at the, is therefore how to execute declarative, schema-aware queries over LLMs to obtain structured results that are both as accurate and as complete as possible, while keeping token and time costs under control.
+The broader problem studied by Galois~\cite{galois2025}, and by this project, is therefore how to execute declarative, schema-aware queries over LLMs to obtain structured results that are both as accurate and as complete as possible, while keeping token and time costs under control.
 
 
 
