@@ -62,78 +62,145 @@ chmod +x ./run-galois.sh && ./run-galois.sh
 This command builds and starts the containers, launches the FastAPI server on port~8000, executes all queries, and runs the evaluation automatically.
 Upon completion, results are saved in \texttt{evaluation-and-data/submissions/[PROFILE\_NAME]}, where \texttt{[PROFILE\_NAME]} follows the name formatting described in Subsection~\ref{config}.
 
-%At runtime, the profiles that are written in \texttt{config.json} file are instantiated and up.
-%For running the experiments a profile, it is enough to write the name of the profile in the \texttt{experiment-config.json} according to the described format and include the regex of the query files.
-%
-%
-%For the purposes of this homework, we experimented with NL and SQL queries on our eight models.
-%For profiles with NL queries, we chose JSON mode as the output format, while for profiles with SQL queries we used both structured-output and JSON-mode configurations.
+
 
 \subsection{Experiment Configurations}
 
 Across all experiments we fixed a small set of generation hyperparameters to keep the behaviour of the models comparable and the runs repeatable. The temperature was always set to $0$, so that all LLMs behave deterministically, eliminating sampling noise and ensuring that repeated executions of the same query with the same configuration yield identical outputs. We also fixed the maximum number of output tokens to $5000$, which is large enough not to truncate most answers while still bounding cost.
 We left untouched the repetition penalty for all the models with the default value $1.0$, which already produced stable, non-repetitive outputs; for \texttt{mistral-medium-2505}, \texttt{llama-4-maverick-17B-128E-instruct-fp8}, \texttt{llama-3-3-70B-instruct}, and \texttt{granite-4-h-small} we used a penalty of $1.05$; for \texttt{granite-3-3-8B-instruct} we adopted a stronger penalty of $1.17$, since it manifested more severe repetition issues. These values were tuned qualitatively and kept fixed for all datasets and baselines.
 
-\subsection{Prompt}
+\subsection{Prompting}
+\label{subsec:prompting}
 
-This section showcases the templates used to control the model's behaviour.
-The structured-output variant produces shorter generations because the provider enforces the JSON structure at decode time, reducing the need for explicit structural tokens inside the prompt.
-%It is important to note that SQL structured output consumes fewer tokens because the JSON shape is imposed externally by the decoder through a schema, so the prompt does not need to explicitly restate structural patterns or formatting rules; the model only fills in values rather than emitting the whole JSON structure.
+This section documents the prompt families used by the system.
+Prompts are defined per execution profile and instantiated at runtime by the operators in the selected
+pipeline (e.g., Table-Scan, Key-Scan, confidence-driven routing, predicate pushdown).
 
-\subsubsection*{Unified system prompt template (parameterised for NL or SQL).}
-
-\noindent
-\begin{promptbox}
-You are the storage layer for a database system that queries your internal
-knowledge using {QUERY_MODE}.   # QUERY_MODE ∈ {Natural Language, SQL}
-
-### Your Role:
-Execute {QUERY_MODE} queries against facts stored in your parametric knowledge.
-
-### Output Requirements (JSON-mode only):
-Return a JSON object with this exact structure:
-{
-  "results": [
-    {"column1": value1, "column2": value2 }
-  ]
-}
-
-### Data Type Rules (JSON-mode only):
-- Strings: double quotes
-- Numbers: no quotes
-- Booleans: true/false (no quotes)
-- Unknown values: null (no quotes)
-- Dates: ISO 8601 strings
-
-### Structured-output mode:
-If structured-output mode is active, rely on the externally provided JSON Schema
-for the structure of the response.
-
-### Important:
-Retrieve ALL tuples matching the query conditions and maintain data type
-consistency with the schema.
-\end{promptbox}
-
-This single template covers:
+\paragraph{Conventions and placeholders.}
+All templates below use the following placeholders:
 \begin{itemize}
-\item NL JSON mode by setting \texttt{QUERY\_MODE = Natural Language} and enabling JSON-mode rules
-\item SQL structured output by setting \texttt{QUERY\_MODE = SQL} and disabling the JSON-mode block (schema enforced externally)
+  \item \texttt{\{QUERY\_MODE\}} $\in \{\texttt{Natural Language}, \texttt{SQL}\}$.
+  \item \texttt{\{QUERY\}}: the NL query text or the SQL statement sent to the LLM.
+  \item \texttt{\{DB\_DESCRIPTION\}}: textual database/schema description provided to the model.
+  \item \texttt{\{JSON\_FORMAT\}}: a compact description of the expected JSON object.
+  \item \texttt{\{SEEN\_KEYS\}}, \texttt{\{SEEN\_TUPLES\}}: sets used for iterative prompting to request only novel outputs.
+  \item \texttt{\{CONDITION\}}: a single WHERE predicate when performing predicate-level confidence estimation.
 \end{itemize}
 
 
-\subsubsection*{Unified user prompt template (parameterised for NL or SQL).}
+\paragraph{Table-Scan and Key-Scan iterative prompts.}
+
 
 \noindent
 \begin{promptbox}
-Execute this {QUERY_MODE} query using your internal knowledge:
+# Table/Key-Scan: initial user prompt (used in round 1)
 
-{QUERY_CONTENT}
+Execute this {QUERY_MODE} query using your internal knowledge:
+{QUERY}
 
 Database Schema:
 {DB_DESCRIPTION}
 
-Return only the JSON results object. No explanations.
+Return JSON only with this format:
+{JSON_FORMAT}
+
+No explanations.
 \end{promptbox}
+
+\noindent
+\begin{promptbox}
+# Table/Key-Scan: continuation user prompt (used in rounds 2..K)
+
+Execute this {QUERY_MODE} query using your internal knowledge:
+{QUERY}
+
+Database Schema:
+{DB_DESCRIPTION}
+
+Already retrieved tuples/keys (DO NOT return these again):
+{SEEN_TUPLES}/{SEEN_KEYS}
+
+Instructions:
+- Return ONLY tuples/keys that are NOT in the already-seen set above.
+- If no new tuples/keys exist, return an empty results array.
+- Return JSON only with this format:
+{JSON_FORMAT}
+
+No explanations.
+\end{promptbox}
+
+
+\noindent
+\begin{promptbox}
+# Key-Scan tuple materialization user prompt (per key or per key-batch)
+
+Execute this SQL query using your internal knowledge:
+{QUERY}   # NOTE: rewritten query that fetches full attributes for given key(s).
+
+Database Schema:
+{DB_DESCRIPTION}
+
+Return JSON only with this format:
+{JSON_FORMAT}
+
+No explanations.
+\end{promptbox}
+
+\paragraph{Physical and logical confidence prompts.}
+
+
+\noindent
+\begin{promptbox}
+# Scan-confidence: system prompt
+
+You are the storage layer for a database system that queries
+your internal knowledge using SQL. Provide a confidence score
+between 0 and 100 estimating whether you can retrieve all primary
+keys identified by the query.
+\end{promptbox}
+
+\noindent
+\begin{promptbox}
+# Scan-confidence: user prompt
+
+Query:
+{QUERY}
+
+Database Schema:
+{DB_DESCRIPTION}
+
+Return ONLY a number from 0 to 100.
+\end{promptbox}
+
+
+\noindent
+\begin{promptbox}
+# Filter-confidence: system prompt
+
+You are the storage layer for a database system that queries your
+internal knowledge using SQL. Provide a confidence score between 0
+and 100 estimating whether you can retrieve all records requested
+by the query while satisfying ALL WHERE conditions.
+\end{promptbox}
+
+\noindent
+\begin{promptbox}
+# Filter-confidence: user prompt
+
+Query:
+{QUERY}
+
+Database Schema:
+{DB_DESCRIPTION}
+
+Condition:
+{CONDITION}
+
+Return ONLY a number from 0 to 100.
+\end{promptbox}
+
+
+
 
 \subsection{Evaluation}
 
