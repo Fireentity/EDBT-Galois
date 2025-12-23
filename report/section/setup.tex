@@ -23,7 +23,7 @@ Below are the main software components used to build, run, and document the syst
 
 At the web layer the project uses \texttt{FastAPI} with \texttt{Uvicorn} to define the API endpoints. \texttt{Pydantic} v2 provides the \texttt{BaseModel} abstractions used for request/response schemas and for strongly typed configuration objects such as \texttt{ProfileSystemConfig}. The LLM layer is built around \texttt{LangChain} and is responsible for sending prompts, enforcing structured outputs, and integrating callbacks. Even with structured output and JSON mode enforced, the LLM can still produce malformed or truncated responses due to max token limits; for this purpose, \texttt{json-repair} post-processes and fixes the result returned by the model.
 
-On the data side, the project uses \texttt{Duckdb} as a fast in-memory database because persistence is not required, for example when extracting query result schemas to provide to the LLMs.
+On the data side, the project uses \texttt{DuckDb} as a fast in-memory database because persistence is not required, for example when extracting query result schemas to provide to the LLMs.
 SQL parsing and rewriting functionality relies on \texttt{sqlglot}, and to support approximate matching features for strings in SQL postprocessing, the project includes \texttt{RapidFuzz}.
 
 Infrastructure and configuration utilities include \texttt{python-dotenv} for environment variable loading, and because the system must be reproducible the library versions are pinned up to the next major release while \texttt{pip-compile} is used to pre-generate \texttt{requirements.txt} to reduce dependency resolution and download time.

@@ -493,7 +493,7 @@ Avg Time
 
 \paragraph*{Flight-4 Dataset}
 The original schema relied on several artificial identifiers (e.g., \texttt{alid}, \texttt{apid}, and \texttt{rid}) and type inconsistencies (e.g., modeling \texttt{routes.alid} as \texttt{DOUBLE}) that are not semantically meaningful in our scenario and tend to confuse LLMs during schema-driven tuple extraction.
-Similar to the previous dataset, aritificial keys and ill-typed identifiers provide weak anchors for the model and can lead to brittle or hallucinated joins and records.
+Similar to the previous dataset, artificial keys and ill-typed identifiers provide weak anchors for the model and can lead to brittle or hallucinated joins and records.
 Accordingly, we removed these surrogate IDs from the tables, retained the natural identifiers already present in the data (notably \texttt{iata}/\texttt{icao} codes for airlines and airports), and simplified the routes relation to a semantically meaningful representation \texttt{departure\_airport, destination\_airport, airline\_iata, hascode\_share)} whose composite key matches the real-world notion of a route rather than an arbitrary \texttt{rid}.
 Finally, we aligned attribute domains with their intended meaning, modeling \texttt{active} and \texttt{has\_codeshare} as booleans instead of free-form strings, and removing redundant airport code fields such as \texttt{dst\_ap}/\texttt{src\_ap} that duplicate the same identifier in two representations.
 

@@ -65,7 +65,7 @@ A block within each profile specifies the LLM backend kind , provider credential
 
 A list of the exact values used in the configurations can be found in the \href{https://github.com/Graph-Databases-2025-26/BASETTE/blob/main/README.md}{readme} in the project repository.
 
-At statup, Pydantic build and loads the profiles in \texttt{config.json}, so that when a query arrives, the API handler simply looks up the pipeline and invokes its \texttt{execute} method.
+At startup, Pydantic build and loads the profiles in \texttt{config.json}, so that when a query arrives, the API handler simply looks up the pipeline and invokes its \texttt{execute} method.
 
 The second configuration file, \texttt{experiment-config.json} (located under the \texttt{evaluation-and-data} tree), defines which experiments to run during batch evaluation and how they map to server-side profiles, models, and input query files.
 As shown in the JSON snippet below, each experiment entry specifies a profile/experiment name and a regex that selects the input query files for that experiment (typically \texttt{queries\_*.sql} for SQL baselines and \texttt{queries\_*.txt} for NL baselines).
@@ -145,7 +145,7 @@ At the logical level, the system composes a small set of logical operator nodes 
 \hline
 \textbf{Operator} & \textbf{Description} \\
 \hline
-\texttt{NoPushdownOperator} & Removes \texttt{WHERE} clausees and passes the query to child operator \\
+\texttt{NoPushdownOperator} & Removes \texttt{WHERE} clauses and passes the query to child operator \\
 \texttt{JoinBreakerOperator} & Decomposes JOIN queries into sub-queries executed separately \\
 \texttt{ConditionalPushdownOperator} & Evaluates \texttt{WHERE} clause confidence \\
 \hline
@@ -221,7 +221,7 @@ A first option is to let the model generate free text and then algorithmically e
 A second option is to use grammar-based decoding libraries that constrain the model to emit only tokens that match a given JSON grammar, giving strong guarantees on syntax but coupling the system to a specific decoding stack.
 
 In the original Galois work, output formatting was handled with an algorithmic approach: the system generated free-form text and then attempted to parse and repair the JSON. The Galois paper repository also contains an implementation based on the Outlines library, although this path does not appear to be wired into the main execution pipeline.
-In our implementation, we instead base entirely on grammar enforcement for constraining the response format. We didn't use any external library since most modern LLM's have this built-in feature.
+In our implementation, we instead base entirely on grammar enforcement for constraining the response format. We didn't use any external library since most modern LLMs have this built-in feature.
 
 \paragraph*{JSON mode}
 JSON mode is one of the first built-in features designed to ensure that an LLM produces valid JSON output. All the models used in this project support this feature, which forces the model to generate valid JSON but does not enforce any particular schema. We used it for the NL baseline instead of algorithmically extracting JSON from the response due to time constraints on the schedule of the project.
