@@ -26,7 +26,7 @@ At the web layer the project uses \texttt{FastAPI} with \texttt{Uvicorn} to defi
 On the data side, the project uses \texttt{Duckdb} as a fast in-memory database because persistence is not required, for example when extracting query result schemas to provide to the LLMs.
 SQL parsing and rewriting functionality relies on \texttt{sqlglot}, and to support approximate matching features for strings in SQL postprocessing, the project includes \texttt{RapidFuzz}.
 
-Infrastructure and configuration utilities include \texttt{python-dotenv} for environment variable loading, and because the system must be reproducible the library versions are pinned up to the next major release while \texttt{pip-compile} is used to pre-generate \texttt{requirements.txt} to reduce dependency resolution and download time. For testing and development the project relies on \texttt{pytest} for unit and integration tests.
+Infrastructure and configuration utilities include \texttt{python-dotenv} for environment variable loading, and because the system must be reproducible the library versions are pinned up to the next major release while \texttt{pip-compile} is used to pre-generate \texttt{requirements.txt} to reduce dependency resolution and download time.
 
 \subsection{Models and Providers}
 
