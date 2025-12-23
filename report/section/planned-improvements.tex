@@ -3,32 +3,32 @@
 
 While the current implementation provides a solid foundation for LLM-based query execution with multiple variants of the Galois system, several important directions remain to be explored. These future enhancements span integration of retrieval-augmented generation capabilities, comprehensive evaluation on additinal standard benchmarks, advanced query optimization strategies, and novel approaches to reduce token costs.
 
-\subsection{Retrieval-Augmented Generation Integration}
+\paragraph*{Retrieval-Augmented Generation Integration}
 
-A critical extension to the current system is the integration of Retrieval-Augmented Generation (RAG) capabilities to support in-context querying over document collections. The RAG pipeline will extend the current parametric-knowledge-only approach by first retrieving relevant documents from external corpora, then prompting the LLM to extract structured data from these documents. This requires implementing document embedding and retrieval mechanisms, integrating vector database backends such as FAISS or Chroma for efficient similarity search, and designing prompt templates that effectively combine document context with SQL query specifications. Additionally, we plan to integrate the Palimpzest framework as a higher-level abstraction for declarative RAG pipelines, enabling more sophisticated multi-step reasoning workflows that combine retrieval, filtering, and extraction operations in a composable manner.
+A critical extension to the current system is the integration of Retrieval-Augmented Generation (RAG) capabilities to support in-context querying over document collections. A Github branch containing our work-in-progress development on this task exists but due to limited time we abandoned it.
+The RAG pipeline will extend the current parametric-knowledge-only approach by first retrieving relevant documents from external corpora, then prompting the LLM to extract structured data from these documents. This requires implementing document embedding and retrieval mechanisms, integrating vector database backends for efficient similarity search, and designing prompt templates that effectively combine document context with SQL query specifications. Additionally, we plan to integrate the Palimpzest framework as a higher-level abstraction for declarative RAG pipelines, enabling more sophisticated multi-step reasoning workflows that combine retrieval, filtering, and extraction operations in a composable manner.
 
-\subsection{Evaluation on Standard Benchmarks}
+\paragraph*{Evaluation on Standard Benchmarks}
 
-The current evaluation is limited to six internal-knowledge datasets provided in the course materials. To assess the generalizability and robustness of the system, future work will expand the evaluation scope to include standard benchmark datasets commonly used in text-to-SQL and knowledge-base question answering research. Specifically, we plan to evaluate the system on datasets such as Spider, a large-scale cross-domain text-to-SQL benchmark with complex queries over diverse database schemas; WikiSQL, which provides simple single-table queries over Wikipedia tables; and Natural Questions, which can be adapted for structured knowledge extraction tasks.
+The current evaluation is limited to six internal-knowledge datasets provided in the course materials. To assess the generalizability and robustness of the system, future work will expand the evaluation scope to include standard benchmark datasets commonly used in text-to-SQL and knowledge-base question answering research.
 This comprehensive evaluation will provide a more rigorous assessment of the trade-offs between quality, cost, and latency across different query complexity levels and domain distributions.
 
-\subsection{Physical and Logical Query Optimization}
+\paragraph*{Physical and Logical Query Optimization}
 
 The current system implements confidence-based optimization strategies that rely on explicitly asking the LLM to self-assess its ability to satisfy query conditions or retrieve complete key sets.
 However, empirical observations suggest that LLMs tend to exhibit systematic overconfidence in their self-reported scores, leading to suboptimal routing decisions where the system pushes down predicates or selects key-based scans even when the model lacks sufficient knowledge to execute them reliably.
 
 Future work will investigate alternative confidence estimation mechanisms that do not rely on direct LLM self-assessment.
-One promising approach is to implement indirect probing techniques that test the LLM's knowledge coverage by issuing simplified diagnostic queries before committing to a full execution strategy, analyzing response consistency and completeness patterns rather than explicit confidence scores.
-Additionally, we plan to explore rule-based heuristics derived from query structure analysis, such as detecting temporal recency of entities (recent presidents vs. historical figures), entity popularity metrics from external knowledge bases, or syntactic complexity indicators that correlate with execution quality.
-These alternative approaches could be combined in an ensemble model that produces more calibrated confidence estimates, potentially using lightweight machine learning models trained on the system's execution history to predict the optimal logical and physical plan without relying on the LLM's overconfident self-assessment.
+Specifically, we plan to leverage token entropy and log-probabilities during generation as intrinsic uncertainty measures that do not require explicit confidence queries.
+Low log-probabilities in generated tokens can signal factual uncertainty and trigger fallback to safer execution strategies such as table scans or reduced predicate pushdown.
 
 
-\subsection{Hybrid Natural Language and Schema-Aware Querying}
+\paragraph*{Hybrid Natural Language and Schema-Aware Querying}
 
  A promising direction is to develop a hybrid query interface that combines the naturalness of NL prompts with the schema-awareness of SQL, without requiring full SQL compliance. This could take the form of schema-annotated natural language queries, where users express intent naturally but the system automatically enriches the prompt with relevant schema metadata and type constraints, or a simplified declarative syntax that captures only essential SQL elements while allowing natural language expressions for complex predicates.
 
 
-\subsection{Token Cost Reduction Through TOON Schema Encoding}
+\paragraph*{Token Cost Reduction Through Schema Encoding}
 
 The current implementation passes the full database schema as a JSON-formatted string in every prompt, which is both redundant and inefficient.
 Future work will explore the integration of TOON (Token-Oriented Object Notation), a compressed schema representation format specifically designed to minimize token overhead in LLM prompts. TOON achieves significant compression by using abbreviated notation for common database constructs and eliminating redundant whitespace, with preliminary studies suggesting 40-60\% token reduction compared to standard JSON representations. Integrating TOON would require modifying the \texttt{SQLToJSONSchemaMixin} component to generate TOON-formatted schema descriptions and updating prompt templates accordingly.
