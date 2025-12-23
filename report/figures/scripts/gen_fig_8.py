@@ -16,8 +16,8 @@ from galois_metrics_optimized import (
 )
 
 SYSTEM_MAPPING = {
-    "GALOIS A": ["galois-a-llama"], "GALOIS F": ["galois-f-llama"],
-    "GALOIS S": ["galois-s-llama"], "GALOIS WO": ["galois-wo-llama"],
+    "GALOIS A": ["galois-a"], "GALOIS F": ["galois-f"],
+    "GALOIS S": ["galois-s"], "GALOIS WO": ["galois-wo"],
     "NL": ["nl"], "SQL": ["sql"]
 }
 PALETTE = {

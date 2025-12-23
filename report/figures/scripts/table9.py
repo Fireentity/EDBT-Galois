@@ -1,17 +1,17 @@
 # ===================== CONFIGURAZIONE =====================
 ours = {
     "Avg # Input Tokens All Iters": {
-        "Galois ∅": 60000,
-        "Galois A": 5200,
-        "Galois F": 3100,
+        "Galois ∅": 65377,
+        "Galois A": 4908,
+        "Galois F": 3102,
     },
     "Avg # Iters per Query": {
-        "Galois ∅": 6.10,
-        "Galois A": 4.00,
-        "Galois F": 3.80,
+        "Galois ∅": 7.13,
+        "Galois A": 4.01,
+        "Galois F": 3.95,
     },
     "# Queries with 10+ Iters": {
-        "Galois ∅": 25,
+        "Galois ∅": 36,
         "Galois A": 2,
         "Galois F": 3,
     },
