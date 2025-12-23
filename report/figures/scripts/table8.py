@@ -14,8 +14,8 @@ MODEL_FILTER = "llama-3-3-70b"
 SCENARIOS = [
     ("1 textual", lambda t, n: t == 1 and n == 0),
     (">1 textual", lambda t, n: t > 1 and n == 0),
-    (">1 text., 1 numer.", lambda t, n: t > 1 and n == 1),
-    (">1 text., >1 numer.", lambda t, n: t > 1 and n > 1),
+    (">1 text., 1 nr.", lambda t, n: t > 1 and n == 1),
+    (">1 text., >1 nr.", lambda t, n: t > 1 and n > 1),
     ("1 numerical", lambda t, n: t == 0 and n == 1),
     (">1 numerical", lambda t, n: t == 0 and n > 1),
 ]
@@ -23,8 +23,8 @@ SCENARIOS = [
 THEIRS_TABLE_8 = {
     "1 textual": {"NL": 0.319, "SQL": 0.600, "GALOIS WO": 0.566, "GALOIS A": 0.674, "GALOIS F": 0.699},
     ">1 textual": {"NL": 0.283, "SQL": 0.565, "GALOIS WO": 0.577, "GALOIS A": 0.647, "GALOIS F": 0.695},
-    ">1 text., 1 numer.": {"NL": 0.264, "SQL": 0.527, "GALOIS WO": 0.528, "GALOIS A": 0.619, "GALOIS F": 0.633},
-    ">1 text., >1 numer.": {"NL": 0.222, "SQL": 0.384, "GALOIS WO": 0.479, "GALOIS A": 0.530, "GALOIS F": 0.539},
+    ">1 text., 1 nr.": {"NL": 0.264, "SQL": 0.527, "GALOIS WO": 0.528, "GALOIS A": 0.619, "GALOIS F": 0.633},
+    ">1 text., >1 nr.": {"NL": 0.222, "SQL": 0.384, "GALOIS WO": 0.479, "GALOIS A": 0.530, "GALOIS F": 0.539},
     "1 numerical": {"NL": 0.260, "SQL": 0.545, "GALOIS WO": 0.486, "GALOIS A": 0.500, "GALOIS F": 0.517},
     ">1 numerical": {"NL": 0.223, "SQL": 0.455, "GALOIS WO": 0.532, "GALOIS A": 0.459, "GALOIS F": 0.512},
 }
@@ -86,7 +86,7 @@ def main():
     print("\n" + r"\begin{table}[h]")
     print(r"\caption{Quality results regarding Table 8 categories.}")
     print(r"\label{tab:where}")
-    print(r"\begin{adjustwidth}{-1.5cm}{-1.5cm}")
+    print(r"\begin{adjustwidth}{-2cm}{-2cm}")
     print(r"\centering")
     print(r"\begin{tabular}{|l|" + "c|" * len(SYSTEMS_ORDER) + "}")
     print(r"\hline Condition(s) & " + " & ".join(SYSTEMS_ORDER) + r" \\ \hline")

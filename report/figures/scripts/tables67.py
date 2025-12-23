@@ -11,8 +11,8 @@ SYSTEM_MAPPING = {"NL": "nl", "SQL": "sql", "GALOIS WO": "galois-wo", "GALOIS A"
 SYSTEMS_ORDER = ["NL", "SQL", "GALOIS WO", "GALOIS A", "GALOIS S", "GALOIS F"]
 MODEL_FILTER = "llama-3-3-70b"
 
-GROUPS_TABLE_6 = {"Presidents-Usa": [f"query{i}" for i in range(14, 27)],
-                  "Presidents-Venezuela": [f"query{i}" for i in range(1, 14)]}
+GROUPS_TABLE_6 = {"Pres.-Usa": [f"query{i}" for i in range(14, 27)],
+                  "Pres.-Ven.": [f"query{i}" for i in range(1, 14)]}
 GROUPS_TABLE_7 = {
     "Recent": ["query8", "query10", "query13", "query18", "query21", "query24", "query26"],
     "Past": ["query11", "query12", "query23", "query25"],
@@ -21,8 +21,8 @@ GROUPS_TABLE_7 = {
 }
 
 THEIRS_TABLE_6 = {
-    "Presidents-Usa": {"NL": 0.263, "SQL": 0.546, "GALOIS WO": 0.733, "GALOIS A": 0.782, "GALOIS F": 0.862},
-    "Presidents-Venezuela": {"NL": 0.203, "SQL": 0.285, "GALOIS WO": 0.411, "GALOIS A": 0.425, "GALOIS F": 0.482},
+    "Pres.-Usa": {"NL": 0.263, "SQL": 0.546, "GALOIS WO": 0.733, "GALOIS A": 0.782, "GALOIS F": 0.862},
+    "Pres.-Ven.": {"NL": 0.203, "SQL": 0.285, "GALOIS WO": 0.411, "GALOIS A": 0.425, "GALOIS F": 0.482},
 }
 THEIRS_TABLE_7 = {
     "Recent": {"NL": 0.209, "SQL": 0.398, "GALOIS WO": 0.531, "GALOIS A": 0.584, "GALOIS F": 0.623},
@@ -41,7 +41,7 @@ def print_table(df, theirs_map, caption, label):
     print(r"\begin{table}[h]")
     print(rf"\caption{{{caption}}}")
     print(rf"\label{{{label}}}")
-    print(r"\begin{adjustwidth}{-1.5cm}{-1.5cm}")
+    print(r"\begin{adjustwidth}{-2cm}{-2cm}")
     print(r"\centering")
     print(r"\begin{tabular}{|l|" + "c|" * len(SYSTEMS_ORDER) + "}")
     print(r"\hline Dataset & " + " & ".join(SYSTEMS_ORDER) + r" \\ \hline")

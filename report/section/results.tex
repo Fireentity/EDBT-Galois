@@ -109,7 +109,7 @@ From a comparative perspective, both Natural Language prompting and SQL baseline
 
 
 
-The weak performance of Galois WO can be traced back to its "no pushdown" behavior: by design, the pipeline removes WHERE predicates before the LLM call and relies on deterministic filtering later in DuckDB, which often strips the prompt of the very constraints that make the query semantically meaningful and "searchable" for the model (see Figures~\ref{fig:costs-granite-4h-small}--\ref{fig:costs-granite-3-3-8b}). As a result, the LLM is frequently asked to solve an underconstrained enumeration task (e.g., "list all movies") rather than a targeted retrieval task (e.g., "list movies directed by Steven Spielberg"), which inflates token usage and still does not guarantee that the relevant subset will be covered before the model stops producing new items. This implicit assumption—"if we enumerate enough, the desired tuples will eventually appear and will then be filtered afterward"—only holds sporadically in practice and tends to work mainly for highly salient entities, while for less famous facts partial enumeration yields both higher cost and systematic recall loss. In addition, WO relies on a KeyScan-style retrieval strategy, which is inherently token-expensive because it performs a two-phase process: it first iteratively extracts many candidate primary keys (often requiring multiple rounds), and then issues additional per-key prompts to materialize full tuples, multiplying the number and length of LLM interactions. This can generate a large volume of individually high-quality tuples (i.e., internally coherent and factually plausible records), but in the absence of pushed-down predicates most of these tuples do not satisfy the original conditions and are therefore discarded during post-filtering, meaning the extra tokens buy coverage over a broad space rather than useful matched results. Consequently, while KeyScan can increase the chance of eventually retrieving a specific target tuple, in WO it often worsens the overall trade-off by dramatically increasing token consumption without reliably improving the final set of tuples that survive filtering, as illustrated by the steep token growth for Galois WO across models in Figures~\ref{fig:costs-granite-4h-small}, \ref{fig:costs-llama-3-3-70b}, \ref{fig:costs-llama-4-maverick}, and \ref{fig:costs-granite-3-3-8b}.
+The weak performance of Galois WO can be traced back to its "no pushdown" behavior: by design, the pipeline removes WHERE predicates before the LLM call and relies on deterministic filtering later in DuckDB, which often strips the prompt of the very constraints that make the query semantically meaningful and "searchable" for the model (see Figures~\ref{fig:costs-granite-4h-small}--\ref{fig:costs-granite-3-3-8b}). As a result, the LLM is frequently asked to solve an underconstrained enumeration task (e.g., "list all movies") rather than a targeted retrieval task (e.g., "list movies directed by Steven Spielberg"), which inflates token usage and still does not guarantee that the relevant subset will be covered before the model stops producing new items. This implicit assumption, "if we enumerate enough, the desired tuples will eventually appear and will then be filtered afterward", only holds sporadically in practice and tends to work mainly for highly salient entities, while for less famous facts partial enumeration yields both higher cost and systematic recall loss. In addition, WO relies on a KeyScan-style retrieval strategy, which is inherently token-expensive because it performs a two-phase process: it first iteratively extracts many candidate primary keys (often requiring multiple rounds), and then issues additional per-key prompts to materialize full tuples, multiplying the number and length of LLM interactions. This can generate a large volume of individually high-quality tuples (i.e., internally coherent and factually plausible records), but in the absence of pushed-down predicates most of these tuples do not satisfy the original conditions and are therefore discarded during post-filtering, meaning the extra tokens buy coverage over a broad space rather than useful matched results. Consequently, while KeyScan can increase the chance of eventually retrieving a specific target tuple, in WO it often worsens the overall trade-off by dramatically increasing token consumption without reliably improving the final set of tuples that survive filtering, as illustrated by the steep token growth for Galois WO across models in Figures~\ref{fig:costs-granite-4h-small}, \ref{fig:costs-llama-3-3-70b}, \ref{fig:costs-llama-4-maverick}, and \ref{fig:costs-granite-3-3-8b}.
 
 \paragraph*{Exp-4. Impact of LLMs parameters.}
 Figure~\ref{fig:precision-recall-logprob} reports the average Precision and Recall of our Galois implementation when varying the logprob threshold $p$ used to filter generated tuples.
@@ -141,7 +141,7 @@ In contrast, the unoptimized Galois $\emptyset$ frequently exceeds this limit, h
   \label{fig:tau-geo}
 \end{figure}
 
-To calibrate the threshold $\tau$ for physical Plan Selection—i.e., deciding when to use the cheaper \textit{Table-Scan} versus the more accurate but costlier \textit{Key-Scan}—we followed the calibration protocol of \citet{satriani2025galois}: we start from the maximum $\tau$ value (thus enforcing Table-Scan), then progressively lower $\tau$ and stop when the AVG-Score no longer improves.
+To calibrate the threshold $\tau$ for physical Plan Selection, i.e., deciding when to use the cheaper \textit{Table-Scan} versus the more accurate but costlier \textit{Key-Scan}, we followed the calibration protocol of \citet{satriani2025galois}: we start from the maximum $\tau$ value (thus enforcing Table-Scan), then progressively lower $\tau$ and stop when the AVG-Score no longer improves.
 The rationale is to activate Key-Scan only when the expected quality gain compensates its additional LLM calls, while otherwise keeping Table-Scan to contain execution costs.
 As in the reference, calibration is performed per LLM on a golden dataset with known answers, using the GEO-Test workload to avoid biasing $\tau$ toward the evaluation datasets.
 Figure~\ref{fig:tau-geo} shows that, also in our experiments, AVG-Score varies non-monotonically with $\tau$, and the optimal region depends on the underlying model, confirming the reference claim that $\tau$ is primarily LLM-dependent rather than dataset-dependent.
@@ -158,110 +158,98 @@ Indeed, even with nominally deterministic decoding (e.g., temperature set to $0$
 \subsection{Statistical Analysis}
 \label{subsec:statistical-analysis}
 
-To evaluate our three baselines, we performed
-a statistical analysis. Our goal was to determine if the performance differences we observed were statistically significant
+To evaluate our system, we performed
+a statistical analysis.
+Our goal was to determine if the performance differences we observed were statistically significant
 or the mere result of random variance.
+\paragraph*{Rank-Transformed Repeated Measures ANOVA}
+We adopted a rank-transformed repeated measures ANOVA to analyze our results. This choice is motivated by the nature of our evaluation metrics, which often violate normality assumptions (e.g., execution time, token usage, and quality scores bounded in $[0,1]$). Rank transformation allows us to use an ANOVA-style analysis while accounting for non-normal distributions.
 
-\paragraph*{Friedman test}
-We chose the Friedman test as it is a non-parametric test that was well-suited for our experimental design. This
-choice was deliberate because our performance metrics, such as F1-scores or token counts, are rarely normally distributed.
-By being non-parametric, the Friedman test does not require us to assume a normal data distribution (unlike a repeated-measures ANOVA),
-which makes our results consistent with the type of samples we got. Moreover, since all LLM outputs are deterministic (temperature = 0),
-each strategy produces a single stable value per subject, eliminating stochastic noise; this property fits with the Friedman
-test, which relies on comparing fixed rankings.
+Our experimental setup follows a repeated-measures (randomized block) design: each subject, defined as a unique (LLM, Dataset) pair, is evaluated across all five systems (NL, SQL, GALOIS A, GALOIS S, and GALOIS F). This design controls for the substantial variability between subjects, such as differences in dataset complexity or model capability, by factoring it out of the error term. As a result, the analysis becomes more sensitive to systematic differences attributable solely to the systems themselves.
 
+Moreover, since all LLM executions are deterministic (temperature set to zero), each subject contributes a single stable measurement per system. This eliminates stochastic noise and aligns well with the assumptions of rank-based repeated-measures analysis.
 
-Also, our experimental setup is a "repeated measures" (or "randomized block") design: each "subject" is a unique
-(LLM, Dataset) combination which was tested with \textit{all three} of our strategies. The Friedman test is specifically
-designed for these related samples, making it statistically appropriate where a test for independent samples
-would not be. The primary advantage of this block design is that it allows the test to statistically control for the large variance
-\textit{between} subjects (e.g., some LLM-dataset pairs are inherently much harder than others). By factoring out this noise, the
-test becomes significantly more sensitive at detecting the true performance differences that are due \textit{only} to our strategies.
-
-\begin{table}[h!]
+\begin{table}[h]
     \centering
-    \caption{Friedman Test Results for Query Strategy Metrics.}
-    \label{tab:friedman-results}
-    \begin{tabular}{lrr}
-        \hline
-        \textbf{Metric}   & \textbf{Statistic} & \textbf{p-value} \\
-        \hline
-        Avg Time (s)      & 0.500000           & 0.778801         \\
-        Tokens            & 23.041667          & 0.000010         \\
-        Number of Queries & NaN                & NaN              \\
-        F1-Cell           & 7.034091           & 0.029687         \\
-        Cardinality       & 1.083333           & 0.581778         \\
-        Tuple Constr.     & 0.360465           & 0.835076         \\
-        AVG-Score         & 1.461538           & 0.481538         \\
-        \hline
+    \caption{Rank-Transformed Repeated Measures ANOVA results.}
+    \label{tab:anova_results}
+    \begin{tabular}{lcc}
+        \toprule
+        \textbf{Metric} & \textbf{Statistic} & \textbf{p-value} \\
+        \midrule
+        Avg Time (s) & 104.7080 & \textbf{< 0.001} \\
+        Tokens & 307.2100 & \textbf{< 0.001} \\
+        F1-Cell & 2.5357 & \textbf{0.0438} \\
+        Cardinality & 1.6666 & 0.1625 \\
+        Tuple Constr. & 1.9527 & 0.1064 \\
+        AVG-Score & 1.9707 & 0.1036 \\
+        \bottomrule
     \end{tabular}
 \end{table}
 
+From Table~\ref{tab:anova_results}, we observe that most quality-related metrics show no statistically significant separation among systems ($p > 0.05$). In contrast, execution cost metrics, namely \texttt{Avg Time (s)} and \texttt{Tokens}, exhibit strong evidence of systematic differences across systems. A weaker but still statistically supported effect is observed for \texttt{F1-Cell}, while the remaining metrics remain tightly grouped.
 
-From Table~\ref{tab:friedman-results} we see that most metrics show no meaningful separation among the three strategies over the
-majority of metrics ($p>0.05$), in fact it makes clear that at least one strategy departs from the others only when we
-look at \texttt{f1-cell} and \texttt{n\_tokens}. These two metrics show statistically supported gaps that break the otherwise
-tight grouping, indicating that one method delivers better result quality (\texttt{f1-cell}) while another lowers token cost (\texttt{n\_tokens}).
+As with any omnibus test, the ANOVA indicates whether a significant difference exists among the systems, but it does not identify which specific systems differ from one another. To address this, we applied a Tukey HSD post-hoc test on the rank-transformed values.
 
-The Friedman test is an \textit{omnibus} test, meaning it can tell us \textit{if} a significant difference exists among
-the groups, but not \textit{which} groups are different. To answer that, we subsequently applied the Nemenyi post-hoc test.
+\paragraph*{Tukey HSD Post-Hoc Test}
 
-\paragraph*{Nemenyi Post-Hoc Test}
+To identify pairwise differences among systems for the significant metrics, we conducted Tukey HSD post-hoc comparisons. The results are reported in Table~\ref{tab:tukey_results}.
 
-To identify which strategies differ from each other, we applied the Nemenyi post-hoc test to all metrics. The pairwise
-p-values in Table~\ref{tab:nemenyi-results} show that most metrics remain tightly grouped, but \texttt{f1\_cell} and
-\texttt{n\_tokens} stand out with clear separations between at least one pair of strategies.
-
-\begin{table}[h!]
+\begin{table}[h]
     \centering
-    \caption{Nemenyi Post-Hoc Test p-values for all pairwise comparisons among the three strategies. In bold the significant ($p<0.05$) metrics.}
-    \label{tab:nemenyi-results}
-    \begin{tabular}{lccc}
-        \hline
-        \textbf{Metric}   & \textbf{(nl-json vs sql-json)} & \textbf{(nl-json vs sql-structured)} & \textbf{(sql-json vs sql-structured)} \\
-        \hline
-        Avg Time (s)      & 0.813357                       & 1.000000                             & 0.813357                              \\
-        Tokens            & 0.866324                       & \textbf{0.000310}                    & \textbf{0.000034}                     \\
-        Number of Queries & 1.000000                       & 1.000000                             & 1.000000                              \\
-        F1-Cell           & \textbf{0.033195}              & 0.231725                             & 0.660817                              \\
-        Cardinality       & 0.692783                       & 0.998565                             & 0.660817                              \\
-        Tuple Constr.     & 0.840624                       & 0.977292                             & 0.932083                              \\
-        AVG-Score         & 0.500032                       & 0.964747                             & 0.660817                              \\
-        \hline
+    \caption{Tukey HSD Post-Hoc tests for significant metrics (on ranks).}
+    \label{tab:tukey_results}
+    \begin{tabular}{llcl}
+        \toprule
+        \textbf{Metric} & \textbf{Comparison} & \textbf{p-adj} & \textbf{Result} \\
+        \midrule
+        \multirow{8}{*}{Avg Time (s)}
+        & GALOIS A vs GALOIS F & < 0.001 & GALOIS A best \\
+        & GALOIS A vs NL & < 0.001 & NL best \\
+        & GALOIS A vs SQL & < 0.001 & SQL best \\
+        & GALOIS F vs GALOIS S & < 0.001 & GALOIS S best \\
+        & GALOIS F vs NL & < 0.001 & NL best \\
+        & GALOIS F vs SQL & < 0.001 & SQL best \\
+        & GALOIS S vs NL & < 0.001 & NL best \\
+        & GALOIS S vs SQL & < 0.001 & SQL best \\
+        \midrule
+        \multirow{8}{*}{Tokens}
+        & GALOIS A vs GALOIS F & < 0.001 & GALOIS A best \\
+        & GALOIS A vs NL & < 0.001 & NL best \\
+        & GALOIS A vs SQL & < 0.001 & SQL best \\
+        & GALOIS F vs GALOIS S & < 0.001 & GALOIS S best \\
+        & GALOIS F vs NL & < 0.001 & NL best \\
+        & GALOIS F vs SQL & < 0.001 & SQL best \\
+        & GALOIS S vs NL & < 0.001 & NL best \\
+        & GALOIS S vs SQL & < 0.001 & SQL best \\
+        \midrule
+        F1-Cell & \multicolumn{3}{c}{No specific pair significant} \\
+        \bottomrule
     \end{tabular}
 \end{table}
 
+The post-hoc analysis confirms that the strong omnibus effects observed for \texttt{Avg Time (s)} and \texttt{Tokens} are driven by a significant separations among systems. In particular, NL and SQL systematically dominate the GALOIS variants in terms of efficiency, while GALOIS F is consistently the most expensive configuration. Differences among GALOIS A and GALOIS S are present but secondary relative to the gap with NL and SQL.
 
-From Table~\ref{tab:nemenyi-results} we see that \texttt{f1\_cell} and \texttt{n\_tokens} are the only metrics where at least one
-strategy diverges from the others with statistically significant differences.
-To interpret the direction of these differences,
-we computed the weighted average of all of our models for each metric across the three strategies.
-The means from Table~\ref{tab:group-means}, visible in Fig~\ref{fig:f1-tokens-side}, confirm the pattern suggested by the Nemenyi
-test: \texttt{nl-json-mode} achieves the highest \texttt{f1\_cell} score, indicating better result quality, while \texttt{sql-structured-output}
-produces the lowest \texttt{n\_tokens} value, showing its advantage in cost efficiency. These descriptive differences align
-with the statistical evidence and clarify which strategies drive the separation observed in the post-hoc analysis.
+For \texttt{F1-Cell}, although the omnibus ANOVA indicates a statistically significant effect, no individual pairwise comparison survives Tukey correction. This suggests that the observed improvement in result quality is distributed gradually across systems rather than driven by a single sharply distinct configuration.
 
+To clarify the direction of these effects, we report the descriptive means of all metrics in Table~\ref{tab:system_metrics}TODO. The averages confirm the trends identified by the statistical tests:  NL and SQL are  more efficient in terms of execution time and token consumption.
 
-A final note: the means from Table~\ref{tab:group-means} and Fig~\ref{fig:f1-tokens-side} are not
-statistically significant on their own and should not be interpreted as evidence of difference: we report them only to clarify
-the direction of the effects highlighted by the Nemenyi post-hoc test and to show which strategies contribute to the observed separations.
+%TODO put this or not?
+%As a final note, the mean values in Table~\ref{tab:system_metrics} and the distributions shown in Fig.~\ref{fig:statistical-boxplot} and Fig.~\ref{fig:statistical-barplot} are not statistically significant by themselves. They are reported solely to illustrate the direction and magnitude of the effects identified by the ANOVA and Tukey post-hoc analysis, and should not be interpreted as independent evidence of difference.
 
 \begin{figure}[h!]
     \centering
-
-    \begin{minipage}{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{figures/statistical-f1.png}
-    \end{minipage}
-    \hfill
-    \begin{minipage}{0.48\textwidth}
-        \centering
-        \includegraphics[width=\textwidth]{figures/statistical-token.png}
-    \end{minipage}
-
-    \caption{Comparison of the only two metrics where strategies meaningfully diverge:
-    result quality measured through \texttt{f1\_cell} (left), and cost measured through \texttt{n\_tokens} (right).}
-    \label{fig:f1-tokens-side}
+    \includegraphics[width=0.98\linewidth]{figures/statistical_boxplot}
+    \caption{Distribution of execution cost metrics across systems.
+    The boxplots show the variability of execution time and token usage.}
+    \label{fig:statistical-boxplot}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.98\linewidth]{figures/statistical_barplot}
+    \caption{Average execution cost metrics across systems.
+    The barplots report the mean execution time and token usage.}
+    \label{fig:statistical-barplot}
 \end{figure}
 
 
